@@ -1,16 +1,15 @@
 {
-  "updatedAt": "2026-11-28T00:13:50Z",
-  "rows": 3096,
-  "approved": 3065,
+  "updatedAt": "2026-11-28T17:56:45Z",
+  "rows": 3097,
+  "approved": 3066,
   "pending": 31,
   "photos": 1222,
   "reviewRows": 788,
-  "lastAddedAt": "2026-11-28T00:13:06Z",
-  "lastAddedCount": 2,
+  "lastAddedAt": "2026-11-28T17:56:36Z",
+  "lastAddedCount": 1,
   "lastAdded": [
-    "Luis Andres Meza",
-    "Han Wan"
+    "Fernando Aguilar Saldivar"
   ],
-  "harvestSha256": "344c22ffede337340638e233cd92424963883afd79536e42d30a8c274bdd50e7",
+  "harvestSha256": "6804f40ab7514c4c473d7deac4746d219228e3ebad499efb0afdeed1efbb6caf",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
