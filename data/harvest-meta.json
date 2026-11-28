@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-11-28T19:13:09Z",
-  "rows": 3097,
-  "approved": 3066,
+  "updatedAt": "2026-11-28T22:47:27Z",
+  "rows": 3098,
+  "approved": 3067,
   "pending": 31,
   "photos": 1223,
   "reviewRows": 788,
-  "lastAddedAt": "2026-11-28T17:56:36Z",
+  "lastAddedAt": "2026-11-28T22:47:17Z",
   "lastAddedCount": 1,
   "lastAdded": [
-    "Fernando Aguilar Saldivar"
+    "Bryan Carrillo-Garcia"
   ],
-  "harvestSha256": "7bdb120f6604542057dfbb7b52a83c7424f5e7afaa185f1d890181da500ff97a",
+  "harvestSha256": "001ffca4cd18f8c99f05290724bede15c8454e44ac1c22191badc70b5edccfb3",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
