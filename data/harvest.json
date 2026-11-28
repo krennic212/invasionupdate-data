@@ -17,7 +17,7 @@
       "Burglary / theft"
     ],
     "text": "@ICEgov Nov 28, 2026, as posted: ICE took custody of Fernando Aguilar Saldivar from a federal prison in Los Angeles and promptly removed him. This Honduran national’s criminal history included convictions for burglary, assaulting a family member, making a false report and theft.",
-    "photo": "",
+    "photo": "https://krennic212.github.io/invasionupdate-data/photos/x-2126693902677573831-fernando-aguilar-saldivar.jpg",
     "via": "@ICEgov 2126693902677573831",
     "sourceUrl": "https://x.com/ICEgov/status/2126693902677573831",
     "voting": false,
@@ -32,7 +32,8 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "photoSourceUrl": "https://pbs.twimg.com/media/HYOI1XuXIAAcJz5?format=png&name=orig"
   },
   {
     "name": "Han Wan",
