@@ -40,7 +40,9 @@ export function normalizeRow(r) {
 export function urlKey(url) {
   try {
     const u = new URL(String(url).trim());
-    return `${u.hostname.replace(/^(www|legacy)\./, "")}${u.pathname.replace(/\/+$/, "")}`.toLowerCase();
+    // dhs.gov/wow?combine=<NAME> is a per-person deep link: the query is part of the identity.
+    const q = /^\/wow\/?$/.test(u.pathname) ? u.search : "";
+    return `${u.hostname.replace(/^(www|legacy)\./, "")}${u.pathname.replace(/\/+$/, "")}${q}`.toLowerCase();
   } catch {
     return String(url || "").trim().toLowerCase();
   }
@@ -113,10 +115,18 @@ export function findLikelyDuplicates(rowsByFile) {
   }
   const out = [];
   const srcKey = (r) => String(r?.sourceUrl || "").trim().toLowerCase();
-  for (let i = 0; i < flat.length; i++) {
-    for (let j = i + 1; j < flat.length; j++) {
-      const a = flat[i];
-      const b = flat[j];
+  // Bucket by last name token (plain and apostrophe-folded) so 48k rows do not need 1.1 billion pair checks.
+  // Every pair rule below needs the same final token (exact, apostrophe variant, or surname-token match).
+  const buckets = new Map();
+  const lastTok = (x) => String(x).split(" ").filter(Boolean).pop() || "";
+  flat.forEach((f, i) => {
+    f.i = i;
+    for (const k of new Set([lastTok(f.name), lastTok(foldApostrophe(f.row.name))])) { if (!buckets.has(k)) buckets.set(k, []); buckets.get(k).push(f); }
+  });
+  const emitted = new Set();
+  for (const list of buckets.values()) for (let x = 0; x < list.length; x++) for (let y = x + 1; y < list.length; y++) {
+    const [a, b] = list[x].i < list[y].i ? [list[x], list[y]] : [list[y], list[x]];
+    {
       let reason = "";
       if (a.name === b.name) {
         // Exact same name from different sources: flag unless either row is already marked duplicateOf.
@@ -133,6 +143,9 @@ export function findLikelyDuplicates(rowsByFile) {
       }
       // Already resolved by hand: one side's duplicateOf points to the other's id.
       if (alreadyLinked(a.row, b.row)) continue;
+      const pk = a.i * flat.length + b.i;
+      if (emitted.has(pk)) continue;
+      emitted.add(pk);
       out.push({
         a: { id: a.row.id || "", name: a.row.name, origin: a.row.origin || "", file: a.file },
         b: { id: b.row.id || "", name: b.row.name, origin: b.row.origin || "", file: b.file },

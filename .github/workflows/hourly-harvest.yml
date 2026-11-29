@@ -67,6 +67,9 @@ jobs:
         run: node scripts/prior-arrests.mjs data/harvest.json data/review.json
       - name: Guardrail check (official source, date, status, photo rules, never shrinks)
         run: node scripts/validate.mjs data/harvest.json
+      # DHS Worst of the Worst feed (data/wow/*.json): separate from harvest.json, published as wow/<ST>.json (Krennic 2026-11-28).
+      - name: Guardrail check for the DHS Worst of the Worst feed
+        run: node scripts/validate-wow.mjs data
       # write-meta.mjs runs every time: updatedAt stays while harvest.json is unchanged (same sha256) and is re-stamped
       # whenever harvest.json changed, in this run or in a pushed commit.
       - name: Stamp harvest-meta.json
@@ -84,7 +87,7 @@ jobs:
       # workflow whose triggering commit is no longer the tip of the branch (Krennic 2026-11-09).
       - name: Stage public files
         if: steps.diff.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
-        run: mkdir -p _site/photos && cp data/harvest.json data/harvest-meta.json data/harvest-status.json data/highlights.json data/operations.json _site/ && cp -r data/photos/. _site/photos/
+        run: mkdir -p _site/photos _site/wow && cp data/harvest.json data/harvest-meta.json data/harvest-status.json data/highlights.json data/operations.json data/wow-index.json data/wow-meta.json _site/ && cp -r data/photos/. _site/photos/ && cp data/wow/*.json _site/wow/
       - uses: actions/upload-pages-artifact@v3
         if: steps.diff.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
         with:

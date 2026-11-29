@@ -1,22 +1,510 @@
 {
+  "Appalachicola, FL": {
+    "at": "2026-11-29T01:46:28.039Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Arleta, CA": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Bakersville, VA": {
+    "at": "2026-11-29T01:54:46.168Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Berwyn, AZ": {
+    "at": "2026-11-29T01:46:28.039Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Bismark, ND": {
+    "at": "2026-11-29T01:46:28.039Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Bleton, MO": {
+    "at": "2026-11-29T01:54:46.168Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Bowling Green, KS": {
+    "at": "2026-11-29T01:54:46.168Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Bowling, OH": {
+    "at": "2026-11-29T01:47:36.267Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Braithwaithe, LA": {
+    "at": "2026-11-29T01:47:36.267Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Buckeye, AK": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Buckeye, AL": {
+    "at": "2026-11-29T01:46:28.039Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Buitner, NC": {
+    "at": "2026-11-29T01:47:36.267Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Camden-Wyoming, DE": {
+    "at": "2026-11-29T01:43:48.476Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Camdention, MO": {
+    "at": "2026-11-29T01:47:36.267Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Cananadaigua, NY": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
   "Caroll County, MD": {
     "at": "2026-11-27T03:47:23.560Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Carrolton, GA": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Catlettsville, KY": {
+    "at": "2026-11-29T01:45:26.049Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Cetennial, CO": {
+    "at": "2026-11-29T01:54:46.168Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Charlotte, GA": {
+    "at": "2026-11-29T01:54:46.168Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Charlottte, NC": {
+    "at": "2026-11-29T01:42:10.169Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Chatanooga, TN": {
+    "at": "2026-11-29T01:45:26.049Z",
     "reason": "geocoder found no place by that name in that state"
   },
   "Clairsville, OH": {
     "at": "2026-11-27T19:24:53.471Z",
     "reason": "geocoder found no place by that name in that state"
   },
+  "Colombia, MO": {
+    "at": "2026-11-29T01:46:28.039Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Conroeus, TX": {
+    "at": "2026-11-29T01:47:36.267Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Convington, VA": {
+    "at": "2026-11-29T01:46:28.039Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Coral Ridge Ave, IA": {
+    "at": "2026-11-29T01:47:36.267Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Crown Point, IL": {
+    "at": "2026-11-29T01:54:46.168Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "DFW Airport, TX": {
+    "at": "2026-11-29T01:46:28.039Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Dallas, TN": {
+    "at": "2026-11-29T01:45:26.049Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Dallas, WA": {
+    "at": "2026-11-29T01:45:26.049Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
   "East Windsor, NJ": {
     "at": "2026-11-27T03:36:36.324Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Epsyville, PA": {
+    "at": "2026-11-29T01:45:26.049Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Fall City, TX": {
+    "at": "2026-11-29T01:46:28.039Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Fayettville, TN": {
+    "at": "2026-11-29T01:43:48.476Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Fazer, PA": {
+    "at": "2026-11-29T01:54:46.168Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Fonatana, CA": {
+    "at": "2026-11-29T01:45:26.049Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Freemont, NE": {
+    "at": "2026-11-29T01:45:26.049Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Fresh Meadow, NY": {
+    "at": "2026-11-29T01:47:36.267Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "GRANURY, TX": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Galina, MO": {
+    "at": "2026-11-29T01:54:46.168Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Garland, MA": {
+    "at": "2026-11-29T01:54:46.168Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Gonzalez, TX": {
+    "at": "2026-11-29T01:45:26.049Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Grand Foks, ND": {
+    "at": "2026-11-29T01:44:36.620Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Gregg Twp, PA": {
+    "at": "2026-11-29T01:47:36.267Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Guymon, TX": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Hanscomb AFB, MA": {
+    "at": "2026-11-29T01:54:46.168Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Hazelhurst, GA": {
+    "at": "2026-11-29T01:47:36.267Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Henriettea, TX": {
+    "at": "2026-11-29T01:47:36.267Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Highway, SC": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Hill AFB, UT": {
+    "at": "2026-11-29T01:42:57.580Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Holly, NY": {
+    "at": "2026-11-29T01:54:46.168Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Huntigton Station, NY": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Idian Springs, NV": {
+    "at": "2026-11-29T01:47:36.267Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Indian Spring, NV": {
+    "at": "2026-11-29T01:47:36.267Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Iselton, CA": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Jarupa Valley, CA": {
+    "at": "2026-11-29T01:54:46.168Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Jb Andrews, MD": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Jena, IA": {
+    "at": "2026-11-29T01:45:26.049Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Kearney, NJ": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Kilona, LA": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Kingisher, OK": {
+    "at": "2026-11-29T01:47:36.267Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "La Fayette, GA": {
+    "at": "2026-11-29T01:43:48.476Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "La Gragne, KY": {
+    "at": "2026-11-29T01:47:36.267Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "La Grange, GA": {
+    "at": "2026-11-29T01:47:36.267Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "La Habro, CA": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "La Punte, CA": {
+    "at": "2026-11-29T01:54:46.168Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Lakeworth, FL": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Lanatan, FL": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Lawerenceburg, IN": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Le Mars, NE": {
+    "at": "2026-11-29T01:47:36.267Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Leavenowrth, KS": {
+    "at": "2026-11-29T01:44:36.620Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Lenox, MI": {
+    "at": "2026-11-29T01:46:28.039Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Lincoln, CT": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Los Frenos, TX": {
+    "at": "2026-11-29T01:45:26.049Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Lumpin, GA": {
+    "at": "2026-11-29T01:46:28.039Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Mallard, MS": {
+    "at": "2026-11-29T01:47:36.267Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Manansas, VA": {
+    "at": "2026-11-29T01:41:23.855Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "McRea-Helena, GA": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Mcclenny, FL": {
+    "at": "2026-11-29T01:54:46.168Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Michells, VA": {
+    "at": "2026-11-29T01:54:46.168Z",
     "reason": "geocoder found no place by that name in that state"
   },
   "Middletown, MA": {
     "at": "2026-11-27T03:36:36.324Z",
     "reason": "geocoder found no place by that name in that state"
   },
+  "Millcreeks, UT": {
+    "at": "2026-11-29T01:47:36.267Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Monmoth, OR": {
+    "at": "2026-11-29T01:46:28.039Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Moorseville, NC": {
+    "at": "2026-11-29T01:47:36.267Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Nacodoches, TX": {
+    "at": "2026-11-29T01:45:26.049Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "New Castle, WY": {
+    "at": "2026-11-29T01:45:26.049Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Newtown Grove, NC": {
+    "at": "2026-11-29T01:46:28.039Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "North Carrabelle, FL": {
+    "at": "2026-11-29T01:54:46.168Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Oak, LA": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Oaklawn, IL": {
+    "at": "2026-11-29T01:46:28.039Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Opelouses, LA": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Orelando, FL": {
+    "at": "2026-11-29T01:47:36.267Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Patuxent River, MD": {
+    "at": "2026-11-29T01:43:48.476Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Plugerville, TX": {
+    "at": "2026-11-29T01:47:36.267Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Pocahantas, VA": {
+    "at": "2026-11-29T01:45:26.049Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Pompano, FL": {
+    "at": "2026-11-29T01:42:57.580Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Raeligh, NC": {
+    "at": "2026-11-29T01:54:46.168Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Rensselear, IN": {
+    "at": "2026-11-29T01:54:46.168Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Ridgefield, OR": {
+    "at": "2026-11-29T01:46:28.039Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "River Forrest, IL": {
+    "at": "2026-11-29T01:47:36.267Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Rock Springs, CO": {
+    "at": "2026-11-29T01:45:26.049Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "San Augustin, TX": {
+    "at": "2026-11-29T01:45:26.049Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Sandford, NC": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
   "Sandston, MN": {
     "at": "2026-11-16T22:51:59.938Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Shellbyville, TN": {
+    "at": "2026-11-29T01:47:36.267Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Silver Spring, WA": {
+    "at": "2026-11-29T01:46:28.039Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Silver Springs, MD": {
+    "at": "2026-11-29T01:47:36.267Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Sliver Spring, MD": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Smithfeild, NC": {
+    "at": "2026-11-29T01:44:36.620Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Springfield, ND": {
+    "at": "2026-11-29T01:46:28.039Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Sugarland, TX": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Thorton, PA": {
+    "at": "2026-11-29T01:45:26.049Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Tillary, NC": {
+    "at": "2026-11-29T01:46:28.039Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Titponville, TN": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Toole, UT": {
+    "at": "2026-11-29T01:44:36.620Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Tyler and Arlingen, CA": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Unknown, GA": {
+    "at": "2026-11-29T01:42:10.169Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "UpperDarby, PA": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Valparaiso, IL": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Von Army, TX": {
+    "at": "2026-11-29T01:41:23.855Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Walla Walla, CA": {
+    "at": "2026-11-29T01:46:28.039Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "West Bloomfield, MI": {
+    "at": "2026-11-29T01:41:23.855Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "West Newbury PD, MA": {
+    "at": "2026-11-29T01:53:27.248Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Willsonville, OR": {
+    "at": "2026-11-29T01:47:36.267Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Winfield Township, IL": {
+    "at": "2026-11-29T01:47:36.267Z",
+    "reason": "geocoder found no place by that name in that state"
+  },
+  "Wyatt, RI": {
+    "at": "2026-11-29T01:47:36.267Z",
     "reason": "geocoder found no place by that name in that state"
   }
 }
