@@ -1,15 +1,16 @@
 {
-  "updatedAt": "2026-11-28T22:47:27Z",
-  "rows": 3098,
-  "approved": 3067,
+  "updatedAt": "2026-11-29T14:53:39Z",
+  "rows": 3100,
+  "approved": 3069,
   "pending": 31,
   "photos": 1223,
   "reviewRows": 1326,
-  "lastAddedAt": "2026-11-28T22:47:17Z",
-  "lastAddedCount": 1,
+  "lastAddedAt": "2026-11-29T14:53:38Z",
+  "lastAddedCount": 2,
   "lastAdded": [
-    "Bryan Carrillo-Garcia"
+    "Luis Fernando Marroquin-Guzman",
+    "Itzel Calzada-Rodriguez"
   ],
-  "harvestSha256": "001ffca4cd18f8c99f05290724bede15c8454e44ac1c22191badc70b5edccfb3",
+  "harvestSha256": "01de6e28b0ec17cc3593f65949aee35cee91fbd6ad333dbf5192f3fa8554258f",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
