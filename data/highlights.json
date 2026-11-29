@@ -1,7 +1,7 @@
 {
   "asOf": "2026-11-28",
   "windowDays": 7,
-  "total": 159,
+  "total": 154,
   "rows": [
     {
       "id": "x-2124913412668874774-juan-carlos-chub-choc",
@@ -276,14 +276,15 @@
       ]
     },
     {
-      "id": "x-2124623960176304274-jose-trujillo-meraz",
-      "name": "Jose Trujillo-Meraz",
-      "when": "22 Nov 2026",
-      "severity": 117,
-      "severityReason": "Rape / sexual assault",
+      "id": "dhs-20261123-miguel-cruz-polanco",
+      "name": "Miguel Cruz-Polanco",
+      "when": "23 Nov 2026",
+      "severity": 115,
+      "severityReason": "Drug trafficking",
       "severityCrimes": [
-        "Rape / sexual assault",
-        "Assault / battery"
+        "Drug trafficking",
+        "Assault / battery",
+        "DUI"
       ]
     },
     {
