@@ -21246,5 +21246,26 @@
     "image": "https://pbs.twimg.com/media/HYOI1XuXIAAcJz5?format=png&name=orig",
     "bytes": 6735,
     "reviewed": "Viewed image: single adult man, bald with goatee, dark sweater, custody headshot in an office; no other people, no text card. Second image is an escort scene with two officers (backs turned), not used."
+  },
+  "x.com/eroseattle/status/2126798297448735111": {
+    "checkedAt": "2026-11-29T19:07:55.148Z",
+    "name": "Bryan Carrillo-Garcia",
+    "result": "none",
+    "why": "graphic card: Worst of the Worst Seattle text card with photo inside"
+  },
+  "x.com/eroseattle/status/2126979485941846109": {
+    "checkedAt": "2026-11-29T19:07:55.416Z",
+    "name": "Itzel Calzada-Rodriguez",
+    "result": "none",
+    "why": "graphic card: Worst of the Worst Seattle text card with photo inside"
+  },
+  "x.com/eroneworleans/status/2127051455655715146": {
+    "checkedAt": "2026-11-29T19:07:55.980Z",
+    "name": "Luis Fernando Marroquin-Guzman",
+    "result": "photo",
+    "file": "x-2127051455655715146-luis-fernando-marroquin-guzman.jpg",
+    "image": "https://pbs.twimg.com/media/HX_5qZFXQAE0l8W?format=png&name=orig",
+    "bytes": 9394,
+    "reviewed": "Viewed image: plain single-person booking/headshot, one adult man, no text card, no officers or second face"
   }
 }
