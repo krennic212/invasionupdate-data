@@ -1,7 +1,9 @@
 {
-  "checkedAt": 1795917616432,
-  "checkedAtIso": "2026-11-29T02:00:16.432Z",
-  "added": [],
+  "checkedAt": 1795990087131,
+  "checkedAtIso": "2026-11-29T22:08:07.131Z",
+  "added": [
+    "Raul Jonathan Espinoza Martinez"
+  ],
   "addedStatus": "approved",
   "heldPending": [],
   "stageUpdates": [],
@@ -13,7 +15,7 @@
   "sentToReview": [],
   "scannedReleases": 154,
   "error": null,
-  "note": "No new named people in official releases this run.",
+  "note": "Added 1 as approved: Raul Jonathan Espinoza Martinez",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

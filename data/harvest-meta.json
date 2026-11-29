@@ -1,16 +1,15 @@
 {
-  "updatedAt": "2026-11-29T19:07:56Z",
-  "rows": 3100,
-  "approved": 3069,
+  "updatedAt": "2026-11-29T22:08:13Z",
+  "rows": 3101,
+  "approved": 3070,
   "pending": 31,
   "photos": 1224,
   "reviewRows": 1327,
-  "lastAddedAt": "2026-11-29T14:53:38Z",
-  "lastAddedCount": 2,
+  "lastAddedAt": "2026-11-29T22:08:07Z",
+  "lastAddedCount": 1,
   "lastAdded": [
-    "Luis Fernando Marroquin-Guzman",
-    "Itzel Calzada-Rodriguez"
+    "Raul Jonathan Espinoza Martinez"
   ],
-  "harvestSha256": "921990695490a03315b2df5cd198457c89c1fde0b3e868ad1b0fefd966ff0466",
+  "harvestSha256": "f1ba6d56a52f71b943fb53e590a54b72871afefa7a53a454ff94df3e4869331a",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
