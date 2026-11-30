@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-11-30T14:57:10Z",
-  "rows": 3102,
-  "approved": 3071,
+  "updatedAt": "2026-11-30T17:51:40Z",
+  "rows": 3103,
+  "approved": 3072,
   "pending": 31,
   "photos": 1224,
   "reviewRows": 1327,
-  "lastAddedAt": "2026-11-30T14:57:09Z",
+  "lastAddedAt": "2026-11-30T17:51:40Z",
   "lastAddedCount": 1,
   "lastAdded": [
-    "Jesus Manuel Mendez Hernandez"
+    "Jose Daniel Monroy-Reyes"
   ],
-  "harvestSha256": "8e1004748884a14c76874e805845c1991fe56796720ecefabc081b025a7da610",
+  "harvestSha256": "55dc9cfa189881d6db65beb5087543e3e0bfc303b952e22a02ebd38e210020d3",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
