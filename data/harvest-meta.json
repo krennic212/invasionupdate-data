@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:51:40Z",
+  "updatedAt": "2026-11-30T17:52:16Z",
   "rows": 3103,
   "approved": 3072,
   "pending": 31,
@@ -10,6 +10,6 @@
   "lastAdded": [
     "Jose Daniel Monroy-Reyes"
   ],
-  "harvestSha256": "55dc9cfa189881d6db65beb5087543e3e0bfc303b952e22a02ebd38e210020d3",
+  "harvestSha256": "bcdacb451ad465b22dd0847b95f68bb146c0b3129ee41b30cfaa7620cb5551e6",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
