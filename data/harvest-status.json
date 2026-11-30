@@ -1,7 +1,15 @@
 {
-  "checkedAt": 1796011577265,
-  "checkedAtIso": "2026-11-30T04:06:17.265Z",
-  "added": [],
+  "checkedAt": 1796079092670,
+  "checkedAtIso": "2026-11-30T22:51:32.670Z",
+  "added": [
+    "Francis Emiliano Cruz-Guzman",
+    "Eduardo Lopez-Gonzalez",
+    "Jose Pineda Marinero",
+    "Rolando Sanchez Vasquez",
+    "Estanislao Sanchez-Diaz",
+    "Rafael Cruz-Santos",
+    "Dylan Ivan Lopez-Tello"
+  ],
   "addedStatus": "approved",
   "heldPending": [],
   "stageUpdates": [],
@@ -11,9 +19,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 154,
+  "scannedReleases": 147,
   "error": null,
-  "note": "No new named people in official releases this run.",
+  "note": "Added 7 as approved: Francis Emiliano Cruz-Guzman, Eduardo Lopez-Gonzalez, Jose Pineda Marinero, Rolando Sanchez Vasquez, Estanislao Sanchez-Diaz, Rafael Cruz-Santos, Dylan Ivan Lopez-Tello",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

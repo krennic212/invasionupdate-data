@@ -1,7 +1,7 @@
 {
   "asOf": "2026-11-30",
   "windowDays": 7,
-  "total": 107,
+  "total": 111,
   "rows": [
     {
       "id": "x-2127478396825285106-rood-riley-camille",
@@ -153,6 +153,17 @@
       ]
     },
     {
+      "id": "dhs-20261130-rafael-cruz-santos",
+      "name": "Rafael Cruz-Santos",
+      "when": "30 Nov 2026",
+      "severity": 110,
+      "severityReason": "Fraud (incl. voter fraud)",
+      "severityCrimes": [
+        "Fraud (incl. voter fraud)",
+        "Drug trafficking"
+      ]
+    },
+    {
       "id": "x-2126083086987243532-primitivo-arellano-cuevas",
       "name": "Primitivo Arellano Cuevas",
       "when": "26 Nov 2026",
@@ -258,16 +269,6 @@
     {
       "id": "x-2125323194013712738-gamaliel-velasco-hernandez",
       "name": "Gamaliel Velasco Hernandez",
-      "when": "24 Nov 2026",
-      "severity": 90,
-      "severityReason": "Rape / sexual assault",
-      "severityCrimes": [
-        "Rape / sexual assault"
-      ]
-    },
-    {
-      "id": "x-2125323184907911646-marvin-ozias-hernandez-luna",
-      "name": "Marvin Ozias Hernandez Luna",
       "when": "24 Nov 2026",
       "severity": 90,
       "severityReason": "Rape / sexual assault",
