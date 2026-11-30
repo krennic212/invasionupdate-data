@@ -1,32 +1,8 @@
 {
   "asOf": "2026-11-29",
   "windowDays": 7,
-  "total": 156,
+  "total": 79,
   "rows": [
-    {
-      "id": "x-2124913412668874774-juan-carlos-chub-choc",
-      "name": "Juan Carlos Chub Choc",
-      "when": "23 Nov 2026",
-      "severity": 238,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime",
-        "Rape / sexual assault",
-        "Kidnapping / human trafficking"
-      ]
-    },
-    {
-      "id": "x-2124939831902118304-wilfredo-izaguirre-caceres",
-      "name": "Wilfredo Izaguirre Caceres",
-      "when": "23 Nov 2026",
-      "severity": 220,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter",
-        "Armed robbery / aggravated assault",
-        "Weapons"
-      ]
-    },
     {
       "id": "dhs-20261124-alex-alender-florentino-maldanado",
       "name": "Alex Alender Florentino-Maldanado",
@@ -36,42 +12,6 @@
       "severityCrimes": [
         "Murder / manslaughter",
         "Rape / sexual assault",
-        "Assault / battery"
-      ]
-    },
-    {
-      "id": "doj-20261123-ramon-de-jesus-velasquez-martinez",
-      "name": "Ramon De Jesus Velasquez Martinez",
-      "when": "23 Nov 2026",
-      "severity": 202,
-      "severityReason": "Kidnapping / human trafficking",
-      "severityCrimes": [
-        "Kidnapping / human trafficking",
-        "Alien smuggling",
-        "Weapons"
-      ]
-    },
-    {
-      "id": "dhs-20261123-jonathan-guzman-cisneros",
-      "name": "Jonathan Guzman-Cisneros",
-      "when": "23 Nov 2026",
-      "severity": 185,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Fraud (incl. voter fraud)",
-        "Weapons"
-      ]
-    },
-    {
-      "id": "dhs-20261123-cristian-wilfredo-alvarenga-aguilar",
-      "name": "Cristian Wilfredo Alvarenga Aguilar",
-      "when": "23 Nov 2026",
-      "severity": 173,
-      "severityReason": "Kidnapping / human trafficking",
-      "severityCrimes": [
-        "Kidnapping / human trafficking",
-        "Armed robbery / aggravated assault",
         "Assault / battery"
       ]
     },
@@ -88,17 +28,6 @@
       ]
     },
     {
-      "id": "dhs-20261123-misael-lopez-gomez",
-      "name": "Misael Lopez Gomez",
-      "when": "23 Nov 2026",
-      "severity": 158,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter",
-        "Violent crime against a child"
-      ]
-    },
-    {
       "id": "x-2125285726711599602-javier-mendez-juarez",
       "name": "Javier Mendez-Juarez",
       "when": "24 Nov 2026",
@@ -107,118 +36,6 @@
       "severityCrimes": [
         "Attempted murder",
         "Armed robbery / aggravated assault"
-      ]
-    },
-    {
-      "id": "dhs-20261123-juan-arevalo-mendez",
-      "name": "Juan Arevalo Mendez",
-      "when": "23 Nov 2026",
-      "severity": 155,
-      "severityReason": "Rape / sexual assault",
-      "severityCrimes": [
-        "Rape / sexual assault",
-        "Kidnapping / human trafficking"
-      ]
-    },
-    {
-      "id": "doj-20261123-ariannys-beatriz-gutierrez-carrillo",
-      "name": "Ariannys Beatriz Gutierrez-Carrillo",
-      "when": "23 Nov 2026",
-      "severity": 147,
-      "severityReason": "Kidnapping / human trafficking",
-      "severityCrimes": [
-        "Kidnapping / human trafficking",
-        "Alien smuggling"
-      ]
-    },
-    {
-      "id": "doj-20261123-endrik-alexander-morales-rivero",
-      "name": "Endrik Alexander Morales-Rivero",
-      "when": "23 Nov 2026",
-      "severity": 147,
-      "severityReason": "Kidnapping / human trafficking",
-      "severityCrimes": [
-        "Kidnapping / human trafficking",
-        "Alien smuggling"
-      ]
-    },
-    {
-      "id": "doj-20261123-frankyanna-del-valle-romero-rivero",
-      "name": "Frankyanna Del Valle Romero-Rivero",
-      "when": "23 Nov 2026",
-      "severity": 147,
-      "severityReason": "Kidnapping / human trafficking",
-      "severityCrimes": [
-        "Kidnapping / human trafficking",
-        "Alien smuggling"
-      ]
-    },
-    {
-      "id": "doj-20261123-jesus-enrique-castillo-rodriguez",
-      "name": "Jesus Enrique Castillo Rodriguez",
-      "when": "23 Nov 2026",
-      "severity": 147,
-      "severityReason": "Kidnapping / human trafficking",
-      "severityCrimes": [
-        "Kidnapping / human trafficking",
-        "Alien smuggling"
-      ]
-    },
-    {
-      "id": "doj-20261123-kleiver-daniel-mota-rivero",
-      "name": "Kleiver Daniel Mota Rivero",
-      "when": "23 Nov 2026",
-      "severity": 147,
-      "severityReason": "Kidnapping / human trafficking",
-      "severityCrimes": [
-        "Kidnapping / human trafficking",
-        "Alien smuggling"
-      ]
-    },
-    {
-      "id": "doj-20261123-wilmarys-del-valle-manzano-solorzano",
-      "name": "Wilmarys Del Valle Manzano Solorzano",
-      "when": "23 Nov 2026",
-      "severity": 147,
-      "severityReason": "Kidnapping / human trafficking",
-      "severityCrimes": [
-        "Kidnapping / human trafficking",
-        "Alien smuggling"
-      ]
-    },
-    {
-      "id": "doj-20261123-yilibeth-carmen-rivero-de-caldera",
-      "name": "Yilibeth Carmen Rivero-de Caldera",
-      "when": "23 Nov 2026",
-      "severity": 147,
-      "severityReason": "Kidnapping / human trafficking",
-      "severityCrimes": [
-        "Kidnapping / human trafficking",
-        "Alien smuggling"
-      ]
-    },
-    {
-      "id": "doj-20261123-yuribetzi-del-valle-gomez-machuca",
-      "name": "Yuribetzi Del Valle Gomez Machuca",
-      "when": "23 Nov 2026",
-      "severity": 147,
-      "severityReason": "Kidnapping / human trafficking",
-      "severityCrimes": [
-        "Kidnapping / human trafficking",
-        "Alien smuggling"
-      ]
-    },
-    {
-      "id": "x-2125061341400485960-hamid-mahmud",
-      "name": "Hamid Mahmud",
-      "when": "23 Nov 2026",
-      "severity": 144,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Burglary / theft",
-        "Drug possession",
-        "DUI"
       ]
     },
     {
@@ -233,17 +50,6 @@
       ]
     },
     {
-      "id": "dhs-20261123-roni-mendez-escobar",
-      "name": "Roni Mendez-Escobar",
-      "when": "23 Nov 2026",
-      "severity": 128,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime",
-        "Drug trafficking"
-      ]
-    },
-    {
       "id": "dhs-20261125-somboon-phaymany",
       "name": "Somboon Phaymany",
       "when": "25 Nov 2026",
@@ -252,28 +58,6 @@
       "severityCrimes": [
         "Attempted murder",
         "Assault / battery"
-      ]
-    },
-    {
-      "id": "dhs-20261123-francisco-juarez-abundis",
-      "name": "Francisco Juarez-Abundis",
-      "when": "23 Nov 2026",
-      "severity": 125,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Weapons"
-      ]
-    },
-    {
-      "id": "x-2124941054382129328-sargon-benyamin",
-      "name": "Sargon Benyamin",
-      "when": "23 Nov 2026",
-      "severity": 125,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Weapons"
       ]
     },
     {
@@ -350,53 +134,64 @@
       ]
     },
     {
-      "id": "dhs-20261123-amalore-arokiaraju-chinnappan",
-      "name": "Amalore Arokiaraju Chinnappan",
-      "when": "23 Nov 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
+      "id": "dhs-20261125-yeabsira-fetene-lemma",
+      "name": "Yeabsira Fetene Lemma",
+      "when": "25 Nov 2026",
+      "severity": 90,
+      "severityReason": "Rape / sexual assault",
       "severityCrimes": [
-        "Child sex crime"
+        "Rape / sexual assault"
       ]
     },
     {
-      "id": "dhs-20261123-armando-andino-enamorado",
-      "name": "Armando Andino-Enamorado",
-      "when": "23 Nov 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
+      "id": "x-2125323194013712738-gamaliel-velasco-hernandez",
+      "name": "Gamaliel Velasco Hernandez",
+      "when": "24 Nov 2026",
+      "severity": 90,
+      "severityReason": "Rape / sexual assault",
       "severityCrimes": [
-        "Child sex crime"
+        "Rape / sexual assault"
       ]
     },
     {
-      "id": "doj-20261123-bayron-leopoldo-perez-batres",
-      "name": "Bayron Leopoldo Perez Batres",
-      "when": "23 Nov 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
+      "id": "x-2125323184907911646-marvin-ozias-hernandez-luna",
+      "name": "Marvin Ozias Hernandez Luna",
+      "when": "24 Nov 2026",
+      "severity": 90,
+      "severityReason": "Rape / sexual assault",
       "severityCrimes": [
-        "Child sex crime"
+        "Rape / sexual assault"
       ]
     },
     {
-      "id": "dhs-20261123-kampanart-sodsaikich",
-      "name": "Kampanart Sodsaikich",
-      "when": "23 Nov 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
+      "id": "x-2125323204549837200-miguel-angel-de-jesus-rivas-rivera",
+      "name": "Miguel Angel De Jesus Rivas-Rivera",
+      "when": "24 Nov 2026",
+      "severity": 90,
+      "severityReason": "Rape / sexual assault",
       "severityCrimes": [
-        "Child sex crime"
+        "Rape / sexual assault"
       ]
     },
     {
-      "id": "dhs-20261123-rafael-rodriguez-vasquez",
-      "name": "Rafael Rodriguez-Vasquez",
-      "when": "23 Nov 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
+      "id": "ice-20261124-antonio-camacho-gutierrez",
+      "name": "Antonio Camacho-Gutierrez",
+      "when": "24 Nov 2026",
+      "severity": 86,
+      "severityReason": "Weapons",
       "severityCrimes": [
-        "Child sex crime"
+        "Weapons",
+        "Assault / battery"
+      ]
+    },
+    {
+      "id": "x-2125354730193109123-saif-abdul-junab-ali",
+      "name": "Saif Abdul Junab Ali",
+      "when": "24 Nov 2026",
+      "severity": 86,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter"
       ]
     },
     {
@@ -410,73 +205,65 @@
       ]
     },
     {
-      "id": "dhs-20261123-cristian-romero-saenz-argueta",
-      "name": "Cristian Romero Saenz-Argueta",
-      "when": "23 Nov 2026",
-      "severity": 83,
-      "severityReason": "Child sex crime",
+      "id": "x-2125395341625196772-clevon-reeves",
+      "name": "Clevon Reeves",
+      "when": "24 Nov 2026",
+      "severity": 81,
+      "severityReason": "Rape / sexual assault",
       "severityCrimes": [
-        "Child sex crime"
+        "Rape / sexual assault"
       ]
     },
     {
-      "id": "x-2125006198797697036-fermin-valladares",
-      "name": "Fermin Valladares",
-      "when": "23 Nov 2026",
-      "severity": 83,
-      "severityReason": "Child sex crime",
+      "id": "x-2125323191664918748-eduardo-lopez-vargas",
+      "name": "Eduardo Lopez-Vargas",
+      "when": "24 Nov 2026",
+      "severity": 77,
+      "severityReason": "Armed robbery / aggravated assault",
       "severityCrimes": [
-        "Child sex crime"
+        "Armed robbery / aggravated assault"
       ]
     },
     {
-      "id": "x-2125006664831008970-fredy-suruy-siney",
-      "name": "Fredy Suruy-Siney",
-      "when": "23 Nov 2026",
-      "severity": 83,
-      "severityReason": "Child sex crime",
+      "id": "dhs-20261127-anilbert-barrera-galicia",
+      "name": "Anilbert Barrera-Galicia",
+      "when": "27 Nov 2026",
+      "severity": 70,
+      "severityReason": "Armed robbery / aggravated assault",
       "severityCrimes": [
-        "Child sex crime"
+        "Armed robbery / aggravated assault"
       ]
     },
     {
-      "id": "dhs-20261123-jorge-enrique-garcia-rodriguez",
-      "name": "Jorge Enrique Garcia-Rodriguez",
-      "when": "23 Nov 2026",
-      "severity": 83,
-      "severityReason": "Child sex crime",
+      "id": "x-2126693902677573831-fernando-aguilar-saldivar",
+      "name": "Fernando Aguilar Saldivar",
+      "when": "28 Nov 2026",
+      "severity": 68,
+      "severityReason": "Assault / battery",
       "severityCrimes": [
-        "Child sex crime"
+        "Assault / battery",
+        "Burglary / theft"
       ]
     },
     {
-      "id": "dhs-20261123-jorge-gilberto-zamorano-burciaga",
-      "name": "Jorge Gilberto Zamorano-Burciaga",
-      "when": "23 Nov 2026",
-      "severity": 83,
-      "severityReason": "Child sex crime",
+      "id": "x-2125198657003958776-allan-ricardo-sanchez-fernandez",
+      "name": "Allan Ricardo Sanchez Fernandez",
+      "when": "24 Nov 2026",
+      "severity": 68,
+      "severityReason": "Assault / battery",
       "severityCrimes": [
-        "Child sex crime"
+        "Assault / battery",
+        "Burglary / theft"
       ]
     },
     {
-      "id": "dhs-20261123-jose-nahun-aleman-hernandez",
-      "name": "Jose Nahun Aleman Hernandez",
-      "when": "23 Nov 2026",
-      "severity": 83,
-      "severityReason": "Child sex crime",
+      "id": "doj-20261125-martin-schlaepfer",
+      "name": "Martin Schlaepfer",
+      "when": "25 Nov 2026",
+      "severity": 60,
+      "severityReason": "Fraud (incl. voter fraud)",
       "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "dhs-20261123-oscar-evaristo-nunez",
-      "name": "Oscar Evaristo Nunez",
-      "when": "23 Nov 2026",
-      "severity": 83,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
+        "Fraud (incl. voter fraud)"
       ]
     }
   ]
