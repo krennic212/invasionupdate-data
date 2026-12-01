@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "windowDays": 7,
-  "total": 75,
+  "total": 77,
   "rows": [
     {
       "id": "x-2127478396825285106-rood-riley-camille",
@@ -151,6 +151,17 @@
       ]
     },
     {
+      "id": "x-2127747341612654678-adelso-santos-gutierrez",
+      "name": "Adelso Santos Gutierrez",
+      "when": "1 Dec 2026",
+      "severity": 99,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Assault / battery"
+      ]
+    },
+    {
       "id": "x-2127472349108679121-aaron-alan-zavala",
       "name": "Aaron Alan Zavala",
       "when": "30 Nov 2026",
@@ -262,17 +273,6 @@
       "severityReason": "Armed robbery / aggravated assault",
       "severityCrimes": [
         "Armed robbery / aggravated assault"
-      ]
-    },
-    {
-      "id": "x-2126693902677573831-fernando-aguilar-saldivar",
-      "name": "Fernando Aguilar Saldivar",
-      "when": "28 Nov 2026",
-      "severity": 68,
-      "severityReason": "Assault / battery",
-      "severityCrimes": [
-        "Assault / battery",
-        "Burglary / theft"
       ]
     }
   ]

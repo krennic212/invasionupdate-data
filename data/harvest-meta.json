@@ -1,22 +1,16 @@
 {
-  "updatedAt": "2026-12-01T00:19:07Z",
-  "rows": 3151,
-  "approved": 3120,
+  "updatedAt": "2026-12-01T14:55:44Z",
+  "rows": 3153,
+  "approved": 3122,
   "pending": 31,
   "photos": 1224,
   "reviewRows": 1328,
-  "lastAddedAt": "2026-12-01T00:18:59Z",
-  "lastAddedCount": 8,
+  "lastAddedAt": "2026-12-01T14:55:38Z",
+  "lastAddedCount": 2,
   "lastAdded": [
-    "Rodrigo Perez-Mesquite",
-    "Juan Antonio Sanchez-Romero",
-    "Luis Angel Rodriguez-Celaya",
-    "Angel Martinez",
-    "Oscar Gonzalez Melo",
-    "Ramon Delgado-Guerrero",
-    "Olusegun Adejorin",
-    "Ali Habou Maman"
+    "Santos Roque-Garcia",
+    "Adelso Santos Gutierrez"
   ],
-  "harvestSha256": "3a5beb6f033e33825b45db82b67097ae24b5758dc9f573f9a461f4489b1ddb6e",
+  "harvestSha256": "d8d4869d6d46fb71fdddd394011fe0e9346d17321604e4804326413f60941ea2",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
