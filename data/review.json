@@ -28262,7 +28262,14 @@
     "priorConvictions": null,
     "priorRemovals": null,
     "holdReason": "DHS WoW import: same name as existing row(s) x-2092010146792648879-jose-osvaldo-zapata-vasquez (Mexico, Not stated); x-2015878722574753953-jose-gilberto-avila-vasquez (Not stated, Not stated); no matching country or state",
-    "reviewReason": "dhs-wow-ambiguous-name"
+    "reviewReason": "dhs-wow-ambiguous-name",
+    "sameNameAs": [
+      {
+        "id": "x-2127779821212037143-jose-vasquez",
+        "decision": "kept both",
+        "why": "Different person: the Dec 1, 2026 @DHSgov Jose Vasquez is from Mexico (deported Nov 20 from California); this review row is a different DHS Worst of the Worst Jose Vasquez."
+      }
+    ]
   },
   {
     "name": "Ricardo Rosales-Gonzalez",
@@ -29920,7 +29927,14 @@
     "priorConvictions": null,
     "priorRemovals": null,
     "holdReason": "DHS WoW import: same name as existing row(s) x-2092010146792648879-jose-osvaldo-zapata-vasquez (Mexico, Not stated); x-2015878722574753953-jose-gilberto-avila-vasquez (Not stated, Not stated); no matching country or state",
-    "reviewReason": "dhs-wow-ambiguous-name"
+    "reviewReason": "dhs-wow-ambiguous-name",
+    "sameNameAs": [
+      {
+        "id": "x-2127779821212037143-jose-vasquez",
+        "decision": "kept both",
+        "why": "Different person: the Dec 1, 2026 @DHSgov Jose Vasquez is from Mexico (deported Nov 20 from California); this review row is a different DHS Worst of the Worst Jose Vasquez."
+      }
+    ]
   },
   {
     "name": "Jose Garcia",
@@ -33808,7 +33822,14 @@
     "priorConvictions": null,
     "priorRemovals": null,
     "holdReason": "DHS WoW import: same name as existing row(s) x-2092010146792648879-jose-osvaldo-zapata-vasquez (Mexico, Not stated); x-2015878722574753953-jose-gilberto-avila-vasquez (Not stated, Not stated); no matching country or state",
-    "reviewReason": "dhs-wow-ambiguous-name"
+    "reviewReason": "dhs-wow-ambiguous-name",
+    "sameNameAs": [
+      {
+        "id": "x-2127779821212037143-jose-vasquez",
+        "decision": "kept both",
+        "why": "Different person: the Dec 1, 2026 @DHSgov Jose Vasquez is from Mexico (deported Nov 20 from California); this review row is a different DHS Worst of the Worst Jose Vasquez."
+      }
+    ]
   },
   {
     "name": "Juan Colas-Rodriguez",
