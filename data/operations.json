@@ -1236,5 +1236,29 @@
     "people": [],
     "text": "TheJusticeDept 30 Nov 2026, as posted: This case is part of Operation Synthetic Opioid Surge (S. Named operation. Posted count not stated in this text. Do not invent one.",
     "operation": true
+  },
+  {
+    "id": "op-icegov-20261201-operation-allies-welcome",
+    "name": "Operation Allies Welcome",
+    "when": "1 Dec 2026",
+    "place": "Not stated",
+    "posted": null,
+    "sourceUrl": "https://www.ice.gov/news/releases/ice-washington-dc-arrests-afghani-criminal-alien-convicted-felony-abduction",
+    "people": [
+      "ice-20261201-jawad-yaqubi"
+    ],
+    "text": "ICEgov 1 Dec 2026, as posted: 9, 2022, as part of Operation Allies Welcome. Named operation. Posted count not stated in this text. Do not invent one.",
+    "operation": true
+  },
+  {
+    "id": "op-thejusticedept-20261201-operation-avalanche",
+    "name": "Operation Avalanche",
+    "when": "1 Dec 2026",
+    "place": "Not stated",
+    "posted": null,
+    "sourceUrl": "https://www.justice.gov/usao-md/pr/multi-agency-baltimore-public-safety-initiative-including-hstf-operation-targets-drug",
+    "people": [],
+    "text": "TheJusticeDept 1 Dec 2026, as posted: ” Prosecutions connected to the initiative include: Operation Avalanche: A federal grand jury indicted 10 individuals in Maryland and New York for conspiracy to distribute marijuana, following a Homeland Security Task Force (HSTF) operation. Named operation. Posted count not stated in this text. Do not invent one.",
+    "operation": true
   }
 ]

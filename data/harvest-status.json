@@ -1,16 +1,12 @@
 {
-  "checkedAt": 1796084339777,
-  "checkedAtIso": "2026-12-01T00:18:59.777Z",
+  "checkedAt": 1796147930985,
+  "checkedAtIso": "2026-12-01T17:58:50.985Z",
   "added": [
-    "Rodrigo Perez-Mesquite",
-    "Juan Antonio Sanchez-Romero",
-    "Luis Angel Rodriguez-Celaya",
-    "Angel Martinez",
-    "Oscar Gonzalez Melo",
-    "Ramon Delgado-Guerrero",
-    "Olusegun Adejorin",
-    "Ali Habou Maman",
-    "Operation Synthetic Opioid Surge (operation, not a person)"
+    "Jawad Yaqubi",
+    "Miguel Gonzalez Duarte",
+    "Luis Alberto Marquez Marquez",
+    "Operation Allies Welcome (operation, not a person)",
+    "Operation Avalanche (operation, not a person)"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -21,9 +17,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 160,
+  "scannedReleases": 145,
   "error": null,
-  "note": "Added 9 as approved: Rodrigo Perez-Mesquite, Juan Antonio Sanchez-Romero, Luis Angel Rodriguez-Celaya, Angel Martinez, Oscar Gonzalez Melo, Ramon Delgado-Guerrero, Olusegun Adejorin, Ali Habou Maman, Operation Synthetic Opioid Surge (operation, not a person)",
+  "note": "Added 5 as approved: Jawad Yaqubi, Miguel Gonzalez Duarte, Luis Alberto Marquez Marquez, Operation Allies Welcome (operation, not a person), Operation Avalanche (operation, not a person)",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

@@ -1,19 +1,17 @@
 {
-  "updatedAt": "2026-12-01T17:57:01Z",
-  "rows": 3158,
-  "approved": 3127,
+  "updatedAt": "2026-12-01T17:58:59Z",
+  "rows": 3161,
+  "approved": 3130,
   "pending": 31,
   "photos": 1224,
   "reviewRows": 1328,
-  "lastAddedAt": "2026-12-01T17:56:13Z",
-  "lastAddedCount": 5,
+  "lastAddedAt": "2026-12-01T17:58:50Z",
+  "lastAddedCount": 3,
   "lastAdded": [
-    "Christian Ulises Campos-Garcia",
-    "Adrian Vilaboa-Gamboa",
-    "Ubaldo Romo Canales",
-    "Juan Roldan-Roldan",
-    "Jose Vasquez"
+    "Jawad Yaqubi",
+    "Miguel Gonzalez Duarte",
+    "Luis Alberto Marquez Marquez"
   ],
-  "harvestSha256": "b1004194aa850a9c23f98aa4b76d163c5743359250d380ca698d43a846c12dbb",
+  "harvestSha256": "24945d7198d6f470a141d190ff73b3de18aaa153b8e8dffc161491da5f02257e",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
