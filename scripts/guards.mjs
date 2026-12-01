@@ -131,7 +131,14 @@ export const VICTIM_IDENTITY = /\b(?:identit(?:y|ies)|name|birth certificate|soc
  * "<Name>, a U.S. citizen," and every other own-citizen wording still blocks.
  */
 export const VICTIM_CITIZEN = /\b(?:left|leaving|leaves|killed|killing|kills|injur(?:ed|ing|es)|struck|striking|strikes|hit(?:ting)?|assault(?:ed|ing|s)|attack(?:ed|ing|s)|rap(?:ed|ing)|murder(?:ed|ing|s)|robb(?:ed|ing)|kidnapp?(?:ed|ing)|stabb(?:ed|ing)|shot|shooting|harm(?:ed|ing)|victimiz(?:ed|ing)|defraud(?:ed|ing)|target(?:ed|ing)|endanger(?:ed|ing)|abus(?:ed|ing)|threaten(?:ed|ing)|molest(?:ed|ing)|groom(?:ed|ing)|sexually\s+\w+|(?:the\s+)?victims?,?(?:\s+(?:was|were|is|are|who\s+(?:is|was)))?)\s+(?:(?:a|an|one|two|three|four|five|several|multiple|\d+|another|other|innocent|young|elderly|female|male|woman|man|girl|boy|child|teen(?:age)?|\d+-year-old)\s+){0,3}(?:U\.S\.|United States|American)\s+citizens?(?:\s+(?:victims?|woman|man|girl|boy|child|children))?\b|\b(?:U\.S\.|United States|American)\s+citizen\s+victims?\b/gi;
-export const stripVictimIdentity = (s) => String(s || "").replace(VICTIM_IDENTITY, " ").replace(VICTIM_CITIZEN, " ");
+/**
+ * 2026-11-30 (daily missed-cases, standing OK for dry-run-clean fixes): the possessive and impersonation shapes of the
+ * same victim wording ("stealing a U.S. citizen's identity", "has been impersonating a U.S. citizen", usao-ma Nov 30,
+ * 2026, Oscar Gonzalez Melo) describe the person whose identity was taken, not this defendant. "<Name>, a U.S. citizen,"
+ * and every other own-citizen wording still blocks.
+ */
+export const VICTIM_IDENTITY_POSSESSIVE = /\b(?:an?|another|the)\s+(?:real\s+|actual\s+|living\s+|deceased\s+)?(?:American|U\.S\.|United States)\s+citizen['\u2019]s\s+(?:identity|identities|name|birth certificate|social security number|passport)\b|\bimpersonat(?:e|es|ed|ing)\s+(?:an?\s+)?(?:American|U\.S\.|United States)\s+citizens?\b/gi;
+export const stripVictimIdentity = (s) => String(s || "").replace(VICTIM_IDENTITY, " ").replace(VICTIM_CITIZEN, " ").replace(VICTIM_IDENTITY_POSSESSIVE, " ");
 /** Krennic 2026-11-03: "with no United States citizenship" (usao-sdfl Apr 29, 2025), "no U.S. citizenship",
  *  "not a citizen of the United States" state non-citizen status. */
 const NO_US_CITIZENSHIP = /\bno\s+(?:United States|U\.S\.)\s+citizenship\b|\bnot\s+a\s+citizen\s+of\s+the\s+United States\b/i;
