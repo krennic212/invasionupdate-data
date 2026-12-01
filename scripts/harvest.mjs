@@ -58,7 +58,9 @@ function gate(row, reasons) {
 }
 const MAX_AGE_DAYS = Number(process.env.MAX_AGE_DAYS || 30);
 
-export const DOJ_API = "https://www.justice.gov/api/v1/press_releases.json?pagesize=40&sort=created&direction=DESC";
+// 2026-12-01: the unfiltered listing has been frozen (cached) at Fri Nov 27 ~3:30 PM ET since the weekend; a title
+// filter that nearly every release matches ("e") bypasses the stale cache and returns current releases.
+export const DOJ_API = "https://www.justice.gov/api/v1/press_releases.json?pagesize=40&sort=created&direction=DESC&parameters[title]=e";
 // Krennic 2026-11-06: 8 pages (320 releases) and 25 links per DHS/ICE/CBP list, so a release posted late or a busy news
 // day still falls inside the hourly window (MAX_AGE_DAYS still limits the age).
 const DOJ_PAGES = Number(process.env.DOJ_PAGES || 8);
