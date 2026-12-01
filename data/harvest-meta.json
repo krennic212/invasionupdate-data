@@ -6,12 +6,13 @@
   "photos": 1224,
   "reviewRows": 1328,
   "lastAddedAt": "2026-12-01T17:56:13Z",
-  "lastAddedCount": 4,
+  "lastAddedCount": 5,
   "lastAdded": [
     "Christian Ulises Campos-Garcia",
     "Adrian Vilaboa-Gamboa",
     "Ubaldo Romo Canales",
-    "Juan Roldan-Roldan"
+    "Juan Roldan-Roldan",
+    "Jose Vasquez"
   ],
   "harvestSha256": "b1004194aa850a9c23f98aa4b76d163c5743359250d380ca698d43a846c12dbb",
   "source": "https://github.com/krennic212/invasionupdate-data"
