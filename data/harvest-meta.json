@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-01T17:58:59Z",
+  "updatedAt": "2026-12-01T19:12:39Z",
   "rows": 3161,
   "approved": 3130,
   "pending": 31,
-  "photos": 1224,
+  "photos": 1254,
   "reviewRows": 1328,
   "lastAddedAt": "2026-12-01T17:58:50Z",
   "lastAddedCount": 3,
@@ -12,6 +12,6 @@
     "Miguel Gonzalez Duarte",
     "Luis Alberto Marquez Marquez"
   ],
-  "harvestSha256": "24945d7198d6f470a141d190ff73b3de18aaa153b8e8dffc161491da5f02257e",
+  "harvestSha256": "88c8a85050a064f15750478e8d881d2bdb07b4cc6150573d18af33641902c34f",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
