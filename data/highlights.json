@@ -1,7 +1,7 @@
 {
   "asOf": "2026-11-30",
   "windowDays": 7,
-  "total": 111,
+  "total": 75,
   "rows": [
     {
       "id": "x-2127478396825285106-rood-riley-camille",
@@ -13,18 +13,6 @@
         "Kidnapping / human trafficking",
         "Armed robbery / aggravated assault",
         "Weapons",
-        "Assault / battery"
-      ]
-    },
-    {
-      "id": "dhs-20261124-alex-alender-florentino-maldanado",
-      "name": "Alex Alender Florentino-Maldanado",
-      "when": "24 Nov 2026",
-      "severity": 203,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter",
-        "Rape / sexual assault",
         "Assault / battery"
       ]
     },
@@ -75,28 +63,6 @@
       ]
     },
     {
-      "id": "x-2125285726711599602-javier-mendez-juarez",
-      "name": "Javier Mendez-Juarez",
-      "when": "24 Nov 2026",
-      "severity": 155,
-      "severityReason": "Attempted murder",
-      "severityCrimes": [
-        "Attempted murder",
-        "Armed robbery / aggravated assault"
-      ]
-    },
-    {
-      "id": "x-2125285716116578543-santos-gonzalez-aguilar",
-      "name": "Santos Gonzalez-Aguilar",
-      "when": "24 Nov 2026",
-      "severity": 135,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter",
-        "Assault / battery"
-      ]
-    },
-    {
       "id": "x-2127494174647664954-andres-qunitas-santiago",
       "name": "Andres Qunitas-Santiago",
       "when": "30 Nov 2026",
@@ -142,13 +108,13 @@
       ]
     },
     {
-      "id": "x-2125285745141391412-delmy-chirinos-madrid",
-      "name": "Delmy Chirinos-Madrid",
-      "when": "24 Nov 2026",
-      "severity": 120,
-      "severityReason": "Armed robbery / aggravated assault",
+      "id": "doj-20261130-oscar-gonzalez-melo",
+      "name": "Oscar Gonzalez Melo",
+      "when": "30 Nov 2026",
+      "severity": 110,
+      "severityReason": "Fraud (incl. voter fraud)",
       "severityCrimes": [
-        "Armed robbery / aggravated assault",
+        "Fraud (incl. voter fraud)",
         "Drug trafficking"
       ]
     },
@@ -207,6 +173,17 @@
       ]
     },
     {
+      "id": "doj-20261130-juan-antonio-sanchez-romero",
+      "name": "Juan Antonio Sanchez-Romero",
+      "when": "30 Nov 2026",
+      "severity": 97,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime",
+        "Illegal entry / reentry"
+      ]
+    },
+    {
       "id": "x-2127504439917314245-abdoul-conde",
       "name": "Abdoul Conde",
       "when": "30 Nov 2026",
@@ -220,26 +197,6 @@
       "id": "dhs-20261127-juan-carlos-esteban-romero",
       "name": "Juan Carlos Esteban-Romero",
       "when": "27 Nov 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2125323206386966787-edwin-o-mejia",
-      "name": "Edwin O. Mejia",
-      "when": "24 Nov 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2125285736094290398-noel-martinez-papa",
-      "name": "Noel Martinez-Papa",
-      "when": "24 Nov 2026",
       "severity": 92,
       "severityReason": "Child sex crime",
       "severityCrimes": [
@@ -267,23 +224,55 @@
       ]
     },
     {
-      "id": "x-2125323194013712738-gamaliel-velasco-hernandez",
-      "name": "Gamaliel Velasco Hernandez",
-      "when": "24 Nov 2026",
-      "severity": 90,
-      "severityReason": "Rape / sexual assault",
+      "id": "x-2127534264325697845-raul-zamora-vivar",
+      "name": "Raul Zamora-Vivar",
+      "when": "30 Nov 2026",
+      "severity": 86,
+      "severityReason": "Murder / manslaughter",
       "severityCrimes": [
-        "Rape / sexual assault"
+        "Murder / manslaughter"
       ]
     },
     {
-      "id": "x-2125314718919241800-gerson-daniel-amaya-garcia",
-      "name": "Gerson Daniel Amaya-Garcia",
-      "when": "24 Nov 2026",
-      "severity": 83,
-      "severityReason": "Child sex crime",
+      "id": "x-2127504498872525260-freddy-pinedo-asalte",
+      "name": "Freddy Pinedo-Asalte",
+      "when": "30 Nov 2026",
+      "severity": 85,
+      "severityReason": "Weapons",
       "severityCrimes": [
-        "Child sex crime"
+        "Weapons",
+        "Drug possession"
+      ]
+    },
+    {
+      "id": "x-2127504455448817679-juan-flores-alberto",
+      "name": "Juan Flores-Alberto",
+      "when": "30 Nov 2026",
+      "severity": 70,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault"
+      ]
+    },
+    {
+      "id": "dhs-20261127-anilbert-barrera-galicia",
+      "name": "Anilbert Barrera-Galicia",
+      "when": "27 Nov 2026",
+      "severity": 70,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault"
+      ]
+    },
+    {
+      "id": "x-2126693902677573831-fernando-aguilar-saldivar",
+      "name": "Fernando Aguilar Saldivar",
+      "when": "28 Nov 2026",
+      "severity": 68,
+      "severityReason": "Assault / battery",
+      "severityCrimes": [
+        "Assault / battery",
+        "Burglary / theft"
       ]
     }
   ]

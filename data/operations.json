@@ -1225,5 +1225,16 @@
     "heads": 21,
     "operation": true,
     "people": []
+  },
+  {
+    "id": "op-thejusticedept-20261130-operation-synthetic-opioid-surge",
+    "name": "Operation Synthetic Opioid Surge",
+    "when": "30 Nov 2026",
+    "place": "Not stated",
+    "posted": null,
+    "sourceUrl": "https://www.justice.gov/usao-edca/pr/merced-county-man-sentenced-more-13-years-prison-trafficking-hundreds-kilograms",
+    "people": [],
+    "text": "TheJusticeDept 30 Nov 2026, as posted: This case is part of Operation Synthetic Opioid Surge (S. Named operation. Posted count not stated in this text. Do not invent one.",
+    "operation": true
   }
 ]

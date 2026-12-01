@@ -1,14 +1,16 @@
 {
-  "checkedAt": 1796079092670,
-  "checkedAtIso": "2026-11-30T22:51:32.670Z",
+  "checkedAt": 1796084339777,
+  "checkedAtIso": "2026-12-01T00:18:59.777Z",
   "added": [
-    "Francis Emiliano Cruz-Guzman",
-    "Eduardo Lopez-Gonzalez",
-    "Jose Pineda Marinero",
-    "Rolando Sanchez Vasquez",
-    "Estanislao Sanchez-Diaz",
-    "Rafael Cruz-Santos",
-    "Dylan Ivan Lopez-Tello"
+    "Rodrigo Perez-Mesquite",
+    "Juan Antonio Sanchez-Romero",
+    "Luis Angel Rodriguez-Celaya",
+    "Angel Martinez",
+    "Oscar Gonzalez Melo",
+    "Ramon Delgado-Guerrero",
+    "Olusegun Adejorin",
+    "Ali Habou Maman",
+    "Operation Synthetic Opioid Surge (operation, not a person)"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -19,9 +21,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 147,
+  "scannedReleases": 160,
   "error": null,
-  "note": "Added 7 as approved: Francis Emiliano Cruz-Guzman, Eduardo Lopez-Gonzalez, Jose Pineda Marinero, Rolando Sanchez Vasquez, Estanislao Sanchez-Diaz, Rafael Cruz-Santos, Dylan Ivan Lopez-Tello",
+  "note": "Added 9 as approved: Rodrigo Perez-Mesquite, Juan Antonio Sanchez-Romero, Luis Angel Rodriguez-Celaya, Angel Martinez, Oscar Gonzalez Melo, Ramon Delgado-Guerrero, Olusegun Adejorin, Ali Habou Maman, Operation Synthetic Opioid Surge (operation, not a person)",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
