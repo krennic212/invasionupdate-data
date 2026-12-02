@@ -1,26 +1,15 @@
 {
-  "updatedAt": "2026-12-02T22:53:35Z",
-  "rows": 3216,
-  "approved": 3185,
+  "updatedAt": "2026-12-02T22:54:58Z",
+  "rows": 3217,
+  "approved": 3186,
   "pending": 31,
   "photos": 1440,
   "reviewRows": 1331,
-  "lastAddedAt": "2026-12-02T22:53:28Z",
-  "lastAddedCount": 12,
+  "lastAddedAt": "2026-12-02T22:54:51Z",
+  "lastAddedCount": 1,
   "lastAdded": [
-    "Eduardo Flores Xilohua",
-    "Jose Esquivel Torres",
-    "Marcos Antonio Ventura Martinez",
-    "Erick Gerardo Saucedo Sierra",
-    "Victor Angel Morales-Martinez",
-    "Mario Alberto Rocha Loya",
-    "Amadeo Fernandez Martinez",
-    "Victor Gonzalez-Ramirez",
-    "Maxmiliano Oropeza-Agustin",
-    "German Moises Toaquiza-Vega",
-    "Rainiere Carlos Gomes",
-    "Erick Alexander Aguiluz-Lopez"
+    "Franyelis Lugo Uben"
   ],
-  "harvestSha256": "9e5f47a220e1fc35ff36c160c2f2377a9ab4a6673efdff22f21a4aa9a0f575e8",
+  "harvestSha256": "531f411fe6cee1d53f3bdf210e368e16d9050a12da34a72fd26ca0d14dada197",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

@@ -1,17 +1,8 @@
 {
-  "checkedAt": 1796238413582,
-  "checkedAtIso": "2026-12-02T19:06:53.582Z",
+  "checkedAt": 1796252091678,
+  "checkedAtIso": "2026-12-02T22:54:51.678Z",
   "added": [
-    "Franklin Benjamin Reyes Velasco",
-    "Jose Vicente Recinos Hernandez",
-    "Jose Lara Mendoza",
-    "Melvin Elias Sorto Funes",
-    "Carlos Lovo-Torres",
-    "Wilber Alexander Zelaya Lopez",
-    "Elias Posada",
-    "Rolando Jechuna-Quilca",
-    "Leonicio Arias Coreas",
-    "Luis Alonzo Sort-Portillo"
+    "Franyelis Lugo Uben"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -22,9 +13,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 141,
+  "scannedReleases": 136,
   "error": null,
-  "note": "Added 10 as approved: Franklin Benjamin Reyes Velasco, Jose Vicente Recinos Hernandez, Jose Lara Mendoza, Melvin Elias Sorto Funes, Carlos Lovo-Torres, Wilber Alexander Zelaya Lopez, Elias Posada, Rolando Jechuna-Quilca, Leonicio Arias Coreas, Luis Alonzo Sort-Portillo",
+  "note": "Added 1 as approved: Franyelis Lugo Uben",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
