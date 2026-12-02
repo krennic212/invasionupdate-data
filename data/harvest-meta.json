@@ -1,15 +1,19 @@
 {
-  "updatedAt": "2026-12-02T13:02:48Z",
-  "rows": 3183,
-  "approved": 3152,
+  "updatedAt": "2026-12-02T14:51:29Z",
+  "rows": 3188,
+  "approved": 3157,
   "pending": 31,
   "photos": 1254,
-  "reviewRows": 1328,
-  "lastAddedAt": "2026-12-02T13:02:41Z",
-  "lastAddedCount": 1,
+  "reviewRows": 1331,
+  "lastAddedAt": "2026-12-02T14:51:23Z",
+  "lastAddedCount": 5,
   "lastAdded": [
-    "Ismael Bueno Quinones"
+    "Rene Medrano Martinez",
+    "Jose Alfredo Diaz-Gutierrez",
+    "Jose Julian Nieto Zambrano",
+    "Elena Magdaleno Ramirez",
+    "David Munoz Alvares"
   ],
-  "harvestSha256": "a05bdb5da54c4fc5091db6eb1f54d5da20b616d8af49204ca495eb1619e1897a",
+  "harvestSha256": "630a101ef3512d56ad089f25dd5f6a09df1679cc1d516b16abb7aab3bd6b35d3",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

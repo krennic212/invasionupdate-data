@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-02",
   "windowDays": 7,
-  "total": 88,
+  "total": 91,
   "rows": [
     {
       "id": "x-2127478396825285106-rood-riley-camille",
@@ -82,6 +82,17 @@
       "severityCrimes": [
         "Attempted murder",
         "Armed robbery / aggravated assault"
+      ]
+    },
+    {
+      "id": "x-2128134181792436609-rene-medrano-martinez",
+      "name": "Rene Medrano Martinez",
+      "when": "2 Dec 2026",
+      "severity": 153,
+      "severityReason": "Rape / sexual assault",
+      "severityCrimes": [
+        "Rape / sexual assault",
+        "Violent crime against a child"
       ]
     },
     {
@@ -266,16 +277,6 @@
       "severityReason": "Child sex crime",
       "severityCrimes": [
         "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2127478414722699410-ricardo-lopez-perez",
-      "name": "Ricardo Lopez Perez",
-      "when": "30 Nov 2026",
-      "severity": 90,
-      "severityReason": "Rape / sexual assault",
-      "severityCrimes": [
-        "Rape / sexual assault"
       ]
     },
     {
