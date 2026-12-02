@@ -1,10 +1,8 @@
 {
-  "checkedAt": 1796170442077,
-  "checkedAtIso": "2026-12-02T00:14:02.077Z",
+  "checkedAt": 1796216561253,
+  "checkedAtIso": "2026-12-02T13:02:41.253Z",
   "added": [
-    "Victor Lopez Aispuro",
-    "Cesar Eduardo Aguilar Cruz",
-    "Eleoterio De Los Santos-Florez"
+    "Ismael Bueno Quinones"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -15,9 +13,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 141,
+  "scannedReleases": 138,
   "error": null,
-  "note": "Added 3 as approved: Victor Lopez Aispuro, Cesar Eduardo Aguilar Cruz, Eleoterio De Los Santos-Florez",
+  "note": "Added 1 as approved: Ismael Bueno Quinones",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
