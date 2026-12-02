@@ -1,18 +1,16 @@
 {
-  "updatedAt": "2026-12-02T17:16:20Z",
-  "rows": 3192,
-  "approved": 3161,
+  "updatedAt": "2026-12-02T17:51:18Z",
+  "rows": 3194,
+  "approved": 3163,
   "pending": 31,
   "photos": 1440,
   "reviewRows": 1331,
-  "lastAddedAt": "2026-12-02T16:36:56Z",
-  "lastAddedCount": 4,
+  "lastAddedAt": "2026-12-02T17:51:16Z",
+  "lastAddedCount": 2,
   "lastAdded": [
-    "Salvador Martinez-Rodriguez",
-    "Daddy Yongai",
-    "Yahir Gonzalez-Sanchez",
-    "Jose Rafael Tavares"
+    "Oscar Sanchez-Martinez",
+    "Jeferson Zapata Omana"
   ],
-  "harvestSha256": "e3fc9f1669511524007b2521cc325df293ca93a2d68bc454dd5812d0ef1da4eb",
+  "harvestSha256": "8105447ff7e86e5cba6b2e304578f4f022239b8c1fce7b01f0ffb166cf9119e1",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

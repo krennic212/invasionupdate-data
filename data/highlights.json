@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-02",
   "windowDays": 7,
-  "total": 93,
+  "total": 95,
   "rows": [
     {
       "id": "x-2127478396825285106-rood-riley-camille",
@@ -238,6 +238,17 @@
       "severityCrimes": [
         "Child sex crime",
         "Illegal entry / reentry"
+      ]
+    },
+    {
+      "id": "x-2128179893040988179-oscar-sanchez-martinez",
+      "name": "Oscar Sanchez-Martinez",
+      "when": "2 Dec 2026",
+      "severity": 95,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "DUI"
       ]
     },
     {
