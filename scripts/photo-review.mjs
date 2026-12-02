@@ -16,6 +16,7 @@
  */
 import { readFileSync, writeFileSync, existsSync, statSync } from "node:fs";
 import { PHOTO_PREFIX, photoProblem, photoReleaseOf, releaseCounts, urlKey } from "./photo-rules.mjs";
+import { nameKey } from "./rules.mjs";
 
 const die = (m) => { console.error(`photo-review: ${m}`); process.exit(1); };
 const args = process.argv.slice(2);
@@ -34,7 +35,9 @@ const r = rows.find((x) => x?.id && x.id === rowId) || rows.find((x) => x?.name 
 if (!r) die(`no live row with id ${rowId}`);
 const rel = photoReleaseOf(r);
 if (!rel) die("row has no official source");
-const k = urlKey(rel);
+// A release that feeds more than one row keeps one check per person (photos.mjs / photoProblem key: <release>|<nameKey>).
+const nRows = releaseCounts([...rows, ...review]).get(urlKey(rel)) || 0;
+const k = nRows === 1 ? urlKey(rel) : `${urlKey(rel)}|${nameKey(r.name)}`;
 const chk = checks[k];
 if (!chk || !chk.file || !chk.image) die("no saved image on record for this row's source");
 const fileBytes = (f) => (existsSync(`data/photos/${f}`) ? statSync(`data/photos/${f}`).size : null);

@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-02T16:37:05Z",
+  "updatedAt": "2026-12-02T17:16:20Z",
   "rows": 3192,
   "approved": 3161,
   "pending": 31,
-  "photos": 1280,
+  "photos": 1440,
   "reviewRows": 1331,
   "lastAddedAt": "2026-12-02T16:36:56Z",
   "lastAddedCount": 4,
@@ -13,6 +13,6 @@
     "Yahir Gonzalez-Sanchez",
     "Jose Rafael Tavares"
   ],
-  "harvestSha256": "4eb7848423629c6233afaa133ac1a1f1d1509e2c5004497b4fd876a792c920d1",
+  "harvestSha256": "e3fc9f1669511524007b2521cc325df293ca93a2d68bc454dd5812d0ef1da4eb",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
