@@ -1,8 +1,11 @@
 {
-  "checkedAt": 1796216561253,
-  "checkedAtIso": "2026-12-02T13:02:41.253Z",
+  "checkedAt": 1796229416246,
+  "checkedAtIso": "2026-12-02T16:36:56.246Z",
   "added": [
-    "Ismael Bueno Quinones"
+    "Salvador Martinez-Rodriguez",
+    "Daddy Yongai",
+    "Yahir Gonzalez-Sanchez",
+    "Jose Rafael Tavares"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -15,7 +18,7 @@
   "sentToReview": [],
   "scannedReleases": 138,
   "error": null,
-  "note": "Added 1 as approved: Ismael Bueno Quinones",
+  "note": "Added 4 as approved: Salvador Martinez-Rodriguez, Daddy Yongai, Yahir Gonzalez-Sanchez, Jose Rafael Tavares",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
