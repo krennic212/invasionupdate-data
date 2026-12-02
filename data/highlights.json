@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-02",
   "windowDays": 7,
-  "total": 95,
+  "total": 105,
   "rows": [
     {
       "id": "x-2127478396825285106-rood-riley-camille",
@@ -14,6 +14,20 @@
         "Armed robbery / aggravated assault",
         "Weapons",
         "Assault / battery"
+      ]
+    },
+    {
+      "id": "dhs-20261202-jose-vicente-recinos-hernandez",
+      "name": "Jose Vicente Recinos Hernandez",
+      "when": "2 Dec 2026",
+      "severity": 233,
+      "severityReason": "Violent crime against a child",
+      "severityCrimes": [
+        "Violent crime against a child",
+        "Armed robbery / aggravated assault",
+        "Fraud (incl. voter fraud)",
+        "Assault / battery",
+        "Illegal entry / reentry"
       ]
     },
     {
@@ -93,6 +107,17 @@
       "severityCrimes": [
         "Rape / sexual assault",
         "Violent crime against a child"
+      ]
+    },
+    {
+      "id": "dhs-20261202-franklin-benjamin-reyes-velasco",
+      "name": "Franklin Benjamin Reyes Velasco",
+      "when": "2 Dec 2026",
+      "severity": 135,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter",
+        "Weapons"
       ]
     },
     {
@@ -185,6 +210,17 @@
       ]
     },
     {
+      "id": "dhs-20261202-jose-lara-mendoza",
+      "name": "Jose Lara Mendoza",
+      "when": "2 Dec 2026",
+      "severity": 105,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime",
+        "DUI"
+      ]
+    },
+    {
       "id": "dhs-20261202-yahir-gonzalez-sanchez",
       "name": "Yahir Gonzalez-Sanchez",
       "when": "2 Dec 2026",
@@ -252,16 +288,6 @@
       ]
     },
     {
-      "id": "x-2127891854415065253-humberto-rodriguez-mota",
-      "name": "Humberto Rodriguez Mota",
-      "when": "1 Dec 2026",
-      "severity": 95,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter"
-      ]
-    },
-    {
       "id": "x-2127838438594314422-jose-luis-cobos-melcher",
       "name": "Jose Luis Cobos Melcher",
       "when": "1 Dec 2026",
@@ -270,16 +296,6 @@
       "severityCrimes": [
         "Violent crime against a child",
         "DUI"
-      ]
-    },
-    {
-      "id": "x-2127504439917314245-abdoul-conde",
-      "name": "Abdoul Conde",
-      "when": "30 Nov 2026",
-      "severity": 95,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter"
       ]
     },
     {

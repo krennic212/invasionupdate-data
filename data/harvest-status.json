@@ -1,11 +1,17 @@
 {
-  "checkedAt": 1796229416246,
-  "checkedAtIso": "2026-12-02T16:36:56.246Z",
+  "checkedAt": 1796238413582,
+  "checkedAtIso": "2026-12-02T19:06:53.582Z",
   "added": [
-    "Salvador Martinez-Rodriguez",
-    "Daddy Yongai",
-    "Yahir Gonzalez-Sanchez",
-    "Jose Rafael Tavares"
+    "Franklin Benjamin Reyes Velasco",
+    "Jose Vicente Recinos Hernandez",
+    "Jose Lara Mendoza",
+    "Melvin Elias Sorto Funes",
+    "Carlos Lovo-Torres",
+    "Wilber Alexander Zelaya Lopez",
+    "Elias Posada",
+    "Rolando Jechuna-Quilca",
+    "Leonicio Arias Coreas",
+    "Luis Alonzo Sort-Portillo"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -16,9 +22,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 138,
+  "scannedReleases": 141,
   "error": null,
-  "note": "Added 4 as approved: Salvador Martinez-Rodriguez, Daddy Yongai, Yahir Gonzalez-Sanchez, Jose Rafael Tavares",
+  "note": "Added 10 as approved: Franklin Benjamin Reyes Velasco, Jose Vicente Recinos Hernandez, Jose Lara Mendoza, Melvin Elias Sorto Funes, Carlos Lovo-Torres, Wilber Alexander Zelaya Lopez, Elias Posada, Rolando Jechuna-Quilca, Leonicio Arias Coreas, Luis Alonzo Sort-Portillo",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

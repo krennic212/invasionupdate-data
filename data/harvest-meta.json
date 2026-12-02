@@ -1,16 +1,24 @@
 {
-  "updatedAt": "2026-12-02T17:51:18Z",
-  "rows": 3194,
-  "approved": 3163,
+  "updatedAt": "2026-12-02T19:07:01Z",
+  "rows": 3204,
+  "approved": 3173,
   "pending": 31,
   "photos": 1440,
   "reviewRows": 1331,
-  "lastAddedAt": "2026-12-02T17:51:16Z",
-  "lastAddedCount": 2,
+  "lastAddedAt": "2026-12-02T19:06:53Z",
+  "lastAddedCount": 10,
   "lastAdded": [
-    "Oscar Sanchez-Martinez",
-    "Jeferson Zapata Omana"
+    "Franklin Benjamin Reyes Velasco",
+    "Jose Vicente Recinos Hernandez",
+    "Jose Lara Mendoza",
+    "Melvin Elias Sorto Funes",
+    "Carlos Lovo-Torres",
+    "Wilber Alexander Zelaya Lopez",
+    "Elias Posada",
+    "Rolando Jechuna-Quilca",
+    "Leonicio Arias Coreas",
+    "Luis Alonzo Sort-Portillo"
   ],
-  "harvestSha256": "8105447ff7e86e5cba6b2e304578f4f022239b8c1fce7b01f0ffb166cf9119e1",
+  "harvestSha256": "2edd6f0b832fc57c7850cb0922af06bc9f04fce4b3e39479669be92d94fb6300",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
