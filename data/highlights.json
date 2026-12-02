@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-01",
   "windowDays": 7,
-  "total": 100,
+  "total": 87,
   "rows": [
     {
       "id": "x-2127478396825285106-rood-riley-camille",
@@ -107,17 +107,6 @@
       ]
     },
     {
-      "id": "dhs-20261125-somboon-phaymany",
-      "name": "Somboon Phaymany",
-      "when": "25 Nov 2026",
-      "severity": 125,
-      "severityReason": "Attempted murder",
-      "severityCrimes": [
-        "Attempted murder",
-        "Assault / battery"
-      ]
-    },
-    {
       "id": "x-2127523070390968666-nhat-tran",
       "name": "Nhat Tran",
       "when": "30 Nov 2026",
@@ -182,17 +171,6 @@
       "severityReason": "Child sex crime",
       "severityCrimes": [
         "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2125677400973271055-melvin-galeas-canizalez",
-      "name": "Melvin Galeas Canizalez",
-      "when": "25 Nov 2026",
-      "severity": 110,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime",
-        "Drug possession"
       ]
     },
     {
@@ -288,6 +266,16 @@
       "severityReason": "Child sex crime",
       "severityCrimes": [
         "Child sex crime"
+      ]
+    },
+    {
+      "id": "x-2127478414722699410-ricardo-lopez-perez",
+      "name": "Ricardo Lopez Perez",
+      "when": "30 Nov 2026",
+      "severity": 90,
+      "severityReason": "Rape / sexual assault",
+      "severityCrimes": [
+        "Rape / sexual assault"
       ]
     },
     {

@@ -1,15 +1,17 @@
 {
-  "updatedAt": "2026-12-01T22:54:29Z",
-  "rows": 3180,
-  "approved": 3149,
+  "updatedAt": "2026-12-02T00:14:08Z",
+  "rows": 3182,
+  "approved": 3151,
   "pending": 31,
   "photos": 1254,
   "reviewRows": 1328,
-  "lastAddedAt": "2026-12-01T22:54:21Z",
-  "lastAddedCount": 1,
+  "lastAddedAt": "2026-12-02T00:14:02Z",
+  "lastAddedCount": 3,
   "lastAdded": [
-    "Di Jin"
+    "Victor Lopez Aispuro",
+    "Cesar Eduardo Aguilar Cruz",
+    "Eleoterio De Los Santos-Florez"
   ],
-  "harvestSha256": "10cbb7c436efa66bdb97e41938250310fff10ba56ecd25711ecf607fd6921a38",
+  "harvestSha256": "91a9c54a4b90876b0b4937abe2ac0c366b15d655a8a6c8f36e2ca554113ae2a9",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

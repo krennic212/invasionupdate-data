@@ -1,8 +1,10 @@
 {
-  "checkedAt": 1796165661197,
-  "checkedAtIso": "2026-12-01T22:54:21.197Z",
+  "checkedAt": 1796170442077,
+  "checkedAtIso": "2026-12-02T00:14:02.077Z",
   "added": [
-    "Di Jin"
+    "Victor Lopez Aispuro",
+    "Cesar Eduardo Aguilar Cruz",
+    "Eleoterio De Los Santos-Florez"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -13,9 +15,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 147,
+  "scannedReleases": 141,
   "error": null,
-  "note": "Added 1 as approved: Di Jin",
+  "note": "Added 3 as approved: Victor Lopez Aispuro, Cesar Eduardo Aguilar Cruz, Eleoterio De Los Santos-Florez",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
