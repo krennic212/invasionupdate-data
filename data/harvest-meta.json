@@ -1,15 +1,26 @@
 {
-  "updatedAt": "2026-12-02T22:54:58Z",
-  "rows": 3217,
-  "approved": 3186,
+  "updatedAt": "2026-12-03T00:13:45Z",
+  "rows": 3229,
+  "approved": 3198,
   "pending": 31,
   "photos": 1440,
   "reviewRows": 1331,
-  "lastAddedAt": "2026-12-02T22:54:51Z",
-  "lastAddedCount": 1,
+  "lastAddedAt": "2026-12-03T00:13:37Z",
+  "lastAddedCount": 12,
   "lastAdded": [
-    "Franyelis Lugo Uben"
+    "Mario Garcia Martinez",
+    "Edimar Dablado Canaca",
+    "Kendry Jose Cubian-Perez",
+    "Jacques Beaumont",
+    "Wendy Lynn Harrison",
+    "Max Tolsma",
+    "Romeo Ramos Cruz",
+    "Alex Ortega",
+    "Diego Marroquin Martinez",
+    "Humberto Pazos-Lujan",
+    "Layth Kamil",
+    "Kane Louis Bowen"
   ],
-  "harvestSha256": "531f411fe6cee1d53f3bdf210e368e16d9050a12da34a72fd26ca0d14dada197",
+  "harvestSha256": "4daaba1b18ba723ffc362cb0e6d2663bd18b4bcb3635e522749dd2c8cb4eb4b6",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

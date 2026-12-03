@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-02",
   "windowDays": 7,
-  "total": 117,
+  "total": 122,
   "rows": [
     {
       "id": "x-2127478396825285106-rood-riley-camille",
@@ -122,6 +122,17 @@
       ]
     },
     {
+      "id": "doj-20261202-kane-louis-bowen",
+      "name": "Kane Louis Bowen",
+      "when": "2 Dec 2026",
+      "severity": 137,
+      "severityReason": "Kidnapping / human trafficking",
+      "severityCrimes": [
+        "Kidnapping / human trafficking",
+        "Armed robbery / aggravated assault"
+      ]
+    },
+    {
       "id": "dhs-20261202-franklin-benjamin-reyes-velasco",
       "name": "Franklin Benjamin Reyes Velasco",
       "when": "2 Dec 2026",
@@ -141,6 +152,17 @@
       "severityCrimes": [
         "Child sex crime",
         "Assault / battery"
+      ]
+    },
+    {
+      "id": "ice-20261202-diego-marroquin-martinez",
+      "name": "Diego Marroquin Martinez",
+      "when": "2 Dec 2026",
+      "severity": 131,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter",
+        "Drug trafficking"
       ]
     },
     {
@@ -209,16 +231,6 @@
       "severityCrimes": [
         "Fraud (incl. voter fraud)",
         "Drug trafficking"
-      ]
-    },
-    {
-      "id": "x-2126083086987243532-primitivo-arellano-cuevas",
-      "name": "Primitivo Arellano Cuevas",
-      "when": "26 Nov 2026",
-      "severity": 110,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
       ]
     },
     {
@@ -324,6 +336,26 @@
       "name": "Juan Carlos Esteban-Romero",
       "when": "27 Nov 2026",
       "severity": 92,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "ice-20261202-layth-kamil",
+      "name": "Layth Kamil",
+      "when": "2 Dec 2026",
+      "severity": 83,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "doj-20261202-max-tolsma",
+      "name": "Max Tolsma",
+      "when": "2 Dec 2026",
+      "severity": 83,
       "severityReason": "Child sex crime",
       "severityCrimes": [
         "Child sex crime"

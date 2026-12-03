@@ -23060,5 +23060,86 @@
     "name": "Franyelis Lugo Uben",
     "result": "none",
     "why": "no single person-specific image in the release"
+  },
+  "justice.gov/usao-cdca/pr/four-uk-nationals-charged-8-count-indictment-violently-kidnapping-robbing-glendale": {
+    "checkedAt": "2026-12-03T00:13:39.073Z",
+    "name": "Kane Louis Bowen",
+    "result": "none",
+    "why": "no single person-specific image in the release"
+  },
+  "ice.gov/news/releases/ice-continues-picking-sex-offenders-and-violent-criminal-aliens-across-nation-week|layth kamil": {
+    "checkedAt": "2026-12-03T00:13:39.209Z",
+    "name": "Layth Kamil",
+    "result": "held",
+    "file": "ice-20261202-layth-kamil.jpg",
+    "image": "https://www.ice.gov/sites/default/files/2026-12/261202dc_LaythKamil.png",
+    "bytes": 13161,
+    "why": "needs visual check"
+  },
+  "ice.gov/news/releases/ice-continues-picking-sex-offenders-and-violent-criminal-aliens-across-nation-week|humberto pazos lujan": {
+    "checkedAt": "2026-12-03T00:13:39.307Z",
+    "name": "Humberto Pazos-Lujan",
+    "result": "held",
+    "file": "ice-20261202-humberto-pazos-lujan.jpg",
+    "image": "https://www.ice.gov/sites/default/files/2026-12/261202dc_HumbertoPazosLujan.png",
+    "bytes": 8825,
+    "why": "needs visual check"
+  },
+  "ice.gov/news/releases/ice-continues-picking-sex-offenders-and-violent-criminal-aliens-across-nation-week|diego marroquin martinez": {
+    "checkedAt": "2026-12-03T00:13:39.423Z",
+    "name": "Diego Marroquin Martinez",
+    "result": "held",
+    "file": "ice-20261202-diego-marroquin-martinez.jpg",
+    "image": "https://www.ice.gov/sites/default/files/2026-12/261202dc_DiegoMarroquinMartinez.png",
+    "bytes": 11680,
+    "why": "needs visual check"
+  },
+  "justice.gov/usao-pr/pr/convictions-through-guilty-pleas-and-sentencings-homeland-security-task-force-hstf-17": {
+    "checkedAt": "2026-12-03T00:13:39.480Z",
+    "name": "Alex Ortega",
+    "result": "none",
+    "why": "no single person-specific image in the release"
+  },
+  "justice.gov/opa/pr/corrupt-guatemalan-mayor-sentenced-drug-trafficking-conspiracy-part-homeland-security-task": {
+    "checkedAt": "2026-12-03T00:13:39.519Z",
+    "name": "Romeo Ramos Cruz",
+    "result": "none",
+    "why": "no single person-specific image in the release"
+  },
+  "justice.gov/usao-edwi/pr/dutch-national-extradited-after-indictment-online-exploitation-children": {
+    "checkedAt": "2026-12-03T00:13:39.606Z",
+    "name": "Max Tolsma",
+    "result": "none",
+    "why": "no single person-specific image in the release"
+  },
+  "justice.gov/usao-wdny/pr/two-individuals-charged-separate-complaints-voter-fraud|wendy lynn harrison": {
+    "checkedAt": "2026-12-03T00:13:39.678Z",
+    "name": "Wendy Lynn Harrison",
+    "result": "none",
+    "why": "multi-person release: no image names this person"
+  },
+  "justice.gov/usao-wdny/pr/two-individuals-charged-separate-complaints-voter-fraud|jacques beaumont": {
+    "checkedAt": "2026-12-03T00:13:39.724Z",
+    "name": "Jacques Beaumont",
+    "result": "none",
+    "why": "multi-person release: no image names this person"
+  },
+  "justice.gov/usao-sdoh/pr/venezuelan-illegal-alien-sentenced-federal-prison-assaulting-ice-officer": {
+    "checkedAt": "2026-12-03T00:13:39.766Z",
+    "name": "Kendry Jose Cubian-Perez",
+    "result": "none",
+    "why": "no single person-specific image in the release"
+  },
+  "justice.gov/usao-mt/pr/honduran-national-sentenced-illegally-reentering-us-0": {
+    "checkedAt": "2026-12-03T00:13:39.841Z",
+    "name": "Edimar Dablado Canaca",
+    "result": "none",
+    "why": "no single person-specific image in the release"
+  },
+  "justice.gov/usao-mt/pr/mexican-national-sentenced-illegally-reentering-us-1": {
+    "checkedAt": "2026-12-03T00:13:39.880Z",
+    "name": "Mario Garcia Martinez",
+    "result": "none",
+    "why": "no single person-specific image in the release"
   }
 }
