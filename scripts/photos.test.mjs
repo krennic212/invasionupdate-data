@@ -127,6 +127,22 @@ test("X photo rejected: reporter post, non-X image, unreviewed, multi-person pos
   assert.match(photoProblem({ ...xGood, photo: IMG }, xctx()), /Pages/);
 });
 
+// ---- photo from a different official X post (row.photoPostUrl, Krennic 2026-12-03) ----
+const RELROW = { ...xGood, sourceUrl: "https://www.dhs.gov/news/2026/10/08/example-release", photoPostUrl: POST, usa: "DHS release Oct 8, 2026" };
+const pctx = (over = {}) => ({
+  counts: releaseCounts([RELROW]),
+  checks: { [`${urlKey(POST)}|juan carlos perez`]: { result: "photo", file: "x-1.jpg", image: IMG, reviewed: "single adult headshot named in the post" } },
+  fileBytes: (f) => (f === "x-1.jpg" ? 30000 : null),
+  ...over,
+});
+
+test("release row with a photo from another official X post needs a per-person reviewed check", () => {
+  assert.equal(photoProblem(RELROW, pctx()), "");
+  assert.match(photoProblem(RELROW, pctx({ checks: {} })), /more than one row|no single-person photo check/);
+  assert.match(photoProblem({ ...RELROW, photoPostUrl: "https://x.com/BillMelugin_/status/2108000000000000001" }, pctx()), /official agency X post/);
+  assert.match(photoProblem({ ...RELROW, photoSourceUrl: "https://nypost.com/a.jpg" }, pctx()), /pbs\.twimg\.com/);
+});
+
 // ---- visual check: no child, no second visible face ----
 test("a release photo without a visual check on record is held, not published", () => {
   const checks = { [urlKey(REL)]: { result: "photo", file: "edvin-1.jpg" } };

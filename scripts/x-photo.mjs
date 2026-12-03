@@ -16,7 +16,7 @@
  */
 import { readFileSync, writeFileSync, existsSync, statSync, mkdirSync, readdirSync } from "node:fs";
 import sharp from "sharp";
-import { isOfficialXPostUrl, urlsIn } from "./rules.mjs";
+import { isOfficialXPostUrl, nameKey, urlsIn } from "./rules.mjs";
 import { holdReasonsForRow } from "./guards.mjs";
 import { extractPeople } from "./parse.mjs";
 import { PHOTO_PREFIX, MAX_PHOTO_BYTES, isXMediaUrl, photoKey, photoProblem, releaseCounts, shapeOk, urlKey } from "./photo-rules.mjs";
@@ -52,6 +52,7 @@ if (args[0] === "--todo") {
 }
 const flag = (k) => { const i = args.indexOf(k); if (i < 0) return null; const v = args[i + 1]; args.splice(i, 2); return v || ""; };
 const reviewed = flag("--reviewed");
+const viaPost = flag("--post"); // photo from a DIFFERENT official X post that names only this person (row keeps its own source)
 const none = flag("--none");
 const [rowId, img] = args;
 const rows = JSON.parse(readFileSync("data/harvest.json", "utf8"));
@@ -59,9 +60,12 @@ const review = existsSync("data/review.json") ? JSON.parse(readFileSync("data/re
 const checks = existsSync("data/photo-checks.json") ? JSON.parse(readFileSync("data/photo-checks.json", "utf8")) : {};
 const r = rows.find((x) => x?.id === rowId);
 if (!r) die(`no live row with id ${rowId}`);
-const post = urlsIn(r.sourceUrl).find(isOfficialXPostUrl);
+if (viaPost && none !== null) die("--post is only for publishing a photo; record --none against the row's own post");
+const post = viaPost || urlsIn(r.sourceUrl).find(isOfficialXPostUrl);
 if (!post) die("row source is not an official agency X post");
-const k = urlKey(post);
+if (viaPost && !isOfficialXPostUrl(viaPost)) die("--post must be an official agency X post URL");
+// A post that is not the row's own source is keyed per person (same key photoProblem expects for multi-row posts).
+const k = viaPost ? `${urlKey(post)}|${nameKey(r.name)}` : urlKey(post);
 const save = () => {
   writeFileSync("data/harvest.json", `${JSON.stringify(rows, null, 2)}\n`);
   writeFileSync("data/photo-checks.json", `${JSON.stringify(checks, null, 2)}\n`);
@@ -77,9 +81,11 @@ if (!reviewed) die('pass --reviewed "<what you saw>" after looking at the image,
 if (r.status !== "approved" || r.holdReason) die("row is not approved or is held");
 const guard = holdReasonsForRow(r);
 if (guard.length) die(`guard holds this row: ${guard.join("; ")}`);
-if ((releaseCounts([...rows, ...review]).get(k) || 0) !== 1) die("this post produced more than one row");
-const people = extractPeople([String(r.text || "").replace(/^@\S+ [A-Z][a-z]{2} \d{1,2}, \d{4}, as posted: /, "")]);
-if (people.length > 1) die(`post names ${people.length} people`);
+if (!viaPost) {
+  if ((releaseCounts([...rows, ...review]).get(k) || 0) !== 1) die("this post produced more than one row");
+  const people = extractPeople([String(r.text || "").replace(/^@\S+ [A-Z][a-z]{2} \d{1,2}, \d{4}, as posted: /, "")]);
+  if (people.length > 1) die(`post names ${people.length} people`);
+}
 if (!isXMediaUrl(img)) die("image must be the post's own pbs.twimg.com/media URL");
 const res = await fetch(img, { signal: AbortSignal.timeout(25000) });
 if (!res.ok || !/^image\//.test(res.headers.get("content-type") || "")) die(`download failed: ${res.status} ${res.headers.get("content-type")}`);
@@ -97,6 +103,7 @@ const file = `${photoKey(r)}.jpg`;
 writeFileSync(`data/photos/${file}`, out);
 r.photo = `${PHOTO_PREFIX}${file}`;
 r.photoSourceUrl = img;
+if (viaPost) r.photoPostUrl = viaPost; else delete r.photoPostUrl;
 delete r.photoHold;
 checks[k] = { checkedAt: new Date().toISOString(), name: r.name, result: "photo", file, image: img, bytes: out.length, reviewed };
 const problem = photoProblem(r, { counts: releaseCounts([...rows, ...review]), checks, fileBytes: (f) => (existsSync(`data/photos/${f}`) ? statSync(`data/photos/${f}`).size : null) });

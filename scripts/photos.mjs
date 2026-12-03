@@ -77,9 +77,11 @@ async function main() {
       log.removed.push(`${r.name}: ${why}`);
       r.photo = "";
       delete r.photoSourceUrl;
+      delete r.photoPostUrl;
       if (/^needs visual check/.test(why)) r.photoHold = "needs visual check";
-    } else if (!r.photo && r.photoSourceUrl) {
+    } else if (!r.photo && (r.photoSourceUrl || r.photoPostUrl)) {
       delete r.photoSourceUrl;
+      delete r.photoPostUrl;
     }
     if (r.photo) taken.add(r.photo.slice(PHOTO_PREFIX.length).replace(/\.jpg$/, ""));
   }

@@ -62,6 +62,9 @@ export function isXMediaUrl(url) {
 
 /** The source a photo is tied to: the official .gov release, else the official agency X post. */
 export function photoReleaseOf(row) {
+  // Krennic 2026-12-03 (t89u): a release / non-X row may take its photo from a DIFFERENT official agency X post that names
+  // only this person (row.photoPostUrl, set by `x-photo.mjs --post`). The check is then keyed <post>|<nameKey>.
+  if (row?.photoPostUrl && isOfficialXPostUrl(row.photoPostUrl)) return row.photoPostUrl;
   return officialUrlOf(row) || urlsIn(row?.sourceUrl).find(isOfficialXPostUrl) || "";
 }
 
@@ -172,6 +175,7 @@ export function shapeOk(width, height) {
  */
 export function photoProblem(row, ctx) {
   const photo = String(row?.photo || "");
+  if (row?.photoPostUrl && !isOfficialXPostUrl(row.photoPostUrl)) return "photoPostUrl is not an official agency X post";
   if (!photo) return "";
   if (!photo.startsWith(PHOTO_PREFIX)) return "photo is not served from the data repo's Pages site";
   const file = photo.slice(PHOTO_PREFIX.length);
