@@ -1,9 +1,8 @@
 {
-  "checkedAt": 1796257044685,
-  "checkedAtIso": "2026-12-03T00:17:24.685Z",
+  "checkedAt": 1796309718294,
+  "checkedAtIso": "2026-12-03T14:55:18.294Z",
   "added": [
-    "Tawananyasha Maturure",
-    "Mason Trafford Lang"
+    "Operation Just (operation, not a person)"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -14,9 +13,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 135,
+  "scannedReleases": 144,
   "error": null,
-  "note": "Added 2 as approved: Tawananyasha Maturure, Mason Trafford Lang",
+  "note": "Added 1 as approved: Operation Just (operation, not a person)",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
