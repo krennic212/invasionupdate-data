@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "windowDays": 7,
-  "total": 123,
+  "total": 128,
   "rows": [
     {
       "id": "x-2127478396825285106-rood-riley-camille",
@@ -166,6 +166,17 @@
       ]
     },
     {
+      "id": "x-2128444151230263768-jorge-javier-alfaro",
+      "name": "Jorge Javier Alfaro",
+      "when": "3 Dec 2026",
+      "severity": 122,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter",
+        "Assault / battery"
+      ]
+    },
+    {
       "id": "x-2127523070390968666-nhat-tran",
       "name": "Nhat Tran",
       "when": "30 Nov 2026",
@@ -279,17 +290,6 @@
       ]
     },
     {
-      "id": "x-2127472349108679121-aaron-alan-zavala",
-      "name": "Aaron Alan Zavala",
-      "when": "30 Nov 2026",
-      "severity": 99,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Assault / battery"
-      ]
-    },
-    {
       "id": "x-2126316415309205915-cesar-eduardo-mejia-sanabria",
       "name": "Cesar Eduardo Mejia-Sanabria",
       "when": "27 Nov 2026",
@@ -320,6 +320,16 @@
       "severityCrimes": [
         "Violent crime against a child",
         "DUI"
+      ]
+    },
+    {
+      "id": "x-2128323339609641113-gabriel-villava-raiz",
+      "name": "Gabriel Villava Raiz",
+      "when": "2 Dec 2026",
+      "severity": 92,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
       ]
     },
     {

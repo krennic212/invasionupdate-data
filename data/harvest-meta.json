@@ -1,16 +1,20 @@
 {
-  "updatedAt": "2026-12-03T00:17:31Z",
-  "rows": 3231,
-  "approved": 3200,
+  "updatedAt": "2026-12-03T14:54:04Z",
+  "rows": 3237,
+  "approved": 3206,
   "pending": 31,
   "photos": 1440,
-  "reviewRows": 1331,
-  "lastAddedAt": "2026-12-03T00:17:24Z",
-  "lastAddedCount": 2,
+  "reviewRows": 1334,
+  "lastAddedAt": "2026-12-03T14:53:56Z",
+  "lastAddedCount": 6,
   "lastAdded": [
-    "Tawananyasha Maturure",
-    "Mason Trafford Lang"
+    "Jose Garcia Martinez",
+    "Jorge Javier Alfaro",
+    "Gabriel Villava Raiz",
+    "Alin Vasilica Arteni",
+    "Juan Davila-Martinez",
+    "Raul Martinez Jimenez"
   ],
-  "harvestSha256": "6b93a7547fd9fb15ff7cb7ed7ca32a675c4f56275e1cfec33cf18fa9bd910160",
+  "harvestSha256": "52b2153c3d7f577f2089f114f4b7ce0bbad098193dbeacefa1ebadb016fc9560",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
