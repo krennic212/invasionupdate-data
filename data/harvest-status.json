@@ -1,32 +1,35 @@
 {
-  "checkedAt": 1796317863057,
-  "checkedAtIso": "2026-12-03T17:11:03.057Z",
+  "checkedAt": 1796338198998,
+  "checkedAtIso": "2026-12-03T22:49:58.998Z",
   "added": [
-    "Jose Marlon Javier Amaya-Perez",
-    "Anthony Clarke",
-    "Efren Gonzalo Castillo-Martinez",
-    "Juan Pablo Gonzalez-Barrera",
-    "Maximo Hernandez-Hernandez",
-    "Luis Gerardo Pinera-Burciaga",
-    "Rafael Rosales-Arroyo",
-    "Margarito Rosales-Barrera",
-    "Leonel Sierra-Espinobarros",
-    "Operation Line Crosser (operation, not a person)"
+    "Gabriel Villalvaraiz",
+    "Juri Karunas",
+    "Steve Poulin",
+    "Mosammat Begum",
+    "Mauricio Gomez-Rios",
+    "Operation Gold Rush (operation, not a person)"
   ],
   "addedStatus": "approved",
-  "heldPending": [
-    "Jose Marlon Javier Amaya-Perez (suspect described as still at large)"
+  "heldPending": [],
+  "stageUpdates": [
+    "Akinpelumi Olawale Oyewusi (Pleaded guilty -> Convicted)"
   ],
-  "stageUpdates": [],
   "sameNameReview": {
     "replaced": [],
-    "keptBoth": []
+    "keptBoth": [
+      {
+        "reviewId": "x-2128593368674673017-gabriel-villalvaraiz",
+        "name": "Gabriel Villalvaraiz",
+        "liveId": "dhs-20261203-gabriel-villalvaraiz",
+        "why": "same country but too few case words in common (lewd, lascivious, acts, child, santa, california)"
+      }
+    ]
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 147,
+  "scannedReleases": 137,
   "error": null,
-  "note": "Added 10 as approved: Jose Marlon Javier Amaya-Perez, Anthony Clarke, Efren Gonzalo Castillo-Martinez, Juan Pablo Gonzalez-Barrera, Maximo Hernandez-Hernandez, Luis Gerardo Pinera-Burciaga, Rafael Rosales-Arroyo, Margarito Rosales-Barrera, Leonel Sierra-Espinobarros, Operation Line Crosser (operation, not a person)",
+  "note": "Added 6 as approved: Gabriel Villalvaraiz, Juri Karunas, Steve Poulin, Mosammat Begum, Mauricio Gomez-Rios, Operation Gold Rush (operation, not a person)",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

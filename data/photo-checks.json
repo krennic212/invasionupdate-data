@@ -23972,5 +23972,35 @@
     "image": "https://pbs.twimg.com/media/HYjlVhHWMAENFQU.jpg",
     "bytes": 33188,
     "reviewed": "Viewed image (official SecMullinDHS post naming only this person): single adult custody headshot, one person, no text overlay"
+  },
+  "dhs.gov/news/2026/12/03/worst-worst-ice-arrests-pedophiles-drug-traffickers-and-robbers": {
+    "checkedAt": "2026-12-03T22:50:01.038Z",
+    "name": "Gabriel Villalvaraiz",
+    "result": "none",
+    "why": "multi-person release: no image names this person"
+  },
+  "justice.gov/opa/pr/estonian-foreign-national-pleads-guilty-laundering-health-care-fraud-proceeds": {
+    "checkedAt": "2026-12-03T22:50:01.237Z",
+    "name": "Juri Karunas",
+    "result": "none",
+    "why": "no single person-specific image in the release"
+  },
+  "justice.gov/usao-ndny/pr/canadian-and-bangladeshi-nationals-charged-voter-fraud|steve poulin": {
+    "checkedAt": "2026-12-03T22:50:01.370Z",
+    "name": "Steve Poulin",
+    "result": "none",
+    "why": "multi-person release: no image names this person"
+  },
+  "justice.gov/usao-ndny/pr/canadian-and-bangladeshi-nationals-charged-voter-fraud|mosammat begum": {
+    "checkedAt": "2026-12-03T22:50:01.425Z",
+    "name": "Mosammat Begum",
+    "result": "none",
+    "why": "multi-person release: no image names this person"
+  },
+  "justice.gov/usao-ks/pr/illegal-alien-pleads-guilty-fentanyl-trafficking": {
+    "checkedAt": "2026-12-03T22:50:01.479Z",
+    "name": "Mauricio Gomez-Rios",
+    "result": "none",
+    "why": "no single person-specific image in the release"
   }
 }

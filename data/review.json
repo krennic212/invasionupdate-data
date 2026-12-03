@@ -22,7 +22,14 @@
     "status": "pending",
     "holdReason": "reviewer hold: likely the same person as live row Gabriel Villava Raiz (@EROLosAngeles 2128323339609641113, Mexican, child sex crime, LA area); spelling differs, held to avoid a duplicate",
     "reviewReason": "held by guard: reviewer hold: likely the same person as live row Gabriel Villava Raiz (@EROLosAngeles 2128323339609641113, Mexican, child sex crime, LA area); spelling differs, held to avoid a duplicate",
-    "tags": []
+    "tags": [],
+    "sameNameAs": [
+      {
+        "id": "dhs-20261203-gabriel-villalvaraiz",
+        "decision": "kept both",
+        "why": "same country but too few case words in common (lewd, lascivious, acts, child, santa, california)"
+      }
+    ]
   },
   {
     "name": "Ricardo Rodriguez",
