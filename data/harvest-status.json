@@ -1,11 +1,22 @@
 {
-  "checkedAt": 1796309718294,
-  "checkedAtIso": "2026-12-03T14:55:18.294Z",
+  "checkedAt": 1796317863057,
+  "checkedAtIso": "2026-12-03T17:11:03.057Z",
   "added": [
-    "Operation Just (operation, not a person)"
+    "Jose Marlon Javier Amaya-Perez",
+    "Anthony Clarke",
+    "Efren Gonzalo Castillo-Martinez",
+    "Juan Pablo Gonzalez-Barrera",
+    "Maximo Hernandez-Hernandez",
+    "Luis Gerardo Pinera-Burciaga",
+    "Rafael Rosales-Arroyo",
+    "Margarito Rosales-Barrera",
+    "Leonel Sierra-Espinobarros",
+    "Operation Line Crosser (operation, not a person)"
   ],
   "addedStatus": "approved",
-  "heldPending": [],
+  "heldPending": [
+    "Jose Marlon Javier Amaya-Perez (suspect described as still at large)"
+  ],
   "stageUpdates": [],
   "sameNameReview": {
     "replaced": [],
@@ -13,9 +24,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 144,
+  "scannedReleases": 147,
   "error": null,
-  "note": "Added 1 as approved: Operation Just (operation, not a person)",
+  "note": "Added 10 as approved: Jose Marlon Javier Amaya-Perez, Anthony Clarke, Efren Gonzalo Castillo-Martinez, Juan Pablo Gonzalez-Barrera, Maximo Hernandez-Hernandez, Luis Gerardo Pinera-Burciaga, Rafael Rosales-Arroyo, Margarito Rosales-Barrera, Leonel Sierra-Espinobarros, Operation Line Crosser (operation, not a person)",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
