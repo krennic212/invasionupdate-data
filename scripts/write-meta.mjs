@@ -34,8 +34,11 @@ export function buildMeta({ rows, review, status, prev, now, text }) {
   const list = Array.isArray(rows) ? rows : [];
   // text = harvest.json as published: its sha256 is stored, and updatedAt is kept while the file is unchanged.
   const hash = typeof text === "string" ? sha256(text) : null;
+  // Only real people with an approved row count as "added": entries such as
+  // "Operation X (operation, not a person)" must not replace the last real additions.
+  const approvedNames = new Set(list.filter((r) => r?.status === "approved" && !r?.holdReason).map((r) => nameKey(r?.name)));
   const added = Array.isArray(status?.added)
-    ? status.added.filter((n) => typeof n === "string" && n.trim())
+    ? status.added.filter((n) => typeof n === "string" && n.trim() && approvedNames.has(nameKey(n)))
     : [];
   const statusAt = status?.checkedAtIso || (Number.isFinite(status?.checkedAt) ? new Date(status.checkedAt).toISOString() : null);
   let last = {
@@ -51,7 +54,6 @@ export function buildMeta({ rows, review, status, prev, now, text }) {
   }
   // lastAdded lists only people whose row is approved right now (a row held later, e.g. a place name read
   // as a person, drops out); lastAddedCount follows the list.
-  const approvedNames = new Set(list.filter((r) => r?.status === "approved" && !r?.holdReason).map((r) => nameKey(r?.name)));
   const keep = last.lastAdded.filter((n) => approvedNames.has(nameKey(n)));
   if (keep.length !== last.lastAdded.length) last = { ...last, lastAdded: keep, lastAddedCount: keep.length };
   return {

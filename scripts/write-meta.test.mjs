@@ -99,3 +99,17 @@ test("meta: the committed data/harvest-meta.json matches the committed data/harv
   assert.equal(meta.approved, list.filter((r) => r.status === "approved").length);
   assert.equal(meta.pending, list.filter((r) => r.status === "pending").length);
 });
+
+test("an operation-only harvest add does not wipe the last real additions", () => {
+  const prev = { lastAddedAt: "2026-12-03T14:53:56Z", lastAddedCount: 1, lastAdded: ["Ann Bee"] };
+  const meta = buildMeta({
+    rows: [{ name: "Ann Bee", status: "approved" }],
+    review: [],
+    status: { added: ["Operation Just (operation, not a person)"], checkedAtIso: "2026-12-03T14:55:18Z" },
+    prev,
+    now: "2026-12-03T15:00:00Z",
+  });
+  assert.equal(meta.lastAddedCount, 1);
+  assert.deepEqual(meta.lastAdded, ["Ann Bee"]);
+  assert.equal(meta.lastAddedAt, "2026-12-03T14:53:56Z");
+});

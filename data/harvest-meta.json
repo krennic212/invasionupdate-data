@@ -5,9 +5,16 @@
   "pending": 31,
   "photos": 1440,
   "reviewRows": 1334,
-  "lastAddedAt": "2026-12-03T14:55:18Z",
-  "lastAddedCount": 0,
-  "lastAdded": [],
+  "lastAddedAt": "2026-12-03T14:53:56Z",
+  "lastAddedCount": 6,
+  "lastAdded": [
+    "Jose Garcia Martinez",
+    "Jorge Javier Alfaro",
+    "Gabriel Villava Raiz",
+    "Alin Vasilica Arteni",
+    "Juan Davila-Martinez",
+    "Raul Martinez Jimenez"
+  ],
   "harvestSha256": "52b2153c3d7f577f2089f114f4b7ce0bbad098193dbeacefa1ebadb016fc9560",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
