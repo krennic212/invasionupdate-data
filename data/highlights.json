@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-02",
   "windowDays": 7,
-  "total": 122,
+  "total": 123,
   "rows": [
     {
       "id": "x-2127478396825285106-rood-riley-camille",
@@ -122,17 +122,6 @@
       ]
     },
     {
-      "id": "doj-20261202-kane-louis-bowen",
-      "name": "Kane Louis Bowen",
-      "when": "2 Dec 2026",
-      "severity": 137,
-      "severityReason": "Kidnapping / human trafficking",
-      "severityCrimes": [
-        "Kidnapping / human trafficking",
-        "Armed robbery / aggravated assault"
-      ]
-    },
-    {
       "id": "dhs-20261202-franklin-benjamin-reyes-velasco",
       "name": "Franklin Benjamin Reyes Velasco",
       "when": "2 Dec 2026",
@@ -198,6 +187,28 @@
         "Armed robbery / aggravated assault",
         "Drug trafficking",
         "Illegal entry / reentry"
+      ]
+    },
+    {
+      "id": "doj-20261202-mason-trafford-lang",
+      "name": "Mason Trafford Lang",
+      "when": "2 Dec 2026",
+      "severity": 110,
+      "severityReason": "Kidnapping / human trafficking",
+      "severityCrimes": [
+        "Kidnapping / human trafficking",
+        "Assault / battery"
+      ]
+    },
+    {
+      "id": "doj-20261202-tawananyasha-maturure",
+      "name": "Tawananyasha Maturure",
+      "when": "2 Dec 2026",
+      "severity": 110,
+      "severityReason": "Kidnapping / human trafficking",
+      "severityCrimes": [
+        "Kidnapping / human trafficking",
+        "Assault / battery"
       ]
     },
     {

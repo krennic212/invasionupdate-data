@@ -1,19 +1,9 @@
 {
-  "checkedAt": 1796256817614,
-  "checkedAtIso": "2026-12-03T00:13:37.614Z",
+  "checkedAt": 1796257044685,
+  "checkedAtIso": "2026-12-03T00:17:24.685Z",
   "added": [
-    "Mario Garcia Martinez",
-    "Edimar Dablado Canaca",
-    "Kendry Jose Cubian-Perez",
-    "Jacques Beaumont",
-    "Wendy Lynn Harrison",
-    "Max Tolsma",
-    "Romeo Ramos Cruz",
-    "Alex Ortega",
-    "Diego Marroquin Martinez",
-    "Humberto Pazos-Lujan",
-    "Layth Kamil",
-    "Kane Louis Bowen"
+    "Tawananyasha Maturure",
+    "Mason Trafford Lang"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -24,9 +14,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 143,
+  "scannedReleases": 135,
   "error": null,
-  "note": "Added 12 as approved: Mario Garcia Martinez, Edimar Dablado Canaca, Kendry Jose Cubian-Perez, Jacques Beaumont, Wendy Lynn Harrison, Max Tolsma, Romeo Ramos Cruz, Alex Ortega, Diego Marroquin Martinez, Humberto Pazos-Lujan, Layth Kamil, Kane Louis Bowen",
+  "note": "Added 2 as approved: Tawananyasha Maturure, Mason Trafford Lang",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
