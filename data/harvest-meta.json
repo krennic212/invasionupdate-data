@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-03T17:57:13Z",
+  "updatedAt": "2026-12-03T19:07:33Z",
   "rows": 3251,
   "approved": 3219,
   "pending": 32,
-  "photos": 1440,
+  "photos": 1460,
   "reviewRows": 1334,
   "lastAddedAt": "2026-12-03T17:57:03Z",
   "lastAddedCount": 5,
@@ -14,6 +14,6 @@
     "Gelacio Santiz",
     "Eracleo Castillo-Reyna"
   ],
-  "harvestSha256": "90a94d4de862d61406bd4cfebe9add7ffbbab5731ace22a21d017ee31ba69a0f",
+  "harvestSha256": "96c097284fc1fe6f11ccfd81f168be53cafc28a93c789632c6cf6adf1799702c",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
