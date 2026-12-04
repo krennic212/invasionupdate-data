@@ -1,12 +1,13 @@
 {
-  "checkedAt": 1796407030342,
-  "checkedAtIso": "2026-12-04T17:57:10.342Z",
+  "checkedAt": 1796411388972,
+  "checkedAtIso": "2026-12-04T19:09:48.972Z",
   "added": [
-    "Dacian Tudor Barbul",
-    "Operation Artemis (operation, not a person)"
+    "Ricardo Fontanilla"
   ],
   "addedStatus": "approved",
-  "heldPending": [],
+  "heldPending": [
+    "Ricardo Fontanilla (not stated to be a non-citizen)"
+  ],
   "stageUpdates": [],
   "sameNameReview": {
     "replaced": [],
@@ -14,9 +15,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 146,
+  "scannedReleases": 140,
   "error": null,
-  "note": "Added 2 as approved: Dacian Tudor Barbul, Operation Artemis (operation, not a person)",
+  "note": "Added 1 as approved: Ricardo Fontanilla",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

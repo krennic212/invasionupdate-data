@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-04T19:08:16Z",
-  "rows": 3289,
+  "updatedAt": "2026-12-04T19:09:56Z",
+  "rows": 3290,
   "approved": 3257,
-  "pending": 32,
+  "pending": 33,
   "photos": 1699,
   "reviewRows": 1337,
   "lastAddedAt": "2026-12-04T17:57:10Z",
@@ -10,6 +10,6 @@
   "lastAdded": [
     "Dacian Tudor Barbul"
   ],
-  "harvestSha256": "ff8d38e12b7028c7bec6fd842d89211b4c80db3a9c756894d9768c9e6a56a06a",
+  "harvestSha256": "97ad297c977847bed24ad0e5cd5517eb29f759daecf53bd926bbf38dd6839188",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
