@@ -1,7 +1,10 @@
 {
-  "checkedAt": 1796396112273,
-  "checkedAtIso": "2026-12-04T14:55:12.273Z",
-  "added": [],
+  "checkedAt": 1796407030342,
+  "checkedAtIso": "2026-12-04T17:57:10.342Z",
+  "added": [
+    "Dacian Tudor Barbul",
+    "Operation Artemis (operation, not a person)"
+  ],
   "addedStatus": "approved",
   "heldPending": [],
   "stageUpdates": [],
@@ -11,9 +14,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 143,
+  "scannedReleases": 146,
   "error": null,
-  "note": "No new named people in official releases this run.",
+  "note": "Added 2 as approved: Dacian Tudor Barbul, Operation Artemis (operation, not a person)",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

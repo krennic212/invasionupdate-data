@@ -1317,5 +1317,16 @@
     "text": "DOJFraudDiv 4 Dec 2026, as posted: Operation Gold Rush An Estonian national pleaded GUILTY for his role in a scheme to launder nearly $3 MILLION in illicit health care fraud proceeds through domestic and international financial institutions, as uncovered by Operation Gold Rush. Named operation. Posted count not stated in this text. Do not invent one.",
     "operation": true,
     "people": []
+  },
+  {
+    "id": "op-thejusticedept-20261204-operation-artemis",
+    "name": "Operation Artemis",
+    "when": "4 Dec 2026",
+    "place": "Not stated",
+    "posted": null,
+    "sourceUrl": "https://www.justice.gov/opa/pr/ivorian-and-nigerian-men-arrested-and-prosecuted-international-financially-motivated",
+    "people": [],
+    "text": "TheJusticeDept 4 Dec 2026, as posted: Significantly, these cases were a result of Operation Artemis, the FBI’s surge against financially motivated sextortion rings operating from Nigeria. Named operation. Posted count not stated in this text. Do not invent one.",
+    "operation": true
   }
 ]

@@ -1,16 +1,15 @@
 {
-  "updatedAt": "2026-12-04T17:55:46Z",
-  "rows": 3288,
-  "approved": 3256,
+  "updatedAt": "2026-12-04T17:57:16Z",
+  "rows": 3289,
+  "approved": 3257,
   "pending": 32,
   "photos": 1696,
   "reviewRows": 1337,
-  "lastAddedAt": "2026-12-04T17:55:33Z",
-  "lastAddedCount": 2,
+  "lastAddedAt": "2026-12-04T17:57:10Z",
+  "lastAddedCount": 1,
   "lastAdded": [
-    "MOHAMED H.M. ZEIDAN",
-    "Jorge Huerta-Gomez"
+    "Dacian Tudor Barbul"
   ],
-  "harvestSha256": "0ba444b6339f2c63483803f2d86c524415c5d73b8e1edfd053a8ef54ee5afb92",
+  "harvestSha256": "702f5131641170e70e9e44122dd259d65c3abb3be2b121c69b6bac435276f9b8",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
