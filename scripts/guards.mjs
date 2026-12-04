@@ -349,6 +349,12 @@ export function nonCitizenStatedFor(name, sentence) {
   if (!mine.length) mine = parts.filter((p) => new RegExp(`(?<![A-Za-z'’-])${esc(last)}(?![A-Za-z'’-])`).test(p));
   if (!mine.length) return statedIn(s);
   if (mine.some((p) => citizenWordingAbout(n, p))) return false;
+  // 2026-12-03 (standing OK for dry-run-clean rule fixes): a ";"-list of defendants closed by one collective status
+  // sentence ("...; and Nancy Elizabeth Linares Alvarenga, 35, who have pleaded not guilty. Each is a Honduran national
+  // residing in Southern California.", E.D. Cal. Dec 3, 2026) states that status for every person in the list.
+  // Only "Each (defendant) is ..." / "All (N|of them|of the defendants) are ..." as the list's own last sentence.
+  const each = s.match(/(?:^|[.!?]\s+)((?:Each(?: defendant| of them)? is|All (?:(?:two|three|four|five|six|seven|eight|nine|ten|\d+)|of them|of the(?: \w+)? defendants|(?:two|three|four|five|six|seven|eight|nine|ten|\d+) defendants) are) [^.;]{3,160}\.?)\s*$/);
+  if (each && !CITIZEN_OVERRIDE.test(cleanCitizenSpan(each[1])) && nonCitizenStated(each[1])) return true;
   // Krennic 2026-11-03: a one-person list entry that ends with its own nameless status sentence ("... ; convicted again in
   // 2018 of ... Citizen of Mexico.", D. Or. Oct 30, 2026) states this person's status. Only that exact closing form.
   if (/^[^;]*\S\s+[—–-]\s+/.test(s) && /(?:^|\.\s+)(?:Citizen|National|Native and citizen) of [A-Z][A-Za-z .'’-]+\.$/.test(s.trim()) && !citizenWordingAbout(n, s)) return true;
@@ -420,7 +426,10 @@ const TITLE_NATIONAL =
   /(?<![\p{L}])(?!American\b|Native\b)(?:\p{Lu}\p{Ll}*(?:an|ian|ese|ish|i|ic|ch|ss)|Greek|Thai|Lao|Filipino|Kyrgyz)(?:[- ]\p{Lu}\p{Ll}+)? Nationals?\b(?! (?:Guard|Bank|Park|Forest|Security|Lab|Laboratory|Institutes?|Cent(?:er|re)|Association|Committee|Airport|Cemetery|Monument|League|Team)\b)/u;
 const TITLE_CITIZEN_TOO = /\bdual (?:U\.S\. )?(?:national|citizen)|\bnaturali[sz]ed\b|\bU\.S\. citizen\b|\bUnited States citizen\b|\bAmerican citizen\b|\bnational of the United States\b/i;
 export function titleNationalStated(title) {
-  const t = String(title || "");
+  // Krennic 2026-11-24 standing OK (dry-run-clean rule fix, 2026-12-03): an ALL-CAPS release title
+  // ("TAIWANESE NATIONAL SENTENCED ...", M.D. La.) is read in title case so its demonym is seen the same way.
+  const raw = String(title || "");
+  const t = /\p{Ll}/u.test(raw) ? raw : raw.toLowerCase().replace(/(^|[^\p{L}'’])(\p{Ll})/gu, (m, a, b) => a + b.toUpperCase());
   return TITLE_NATIONAL.test(t) && !TITLE_CITIZEN_TOO.test(t) && !/\bdual\b/i.test(t);
 }
 
