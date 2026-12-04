@@ -1,35 +1,30 @@
 {
-  "checkedAt": 1796338198998,
-  "checkedAtIso": "2026-12-03T22:49:58.998Z",
+  "checkedAt": 1796343340988,
+  "checkedAtIso": "2026-12-04T00:15:40.988Z",
   "added": [
-    "Gabriel Villalvaraiz",
-    "Juri Karunas",
-    "Steve Poulin",
-    "Mosammat Begum",
-    "Mauricio Gomez-Rios",
-    "Operation Gold Rush (operation, not a person)"
+    "Admir Didovic",
+    "Shruti Chola",
+    "Leonardo Cervantes-Yepez",
+    "Osiel Jesus Verdugo Contreras",
+    "Wei-Chung Lo",
+    "Marvin Selim Nunez Perez",
+    "Kenet Barahona Salmeron",
+    "Hector Geovany Perez",
+    "Jose Alexander Rodriguez Murcia",
+    "Nancy Elizabeth Linares Alvarenga"
   ],
   "addedStatus": "approved",
   "heldPending": [],
-  "stageUpdates": [
-    "Akinpelumi Olawale Oyewusi (Pleaded guilty -> Convicted)"
-  ],
+  "stageUpdates": [],
   "sameNameReview": {
     "replaced": [],
-    "keptBoth": [
-      {
-        "reviewId": "x-2128593368674673017-gabriel-villalvaraiz",
-        "name": "Gabriel Villalvaraiz",
-        "liveId": "dhs-20261203-gabriel-villalvaraiz",
-        "why": "same country but too few case words in common (lewd, lascivious, acts, child, santa, california)"
-      }
-    ]
+    "keptBoth": []
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 137,
+  "scannedReleases": 142,
   "error": null,
-  "note": "Added 6 as approved: Gabriel Villalvaraiz, Juri Karunas, Steve Poulin, Mosammat Begum, Mauricio Gomez-Rios, Operation Gold Rush (operation, not a person)",
+  "note": "Added 10 as approved: Admir Didovic, Shruti Chola, Leonardo Cervantes-Yepez, Osiel Jesus Verdugo Contreras, Wei-Chung Lo, Marvin Selim Nunez Perez, Kenet Barahona Salmeron, Hector Geovany Perez, Jose Alexander Rodriguez Murcia, Nancy Elizabeth Linares Alvarenga",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

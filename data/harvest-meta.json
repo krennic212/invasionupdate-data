@@ -1,19 +1,24 @@
 {
-  "updatedAt": "2026-12-03T22:50:08Z",
-  "rows": 3271,
-  "approved": 3239,
+  "updatedAt": "2026-12-04T00:15:49Z",
+  "rows": 3281,
+  "approved": 3249,
   "pending": 32,
   "photos": 1523,
   "reviewRows": 1335,
-  "lastAddedAt": "2026-12-03T22:49:58Z",
-  "lastAddedCount": 5,
+  "lastAddedAt": "2026-12-04T00:15:40Z",
+  "lastAddedCount": 10,
   "lastAdded": [
-    "Gabriel Villalvaraiz",
-    "Juri Karunas",
-    "Steve Poulin",
-    "Mosammat Begum",
-    "Mauricio Gomez-Rios"
+    "Admir Didovic",
+    "Shruti Chola",
+    "Leonardo Cervantes-Yepez",
+    "Osiel Jesus Verdugo Contreras",
+    "Wei-Chung Lo",
+    "Marvin Selim Nunez Perez",
+    "Kenet Barahona Salmeron",
+    "Hector Geovany Perez",
+    "Jose Alexander Rodriguez Murcia",
+    "Nancy Elizabeth Linares Alvarenga"
   ],
-  "harvestSha256": "bf4579f8921df8a8cda80e419f934f2e3f57067a91da57be7f5458d4214b058b",
+  "harvestSha256": "ab5d912c929bdc32e2777eec43f88cdcece6424546b3f25816458fa7375d6b2e",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
