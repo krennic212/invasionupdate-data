@@ -83,3 +83,9 @@ test("feed: no live row has a suspicious name (a row with an approvalNote is a r
   const bad = feed.filter((r) => r.status === "approved" && !r.approvalNote && suspiciousName(r.name).length).map((r) => `${r.name}: ${suspiciousName(r.name).join("; ")}`);
   assert.deepEqual(bad, []);
 });
+
+test("names: leading role word is cut (Co-defendant Florin Ioan Moisin, 2026-12-04)", () => {
+  assert.equal(cleanPersonName("Co-defendant Florin Ioan Moisin"), "Florin Ioan Moisin");
+  assert.equal(cleanPersonName("Codefendant Jane Doe"), "Jane Doe");
+  assert.equal(cleanPersonName("Defendant John Doe"), "John Doe");
+});

@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-04",
   "windowDays": 7,
-  "total": 165,
+  "total": 178,
   "rows": [
     {
       "id": "x-2127478396825285106-rood-riley-camille",
@@ -62,6 +62,17 @@
       "severityReason": "Murder / manslaughter",
       "severityCrimes": [
         "Murder / manslaughter",
+        "Rape / sexual assault"
+      ]
+    },
+    {
+      "id": "x-2128941816258994435-randi-fermin-vasquez-lopez",
+      "name": "Randi Fermin Vasquez-Lopez",
+      "when": "4 Dec 2026",
+      "severity": 182,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime",
         "Rape / sexual assault"
       ]
     },
@@ -249,6 +260,17 @@
       ]
     },
     {
+      "id": "x-2128941821355073751-gabriel-vasquez-urias-elicio",
+      "name": "Gabriel Vasquez Urias Elicio",
+      "when": "4 Dec 2026",
+      "severity": 117,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime",
+        "DUI"
+      ]
+    },
+    {
       "id": "x-2127796364692336781-ubaldo-romo-canales",
       "name": "Ubaldo Romo Canales",
       "when": "1 Dec 2026",
@@ -268,28 +290,6 @@
       "severityReason": "Kidnapping / human trafficking",
       "severityCrimes": [
         "Kidnapping / human trafficking",
-        "Assault / battery"
-      ]
-    },
-    {
-      "id": "doj-20261202-tawananyasha-maturure",
-      "name": "Tawananyasha Maturure",
-      "when": "2 Dec 2026",
-      "severity": 110,
-      "severityReason": "Kidnapping / human trafficking",
-      "severityCrimes": [
-        "Kidnapping / human trafficking",
-        "Assault / battery"
-      ]
-    },
-    {
-      "id": "x-2127867202195861516-catalino-tomas-gabriel",
-      "name": "Catalino Tomas-Gabriel",
-      "when": "1 Dec 2026",
-      "severity": 110,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
         "Assault / battery"
       ]
     },
@@ -324,6 +324,16 @@
       "severityCrimes": [
         "Violent crime against a child",
         "DUI"
+      ]
+    },
+    {
+      "id": "x-2128941813939724683-antonio-rocael-morales-francisco",
+      "name": "Antonio Rocael Morales Francisco",
+      "when": "4 Dec 2026",
+      "severity": 92,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
       ]
     },
     {

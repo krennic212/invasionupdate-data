@@ -31,6 +31,8 @@ const PERIOD_INSIDE = /[A-Za-zÀ-ÿ]{2}\.[A-Za-zÀ-ÿ]/; // "Nevada.Mario" (init
  */
 export function cleanPersonName(raw) {
   let n = String(raw || "").replace(/\s+/g, " ").trim();
+  // Leading role word: "Co-defendant Florin Ioan Moisin" -> "Florin Ioan Moisin" (@USAO_LosAngeles, 2026-12-04).
+  n = n.replace(/^(?:Co-?conspirator|Co-?defendant|Defendant|Suspect)\s+(?=[A-ZÁÉÍÓÚÑÜ])/i, "");
   // Place text joined by a period with no space: "Nevada.Mario Garcia" -> keep what follows the last joined period.
   const joined = n.match(/^(?:.*[A-Za-zÀ-ÿ]{2}\.)([A-ZÁÉÍÓÚÑÜ][^.]*)$/);
   if (joined && PERIOD_INSIDE.test(n)) n = joined[1].trim();
