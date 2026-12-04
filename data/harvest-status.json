@@ -1,10 +1,7 @@
 {
-  "checkedAt": 1796390934998,
-  "checkedAtIso": "2026-12-04T13:28:54.998Z",
-  "added": [
-    "Gerson Hernandez-Ramos",
-    "Sonia Scarleth Rivera Barahona"
-  ],
+  "checkedAt": 1796396112273,
+  "checkedAtIso": "2026-12-04T14:55:12.273Z",
+  "added": [],
   "addedStatus": "approved",
   "heldPending": [],
   "stageUpdates": [],
@@ -14,9 +11,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 136,
+  "scannedReleases": 143,
   "error": null,
-  "note": "Added 2 as approved: Gerson Hernandez-Ramos, Sonia Scarleth Rivera Barahona",
+  "note": "No new named people in official releases this run.",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
