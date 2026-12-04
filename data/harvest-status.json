@@ -1,18 +1,7 @@
 {
-  "checkedAt": 1796343340988,
-  "checkedAtIso": "2026-12-04T00:15:40.988Z",
-  "added": [
-    "Admir Didovic",
-    "Shruti Chola",
-    "Leonardo Cervantes-Yepez",
-    "Osiel Jesus Verdugo Contreras",
-    "Wei-Chung Lo",
-    "Marvin Selim Nunez Perez",
-    "Kenet Barahona Salmeron",
-    "Hector Geovany Perez",
-    "Jose Alexander Rodriguez Murcia",
-    "Nancy Elizabeth Linares Alvarenga"
-  ],
+  "checkedAt": 1796376973868,
+  "checkedAtIso": "2026-12-04T09:36:13.868Z",
+  "added": [],
   "addedStatus": "approved",
   "heldPending": [],
   "stageUpdates": [],
@@ -22,9 +11,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 142,
+  "scannedReleases": 132,
   "error": null,
-  "note": "Added 10 as approved: Admir Didovic, Shruti Chola, Leonardo Cervantes-Yepez, Osiel Jesus Verdugo Contreras, Wei-Chung Lo, Marvin Selim Nunez Perez, Kenet Barahona Salmeron, Hector Geovany Perez, Jose Alexander Rodriguez Murcia, Nancy Elizabeth Linares Alvarenga",
+  "note": "No new named people in official releases this run.",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
