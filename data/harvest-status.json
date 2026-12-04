@@ -1,20 +1,15 @@
 {
-  "checkedAt": 1796423193105,
-  "checkedAtIso": "2026-12-04T22:26:33.105Z",
+  "checkedAt": 1796424659825,
+  "checkedAtIso": "2026-12-04T22:50:59.825Z",
   "added": [
-    "Trinidad Perez-Hernandez",
-    "Jose Samuel Perez-Lopez",
-    "Juan Jose Oporto-Peregrino",
-    "Nereo Reyes-Chavez",
-    "Alejandro Ocampo-Zamora",
-    "Dinora Martinez Perez",
-    "Israel Enriquez Melo",
-    "Cleon Murray"
+    "Jorge Luis Herrera-Erazo",
+    "Felix Fernando Tapia-Contreras",
+    "Even Gomez-Carillo",
+    "Elder Perez-Alvarado",
+    "Jan Diaz-Hernandez"
   ],
   "addedStatus": "approved",
-  "heldPending": [
-    "Israel Enriquez Melo (not stated to be a non-citizen)"
-  ],
+  "heldPending": [],
   "stageUpdates": [],
   "sameNameReview": {
     "replaced": [],
@@ -22,9 +17,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 136,
+  "scannedReleases": 141,
   "error": null,
-  "note": "Added 8 as approved: Trinidad Perez-Hernandez, Jose Samuel Perez-Lopez, Juan Jose Oporto-Peregrino, Nereo Reyes-Chavez, Alejandro Ocampo-Zamora, Dinora Martinez Perez, Israel Enriquez Melo, Cleon Murray",
+  "note": "Added 5 as approved: Jorge Luis Herrera-Erazo, Felix Fernando Tapia-Contreras, Even Gomez-Carillo, Elder Perez-Alvarado, Jan Diaz-Hernandez",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

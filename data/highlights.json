@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-04",
   "windowDays": 7,
-  "total": 178,
+  "total": 182,
   "rows": [
     {
       "id": "x-2127478396825285106-rood-riley-camille",
@@ -260,6 +260,16 @@
       ]
     },
     {
+      "id": "dhs-20261204-jorge-luis-herrera-erazo",
+      "name": "Jorge Luis Herrera-Erazo",
+      "when": "4 Dec 2026",
+      "severity": 120,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
       "id": "x-2128941821355073751-gabriel-vasquez-urias-elicio",
       "name": "Gabriel Vasquez Urias Elicio",
       "when": "4 Dec 2026",
@@ -280,17 +290,6 @@
         "Armed robbery / aggravated assault",
         "Drug trafficking",
         "Illegal entry / reentry"
-      ]
-    },
-    {
-      "id": "doj-20261202-mason-trafford-lang",
-      "name": "Mason Trafford Lang",
-      "when": "2 Dec 2026",
-      "severity": 110,
-      "severityReason": "Kidnapping / human trafficking",
-      "severityCrimes": [
-        "Kidnapping / human trafficking",
-        "Assault / battery"
       ]
     },
     {
@@ -329,6 +328,16 @@
     {
       "id": "x-2128941813939724683-antonio-rocael-morales-francisco",
       "name": "Antonio Rocael Morales Francisco",
+      "when": "4 Dec 2026",
+      "severity": 92,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "dhs-20261204-felix-fernando-tapia-contreras",
+      "name": "Felix Fernando Tapia-Contreras",
       "when": "4 Dec 2026",
       "severity": 92,
       "severityReason": "Child sex crime",
