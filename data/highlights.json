@@ -1,8 +1,22 @@
 {
   "asOf": "2026-12-04",
   "windowDays": 7,
-  "total": 154,
+  "total": 158,
   "rows": [
+    {
+      "id": "x-2128858594749640782-maximiliano-oropeza-agustin",
+      "name": "Maximiliano Oropeza-Agustin",
+      "when": "4 Dec 2026",
+      "severity": 249,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime",
+        "Rape / sexual assault",
+        "Assault / battery",
+        "Drug possession",
+        "DUI"
+      ]
+    },
     {
       "id": "x-2127478396825285106-rood-riley-camille",
       "name": "Rood Riley Camille",
@@ -63,6 +77,18 @@
       "severityCrimes": [
         "Murder / manslaughter",
         "Rape / sexual assault"
+      ]
+    },
+    {
+      "id": "x-2128661091911971154-darius-adolphus-francis",
+      "name": "Darius Adolphus Francis",
+      "when": "3 Dec 2026",
+      "severity": 173,
+      "severityReason": "Kidnapping / human trafficking",
+      "severityCrimes": [
+        "Kidnapping / human trafficking",
+        "Armed robbery / aggravated assault",
+        "Assault / battery"
       ]
     },
     {
@@ -189,6 +215,18 @@
       ]
     },
     {
+      "id": "x-2128806529306435771-claudia-y-salinas",
+      "name": "Claudia Y. Salinas",
+      "when": "4 Dec 2026",
+      "severity": 122,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Burglary / theft",
+        "Drug possession"
+      ]
+    },
+    {
       "id": "x-2128444151230263768-jorge-javier-alfaro",
       "name": "Jorge Javier Alfaro",
       "when": "3 Dec 2026",
@@ -254,28 +292,6 @@
       "severityCrimes": [
         "Armed robbery / aggravated assault",
         "Assault / battery"
-      ]
-    },
-    {
-      "id": "doj-20261130-oscar-gonzalez-melo",
-      "name": "Oscar Gonzalez Melo",
-      "when": "30 Nov 2026",
-      "severity": 110,
-      "severityReason": "Fraud (incl. voter fraud)",
-      "severityCrimes": [
-        "Fraud (incl. voter fraud)",
-        "Drug trafficking"
-      ]
-    },
-    {
-      "id": "dhs-20261130-rafael-cruz-santos",
-      "name": "Rafael Cruz-Santos",
-      "when": "30 Nov 2026",
-      "severity": 110,
-      "severityReason": "Fraud (incl. voter fraud)",
-      "severityCrimes": [
-        "Fraud (incl. voter fraud)",
-        "Drug trafficking"
       ]
     },
     {
@@ -366,6 +382,16 @@
       "name": "Cristian Del Angel Uc-Cortes",
       "when": "1 Dec 2026",
       "severity": 92,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "x-2128820819044262186-michee-manata",
+      "name": "Michee Manata",
+      "when": "4 Dec 2026",
+      "severity": 83,
       "severityReason": "Child sex crime",
       "severityCrimes": [
         "Child sex crime"

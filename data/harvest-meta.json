@@ -1,16 +1,17 @@
 {
-  "updatedAt": "2026-12-04T14:01:02Z",
-  "rows": 3283,
-  "approved": 3251,
+  "updatedAt": "2026-12-04T14:53:51Z",
+  "rows": 3286,
+  "approved": 3254,
   "pending": 32,
   "photos": 1696,
-  "reviewRows": 1335,
-  "lastAddedAt": "2026-12-04T13:28:54Z",
-  "lastAddedCount": 2,
+  "reviewRows": 1336,
+  "lastAddedAt": "2026-12-04T14:53:45Z",
+  "lastAddedCount": 3,
   "lastAdded": [
-    "Gerson Hernandez-Ramos",
-    "Sonia Scarleth Rivera Barahona"
+    "Michee Manata",
+    "Claudia Y. Salinas",
+    "Darius Adolphus Francis"
   ],
-  "harvestSha256": "b6b1e245f422cb188a969b38590183e9e3bafee4b069df8b493db7d7864dbde9",
+  "harvestSha256": "945737f469eee8aceafd7554c6ed1a2aac2c56291e9b2f7ff6bb901a8a338036",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
