@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T13:29:02Z",
+  "updatedAt": "2026-12-04T13:51:56Z",
   "rows": 3283,
   "approved": 3251,
   "pending": 32,
@@ -11,6 +11,6 @@
     "Gerson Hernandez-Ramos",
     "Sonia Scarleth Rivera Barahona"
   ],
-  "harvestSha256": "92fc5bb75bbaa874ecc2b9ff1c715e5a93010c8332ff6ef6cda1183ef81a78c7",
+  "harvestSha256": "fe6ba9eba6b2e9a737f24a8ed6581e535fa92ba9056c821eeb934f0a888ceeba",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
