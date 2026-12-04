@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-04T13:51:56Z",
+  "updatedAt": "2026-12-04T14:01:02Z",
   "rows": 3283,
   "approved": 3251,
   "pending": 32,
-  "photos": 1686,
+  "photos": 1696,
   "reviewRows": 1335,
   "lastAddedAt": "2026-12-04T13:28:54Z",
   "lastAddedCount": 2,
@@ -11,6 +11,6 @@
     "Gerson Hernandez-Ramos",
     "Sonia Scarleth Rivera Barahona"
   ],
-  "harvestSha256": "fe6ba9eba6b2e9a737f24a8ed6581e535fa92ba9056c821eeb934f0a888ceeba",
+  "harvestSha256": "b6b1e245f422cb188a969b38590183e9e3bafee4b069df8b493db7d7864dbde9",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
