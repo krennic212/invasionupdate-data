@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-04",
   "windowDays": 7,
-  "total": 157,
+  "total": 159,
   "rows": [
     {
       "id": "x-2127478396825285106-rood-riley-camille",
@@ -146,6 +146,19 @@
       ]
     },
     {
+      "id": "x-2128875222577406301-jorge-huerta-gomez",
+      "name": "Jorge Huerta-Gomez",
+      "when": "4 Dec 2026",
+      "severity": 140,
+      "severityReason": "Weapons",
+      "severityCrimes": [
+        "Weapons",
+        "Assault / battery",
+        "Burglary / theft",
+        "DUI"
+      ]
+    },
+    {
       "id": "dhs-20261202-franklin-benjamin-reyes-velasco",
       "name": "Franklin Benjamin Reyes Velasco",
       "when": "2 Dec 2026",
@@ -278,17 +291,6 @@
       "severityCrimes": [
         "Armed robbery / aggravated assault",
         "Assault / battery"
-      ]
-    },
-    {
-      "id": "doj-20261130-oscar-gonzalez-melo",
-      "name": "Oscar Gonzalez Melo",
-      "when": "30 Nov 2026",
-      "severity": 110,
-      "severityReason": "Fraud (incl. voter fraud)",
-      "severityCrimes": [
-        "Fraud (incl. voter fraud)",
-        "Drug trafficking"
       ]
     },
     {
