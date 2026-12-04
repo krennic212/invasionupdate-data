@@ -25637,5 +25637,50 @@
     "name": "Dacian Tudor Barbul",
     "result": "none",
     "why": "no single person-specific image in the release"
+  },
+  "x.com/eroseattle/status/2128610234101117286": {
+    "checkedAt": "2026-12-04T19:08:07.653Z",
+    "name": "Luis Avila-Tinoco",
+    "result": "none",
+    "why": "graphic card: ICE Worst of the Worst text card with headshot over text and logos"
+  },
+  "x.com/usao_losangeles/status/2128661091911971154": {
+    "checkedAt": "2026-12-04T19:08:07.876Z",
+    "name": "Darius Adolphus Francis",
+    "result": "none",
+    "why": "image shows two face photos side by side (second visible face), not a single plain headshot"
+  },
+  "x.com/eromiami/status/2128806529306435771": {
+    "checkedAt": "2026-12-04T19:08:08.457Z",
+    "name": "Claudia Y. Salinas",
+    "result": "photo",
+    "file": "x-2128806529306435771-claudia-y-salinas.jpg",
+    "image": "https://pbs.twimg.com/media/HYitU0DWYAA_6qu?format=png&name=orig",
+    "bytes": 7930,
+    "reviewed": "Viewed image: plain booking photo of one adult woman with dark hair, gray background, no text, no other people"
+  },
+  "x.com/eroboston/status/2128820819044262186": {
+    "checkedAt": "2026-12-04T19:08:08.908Z",
+    "name": "Michee Manata",
+    "result": "photo",
+    "file": "x-2128820819044262186-michee-manata.jpg",
+    "image": "https://pbs.twimg.com/media/HYsXLnhXgAAybnX?format=png&name=orig",
+    "bytes": 5607,
+    "reviewed": "Viewed image: plain booking photo of one adult man in a gray hoodie, plain background, no text, no other people"
+  },
+  "x.com/erosaltlakecity/status/2128875222577406301": {
+    "checkedAt": "2026-12-04T19:08:09.437Z",
+    "name": "Jorge Huerta-Gomez",
+    "result": "photo",
+    "file": "x-2128875222577406301-jorge-huerta-gomez.jpg",
+    "image": "https://pbs.twimg.com/media/HYnxgihXMAAY2js?format=png&name=orig",
+    "bytes": 13180,
+    "reviewed": "Viewed image: plain booking photo of one adult man with gray stubble in a yellow shirt against a cinder-block wall, no text, no other people"
+  },
+  "x.com/edlanews/status/2128910694003179969": {
+    "checkedAt": "2026-12-04T19:08:09.683Z",
+    "name": "MOHAMED H.M. ZEIDAN",
+    "result": "none",
+    "why": "graphic card: Justice.gov/USAO 'Sentenced' gavel graphic, no image of the person"
   }
 }
