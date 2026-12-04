@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-04T00:15:49Z",
+  "updatedAt": "2026-12-04T13:27:29Z",
   "rows": 3281,
   "approved": 3249,
   "pending": 32,
-  "photos": 1523,
+  "photos": 1686,
   "reviewRows": 1335,
   "lastAddedAt": "2026-12-04T00:15:40Z",
   "lastAddedCount": 10,
@@ -19,6 +19,6 @@
     "Jose Alexander Rodriguez Murcia",
     "Nancy Elizabeth Linares Alvarenga"
   ],
-  "harvestSha256": "ab5d912c929bdc32e2777eec43f88cdcece6424546b3f25816458fa7375d6b2e",
+  "harvestSha256": "972551c3f1640c2cb1ebf7329cdf41a417ff28d1a3153c49c23d5020d9ddcce7",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
