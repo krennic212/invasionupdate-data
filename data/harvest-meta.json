@@ -1,15 +1,21 @@
 {
-  "updatedAt": "2026-12-04T19:09:56Z",
-  "rows": 3290,
-  "approved": 3257,
-  "pending": 33,
+  "updatedAt": "2026-12-04T22:26:41Z",
+  "rows": 3298,
+  "approved": 3264,
+  "pending": 34,
   "photos": 1699,
   "reviewRows": 1337,
-  "lastAddedAt": "2026-12-04T17:57:10Z",
-  "lastAddedCount": 1,
+  "lastAddedAt": "2026-12-04T22:26:33Z",
+  "lastAddedCount": 7,
   "lastAdded": [
-    "Dacian Tudor Barbul"
+    "Trinidad Perez-Hernandez",
+    "Jose Samuel Perez-Lopez",
+    "Juan Jose Oporto-Peregrino",
+    "Nereo Reyes-Chavez",
+    "Alejandro Ocampo-Zamora",
+    "Dinora Martinez Perez",
+    "Cleon Murray"
   ],
-  "harvestSha256": "97ad297c977847bed24ad0e5cd5517eb29f759daecf53bd926bbf38dd6839188",
+  "harvestSha256": "7d8c9181932ccd480ffb7d6ada08ac5ddae7e9781b1210e2cf96ed842a0b6365",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

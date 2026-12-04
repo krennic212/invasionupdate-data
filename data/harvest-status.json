@@ -1,12 +1,19 @@
 {
-  "checkedAt": 1796411388972,
-  "checkedAtIso": "2026-12-04T19:09:48.972Z",
+  "checkedAt": 1796423193105,
+  "checkedAtIso": "2026-12-04T22:26:33.105Z",
   "added": [
-    "Ricardo Fontanilla"
+    "Trinidad Perez-Hernandez",
+    "Jose Samuel Perez-Lopez",
+    "Juan Jose Oporto-Peregrino",
+    "Nereo Reyes-Chavez",
+    "Alejandro Ocampo-Zamora",
+    "Dinora Martinez Perez",
+    "Israel Enriquez Melo",
+    "Cleon Murray"
   ],
   "addedStatus": "approved",
   "heldPending": [
-    "Ricardo Fontanilla (not stated to be a non-citizen)"
+    "Israel Enriquez Melo (not stated to be a non-citizen)"
   ],
   "stageUpdates": [],
   "sameNameReview": {
@@ -15,9 +22,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 140,
+  "scannedReleases": 136,
   "error": null,
-  "note": "Added 1 as approved: Ricardo Fontanilla",
+  "note": "Added 8 as approved: Trinidad Perez-Hernandez, Jose Samuel Perez-Lopez, Juan Jose Oporto-Peregrino, Nereo Reyes-Chavez, Alejandro Ocampo-Zamora, Dinora Martinez Perez, Israel Enriquez Melo, Cleon Murray",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
