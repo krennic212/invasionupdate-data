@@ -1,15 +1,17 @@
 {
-  "updatedAt": "2026-12-05T19:08:58Z",
-  "rows": 3341,
-  "approved": 3307,
+  "updatedAt": "2026-12-05T22:51:01Z",
+  "rows": 3344,
+  "approved": 3310,
   "pending": 34,
   "photos": 1714,
   "reviewRows": 1338,
-  "lastAddedAt": "2026-12-05T17:50:23Z",
-  "lastAddedCount": 1,
+  "lastAddedAt": "2026-12-05T22:51:00Z",
+  "lastAddedCount": 3,
   "lastAdded": [
-    "Ignacio Sanchez-Pablo"
+    "Adam Doe",
+    "Juan GARCIA Ortega",
+    "Rufino Alejandro Arnulfo Morales"
   ],
-  "harvestSha256": "20712899c86a2eaa5e52f24b18faec60b13774b18ce95cccc2a46344c0319619",
+  "harvestSha256": "84f9634fb9e6936e3a80a8f4cc6ece9489f53938ec1a6924112f40d28f333b7d",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
