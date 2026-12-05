@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-05",
   "windowDays": 7,
-  "total": 198,
+  "total": 199,
   "rows": [
     {
       "id": "x-2127478396825285106-rood-riley-camille",
@@ -410,6 +410,16 @@
       "name": "Cristian Del Angel Uc-Cortes",
       "when": "1 Dec 2026",
       "severity": 92,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "x-2129244412530078091-ignacio-sanchez-pablo",
+      "name": "Ignacio Sanchez-Pablo",
+      "when": "5 Dec 2026",
+      "severity": 83,
       "severityReason": "Child sex crime",
       "severityCrimes": [
         "Child sex crime"

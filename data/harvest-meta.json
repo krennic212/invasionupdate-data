@@ -1,17 +1,15 @@
 {
-  "updatedAt": "2026-12-05T14:47:55Z",
-  "rows": 3340,
-  "approved": 3306,
+  "updatedAt": "2026-12-05T17:50:24Z",
+  "rows": 3341,
+  "approved": 3307,
   "pending": 34,
   "photos": 1699,
   "reviewRows": 1338,
-  "lastAddedAt": "2026-12-05T14:47:48Z",
-  "lastAddedCount": 3,
+  "lastAddedAt": "2026-12-05T17:50:23Z",
+  "lastAddedCount": 1,
   "lastAdded": [
-    "Nicola Eduard Marin",
-    "Josue Rojas-Garcia",
-    "Raul Orozco-Ramirez"
+    "Ignacio Sanchez-Pablo"
   ],
-  "harvestSha256": "336e335cef3925fe3e2144034407b1270e2b36319f04f27a031149479a3ba24f",
+  "harvestSha256": "ee2013da855dd59d3a3e314291a7b6cdd70336169dfb0c5b768c08970ffe07ce",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
