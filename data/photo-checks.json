@@ -25754,5 +25754,125 @@
     "name": "Jan Diaz-Hernandez",
     "result": "none",
     "why": "multi-person release: no image names this person"
+  },
+  "ice.gov/news/releases/ice-removes-100-drug-dealers-violent-criminal-illegal-aliens-nicaragua-nov-12|angel adan masis herrera": {
+    "checkedAt": "2026-12-05T00:14:06.038Z",
+    "name": "Angel Adan Masis-Herrera",
+    "result": "held",
+    "file": "ice-20261204-angel-adan-masis-herrera.jpg",
+    "image": "https://www.ice.gov/sites/default/files/2026-12/261204DC_Masis-Herrera.png",
+    "bytes": 12546,
+    "why": "needs visual check"
+  },
+  "ice.gov/news/releases/ice-removes-100-drug-dealers-violent-criminal-illegal-aliens-nicaragua-nov-12|elvi hunter putchie": {
+    "checkedAt": "2026-12-05T00:14:06.113Z",
+    "name": "Elvi Hunter-Putchie",
+    "result": "held",
+    "file": "ice-20261204-elvi-hunter-putchie.jpg",
+    "image": "https://www.ice.gov/sites/default/files/2026-12/261204DC_Hunter-Putchie.png",
+    "bytes": 4151,
+    "why": "needs visual check"
+  },
+  "ice.gov/news/releases/ice-removes-100-drug-dealers-violent-criminal-illegal-aliens-nicaragua-nov-12|kenet aron espinoza valdivia": {
+    "checkedAt": "2026-12-05T00:14:06.189Z",
+    "name": "Kenet Aron Espinoza-Valdivia",
+    "result": "held",
+    "file": "ice-20261204-kenet-aron-espinoza-valdivia.jpg",
+    "image": "https://www.ice.gov/sites/default/files/2026-12/261204DC_Espinoza-Valdivia.png",
+    "bytes": 11712,
+    "why": "needs visual check"
+  },
+  "ice.gov/news/releases/ice-removes-100-drug-dealers-violent-criminal-illegal-aliens-nicaragua-nov-12|enoc esau aguirre cruz": {
+    "checkedAt": "2026-12-05T00:14:06.266Z",
+    "name": "Enoc Esau Aguirre Cruz",
+    "result": "held",
+    "file": "ice-20261204-enoc-esau-aguirre-cruz.jpg",
+    "image": "https://www.ice.gov/sites/default/files/2026-12/261204DC_Cruz.png",
+    "bytes": 12978,
+    "why": "needs visual check"
+  },
+  "ice.gov/news/releases/ice-nyc-lodges-detainers-nypd-against-illegal-alien-antisemitic-vandals|hiram leonel villamizar vega": {
+    "checkedAt": "2026-12-05T00:14:06.309Z",
+    "name": "Hiram Leonel Villamizar-Vega",
+    "result": "none",
+    "why": "multi-person release: no image names this person"
+  },
+  "ice.gov/news/releases/ice-nyc-lodges-detainers-nypd-against-illegal-alien-antisemitic-vandals|edy santiago grijalba caicedo": {
+    "checkedAt": "2026-12-05T00:14:06.337Z",
+    "name": "Edy Santiago Grijalba Caicedo",
+    "result": "none",
+    "why": "multi-person release: no image names this person"
+  },
+  "justice.gov/usao-az/pr/ecuadorian-national-sentenced-prison-biting-border-patrol-agent": {
+    "checkedAt": "2026-12-05T00:14:06.408Z",
+    "name": "Darwin Moises Guaquipana-Rochina",
+    "result": "none",
+    "why": "no single person-specific image in the release"
+  },
+  "justice.gov/usao-sdtx/pr/mexican-visa-holder-sentenced-possessing-51-sexually-explicit-videos-children": {
+    "checkedAt": "2026-12-05T00:14:06.446Z",
+    "name": "Daniel Robles-Contreras",
+    "result": "none",
+    "why": "no single person-specific image in the release"
+  },
+  "justice.gov/usao-wdtx/pr/more-700-federal-immigration-cases-added-western-district-texas-just-2-weeks|carlos ibarra leyva": {
+    "checkedAt": "2026-12-05T00:14:06.481Z",
+    "name": "Carlos Ibarra-Leyva",
+    "result": "none",
+    "why": "multi-person release: no image names this person"
+  },
+  "justice.gov/usao-wdtx/pr/more-700-federal-immigration-cases-added-western-district-texas-just-2-weeks|rogelio escobar gutierrez": {
+    "checkedAt": "2026-12-05T00:14:06.514Z",
+    "name": "Rogelio Escobar-Gutierrez",
+    "result": "none",
+    "why": "multi-person release: no image names this person"
+  },
+  "justice.gov/usao-wdtx/pr/more-700-federal-immigration-cases-added-western-district-texas-just-2-weeks|israel aguilar arechiga": {
+    "checkedAt": "2026-12-05T00:14:06.549Z",
+    "name": "Israel Aguilar-Arechiga",
+    "result": "none",
+    "why": "multi-person release: no image names this person"
+  },
+  "justice.gov/usao-wdtx/pr/more-700-federal-immigration-cases-added-western-district-texas-just-2-weeks|raul brito estrada": {
+    "checkedAt": "2026-12-05T00:14:06.587Z",
+    "name": "Raul Brito Estrada",
+    "result": "none",
+    "why": "multi-person release: no image names this person"
+  },
+  "justice.gov/usao-sdtx/pr/border-enforcement-actions-continue-nearly-500-more-people-charged-operation-take-back|vidal alexander reyes": {
+    "checkedAt": "2026-12-05T00:14:06.622Z",
+    "name": "Vidal Alexander Reyes",
+    "result": "none",
+    "why": "multi-person release: no image names this person"
+  },
+  "justice.gov/usao-sdtx/pr/border-enforcement-actions-continue-nearly-500-more-people-charged-operation-take-back|dario bautista lopez": {
+    "checkedAt": "2026-12-05T00:14:06.654Z",
+    "name": "Dario Bautista-Lopez",
+    "result": "none",
+    "why": "multi-person release: no image names this person"
+  },
+  "justice.gov/usao-az/pr/district-arizona-charges-430-individuals-immigration-related-criminal-conduct-week": {
+    "checkedAt": "2026-12-05T00:14:06.688Z",
+    "name": "Pablo Ramirez-Santiago",
+    "result": "none",
+    "why": "no single person-specific image in the release"
+  },
+  "justice.gov/usao-sdoh/pr/mexican-illegal-aliens-criminal-histories-involving-assault-domestic-violence-drug": {
+    "checkedAt": "2026-12-05T00:14:06.721Z",
+    "name": "Rodrigo Garcia-Loza",
+    "result": "none",
+    "why": "no single person-specific image in the release"
+  },
+  "justice.gov/usao-ma/pr/illegal-alien-sentenced-over-five-years-prison-drug-trafficking-and-firearm-charges": {
+    "checkedAt": "2026-12-05T00:14:06.756Z",
+    "name": "Adinazio Vinicius Soares Dias-Barbosa",
+    "result": "none",
+    "why": "no single person-specific image in the release"
+  },
+  "justice.gov/usao-wdnc/pr/illegal-alien-honduras-sentenced-illegal-reentry-and-firearms-offenses": {
+    "checkedAt": "2026-12-05T00:14:06.788Z",
+    "name": "Erik Antonio Lopez-Hernandez",
+    "result": "none",
+    "why": "no single person-specific image in the release"
   }
 }
