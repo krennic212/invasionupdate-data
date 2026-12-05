@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-05T17:50:24Z",
+  "updatedAt": "2026-12-05T19:08:58Z",
   "rows": 3341,
   "approved": 3307,
   "pending": 34,
-  "photos": 1699,
+  "photos": 1714,
   "reviewRows": 1338,
   "lastAddedAt": "2026-12-05T17:50:23Z",
   "lastAddedCount": 1,
   "lastAdded": [
     "Ignacio Sanchez-Pablo"
   ],
-  "harvestSha256": "ee2013da855dd59d3a3e314291a7b6cdd70336169dfb0c5b768c08970ffe07ce",
+  "harvestSha256": "20712899c86a2eaa5e52f24b18faec60b13774b18ce95cccc2a46344c0319619",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
