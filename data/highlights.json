@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-06",
   "windowDays": 7,
-  "total": 201,
+  "total": 202,
   "rows": [
     {
       "id": "x-2127478396825285106-rood-riley-camille",
@@ -97,6 +97,17 @@
       "severityCrimes": [
         "Rape / sexual assault",
         "Kidnapping / human trafficking"
+      ]
+    },
+    {
+      "id": "x-2129606797644177606-jose-carrillo-mendoza",
+      "name": "Jose Carrillo-Mendoza",
+      "when": "6 Dec 2026",
+      "severity": 167,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter",
+        "Rape / sexual assault"
       ]
     },
     {
@@ -277,18 +288,6 @@
       "severityCrimes": [
         "Armed robbery / aggravated assault",
         "Weapons",
-        "Illegal entry / reentry"
-      ]
-    },
-    {
-      "id": "x-2127796364692336781-ubaldo-romo-canales",
-      "name": "Ubaldo Romo Canales",
-      "when": "1 Dec 2026",
-      "severity": 113,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Drug trafficking",
         "Illegal entry / reentry"
       ]
     },

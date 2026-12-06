@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-06T14:48:06Z",
-  "rows": 3345,
-  "approved": 3311,
+  "updatedAt": "2026-12-06T17:46:49Z",
+  "rows": 3346,
+  "approved": 3312,
   "pending": 34,
   "photos": 1714,
   "reviewRows": 1339,
-  "lastAddedAt": "2026-12-06T14:48:04Z",
+  "lastAddedAt": "2026-12-06T17:46:47Z",
   "lastAddedCount": 1,
   "lastAdded": [
-    "Delmer Garcia-Palma"
+    "Jose Carrillo-Mendoza"
   ],
-  "harvestSha256": "4e3499330625ad85eb420fb12739dfba36e7889f46c79aab5d4dd2f7ce71a837",
+  "harvestSha256": "3bf73d2dd0b7dac2f2239985456cb9097a0012d4ad7547f724149b8a91b22b05",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
