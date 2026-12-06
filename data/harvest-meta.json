@@ -1,15 +1,17 @@
 {
-  "updatedAt": "2026-12-06T19:09:45Z",
-  "rows": 3346,
-  "approved": 3312,
+  "updatedAt": "2026-12-06T22:55:21Z",
+  "rows": 3349,
+  "approved": 3315,
   "pending": 34,
   "photos": 1717,
   "reviewRows": 1339,
-  "lastAddedAt": "2026-12-06T17:46:47Z",
-  "lastAddedCount": 1,
+  "lastAddedAt": "2026-12-06T22:55:20Z",
+  "lastAddedCount": 3,
   "lastAdded": [
-    "Jose Carrillo-Mendoza"
+    "Juan Flores-Padilla",
+    "Moussa Titouah",
+    "Marvin Martin"
   ],
-  "harvestSha256": "c7d7de563c0ce91335f01333fcb1f195cf659f8e74b1a04fbfb3ca27a18b5f0e",
+  "harvestSha256": "ba87586e5b020a2ca98c3d7857e7d5b2adfa2fbf9afe158e32e4b9cb9815decd",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
