@@ -1,17 +1,15 @@
 {
-  "updatedAt": "2026-12-05T22:51:01Z",
-  "rows": 3344,
-  "approved": 3310,
+  "updatedAt": "2026-12-06T14:48:06Z",
+  "rows": 3345,
+  "approved": 3311,
   "pending": 34,
   "photos": 1714,
-  "reviewRows": 1338,
-  "lastAddedAt": "2026-12-05T22:51:00Z",
-  "lastAddedCount": 3,
+  "reviewRows": 1339,
+  "lastAddedAt": "2026-12-06T14:48:04Z",
+  "lastAddedCount": 1,
   "lastAdded": [
-    "Adam Doe",
-    "Juan GARCIA Ortega",
-    "Rufino Alejandro Arnulfo Morales"
+    "Delmer Garcia-Palma"
   ],
-  "harvestSha256": "84f9634fb9e6936e3a80a8f4cc6ece9489f53938ec1a6924112f40d28f333b7d",
+  "harvestSha256": "4e3499330625ad85eb420fb12739dfba36e7889f46c79aab5d4dd2f7ce71a837",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
