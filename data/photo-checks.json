@@ -26033,5 +26033,44 @@
     "image": "https://pbs.twimg.com/media/HYutipSW4AAJGeC?format=png&name=orig",
     "bytes": 13379,
     "reviewed": "Viewed image: processing-room photo of one adult man in gray shirt, empty windows behind, no other people"
+  },
+  "x.com/erolosangeles/status/2129304810478280773": {
+    "checkedAt": "2026-12-06T19:09:39.166Z",
+    "name": "Juan GARCIA Ortega",
+    "result": "none",
+    "why": "Viewed image: booking-style headshot, but a second person's silhouette is visible through the window at right background; no other people allowed"
+  },
+  "x.com/erolosangeles/status/2129606797644177606": {
+    "checkedAt": "2026-12-06T19:09:39.685Z",
+    "name": "Jose Carrillo-Mendoza",
+    "result": "photo",
+    "file": "x-2129606797644177606-jose-carrillo-mendoza.jpg",
+    "image": "https://pbs.twimg.com/media/HYuwFCgW4AAWe63?format=png&name=orig",
+    "bytes": 15086,
+    "reviewed": "Viewed image: single adult man with glasses, beard and neck tattoos, gray sweatshirt, plain booking room background, no text, no other people or faces"
+  },
+  "x.com/eroseattle/status/2129335002600984858": {
+    "checkedAt": "2026-12-06T19:09:40.016Z",
+    "name": "Adam Doe",
+    "result": "none",
+    "why": "Viewed image: ICE 'Worst of the Worst' graphic card with text overlays (Seattle, Felony Arrest, Arrested); graphic card, not a plain headshot"
+  },
+  "x.com/eromiami/status/2129531300235153458": {
+    "checkedAt": "2026-12-06T19:09:40.484Z",
+    "name": "Delmer Garcia-Palma",
+    "result": "photo",
+    "file": "x-2129531300235153458-delmer-garcia-palma.jpg",
+    "image": "https://pbs.twimg.com/media/HYits62XgAAvO2u?format=png&name=orig",
+    "bytes": 5698,
+    "reviewed": "Viewed image: plain booking photo of one adult man, dark hair, gray background, no text, no other people"
+  },
+  "x.com/erosanfrancisco/status/2129278379425955923": {
+    "checkedAt": "2026-12-06T19:09:41.063Z",
+    "name": "Rufino Alejandro Arnulfo Morales",
+    "result": "photo",
+    "file": "x-2129278379425955923-rufino-alejandro-arnulfo-morales.jpg",
+    "image": "https://pbs.twimg.com/media/HYeN-pYaIAA4fbn?format=png&name=orig",
+    "bytes": 10151,
+    "reviewed": "Viewed image: single adult man with mustache in gray jacket, office background with cabinets and fan, no text, no other people or faces"
   }
 }
