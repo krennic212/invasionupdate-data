@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-05",
   "windowDays": 7,
-  "total": 202,
+  "total": 200,
   "rows": [
     {
       "id": "x-2127478396825285106-rood-riley-camille",
@@ -97,18 +97,6 @@
       "severityCrimes": [
         "Rape / sexual assault",
         "Kidnapping / human trafficking"
-      ]
-    },
-    {
-      "id": "dhs-20261129-raul-jonathan-espinoza-martinez",
-      "name": "Raul Jonathan Espinoza Martinez",
-      "when": "29 Nov 2026",
-      "severity": 171,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter",
-        "Armed robbery / aggravated assault",
-        "DUI"
       ]
     },
     {
@@ -289,6 +277,18 @@
       "severityCrimes": [
         "Armed robbery / aggravated assault",
         "Weapons",
+        "Illegal entry / reentry"
+      ]
+    },
+    {
+      "id": "x-2127796364692336781-ubaldo-romo-canales",
+      "name": "Ubaldo Romo Canales",
+      "when": "1 Dec 2026",
+      "severity": 113,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Drug trafficking",
         "Illegal entry / reentry"
       ]
     },
