@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-07",
   "windowDays": 7,
-  "total": 178,
+  "total": 205,
   "rows": [
     {
       "id": "dhs-20261207-gerald-anthony-king",
@@ -64,6 +64,18 @@
       ]
     },
     {
+      "id": "x-2130067393518964826-miguel-silva",
+      "name": "Miguel Silva",
+      "when": "7 Dec 2026",
+      "severity": 175,
+      "severityReason": "Violent crime against a child",
+      "severityCrimes": [
+        "Violent crime against a child",
+        "Weapons",
+        "Assault / battery"
+      ]
+    },
+    {
       "id": "x-2128661091911971154-darius-adolphus-francis",
       "name": "Darius Adolphus Francis",
       "when": "3 Dec 2026",
@@ -95,6 +107,17 @@
       "severityCrimes": [
         "Murder / manslaughter",
         "Rape / sexual assault"
+      ]
+    },
+    {
+      "id": "x-2130055973226115108-odalis-antonio-fernandez-rodriguez",
+      "name": "Odalis Antonio Fernandez Rodriguez",
+      "when": "7 Dec 2026",
+      "severity": 156,
+      "severityReason": "Attack on police officer",
+      "severityCrimes": [
+        "Attack on police officer",
+        "Attempted murder"
       ]
     },
     {
@@ -154,6 +177,17 @@
       "severityCrimes": [
         "Murder / manslaughter",
         "Weapons"
+      ]
+    },
+    {
+      "id": "x-2130024855844082134-magdaleno-villanueva-torres",
+      "name": "Magdaleno Villanueva-Torres",
+      "when": "7 Dec 2026",
+      "severity": 132,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime",
+        "Assault / battery"
       ]
     },
     {
@@ -258,39 +292,6 @@
       ]
     },
     {
-      "id": "doj-20261202-mason-trafford-lang",
-      "name": "Mason Trafford Lang",
-      "when": "2 Dec 2026",
-      "severity": 110,
-      "severityReason": "Kidnapping / human trafficking",
-      "severityCrimes": [
-        "Kidnapping / human trafficking",
-        "Assault / battery"
-      ]
-    },
-    {
-      "id": "doj-20261202-tawananyasha-maturure",
-      "name": "Tawananyasha Maturure",
-      "when": "2 Dec 2026",
-      "severity": 110,
-      "severityReason": "Kidnapping / human trafficking",
-      "severityCrimes": [
-        "Kidnapping / human trafficking",
-        "Assault / battery"
-      ]
-    },
-    {
-      "id": "x-2127867202195861516-catalino-tomas-gabriel",
-      "name": "Catalino Tomas-Gabriel",
-      "when": "1 Dec 2026",
-      "severity": 110,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Assault / battery"
-      ]
-    },
-    {
       "id": "dhs-20261202-jose-lara-mendoza",
       "name": "Jose Lara Mendoza",
       "when": "2 Dec 2026",
@@ -310,6 +311,36 @@
       "severityCrimes": [
         "Violent crime against a child",
         "DUI"
+      ]
+    },
+    {
+      "id": "x-2130024847350874253-carlos-arturo-alvarez-sauceda",
+      "name": "Carlos Arturo Alvarez-Sauceda",
+      "when": "7 Dec 2026",
+      "severity": 92,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "x-2130024876991992189-saul-tair-ramirez-tolentino",
+      "name": "Saul Tair Ramirez-Tolentino",
+      "when": "7 Dec 2026",
+      "severity": 92,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "x-2130064780958544014-uriel-salazar-ortiz",
+      "name": "Uriel Salazar Ortiz",
+      "when": "7 Dec 2026",
+      "severity": 92,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
       ]
     },
     {
