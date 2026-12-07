@@ -57931,8 +57931,7 @@
     "confirmedBy": "DOJ",
     "lat": 42.47,
     "lon": -70.95,
-    "status": "pending",
-    "holdReason": "not stated to be a non-citizen",
+    "status": "approved",
     "tags": [
       "Gang"
     ],

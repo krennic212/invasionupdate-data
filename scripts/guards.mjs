@@ -13,7 +13,7 @@
  *                 release headline's "in <Place>"), not a person. Covers every writer (release
  *                 harvest, X scan picks, pending intake).
  */
-import { stripPriors, CONVICT_WORDS, CHARGE_WORDS, isPlaceName, NOT_NAME } from "./parse.mjs";
+import { stripPriors, CONVICT_WORDS, CHARGE_WORDS, isPlaceName, NOT_NAME, WILL_DEPORT } from "./parse.mjs";
 import { suspiciousName } from "./names.mjs";
 import { DEMONYMS, COUNTRIES } from "./country.mjs";
 
@@ -227,6 +227,96 @@ export function nationalRemovedStated(text) {
   return /\b(?:was|were|been|previously|ICE|ERO|CBP|officers?|agents?|they|we)\s+(?:previously\s+|later\s+|successfully\s+)?removed\b/i.test(t) ||
     /\bremoved\s+(?:him|her|them)\b/i.test(t) || /\bremoved\s+from\s+the\s+(?:U\.S\.|United States|country)/i.test(t);
 }
+/**
+ * Krennic decision 2026-12-06 (card t199s1270, "Count 'will be deported' and add Contreras Ramos"): an official release
+ * saying THIS person "will be deported to <Country>" or "will face deportation / removal to <Country>" states non-citizen
+ * status (D.S.C. Dec 4, 2026, Rafael Contreras Ramos: "Contreras will be deported to Mexico following completion of his
+ * sentence."). Narrow on purpose:
+ *  - the destination must be a named foreign country (country.mjs COUNTRIES); bare "will be deported", "could / may be
+ *    deported", "faces deportation", "removal proceedings" still do not count (deportedStated is unchanged);
+ *  - the sentence's subject must be this person: the full name, or surname tokens of this name ("Contreras", "Contreras
+ *    Ramos"); a "He / She will be deported ..." sentence counts only when the text names exactly one "<Name>, <age>,"
+ *    person and it is this person;
+ *  - any U.S.-citizen / naturalized / dual wording in the text still wins (same override as deportedStated).
+ * Minors, stage, at-large and every other guard are unchanged.
+ */
+const AGED_NAME = /\b([A-Z\u00C0-\u00DE][\p{L}'\u2019.-]*(?:\s+(?:(?:de|del|de la|la|los|y|da|dos|van|von)\s+)?[A-Z\u00C0-\u00DE][\p{L}'\u2019.-]*){1,5}),\s+(?:age\s+)?\d{1,3},/gu;
+export function futureDeportationFor(name, text) {
+  const s = String(text || "").replace(/\s+/g, " ");
+  const n = String(name || "").replace(/\b(?:Jr|Sr|II|III|IV)\.?$/i, "").trim();
+  const toks = n.split(/\s+/).filter(Boolean);
+  if (toks.length < 2) return false;
+  if (CITIZEN_OVERRIDE.test(stripVictimIdentity(s).replace(CITIZEN_CLAIM, " "))) return false;
+  const surnames = new Set(toks.slice(1).map((t) => t.toLowerCase()));
+  const aged = () => [...new Set([...s.matchAll(AGED_NAME)].map((m) => m[1].replace(/^(?:The|On|In|At|Defendant)\s+/, "").toLowerCase()))];
+  WILL_DEPORT.lastIndex = 0;
+  let m;
+  while ((m = WILL_DEPORT.exec(s))) {
+    const subj = m[1];
+    if (/^(?:He|She)$/.test(subj)) {
+      const people = aged();
+      if (people.length === 1 && people[0] === n.toLowerCase()) return true;
+      continue;
+    }
+    if (subj.toLowerCase() === n.toLowerCase()) return true;
+    const st = subj.split(/\s+/).map((t) => t.toLowerCase());
+    if (st.every((t) => surnames.has(t))) return true;
+  }
+  return false;
+}
+
+/**
+ * Krennic decision 2026-12-06 (card t199s1270, "List people prosecuted abroad"): people a DOJ release reports as arrested,
+ * prosecuted or sentenced in their own country because that country "does not extradite its own citizens" are listed,
+ * not excluded (OPA Dec 4, 2026: "The government of Côte d’Ivoire does not extradite its own citizens, so the Ivorian
+ * defendants have been or will be prosecuted in their own country"). That sentence states their citizenship of that
+ * country, which is the non-citizen wording. Narrow on purpose:
+ *  - the text must carry "<Country> does not extradite its own citizens / nationals" AND, in the same sentence, "the
+ *    <Demonym> defendants" of that same country "prosecuted in their own country";
+ *  - this person's own sentence must tie them to that country's case: "<Demonym> law enforcement / authorities / police
+ *    (also) arrested (and prosecuted) ... <Name>", "<Name> was arrested by <Demonym> law enforcement", or "<Name> ...
+ *    sentenced ... in <Country>";
+ *  - any U.S.-citizen / naturalized / dual wording in the text still wins; minors, stage (sentenced only when the release
+ *    says so), at-large and every other guard are unchanged.
+ * Returns the country of prosecution (country.mjs spelling) or "".
+ */
+const ABROAD_ALIAS = { "Cote d'Ivoire": "Ivory Coast", "Côte d'Ivoire": "Ivory Coast" };
+const normAbroad = (t) => String(t || "").replace(/[\u2018\u2019]/g, "'").replace(/C\u00f4te/g, "Cote").replace(/\s+/g, " ");
+const ABROAD_COUNTRY = `(?:${[...COUNTRIES].map((c) => normAbroad(c)).sort((a, b) => b.length - a.length).map(esc).join("|")})`;
+const NO_EXTRADITE = new RegExp(`\\b(${ABROAD_COUNTRY}) does not extradite its own (?:citizens|nationals)\\b([^.]*)`);
+/** Another person in the sentence shares one of this name's surname tokens ("Jonathan Kassi" next to "Alfred Kassi"). */
+function sharedSurname(toks, own) {
+  for (let i = 1; i < toks.length; i++) {
+    if (toks[i].length < 3) continue;
+    for (const m of own.matchAll(new RegExp(`(\\p{Lu}[\\p{L}'-]+)\\s+${esc(toks[i])}(?![\\p{L}])`, "gu"))) if (m[1] !== toks[i - 1]) return true;
+  }
+  return false;
+}
+export function prosecutedAbroadFor(name, sentence, text = "") {
+  const all = normAbroad(`${sentence} ${text}`);
+  if (CITIZEN_OVERRIDE.test(stripVictimIdentity(all).replace(CITIZEN_CLAIM, " "))) return "";
+  const m = all.match(NO_EXTRADITE);
+  if (!m) return "";
+  const country = ABROAD_ALIAS[m[1]] || m[1];
+  const dems = Object.keys(DEMONYMS).filter((d) => DEMONYMS[d] === country);
+  if (!dems.length) return "";
+  const D = `(?:${dems.map(esc).join("|")})`;
+  if (!new RegExp(`\\b(?:the\\s+)?${D} defendants\\b[^.]*\\bprosecuted in their own country\\b`).test(m[2])) return "";
+  const n = normAbroad(name).replace(/\b(?:Jr|Sr|II|III|IV)\.?$/i, "").trim();
+  const toks = n.split(/\s+/).filter(Boolean);
+  if (toks.length < 2) return "";
+  const N = `(?:${esc(n)})`;
+  const S = `(?:${[n, ...toks.slice(1).filter((t) => t.length > 2)].map(esc).join("|")})`;
+  const C = `(?:${[country, ...Object.entries(ABROAD_ALIAS).filter(([, v]) => v === country).map(([k]) => normAbroad(k))].map(esc).join("|")})`;
+  const own = normAbroad(sentence);
+  const tied =
+    new RegExp(`\\b${D} (?:law enforcement|authorities|police)(?: also)? arrested(?: and prosecuted)?\\b[^.]{0,160}?(?<![\\p{L}])${N}(?![\\p{L}])`, "u").test(own) ||
+    new RegExp(`(?<![\\p{L}])${N}(?![\\p{L}]) was arrested by ${D} (?:law enforcement|authorities|police)\\b`, "u").test(own) ||
+    (new RegExp(`(?<![\\p{L}])${N}(?![\\p{L}])`, "u").test(own) && !sharedSurname(toks, own) &&
+      new RegExp(`(?<![\\p{L}])${S}(?![\\p{L}])[^.]{0,120}\\bsentenced\\b[^.]{0,80}\\bin ${C}\\b`, "u").test(own));
+  return tied ? country : "";
+}
+
 /** Kept for callers of the 2026-10-19 morning rule; now the same as deportedStated (the wider rule). */
 export const deportedReentryStated = deportedStated;
 
@@ -464,7 +554,7 @@ export function holdReasons({ name, sentence, title = "", releaseText = "", labe
   if (isMinor(name, sentence, title)) out.push("possible minor / juvenile");
   if (!stageOk(label, sentence, title)) out.push(`stage: label "${label}" is later than the source wording`);
   if (atLarge(sentence, releaseText, name)) out.push("suspect described as still at large");
-  if (!nonCitizenStatedFor(name, sentence) && !denaturalizedStated(`${sentence} ${releaseText}`) && !deportedStated(`${sentence} ${releaseText}`) && !nationalRemovedStated(`${sentence} ${releaseText}`) && !foreignOfficeFor(name, sentence) && !titleNationalFor(name, title, sentence, releaseText, singleDefendant)) out.push("not stated to be a non-citizen");
+  if (!nonCitizenStatedFor(name, sentence) && !denaturalizedStated(`${sentence} ${releaseText}`) && !deportedStated(`${sentence} ${releaseText}`) && !nationalRemovedStated(`${sentence} ${releaseText}`) && !futureDeportationFor(name, `${sentence} ${releaseText}`) && !prosecutedAbroadFor(name, sentence, releaseText) && !foreignOfficeFor(name, sentence) && !titleNationalFor(name, title, sentence, releaseText, singleDefendant)) out.push("not stated to be a non-citizen");
   return out;
 }
 

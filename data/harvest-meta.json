@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-06T22:55:21Z",
+  "updatedAt": "2026-12-07T00:32:09Z",
   "rows": 3349,
-  "approved": 3315,
-  "pending": 34,
+  "approved": 3316,
+  "pending": 33,
   "photos": 1717,
   "reviewRows": 1339,
   "lastAddedAt": "2026-12-06T22:55:20Z",
@@ -12,6 +12,6 @@
     "Moussa Titouah",
     "Marvin Martin"
   ],
-  "harvestSha256": "ba87586e5b020a2ca98c3d7857e7d5b2adfa2fbf9afe158e32e4b9cb9815decd",
+  "harvestSha256": "af078074c888fecfeb3fb385111ab9f1e0dbec33f45ac4b04f3b0a5ab3af98d8",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

@@ -579,6 +579,13 @@ const NATIVE_STATUS = new RegExp(`(?:^|,\\s+)${NAME},\\s+(?:\\d{1,3},\\s*)?an?\\
 const VOTED_IN = /^(?:He|She)\s+registered\s+to\s+vote\b[^.]*\bvoted\b/;
 const STATUS_COUNTRY = new RegExp(`\\b(?:from|of)\\s+(?:the\\s+)?(${COUNTRY_ALT})(?![A-Za-z])`);
 
+// J (Krennic 2026-12-06, card t199s1270): "<Surname|Name|He|She> will be deported to <Country>" / "will face deportation /
+// removal to <Country>" states this person's non-citizen status (D.S.C. Dec 4, 2026: "Contreras will be deported to Mexico
+// following completion of his sentence."). The full name comes from the release's own "<Full Name>, <age>, ..." sentence.
+// guards.mjs futureDeportationFor applies the same shape to the guard (person-scoped, U.S.-citizen override wins).
+export const WILL_DEPORT = new RegExp(`(?:^|[.;:!?]\\s+|,\\s+(?:and\\s+)?|\\b(?:and|that)\\s+)((?:He|She)|[A-Z\\u00C0-\\u00DE][\\p{L}'\u2019-]+(?:\\s+[A-Z\\u00C0-\\u00DE][\\p{L}'\u2019-]+){0,3})\\s+(?:also\\s+|then\\s+|ultimately\\s+|subsequently\\s+)?(?:will\\s+be\\s+deported|will\\s+face\\s+(?:deportation|removal))\\s+(?:back\\s+)?to\\s+(?:the\\s+)?(${COUNTRY_ALT})(?![\\p{L}])`, "gu");
+const AGED_FULL = new RegExp(`(?:^|[.;:–—-]\\s+|,\\s+|\\b(?:sentenced|charged|indicted|that)\\s+)${NAME},\\s+(?:age\\s+)?\\d{1,3},`, "g");
+
 function cleanName(n) {
   return cleanPersonName(String(n || "").replace(/\s+/g, " ").trim()).replace(/^(?:Co-?conspirator|Co-?defendant|Defendant|Suspect)\s+/i, "").replace(/(?<!\b(?:Jr|Sr|[A-Z]))\.$/, "").replace(/[’']s$/, "");
 }
@@ -700,6 +707,29 @@ export function linkedPeople(blocks, { title = "", seen = [] } = {}) {
         const full = namesChargedIn(sents).find((f) => f.name.endsWith(` ${one[1]}`) || f.name === one[1]);
         if (full) push({ name: full.name, origin: "", sentence: `${full.sentence} ${sents[i - 1]} ${s}` });
       }
+    }
+  }
+  // J runs last, so every older rule keeps its own label for the people it already reads.
+  for (const s of flat) {
+    let m;
+    // J: "<Surname> will be deported to <Country>" + the release's "<Full Name>, <age>," naming sentence.
+    WILL_DEPORT.lastIndex = 0;
+    while ((m = WILL_DEPORT.exec(s))) {
+      const subj = m[1];
+      const named = [];
+      for (const x of flat) { AGED_FULL.lastIndex = 0; let a; while ((a = AGED_FULL.exec(x))) named.push({ name: cleanName(a[1]), sentence: x }); }
+      const uniq = [...new Map(named.filter((p) => okName(p.name, title)).map((p) => [p.name.toLowerCase(), p])).values()];
+      let pick = null;
+      if (/^(?:He|She)$/.test(subj)) pick = uniq.length === 1 ? uniq[0] : null;
+      else {
+        const st = subj.toLowerCase().split(/\s+/);
+        const mine = uniq.filter((p) => p.name.toLowerCase() === subj.toLowerCase() || st.every((t) => p.name.toLowerCase().split(/\s+/).slice(1).includes(t)));
+        pick = mine.length === 1 ? mine[0] : null;
+      }
+      if (!pick) continue;
+      const k = flat.indexOf(pick.sentence);
+      const own = k >= 0 ? (VERB.test(pick.sentence) ? pick.sentence : withNowCharge(flat, k)) : pick.sentence;
+      push({ name: pick.name, origin: m[2], sentence: own === s ? s : `${own} ${s}` });
     }
   }
   return out;

@@ -1,3 +1,31 @@
+## 2026-12-06 (evening) Krennic rule changes (card t199s1270): "will be deported to <Country>" + people prosecuted abroad
+
+- Guard (scripts/guards.mjs futureDeportationFor) + parser rule J (scripts/parse.mjs linkedPeople, runs after every older
+  rule): "<Surname|Name> will be deported to <Country>" / "will face deportation|removal to <Country>" states THIS person's
+  non-citizen status. Named foreign country required; "He/She will be deported" only when the text names exactly one
+  "<Name>, <age>," person; U.S.-citizen / naturalized / dual wording still wins; bare / could / may / faces deportation still
+  do not count (deportedStated unchanged). "will be removed to <Country>" was NOT added (not in the approved wording).
+- Guard (guards.mjs prosecutedAbroadFor): a release saying "<Country> does not extradite its own citizens, so the <Demonym>
+  defendants ... prosecuted in their own country" states citizenship of that country for people whose own sentence ties
+  them to that country's case ("<Demonym> law enforcement arrested ... <Name>", "<Name> was arrested by <Demonym> law
+  enforcement", "<Name> ... sentenced ... in <Country>"; a shared surname with another person disables the surname form).
+  No parser rule: such people come in by hand through pending.json. Rows carry prosecutedAbroad ("Côte d'Ivoire").
+- Dry run (old vs new): feed + review (4,688 rows): 1 flip, Kelvin Liranzo Roman (usao-ma Nov 17, "will be deported to the
+  Dominican Republic", sentenced, adult, in custody) pending -> pass; approved (`node scripts/approve.mjs`). 36,177 saved DOJ
+  releases (142 with either wording): 9 newly read people, all deportation wording, all pass the other guards: Contreras
+  Ramos (Dec 4 sentencing + Jun 2 plea), Marco Jimenez-Sanchez (usao-sd Oct 5), Rodrigo Ginez-Valiente (usao-sd Sep 30),
+  Kelvin Leon (usao-dc Jul 9), Sabino Diaz-Silva (usao-wdtx Jan 22, "As posted"), Dontavius Forbes (usao-ndoh Nov 2025),
+  Franklin Jovany Torres (usao-dc Nov 2025), Onassis Alexander Tejeda-Arias (usao-mdpa Jul 2025). Only Contreras Ramos is
+  inside the 30-day window; the older ones were not added. Prosecuted-abroad rule: 0 corpus flips. 0 pass->hold, 0 removals.
+- Added via data/pending.json (11): Rafael Contreras Ramos (D.S.C. Dec 4, Convicted, Mexico, Florence SC); OPA Dec 4
+  sextortion release, prosecuted in Côte d'Ivoire (origin Ivory Coast, no map pin): Rodrigue Herbert Koffi, Bali Jean Michel
+  Daboue, Diawara Mohamed Dit Douba (sentenced 10 years), Alpha Ba, Kanaga Lazeni Edmond Coulibaly (10 years), Alfred Kassi,
+  Moussa Diaby, Oumar Cisse (20 years), Oumarou Ouédraogo (aka Ouedraogo, 10 years) -> Convicted; Doumbia Mory -> Arrested
+  (release: "allegedly responsible"; victim's name replaced with "[the victim’s]"). Not added: Jonathan Kassi (U.S. state
+  court, no status wording), the 8 unnamed pending-trial defendants, Adekunle / Olawale (extradited to the U.S., not
+  prosecuted abroad; still no status wording). Severity scores the sextortion rows low (0 or "Fraud", 60): no sextortion
+  category in severity-points.json. Tests 412/412.
+
 ## 2026-12-04 (evening) daily missed-cases check
 - Added via data/pending.json (18): Erik Antonio Lopez-Hernandez (W.D.N.C., "Illegal Alien from Honduras", sentenced reentry + illegal-alien firearm -> Convicted); Adinazio Vinicius Soares Dias-Barbosa (D. Mass., Brazilian national unlawfully residing, PCC "general", sentenced -> Convicted); Rodrigo Garcia-Loza (S.D. Ohio, "Two illegal aliens from Mexico pleaded guilty", Pleaded guilty); Pablo Ramirez-Santiago (D. Ariz. weekly roundup, Reentry of a Removed Alien, Charged, origin not stated); Dario Bautista-Lopez (S.D. Tex. roundup, Mexican national, Charged) + Vidal Alexander Reyes (same, El Salvadoran national, "received a 60-month ... sentence" -> label "As posted", the stage guard wants "sentenced"); W.D. Tex. roundup Raul Brito Estrada, Israel Aguilar-Arechiga, Rogelio Escobar-Gutierrez, Carlos Ibarra-Leyva (illegal aliens from Mexico, Charged); Daniel Robles-Contreras (S.D. Tex. Dec 3, Mexican national B1/B2 visa holder, sentenced -> Convicted); Darwin Moises Guaquipana-Rochina (D. Ariz. 6:31 PM ET, citizen of Ecuador, sentenced -> Convicted); ICE NYC Dec 4 detainers: Edy Santiago Grijalba Caicedo (Colombian citizen) + Hiram Leonel Villamizar-Vega (Venezuelan citizen), Charged (state hate-crime mischief); ICE Dec 4 Nicaragua removal flight (Removed, no pin): Enoc Esau Aguirre Cruz, Kenet Aron Espinoza-Valdivia, Elvi Hunter-Putchie, Angel Adan Masis-Herrera.
 - Not added: Rafael Contreras Ramos (D.S.C., "of Mexico", "will be deported to Mexico"; guards hold "not stated to be a non-citizen", asked Krennic); Adebola Festus Adekunle + Mudasiru Afeez Olawale (OPA sextortion roundup, "of Lagos, Nigeria" / extradited from Nigeria; title "Ivorian and Nigerian Men" is multi-defendant, guards hold); Ivorian sextortion defendants prosecuted in Cote d'Ivoire (scope asked); Omar Lopez on the flight list (already listed from ERO Miami, same Nicaraguan, previously removed); Oscar Sanchez-Martinez (S.D. Tex., El Salvadoran) blocked by name dedupe against a different live Oscar Sanchez-Martinez (ERO Phoenix, Mexico); Arturo Melendez-Magallanes (W.D. Tex., no status wording); Fernando Geron-Lopez already listed (S.D. Ohio indictment row).
