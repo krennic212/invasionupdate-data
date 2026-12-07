@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T17:50:37Z",
+  "updatedAt": "2026-12-07T17:51:30Z",
   "rows": 3364,
   "approved": 3331,
   "pending": 33,
@@ -10,6 +10,6 @@
   "lastAdded": [
     "Flor Idalia Martinez Alvarado"
   ],
-  "harvestSha256": "b6e7745f75e106b218b999e024ace8ad8e8f45f70982a0ac2ec228a2d55d07f3",
+  "harvestSha256": "f9f80d86e8de3dba1185f4593d13d8c56ca2bd4ac486dececf887390ababe41c",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
