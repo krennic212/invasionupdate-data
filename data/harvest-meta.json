@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-07T17:53:29Z",
+  "updatedAt": "2026-12-07T19:11:51Z",
   "rows": 3371,
   "approved": 3338,
   "pending": 33,
-  "photos": 1717,
+  "photos": 1722,
   "reviewRows": 1340,
   "lastAddedAt": "2026-12-07T17:53:19Z",
   "lastAddedCount": 7,
@@ -16,6 +16,6 @@
     "Jose Martinez Apolinar",
     "Brayan Orlando Guerra-Banegas"
   ],
-  "harvestSha256": "b8838a7e89788c43c0d695440d2258d09dcf0af40897739ceb7bfd9be45e39bb",
+  "harvestSha256": "8047ca13a5a7f4324c87b39bdd674e687f87c50edb2cc00248f016417c56e2fe",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
