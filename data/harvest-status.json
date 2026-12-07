@@ -1,14 +1,12 @@
 {
-  "checkedAt": 1796665999501,
-  "checkedAtIso": "2026-12-07T17:53:19.501Z",
+  "checkedAt": 1796683865680,
+  "checkedAtIso": "2026-12-07T22:51:05.680Z",
   "added": [
-    "Gerald Anthony King",
-    "Manuel Alejandro Rodriguez-Castillo",
-    "Jesus Ignacio Vitervo-Rayo",
-    "Guillermo Hernandez Arechiaga",
-    "Jose Luis Castruita-Alarcon",
-    "Jose Martinez Apolinar",
-    "Brayan Orlando Guerra-Banegas"
+    "BJ Sahle",
+    "Viacheslav Slabenko",
+    "Diego Mercado",
+    "Manuel Antonio Baez",
+    "Operation Linked (operation, not a person)"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -19,9 +17,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 158,
+  "scannedReleases": 156,
   "error": null,
-  "note": "Added 7 as approved: Gerald Anthony King, Manuel Alejandro Rodriguez-Castillo, Jesus Ignacio Vitervo-Rayo, Guillermo Hernandez Arechiaga, Jose Luis Castruita-Alarcon, Jose Martinez Apolinar, Brayan Orlando Guerra-Banegas",
+  "note": "Added 5 as approved: BJ Sahle, Viacheslav Slabenko, Diego Mercado, Manuel Antonio Baez, Operation Linked (operation, not a person)",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

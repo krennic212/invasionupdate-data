@@ -1341,5 +1341,16 @@
     "heads": 34,
     "operation": true,
     "people": []
+  },
+  {
+    "id": "op-thejusticedept-20261207-operation-linked",
+    "name": "Operation Linked",
+    "when": "7 Dec 2026",
+    "place": "Not stated",
+    "posted": null,
+    "sourceUrl": "https://www.justice.gov/usao-nm/pr/two-men-charged-roles-alien-smuggling-operation-linked-chaparral-stash-house",
+    "people": [],
+    "text": "TheJusticeDept 7 Dec 2026, as posted: Two Men Charged for Roles in Alien-Smuggling Operation Linked to Chaparral Stash House ALBUQUERQUE – Two men have been charged for their alleged roles in an alien-smuggling operation after U. Named operation. Posted count not stated in this text. Do not invent one.",
+    "operation": true
   }
 ]
