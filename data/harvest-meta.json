@@ -1,17 +1,15 @@
 {
-  "updatedAt": "2026-12-07T14:54:19Z",
-  "rows": 3363,
-  "approved": 3330,
+  "updatedAt": "2026-12-07T17:50:37Z",
+  "rows": 3364,
+  "approved": 3331,
   "pending": 33,
   "photos": 1717,
   "reviewRows": 1340,
-  "lastAddedAt": "2026-12-07T14:54:18Z",
-  "lastAddedCount": 3,
+  "lastAddedAt": "2026-12-07T17:50:37Z",
+  "lastAddedCount": 1,
   "lastAdded": [
-    "Kira Samantha Aguilar-Canahui",
-    "Glencer Alexandel Soto Cabral",
-    "Adelfo Escolano Hernandez"
+    "Flor Idalia Martinez Alvarado"
   ],
-  "harvestSha256": "acb9d62f98e6ad6bc44eab6f58a2eb306912c14a99bd862d737aaa4e91f65056",
+  "harvestSha256": "b6e7745f75e106b218b999e024ace8ad8e8f45f70982a0ac2ec228a2d55d07f3",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
