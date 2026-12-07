@@ -1,17 +1,25 @@
 {
-  "updatedAt": "2026-12-07T00:32:09Z",
-  "rows": 3349,
-  "approved": 3316,
+  "updatedAt": "2026-12-07T00:34:23Z",
+  "rows": 3360,
+  "approved": 3327,
   "pending": 33,
   "photos": 1717,
   "reviewRows": 1339,
-  "lastAddedAt": "2026-12-06T22:55:20Z",
-  "lastAddedCount": 3,
+  "lastAddedAt": "2026-12-07T00:34:13Z",
+  "lastAddedCount": 11,
   "lastAdded": [
-    "Juan Flores-Padilla",
-    "Moussa Titouah",
-    "Marvin Martin"
+    "Rafael Contreras Ramos",
+    "Rodrigue Herbert Koffi",
+    "Bali Jean Michel Daboue",
+    "Diawara Mohamed Dit Douba",
+    "Alpha Ba",
+    "Kanaga Lazeni Edmond Coulibaly",
+    "Alfred Kassi",
+    "Oumarou Ouédraogo",
+    "Moussa Diaby",
+    "Oumar Cisse",
+    "Doumbia Mory"
   ],
-  "harvestSha256": "af078074c888fecfeb3fb385111ab9f1e0dbec33f45ac4b04f3b0a5ab3af98d8",
+  "harvestSha256": "fc161fe9417b129ca7361b136f5dfead385839417a0894c0d86c978e52897406",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

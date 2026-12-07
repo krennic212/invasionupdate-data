@@ -1,21 +1,8 @@
 {
   "asOf": "2026-12-06",
   "windowDays": 7,
-  "total": 205,
+  "total": 167,
   "rows": [
-    {
-      "id": "x-2127478396825285106-rood-riley-camille",
-      "name": "Rood Riley Camille",
-      "when": "30 Nov 2026",
-      "severity": 247,
-      "severityReason": "Kidnapping / human trafficking",
-      "severityCrimes": [
-        "Kidnapping / human trafficking",
-        "Armed robbery / aggravated assault",
-        "Weapons",
-        "Assault / battery"
-      ]
-    },
     {
       "id": "dhs-20261202-jose-vicente-recinos-hernandez",
       "name": "Jose Vicente Recinos Hernandez",
@@ -40,18 +27,6 @@
         "Rape / sexual assault",
         "Child sex crime",
         "DUI"
-      ]
-    },
-    {
-      "id": "x-2127504450541736202-mohamad-saleh-ahmad",
-      "name": "Mohamad Saleh-Ahmad",
-      "when": "30 Nov 2026",
-      "severity": 197,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime",
-        "Sexual abuse of an animal",
-        "Drug possession"
       ]
     },
     {
@@ -108,28 +83,6 @@
       "severityCrimes": [
         "Murder / manslaughter",
         "Rape / sexual assault"
-      ]
-    },
-    {
-      "id": "x-2127478417335713843-hayden-lewis",
-      "name": "Hayden Lewis",
-      "when": "30 Nov 2026",
-      "severity": 160,
-      "severityReason": "Rape / sexual assault",
-      "severityCrimes": [
-        "Rape / sexual assault",
-        "Armed robbery / aggravated assault"
-      ]
-    },
-    {
-      "id": "x-2127504444539490547-jose-ramirez-castillo",
-      "name": "Jose Ramirez-Castillo",
-      "when": "30 Nov 2026",
-      "severity": 155,
-      "severityReason": "Attempted murder",
-      "severityCrimes": [
-        "Attempted murder",
-        "Armed robbery / aggravated assault"
       ]
     },
     {
@@ -191,17 +144,6 @@
       ]
     },
     {
-      "id": "x-2127494174647664954-andres-qunitas-santiago",
-      "name": "Andres Qunitas-Santiago",
-      "when": "30 Nov 2026",
-      "severity": 132,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime",
-        "Assault / battery"
-      ]
-    },
-    {
       "id": "ice-20261202-diego-marroquin-martinez",
       "name": "Diego Marroquin Martinez",
       "when": "2 Dec 2026",
@@ -210,17 +152,6 @@
       "severityCrimes": [
         "Murder / manslaughter",
         "Drug trafficking"
-      ]
-    },
-    {
-      "id": "x-2127504460414923256-jose-garnica-pina",
-      "name": "Jose Garnica-Pina",
-      "when": "30 Nov 2026",
-      "severity": 126,
-      "severityReason": "Kidnapping / human trafficking",
-      "severityCrimes": [
-        "Kidnapping / human trafficking",
-        "Assault / battery"
       ]
     },
     {
@@ -244,18 +175,6 @@
       "severityCrimes": [
         "Murder / manslaughter",
         "Assault / battery"
-      ]
-    },
-    {
-      "id": "x-2127523070390968666-nhat-tran",
-      "name": "Nhat Tran",
-      "when": "30 Nov 2026",
-      "severity": 122,
-      "severityReason": "Fraud (incl. voter fraud)",
-      "severityCrimes": [
-        "Fraud (incl. voter fraud)",
-        "Drug trafficking",
-        "DUI"
       ]
     },
     {
@@ -292,6 +211,85 @@
       ]
     },
     {
+      "id": "x-2129667199686086878-moussa-titouah",
+      "name": "Moussa Titouah",
+      "when": "6 Dec 2026",
+      "severity": 113,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Weapons"
+      ]
+    },
+    {
+      "id": "x-2127796364692336781-ubaldo-romo-canales",
+      "name": "Ubaldo Romo Canales",
+      "when": "1 Dec 2026",
+      "severity": 113,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Drug trafficking",
+        "Illegal entry / reentry"
+      ]
+    },
+    {
+      "id": "doj-20261202-mason-trafford-lang",
+      "name": "Mason Trafford Lang",
+      "when": "2 Dec 2026",
+      "severity": 110,
+      "severityReason": "Kidnapping / human trafficking",
+      "severityCrimes": [
+        "Kidnapping / human trafficking",
+        "Assault / battery"
+      ]
+    },
+    {
+      "id": "doj-20261202-tawananyasha-maturure",
+      "name": "Tawananyasha Maturure",
+      "when": "2 Dec 2026",
+      "severity": 110,
+      "severityReason": "Kidnapping / human trafficking",
+      "severityCrimes": [
+        "Kidnapping / human trafficking",
+        "Assault / battery"
+      ]
+    },
+    {
+      "id": "x-2127867202195861516-catalino-tomas-gabriel",
+      "name": "Catalino Tomas-Gabriel",
+      "when": "1 Dec 2026",
+      "severity": 110,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Assault / battery"
+      ]
+    },
+    {
+      "id": "ice-20261204-angel-adan-masis-herrera",
+      "name": "Angel Adan Masis-Herrera",
+      "when": "4 Dec 2026",
+      "severity": 107,
+      "severityReason": "Weapons",
+      "severityCrimes": [
+        "Weapons",
+        "Drug possession",
+        "DUI"
+      ]
+    },
+    {
+      "id": "doj-20261204-adinazio-vinicius-soares-dias-barbosa",
+      "name": "Adinazio Vinicius Soares Dias-Barbosa",
+      "when": "4 Dec 2026",
+      "severity": 105,
+      "severityReason": "Weapons",
+      "severityCrimes": [
+        "Weapons",
+        "Drug trafficking"
+      ]
+    },
+    {
       "id": "dhs-20261202-jose-lara-mendoza",
       "name": "Jose Lara Mendoza",
       "when": "2 Dec 2026",
@@ -300,17 +298,6 @@
       "severityCrimes": [
         "Child sex crime",
         "DUI"
-      ]
-    },
-    {
-      "id": "doj-20261130-juan-antonio-sanchez-romero",
-      "name": "Juan Antonio Sanchez-Romero",
-      "when": "30 Nov 2026",
-      "severity": 97,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime",
-        "Illegal entry / reentry"
       ]
     },
     {
