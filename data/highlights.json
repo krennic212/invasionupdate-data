@@ -1,8 +1,20 @@
 {
   "asOf": "2026-12-07",
   "windowDays": 7,
-  "total": 171,
+  "total": 178,
   "rows": [
+    {
+      "id": "dhs-20261207-gerald-anthony-king",
+      "name": "Gerald Anthony King",
+      "when": "7 Dec 2026",
+      "severity": 235,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter",
+        "Attempted murder",
+        "Weapons"
+      ]
+    },
     {
       "id": "dhs-20261202-jose-vicente-recinos-hernandez",
       "name": "Jose Vicente Recinos Hernandez",
@@ -104,6 +116,18 @@
       "severityReason": "Armed robbery / aggravated assault",
       "severityCrimes": [
         "Armed robbery / aggravated assault",
+        "Assault / battery",
+        "Burglary / theft"
+      ]
+    },
+    {
+      "id": "ice-20261207-jesus-ignacio-vitervo-rayo",
+      "name": "Jesus Ignacio Vitervo-Rayo",
+      "when": "7 Dec 2026",
+      "severity": 140,
+      "severityReason": "Violent crime against a child",
+      "severityCrimes": [
+        "Violent crime against a child",
         "Assault / battery",
         "Burglary / theft"
       ]
@@ -264,29 +288,6 @@
       "severityCrimes": [
         "Armed robbery / aggravated assault",
         "Assault / battery"
-      ]
-    },
-    {
-      "id": "ice-20261204-angel-adan-masis-herrera",
-      "name": "Angel Adan Masis-Herrera",
-      "when": "4 Dec 2026",
-      "severity": 107,
-      "severityReason": "Weapons",
-      "severityCrimes": [
-        "Weapons",
-        "Drug possession",
-        "DUI"
-      ]
-    },
-    {
-      "id": "doj-20261204-adinazio-vinicius-soares-dias-barbosa",
-      "name": "Adinazio Vinicius Soares Dias-Barbosa",
-      "when": "4 Dec 2026",
-      "severity": 105,
-      "severityReason": "Weapons",
-      "severityCrimes": [
-        "Weapons",
-        "Drug trafficking"
       ]
     },
     {

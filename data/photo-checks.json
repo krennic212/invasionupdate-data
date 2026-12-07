@@ -26144,5 +26144,65 @@
     "name": "Kelvin Liranzo Roman",
     "result": "none",
     "why": "no single person-specific image in the release"
+  },
+  "dhs.gov/news/2026/12/07/deported-ice-removes-illegal-alien-jamaica-convicted-murder-new-york": {
+    "checkedAt": "2026-12-07T17:53:21.642Z",
+    "name": "Gerald Anthony King",
+    "result": "none",
+    "why": "no single person-specific image in the release"
+  },
+  "ice.gov/news/releases/ice-law-enforcement-partners-arrest-dozens-indiana-during-targeted-enforcement|manuel alejandro rodriguez castillo": {
+    "checkedAt": "2026-12-07T17:53:21.829Z",
+    "name": "Manuel Alejandro Rodriguez-Castillo",
+    "result": "held",
+    "file": "ice-20261207-manuel-alejandro-rodriguez-castillo.jpg",
+    "image": "https://www.ice.gov/sites/default/files/2026-12/261207dc_ManuelAlejandroRodriguezCastillo.png",
+    "bytes": 11290,
+    "why": "needs visual check"
+  },
+  "ice.gov/news/releases/ice-law-enforcement-partners-arrest-dozens-indiana-during-targeted-enforcement|jesus ignacio vitervo rayo": {
+    "checkedAt": "2026-12-07T17:53:21.938Z",
+    "name": "Jesus Ignacio Vitervo-Rayo",
+    "result": "held",
+    "file": "ice-20261207-jesus-ignacio-vitervo-rayo.jpg",
+    "image": "https://www.ice.gov/sites/default/files/2026-12/261207dc_JesusIgnacioVitervoRayo.png",
+    "bytes": 11268,
+    "why": "needs visual check"
+  },
+  "ice.gov/news/releases/ice-law-enforcement-partners-arrest-dozens-indiana-during-targeted-enforcement|guillermo hernandez arechiaga": {
+    "checkedAt": "2026-12-07T17:53:22.038Z",
+    "name": "Guillermo Hernandez Arechiaga",
+    "result": "held",
+    "file": "ice-20261207-guillermo-hernandez-arechiaga.jpg",
+    "image": "https://www.ice.gov/sites/default/files/2026-12/261207dc_GuillermoHernandezArechiaga.png",
+    "bytes": 12942,
+    "why": "needs visual check"
+  },
+  "ice.gov/news/releases/ice-law-enforcement-partners-arrest-dozens-indiana-during-targeted-enforcement|jose luis castruita alarcon": {
+    "checkedAt": "2026-12-07T17:53:22.180Z",
+    "name": "Jose Luis Castruita-Alarcon",
+    "result": "held",
+    "file": "ice-20261207-jose-luis-castruita-alarcon.jpg",
+    "image": "https://www.ice.gov/sites/default/files/2026-12/261207dc_JoseLuisCastruitaAlarcon.png",
+    "bytes": 11520,
+    "why": "needs visual check"
+  },
+  "ice.gov/news/releases/ice-law-enforcement-partners-arrest-dozens-indiana-during-targeted-enforcement|jose martinez apolinar": {
+    "checkedAt": "2026-12-07T17:53:22.287Z",
+    "name": "Jose Martinez Apolinar",
+    "result": "held",
+    "file": "ice-20261207-jose-martinez-apolinar.jpg",
+    "image": "https://www.ice.gov/sites/default/files/2026-12/261207dc_JoseMartinezApolinar.png",
+    "bytes": 10930,
+    "why": "needs visual check"
+  },
+  "ice.gov/news/releases/ice-law-enforcement-partners-arrest-dozens-indiana-during-targeted-enforcement|brayan orlando guerra banegas": {
+    "checkedAt": "2026-12-07T17:53:22.377Z",
+    "name": "Brayan Orlando Guerra-Banegas",
+    "result": "held",
+    "file": "ice-20261207-brayan-orlando-guerra-banegas.jpg",
+    "image": "https://www.ice.gov/sites/default/files/2026-12/261207dc_BrayanOrlandoGuerraBanegas.png",
+    "bytes": 13194,
+    "why": "needs visual check"
   }
 }

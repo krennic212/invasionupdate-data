@@ -1,15 +1,21 @@
 {
-  "updatedAt": "2026-12-07T17:51:30Z",
-  "rows": 3364,
-  "approved": 3331,
+  "updatedAt": "2026-12-07T17:53:29Z",
+  "rows": 3371,
+  "approved": 3338,
   "pending": 33,
   "photos": 1717,
   "reviewRows": 1340,
-  "lastAddedAt": "2026-12-07T17:50:37Z",
-  "lastAddedCount": 1,
+  "lastAddedAt": "2026-12-07T17:53:19Z",
+  "lastAddedCount": 7,
   "lastAdded": [
-    "Flor Idalia Martinez Alvarado"
+    "Gerald Anthony King",
+    "Manuel Alejandro Rodriguez-Castillo",
+    "Jesus Ignacio Vitervo-Rayo",
+    "Guillermo Hernandez Arechiaga",
+    "Jose Luis Castruita-Alarcon",
+    "Jose Martinez Apolinar",
+    "Brayan Orlando Guerra-Banegas"
   ],
-  "harvestSha256": "f9f80d86e8de3dba1185f4593d13d8c56ca2bd4ac486dececf887390ababe41c",
+  "harvestSha256": "b8838a7e89788c43c0d695440d2258d09dcf0af40897739ceb7bfd9be45e39bb",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
