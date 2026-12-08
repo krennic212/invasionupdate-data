@@ -1,18 +1,9 @@
 {
-  "checkedAt": 1796688907873,
-  "checkedAtIso": "2026-12-08T00:15:07.873Z",
+  "checkedAt": 1796752553841,
+  "checkedAtIso": "2026-12-08T17:55:53.841Z",
   "added": [
-    "Francisco Gonzalez-Duran",
-    "Milton Daniel Lopez-Bonilla",
-    "Mario Jose Baez Romero",
-    "Justino Tzompaxtle-Sanchez",
-    "Daniel Michael Bibeau",
-    "Jose Angel Aranguren Hernandez",
-    "Giuseppe Antonio Ragno Villegas",
-    "Luigi Jose Chirinos Perez",
-    "Yury Carolina Uzcategui Gutierrez",
-    "Roberto Marroquin Rivera",
-    "Jesdel Rabin Rodriguez Nicolas"
+    "Terry Gilbert Kanmacher",
+    "Jose Alberto Bello Provedo"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -23,9 +14,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 152,
+  "scannedReleases": 151,
   "error": null,
-  "note": "Added 11 as approved: Francisco Gonzalez-Duran, Milton Daniel Lopez-Bonilla, Mario Jose Baez Romero, Justino Tzompaxtle-Sanchez, Daniel Michael Bibeau, Jose Angel Aranguren Hernandez, Giuseppe Antonio Ragno Villegas, Luigi Jose Chirinos Perez, Yury Carolina Uzcategui Gutierrez, Roberto Marroquin Rivera, Jesdel Rabin Rodriguez Nicolas",
+  "note": "Added 2 as approved: Terry Gilbert Kanmacher, Jose Alberto Bello Provedo",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

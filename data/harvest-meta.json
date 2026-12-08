@@ -1,21 +1,16 @@
 {
-  "updatedAt": "2026-12-08T17:54:36Z",
-  "rows": 3424,
-  "approved": 3391,
+  "updatedAt": "2026-12-08T17:56:03Z",
+  "rows": 3426,
+  "approved": 3393,
   "pending": 33,
   "photos": 1722,
   "reviewRows": 1341,
-  "lastAddedAt": "2026-12-08T17:54:16Z",
-  "lastAddedCount": 7,
+  "lastAddedAt": "2026-12-08T17:55:53Z",
+  "lastAddedCount": 2,
   "lastAdded": [
-    "Moiz Amir",
-    "Carlos Artuto Romani",
-    "Marcos Quib-Ical",
-    "Francisco Alvarado-Sanchez",
-    "Tomas Navarrete Galdamez",
-    "Yeurys Torres Taveras",
-    "Alex Olmino-Sical"
+    "Terry Gilbert Kanmacher",
+    "Jose Alberto Bello Provedo"
   ],
-  "harvestSha256": "973a8dc6b8c53ec53c115bb01b072887e8f786e6c3cb8a5a56d4131601f98331",
+  "harvestSha256": "73a19657eb495350111bf3c9869869a980b4af9ec0e6d8bd001bb8bb2197ff94",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
