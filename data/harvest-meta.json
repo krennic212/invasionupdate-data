@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-08T17:56:03Z",
+  "updatedAt": "2026-12-08T19:10:07Z",
   "rows": 3426,
   "approved": 3393,
   "pending": 33,
-  "photos": 1722,
+  "photos": 1760,
   "reviewRows": 1341,
   "lastAddedAt": "2026-12-08T17:55:53Z",
   "lastAddedCount": 2,
@@ -11,6 +11,6 @@
     "Terry Gilbert Kanmacher",
     "Jose Alberto Bello Provedo"
   ],
-  "harvestSha256": "73a19657eb495350111bf3c9869869a980b4af9ec0e6d8bd001bb8bb2197ff94",
+  "harvestSha256": "75af6ed871b9d90600e9d791bf34b5c522255b6e8476c49c6a1cc5ee8b0209a6",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
