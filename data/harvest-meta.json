@@ -1,16 +1,21 @@
 {
-  "updatedAt": "2026-12-08T14:51:16Z",
-  "rows": 3417,
-  "approved": 3384,
+  "updatedAt": "2026-12-08T17:54:36Z",
+  "rows": 3424,
+  "approved": 3391,
   "pending": 33,
   "photos": 1722,
   "reviewRows": 1341,
-  "lastAddedAt": "2026-12-08T14:51:08Z",
-  "lastAddedCount": 2,
+  "lastAddedAt": "2026-12-08T17:54:16Z",
+  "lastAddedCount": 7,
   "lastAdded": [
-    "Dapeng Liu",
-    "Javed Defreitas Ellis"
+    "Moiz Amir",
+    "Carlos Artuto Romani",
+    "Marcos Quib-Ical",
+    "Francisco Alvarado-Sanchez",
+    "Tomas Navarrete Galdamez",
+    "Yeurys Torres Taveras",
+    "Alex Olmino-Sical"
   ],
-  "harvestSha256": "052b65a8ae4d6aad4eb5d0cbc7d3de6ff744a2d0b792392a78ee05e019b84fe9",
+  "harvestSha256": "973a8dc6b8c53ec53c115bb01b072887e8f786e6c3cb8a5a56d4131601f98331",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
