@@ -1,14 +1,8 @@
 {
-  "checkedAt": 1796757104862,
-  "checkedAtIso": "2026-12-08T19:11:44.862Z",
+  "checkedAt": 1796770743693,
+  "checkedAtIso": "2026-12-08T22:59:03.693Z",
   "added": [
-    "Luis Sanchez-Lopez",
-    "Nelson Marroquin Ramirez",
-    "Jose Concepcion-Martinez",
-    "Jimmy Claros Martinez",
-    "Greivin Estrada-Bosa",
-    "Gerardo Toledo-Toca",
-    "Martin Valtierra-Rojas"
+    "Operation Hydra (operation, not a person)"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -19,9 +13,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 149,
+  "scannedReleases": 146,
   "error": null,
-  "note": "Added 7 as approved: Luis Sanchez-Lopez, Nelson Marroquin Ramirez, Jose Concepcion-Martinez, Jimmy Claros Martinez, Greivin Estrada-Bosa, Gerardo Toledo-Toca, Martin Valtierra-Rojas",
+  "note": "Added 1 as approved: Operation Hydra (operation, not a person)",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

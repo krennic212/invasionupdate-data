@@ -1352,5 +1352,16 @@
     "people": [],
     "text": "TheJusticeDept 7 Dec 2026, as posted: Two Men Charged for Roles in Alien-Smuggling Operation Linked to Chaparral Stash House ALBUQUERQUE – Two men have been charged for their alleged roles in an alien-smuggling operation after U. Named operation. Posted count not stated in this text. Do not invent one.",
     "operation": true
+  },
+  {
+    "id": "op-dhsgov-20261208-operation-hydra",
+    "name": "Operation Hydra",
+    "when": "8 Dec 2026",
+    "place": "Not stated",
+    "posted": null,
+    "sourceUrl": "https://www.dhs.gov/news/2026/12/08/homeland-security-task-force-investigation-results-seizure-468000-kilograms-meth",
+    "people": [],
+    "text": "DHSgov 8 Dec 2026, as posted: Image Collection of suspected methamphetamine at a clandestine manufacturing laboratory Image A bulk quantity of suspected methamphetamine in solid form The seizures of precursor chemicals contained in commercial shipping containers on board commercial shipping vessels between February and June 2026, under Operation Hydra, were conducted by the Houston HSTF in international waters and abroad, pursuant to four seizure warrants obtained by the U. Named operation. Posted count not stated in this text. Do not invent one.",
+    "operation": true
   }
 ]
