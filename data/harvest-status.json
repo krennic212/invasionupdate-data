@@ -1,12 +1,18 @@
 {
-  "checkedAt": 1796683865680,
-  "checkedAtIso": "2026-12-07T22:51:05.680Z",
+  "checkedAt": 1796688907873,
+  "checkedAtIso": "2026-12-08T00:15:07.873Z",
   "added": [
-    "BJ Sahle",
-    "Viacheslav Slabenko",
-    "Diego Mercado",
-    "Manuel Antonio Baez",
-    "Operation Linked (operation, not a person)"
+    "Francisco Gonzalez-Duran",
+    "Milton Daniel Lopez-Bonilla",
+    "Mario Jose Baez Romero",
+    "Justino Tzompaxtle-Sanchez",
+    "Daniel Michael Bibeau",
+    "Jose Angel Aranguren Hernandez",
+    "Giuseppe Antonio Ragno Villegas",
+    "Luigi Jose Chirinos Perez",
+    "Yury Carolina Uzcategui Gutierrez",
+    "Roberto Marroquin Rivera",
+    "Jesdel Rabin Rodriguez Nicolas"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -17,9 +23,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 156,
+  "scannedReleases": 152,
   "error": null,
-  "note": "Added 5 as approved: BJ Sahle, Viacheslav Slabenko, Diego Mercado, Manuel Antonio Baez, Operation Linked (operation, not a person)",
+  "note": "Added 11 as approved: Francisco Gonzalez-Duran, Milton Daniel Lopez-Bonilla, Mario Jose Baez Romero, Justino Tzompaxtle-Sanchez, Daniel Michael Bibeau, Jose Angel Aranguren Hernandez, Giuseppe Antonio Ragno Villegas, Luigi Jose Chirinos Perez, Yury Carolina Uzcategui Gutierrez, Roberto Marroquin Rivera, Jesdel Rabin Rodriguez Nicolas",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

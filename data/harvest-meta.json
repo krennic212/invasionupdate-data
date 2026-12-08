@@ -1,18 +1,25 @@
 {
-  "updatedAt": "2026-12-07T22:51:15Z",
-  "rows": 3404,
-  "approved": 3371,
+  "updatedAt": "2026-12-08T00:15:19Z",
+  "rows": 3415,
+  "approved": 3382,
   "pending": 33,
   "photos": 1722,
   "reviewRows": 1340,
-  "lastAddedAt": "2026-12-07T22:51:05Z",
-  "lastAddedCount": 4,
+  "lastAddedAt": "2026-12-08T00:15:07Z",
+  "lastAddedCount": 11,
   "lastAdded": [
-    "BJ Sahle",
-    "Viacheslav Slabenko",
-    "Diego Mercado",
-    "Manuel Antonio Baez"
+    "Francisco Gonzalez-Duran",
+    "Milton Daniel Lopez-Bonilla",
+    "Mario Jose Baez Romero",
+    "Justino Tzompaxtle-Sanchez",
+    "Daniel Michael Bibeau",
+    "Jose Angel Aranguren Hernandez",
+    "Giuseppe Antonio Ragno Villegas",
+    "Luigi Jose Chirinos Perez",
+    "Yury Carolina Uzcategui Gutierrez",
+    "Roberto Marroquin Rivera",
+    "Jesdel Rabin Rodriguez Nicolas"
   ],
-  "harvestSha256": "dd5763f7e1dfd4fb084fb2c9ca81f1421443dfa81851cc03deebd3a1c04836d2",
+  "harvestSha256": "15a405b01cae8251781042967d2ef399f1f18ab2c7207280774c51a88849220d",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

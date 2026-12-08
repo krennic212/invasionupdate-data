@@ -26279,5 +26279,77 @@
     "name": "Manuel Antonio Baez",
     "result": "none",
     "why": "no single person-specific image in the release"
+  },
+  "dhs.gov/news/2026/12/07/ice-lodges-detainer-illegal-alien-charged-killing-police-chief-minnesota": {
+    "checkedAt": "2026-12-08T00:15:10.037Z",
+    "name": "Jesdel Rabin Rodriguez Nicolas",
+    "result": "none",
+    "why": "no single person-specific image in the release"
+  },
+  "ice.gov/news/releases/ice-arrests-convicted-child-rapist-pennsylvania": {
+    "checkedAt": "2026-12-08T00:15:10.194Z",
+    "name": "Roberto Marroquin Rivera",
+    "result": "held",
+    "file": "ice-20261207-roberto-marroquin-rivera.jpg",
+    "image": "https://www.ice.gov/sites/default/files/2026-12/20261207_WashingtonDC.png",
+    "bytes": 16893,
+    "why": "needs visual check"
+  },
+  "justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme|yury carolina uzcategui gutierrez": {
+    "checkedAt": "2026-12-08T00:15:10.588Z",
+    "name": "Yury Carolina Uzcategui Gutierrez",
+    "result": "none",
+    "why": "multi-person release: no image names this person"
+  },
+  "justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme|luigi jose chirinos perez": {
+    "checkedAt": "2026-12-08T00:15:11.135Z",
+    "name": "Luigi Jose Chirinos Perez",
+    "result": "none",
+    "why": "image shape 1137x290 looks like a banner or icon",
+    "image": "https://www.justice.gov/sites/default/files/2026-12/screenshot_2026-12-07_122102.png"
+  },
+  "justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme|giuseppe antonio ragno villegas": {
+    "checkedAt": "2026-12-08T00:15:11.572Z",
+    "name": "Giuseppe Antonio Ragno Villegas",
+    "result": "none",
+    "why": "image shape 1206x297 looks like a banner or icon",
+    "image": "https://www.justice.gov/sites/default/files/2026-12/screenshot_2026-12-07_122049.png"
+  },
+  "justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme|jose angel aranguren hernandez": {
+    "checkedAt": "2026-12-08T00:15:12.324Z",
+    "name": "Jose Angel Aranguren Hernandez",
+    "result": "none",
+    "why": "image shape 1414x305 looks like a banner or icon",
+    "image": "https://www.justice.gov/sites/default/files/2026-12/screenshot_2026-12-07_131802.png"
+  },
+  "justice.gov/usao-nv/pr/two-individuals-charged-theft-government-funds": {
+    "checkedAt": "2026-12-08T00:15:12.472Z",
+    "name": "Daniel Michael Bibeau",
+    "result": "none",
+    "why": "no single person-specific image in the release"
+  },
+  "justice.gov/usao-nm/pr/two-men-charged-roles-alien-smuggling-operation-linked-chaparral-stash-house": {
+    "checkedAt": "2026-12-08T00:15:12.556Z",
+    "name": "Justino Tzompaxtle-Sanchez",
+    "result": "none",
+    "why": "no single person-specific image in the release"
+  },
+  "justice.gov/usao-ma/pr/illegal-alien-pleads-guilty-passport-fraud": {
+    "checkedAt": "2026-12-08T00:15:12.649Z",
+    "name": "Mario Jose Baez Romero",
+    "result": "none",
+    "why": "no single person-specific image in the release"
+  },
+  "justice.gov/usao-nv/pr/illegal-alien-guatemala-five-prior-deportations-and-multiple-felony-convictions": {
+    "checkedAt": "2026-12-08T00:15:12.733Z",
+    "name": "Milton Daniel Lopez-Bonilla",
+    "result": "none",
+    "why": "no single person-specific image in the release"
+  },
+  "justice.gov/usao-ut/pr/illegal-alien-mexico-indicted-drug-trafficking-and-illegal-reentry-united-states": {
+    "checkedAt": "2026-12-08T00:15:12.814Z",
+    "name": "Francisco Gonzalez-Duran",
+    "result": "none",
+    "why": "no single person-specific image in the release"
   }
 }

@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-07",
   "windowDays": 7,
-  "total": 209,
+  "total": 186,
   "rows": [
     {
       "id": "dhs-20261207-gerald-anthony-king",
@@ -42,13 +42,13 @@
       ]
     },
     {
-      "id": "x-2127891862744949025-joe-piceno-gutierrez",
-      "name": "Joe Piceno-Gutierrez",
-      "when": "1 Dec 2026",
-      "severity": 185,
-      "severityReason": "Murder / manslaughter",
+      "id": "ice-20261207-roberto-marroquin-rivera",
+      "name": "Roberto Marroquin Rivera",
+      "when": "7 Dec 2026",
+      "severity": 182,
+      "severityReason": "Child sex crime",
       "severityCrimes": [
-        "Murder / manslaughter",
+        "Child sex crime",
         "Rape / sexual assault"
       ]
     },
@@ -85,17 +85,6 @@
         "Kidnapping / human trafficking",
         "Armed robbery / aggravated assault",
         "Assault / battery"
-      ]
-    },
-    {
-      "id": "x-2127867196269588954-misael-ramirez-rodriguez",
-      "name": "Misael Ramirez-Rodriguez",
-      "when": "1 Dec 2026",
-      "severity": 172,
-      "severityReason": "Rape / sexual assault",
-      "severityCrimes": [
-        "Rape / sexual assault",
-        "Kidnapping / human trafficking"
       ]
     },
     {
@@ -280,15 +269,25 @@
       ]
     },
     {
-      "id": "x-2127796364692336781-ubaldo-romo-canales",
-      "name": "Ubaldo Romo Canales",
-      "when": "1 Dec 2026",
-      "severity": 113,
+      "id": "x-2130064778349465950-carlos-alberto-hernandez-nava",
+      "name": "Carlos Alberto Hernandez Nava",
+      "when": "7 Dec 2026",
+      "severity": 110,
       "severityReason": "Armed robbery / aggravated assault",
       "severityCrimes": [
         "Armed robbery / aggravated assault",
-        "Drug trafficking",
-        "Illegal entry / reentry"
+        "Assault / battery"
+      ]
+    },
+    {
+      "id": "x-2130024917626200557-diego-andres-rodriguez-rojas",
+      "name": "Diego Andres Rodriguez-Rojas",
+      "when": "7 Dec 2026",
+      "severity": 110,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Assault / battery"
       ]
     },
     {
@@ -299,17 +298,6 @@
       "severityReason": "Child sex crime",
       "severityCrimes": [
         "Child sex crime",
-        "DUI"
-      ]
-    },
-    {
-      "id": "x-2127838438594314422-jose-luis-cobos-melcher",
-      "name": "Jose Luis Cobos Melcher",
-      "when": "1 Dec 2026",
-      "severity": 95,
-      "severityReason": "Violent crime against a child",
-      "severityCrimes": [
-        "Violent crime against a child",
         "DUI"
       ]
     },
@@ -424,16 +412,6 @@
       ]
     },
     {
-      "id": "x-2127891865869471789-cristian-del-angel-uc-cortes",
-      "name": "Cristian Del Angel Uc-Cortes",
-      "when": "1 Dec 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
       "id": "x-2129244412530078091-ignacio-sanchez-pablo",
       "name": "Ignacio Sanchez-Pablo",
       "when": "5 Dec 2026",
@@ -481,16 +459,6 @@
       "severityReason": "Child sex crime",
       "severityCrimes": [
         "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2127779821212037143-jose-vasquez",
-      "name": "Jose Vasquez",
-      "when": "1 Dec 2026",
-      "severity": 72,
-      "severityReason": "Violent crime against a child",
-      "severityCrimes": [
-        "Violent crime against a child"
       ]
     }
   ]
