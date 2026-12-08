@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-08",
   "windowDays": 7,
-  "total": 196,
+  "total": 208,
   "rows": [
     {
       "id": "dhs-20261207-gerald-anthony-king",
@@ -406,6 +406,16 @@
       "name": "Salvador Martinez-Rodriguez",
       "when": "2 Dec 2026",
       "severity": 92,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "x-2130367053059989975-kevin-odil-mejia-garcia",
+      "name": "Kevin Odil Mejia-Garcia",
+      "when": "8 Dec 2026",
+      "severity": 83,
       "severityReason": "Child sex crime",
       "severityCrimes": [
         "Child sex crime"
