@@ -1,3 +1,8 @@
+## 2026-12-07 (evening) daily missed-cases check (covers Fri Dec 4 evening through Mon Dec 7)
+- Added via data/pending.json (11, all pass guards): Francisco Gonzalez-Duran (D. Utah, Charged, of Mexico); Milton Daniel Lopez-Bonilla (D. Nev., sentenced, Guatemala); Mario Jose Baez Romero (D. Mass., Pleaded guilty, Dominican national); Justino Tzompaxtle-Sanchez (D.N.M., Charged, Mexican national; co-defendant Cesar Estrada not added, no status stated); Daniel Michael Bibeau (D. Nev., Charged, Canadian national); OPA $730M ACA fraud: Jose Angel Aranguren Hernandez, Giuseppe Antonio Ragno Villegas, Luigi Jose Chirinos Perez, Yury Carolina Uzcategui Gutierrez (release: all 31 defendants are foreign nationals from South America; origin Not stated since it does not say which one is the Colombian; other 27 names only in the scanned indictment, not added); Roberto Marroquin Rivera (ICE Dec 7, convicted child rape, Guatemala, Pennsylvania); Jesdel Rabin Rodriguez Nicolas (DHS Dec 7, charged in killing of Elko New Market police chief, Mexico, Minneapolis).
+- Skipped: United Cartels leaders (OPA/E.D. Tenn., "of Los Reyes, Michoacán, Mexico" is residence, no status), Santoyo-Guzman (W.D. Tex., no status), Cleveland Guardians case (no status in release).
+- DOJ API unfiltered listing fresh. 0 X reads. No rule change on this repo.
+
 ## 2026-12-06 (evening) Krennic rule changes (card t199s1270): "will be deported to <Country>" + people prosecuted abroad
 
 - Guard (scripts/guards.mjs futureDeportationFor) + parser rule J (scripts/parse.mjs linkedPeople, runs after every older
