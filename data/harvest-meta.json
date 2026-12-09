@@ -1,20 +1,22 @@
 {
-  "updatedAt": "2026-12-09T14:55:16Z",
-  "rows": 3456,
-  "approved": 3423,
+  "updatedAt": "2026-12-09T17:51:53Z",
+  "rows": 3464,
+  "approved": 3431,
   "pending": 33,
   "photos": 1760,
   "reviewRows": 1344,
-  "lastAddedAt": "2026-12-09T14:55:02Z",
-  "lastAddedCount": 6,
+  "lastAddedAt": "2026-12-09T17:51:31Z",
+  "lastAddedCount": 8,
   "lastAdded": [
-    "Duy Nguyen",
-    "Christopher Gonzalez-Juis",
-    "Edgar Fernando Guerrero Romo",
-    "Juventino Gutierrez Prieto",
-    "Omar Luna-Hernandez",
-    "Angel Carbajal"
+    "Avelino Cruz-Munoz",
+    "Fernando Lopez-Cruz",
+    "Edwin Enrique Gonzalez",
+    "Estuardo Perez-Aguilar",
+    "Roberto Gonzalez-Carlos",
+    "Jared Abdiel Sanchez-Lopez",
+    "Carlos Cisneros-Diaz",
+    "Tamara Brusewitz"
   ],
-  "harvestSha256": "5e8edeb0896084dbe6c8556c6565eb86ee7240448d48ea038c95d4ce7b7c0511",
+  "harvestSha256": "8beb214205b59e264335044f840d431f89ab919f0365924f4bc5bced06865f4a",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

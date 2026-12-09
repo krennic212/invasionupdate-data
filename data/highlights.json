@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-09",
   "windowDays": 7,
-  "total": 174,
+  "total": 181,
   "rows": [
     {
       "id": "x-2130618480735232308-christopher-gonzalez-juis",
@@ -98,6 +98,17 @@
       ]
     },
     {
+      "id": "x-2130720132800356490-roberto-gonzalez-carlos",
+      "name": "Roberto Gonzalez-Carlos",
+      "when": "9 Dec 2026",
+      "severity": 145,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter",
+        "Drug trafficking"
+      ]
+    },
+    {
       "id": "x-2128593388266279143-lazaro-martinez-diaz",
       "name": "Lazaro Martinez-Diaz",
       "when": "3 Dec 2026",
@@ -119,6 +130,18 @@
         "Murder / manslaughter",
         "Assault / battery",
         "DUI"
+      ]
+    },
+    {
+      "id": "x-2130681400944918863-carlos-cisneros-diaz",
+      "name": "Carlos Cisneros-Diaz",
+      "when": "9 Dec 2026",
+      "severity": 141,
+      "severityReason": "Kidnapping / human trafficking",
+      "severityCrimes": [
+        "Kidnapping / human trafficking",
+        "Armed robbery / aggravated assault",
+        "Illegal entry / reentry"
       ]
     },
     {
@@ -144,6 +167,17 @@
         "Assault / battery",
         "Burglary / theft",
         "DUI"
+      ]
+    },
+    {
+      "id": "x-2130716919707914433-jared-abdiel-sanchez-lopez",
+      "name": "Jared Abdiel Sanchez-Lopez",
+      "when": "9 Dec 2026",
+      "severity": 132,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime",
+        "Assault / battery"
       ]
     },
     {
@@ -189,6 +223,17 @@
       "severityCrimes": [
         "Murder / manslaughter",
         "Assault / battery"
+      ]
+    },
+    {
+      "id": "x-2130720140014788861-estuardo-perez-aguilar",
+      "name": "Estuardo Perez-Aguilar",
+      "when": "9 Dec 2026",
+      "severity": 120,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter",
+        "DUI"
       ]
     },
     {
@@ -247,48 +292,13 @@
       ]
     },
     {
-      "id": "x-2130024917626200557-diego-andres-rodriguez-rojas",
-      "name": "Diego Andres Rodriguez-Rojas",
-      "when": "7 Dec 2026",
-      "severity": 110,
-      "severityReason": "Armed robbery / aggravated assault",
+      "id": "x-2130720152895529085-fernando-lopez-cruz",
+      "name": "Fernando Lopez-Cruz",
+      "when": "9 Dec 2026",
+      "severity": 92,
+      "severityReason": "Child sex crime",
       "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Assault / battery"
-      ]
-    },
-    {
-      "id": "x-2130024909191651597-estefania-hernandez-hernandez",
-      "name": "Estefania Hernandez-Hernandez",
-      "when": "7 Dec 2026",
-      "severity": 110,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Assault / battery"
-      ]
-    },
-    {
-      "id": "x-2130024935720730813-quyen-nguyen",
-      "name": "Quyen Nguyen",
-      "when": "7 Dec 2026",
-      "severity": 110,
-      "severityReason": "Fraud (incl. voter fraud)",
-      "severityCrimes": [
-        "Fraud (incl. voter fraud)",
-        "Drug trafficking"
-      ]
-    },
-    {
-      "id": "ice-20261204-angel-adan-masis-herrera",
-      "name": "Angel Adan Masis-Herrera",
-      "when": "4 Dec 2026",
-      "severity": 107,
-      "severityReason": "Weapons",
-      "severityCrimes": [
-        "Weapons",
-        "Drug possession",
-        "DUI"
+        "Child sex crime"
       ]
     },
     {
