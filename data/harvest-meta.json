@@ -1,24 +1,19 @@
 {
-  "updatedAt": "2026-12-08T22:57:27Z",
-  "rows": 3445,
-  "approved": 3412,
+  "updatedAt": "2026-12-09T00:20:14Z",
+  "rows": 3450,
+  "approved": 3417,
   "pending": 33,
   "photos": 1760,
   "reviewRows": 1341,
-  "lastAddedAt": "2026-12-08T22:56:20Z",
-  "lastAddedCount": 10,
+  "lastAddedAt": "2026-12-09T00:20:07Z",
+  "lastAddedCount": 5,
   "lastAdded": [
-    "Ricardo Perez-Ventura",
-    "Dionicio Rodriguez-Pichardo",
-    "Ibrahima Sacko",
-    "Artur Petrosovich Petrosovich Vardapetyan",
-    "Paulino Zeferino-Galvez",
-    "Nicolas Sanchez-Esquivel",
-    "Joel Macedo Flores",
-    "Roman Sanchez-Madrigal",
-    "Kevin Odil Mejia-Garcia",
-    "Santiago Marisal-Reyes"
+    "Aniseto Rodriguez Due",
+    "Yoandris Hose Ruiz Bello",
+    "Carlos Alfredo Flores Rivera",
+    "Polad Omarov",
+    "Hernando Manuel De La Cruz Rivera Orjuela"
   ],
-  "harvestSha256": "fec8398d211b68409ee3d71815b05968656ecf8120f18a80c418ba4cec96be53",
+  "harvestSha256": "4339bbdcc40fec8f52c89acbf6f990d69e9d09c0c35eb3fa2503a6cf5848c08d",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

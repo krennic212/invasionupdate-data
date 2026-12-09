@@ -1,8 +1,12 @@
 {
-  "checkedAt": 1796770743693,
-  "checkedAtIso": "2026-12-08T22:59:03.693Z",
+  "checkedAt": 1796775607379,
+  "checkedAtIso": "2026-12-09T00:20:07.379Z",
   "added": [
-    "Operation Hydra (operation, not a person)"
+    "Aniseto Rodriguez Due",
+    "Yoandris Hose Ruiz Bello",
+    "Carlos Alfredo Flores Rivera",
+    "Polad Omarov",
+    "Hernando Manuel De La Cruz Rivera Orjuela"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -13,9 +17,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 146,
+  "scannedReleases": 166,
   "error": null,
-  "note": "Added 1 as approved: Operation Hydra (operation, not a person)",
+  "note": "Added 5 as approved: Aniseto Rodriguez Due, Yoandris Hose Ruiz Bello, Carlos Alfredo Flores Rivera, Polad Omarov, Hernando Manuel De La Cruz Rivera Orjuela",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

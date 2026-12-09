@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-08",
   "windowDays": 7,
-  "total": 208,
+  "total": 169,
   "rows": [
     {
       "id": "dhs-20261207-gerald-anthony-king",
@@ -13,32 +13,6 @@
         "Murder / manslaughter",
         "Attempted murder",
         "Weapons"
-      ]
-    },
-    {
-      "id": "dhs-20261202-jose-vicente-recinos-hernandez",
-      "name": "Jose Vicente Recinos Hernandez",
-      "when": "2 Dec 2026",
-      "severity": 233,
-      "severityReason": "Violent crime against a child",
-      "severityCrimes": [
-        "Violent crime against a child",
-        "Armed robbery / aggravated assault",
-        "Fraud (incl. voter fraud)",
-        "Assault / battery",
-        "Illegal entry / reentry"
-      ]
-    },
-    {
-      "id": "x-2128220301968498853-maxmiliano-oropeza-agustin",
-      "name": "Maxmiliano Oropeza-Agustin",
-      "when": "2 Dec 2026",
-      "severity": 203,
-      "severityReason": "Rape / sexual assault",
-      "severityCrimes": [
-        "Rape / sexual assault",
-        "Child sex crime",
-        "DUI"
       ]
     },
     {
@@ -110,17 +84,6 @@
       ]
     },
     {
-      "id": "x-2128134181792436609-rene-medrano-martinez",
-      "name": "Rene Medrano Martinez",
-      "when": "2 Dec 2026",
-      "severity": 153,
-      "severityReason": "Rape / sexual assault",
-      "severityCrimes": [
-        "Rape / sexual assault",
-        "Violent crime against a child"
-      ]
-    },
-    {
       "id": "x-2128593388266279143-lazaro-martinez-diaz",
       "name": "Lazaro Martinez-Diaz",
       "when": "3 Dec 2026",
@@ -158,17 +121,6 @@
       ]
     },
     {
-      "id": "dhs-20261202-franklin-benjamin-reyes-velasco",
-      "name": "Franklin Benjamin Reyes Velasco",
-      "when": "2 Dec 2026",
-      "severity": 135,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter",
-        "Weapons"
-      ]
-    },
-    {
       "id": "x-2130024855844082134-magdaleno-villanueva-torres",
       "name": "Magdaleno Villanueva-Torres",
       "when": "7 Dec 2026",
@@ -188,17 +140,6 @@
       "severityCrimes": [
         "Child sex crime",
         "Assault / battery"
-      ]
-    },
-    {
-      "id": "ice-20261202-diego-marroquin-martinez",
-      "name": "Diego Marroquin Martinez",
-      "when": "2 Dec 2026",
-      "severity": 131,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter",
-        "Drug trafficking"
       ]
     },
     {
@@ -291,14 +232,59 @@
       ]
     },
     {
-      "id": "dhs-20261202-jose-lara-mendoza",
-      "name": "Jose Lara Mendoza",
-      "when": "2 Dec 2026",
-      "severity": 105,
-      "severityReason": "Child sex crime",
+      "id": "x-2130024909191651597-estefania-hernandez-hernandez",
+      "name": "Estefania Hernandez-Hernandez",
+      "when": "7 Dec 2026",
+      "severity": 110,
+      "severityReason": "Armed robbery / aggravated assault",
       "severityCrimes": [
-        "Child sex crime",
+        "Armed robbery / aggravated assault",
+        "Assault / battery"
+      ]
+    },
+    {
+      "id": "x-2130024935720730813-quyen-nguyen",
+      "name": "Quyen Nguyen",
+      "when": "7 Dec 2026",
+      "severity": 110,
+      "severityReason": "Fraud (incl. voter fraud)",
+      "severityCrimes": [
+        "Fraud (incl. voter fraud)",
+        "Drug trafficking"
+      ]
+    },
+    {
+      "id": "ice-20261204-angel-adan-masis-herrera",
+      "name": "Angel Adan Masis-Herrera",
+      "when": "4 Dec 2026",
+      "severity": 107,
+      "severityReason": "Weapons",
+      "severityCrimes": [
+        "Weapons",
+        "Drug possession",
         "DUI"
+      ]
+    },
+    {
+      "id": "x-2130400623312896429-roman-sanchez-madrigal",
+      "name": "Roman Sanchez-Madrigal",
+      "when": "8 Dec 2026",
+      "severity": 105,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Burglary / theft"
+      ]
+    },
+    {
+      "id": "x-2130064783684608341-angel-quintero-santos",
+      "name": "Angel Quintero Santos",
+      "when": "7 Dec 2026",
+      "severity": 105,
+      "severityReason": "Weapons",
+      "severityCrimes": [
+        "Weapons",
+        "Drug trafficking"
       ]
     },
     {
@@ -324,6 +310,16 @@
     {
       "id": "x-2130064780958544014-uriel-salazar-ortiz",
       "name": "Uriel Salazar Ortiz",
+      "when": "7 Dec 2026",
+      "severity": 92,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "doj-20261207-yoandris-hose-ruiz-bello",
+      "name": "Yoandris Hose Ruiz Bello",
       "when": "7 Dec 2026",
       "severity": 92,
       "severityReason": "Child sex crime",
@@ -392,26 +388,6 @@
       ]
     },
     {
-      "id": "x-2128323339609641113-gabriel-villava-raiz",
-      "name": "Gabriel Villava Raiz",
-      "when": "2 Dec 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "dhs-20261202-salvador-martinez-rodriguez",
-      "name": "Salvador Martinez-Rodriguez",
-      "when": "2 Dec 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
       "id": "x-2130367053059989975-kevin-odil-mejia-garcia",
       "name": "Kevin Odil Mejia-Garcia",
       "when": "8 Dec 2026",
@@ -445,26 +421,6 @@
       "id": "x-2128610234101117286-luis-avila-tinoco",
       "name": "Luis Avila-Tinoco",
       "when": "3 Dec 2026",
-      "severity": 83,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "ice-20261202-layth-kamil",
-      "name": "Layth Kamil",
-      "when": "2 Dec 2026",
-      "severity": 83,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "doj-20261202-max-tolsma",
-      "name": "Max Tolsma",
-      "when": "2 Dec 2026",
       "severity": 83,
       "severityReason": "Child sex crime",
       "severityCrimes": [
