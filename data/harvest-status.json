@@ -1,15 +1,14 @@
 {
-  "checkedAt": 1796775607379,
-  "checkedAtIso": "2026-12-09T00:20:07.379Z",
+  "checkedAt": 1796838806153,
+  "checkedAtIso": "2026-12-09T17:53:26.153Z",
   "added": [
-    "Aniseto Rodriguez Due",
-    "Yoandris Hose Ruiz Bello",
-    "Carlos Alfredo Flores Rivera",
-    "Polad Omarov",
-    "Hernando Manuel De La Cruz Rivera Orjuela"
+    "Luis Mendoza Fonseca",
+    "Rosmery Yambiel Castillo Fonseca"
   ],
   "addedStatus": "approved",
-  "heldPending": [],
+  "heldPending": [
+    "Luis Mendoza Fonseca (possible minor / juvenile)"
+  ],
   "stageUpdates": [],
   "sameNameReview": {
     "replaced": [],
@@ -17,9 +16,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 166,
+  "scannedReleases": 141,
   "error": null,
-  "note": "Added 5 as approved: Aniseto Rodriguez Due, Yoandris Hose Ruiz Bello, Carlos Alfredo Flores Rivera, Polad Omarov, Hernando Manuel De La Cruz Rivera Orjuela",
+  "note": "Added 2 as approved: Luis Mendoza Fonseca, Rosmery Yambiel Castillo Fonseca",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

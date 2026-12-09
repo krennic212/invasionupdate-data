@@ -1,22 +1,15 @@
 {
-  "updatedAt": "2026-12-09T17:51:53Z",
-  "rows": 3464,
-  "approved": 3431,
-  "pending": 33,
+  "updatedAt": "2026-12-09T17:53:35Z",
+  "rows": 3466,
+  "approved": 3432,
+  "pending": 34,
   "photos": 1760,
   "reviewRows": 1344,
-  "lastAddedAt": "2026-12-09T17:51:31Z",
-  "lastAddedCount": 8,
+  "lastAddedAt": "2026-12-09T17:53:26Z",
+  "lastAddedCount": 1,
   "lastAdded": [
-    "Avelino Cruz-Munoz",
-    "Fernando Lopez-Cruz",
-    "Edwin Enrique Gonzalez",
-    "Estuardo Perez-Aguilar",
-    "Roberto Gonzalez-Carlos",
-    "Jared Abdiel Sanchez-Lopez",
-    "Carlos Cisneros-Diaz",
-    "Tamara Brusewitz"
+    "Rosmery Yambiel Castillo Fonseca"
   ],
-  "harvestSha256": "8beb214205b59e264335044f840d431f89ab919f0365924f4bc5bced06865f4a",
+  "harvestSha256": "2b8540cdbaf2ec8d6a4c86bbb3ace62fc1e49d2a30d385e3f7c26c614059ed77",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

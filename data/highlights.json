@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-09",
   "windowDays": 7,
-  "total": 181,
+  "total": 182,
   "rows": [
     {
       "id": "x-2130618480735232308-christopher-gonzalez-juis",
@@ -203,6 +203,17 @@
       ]
     },
     {
+      "id": "doj-20261209-rosmery-yambiel-castillo-fonseca",
+      "name": "Rosmery Yambiel Castillo Fonseca",
+      "when": "9 Dec 2026",
+      "severity": 125,
+      "severityReason": "Alien smuggling",
+      "severityCrimes": [
+        "Alien smuggling",
+        "Fraud (incl. voter fraud)"
+      ]
+    },
+    {
       "id": "x-2128806529306435771-claudia-y-salinas",
       "name": "Claudia Y. Salinas",
       "when": "4 Dec 2026",
@@ -278,17 +289,6 @@
       "severityCrimes": [
         "Armed robbery / aggravated assault",
         "Weapons"
-      ]
-    },
-    {
-      "id": "x-2130064778349465950-carlos-alberto-hernandez-nava",
-      "name": "Carlos Alberto Hernandez Nava",
-      "when": "7 Dec 2026",
-      "severity": 110,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Assault / battery"
       ]
     },
     {
