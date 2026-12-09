@@ -1,14 +1,11 @@
 {
-  "checkedAt": 1796838806153,
-  "checkedAtIso": "2026-12-09T17:53:26.153Z",
+  "checkedAt": 1796843473817,
+  "checkedAtIso": "2026-12-09T19:11:13.817Z",
   "added": [
-    "Luis Mendoza Fonseca",
-    "Rosmery Yambiel Castillo Fonseca"
+    "Brayan Fernando Seija-Quevedo"
   ],
   "addedStatus": "approved",
-  "heldPending": [
-    "Luis Mendoza Fonseca (possible minor / juvenile)"
-  ],
+  "heldPending": [],
   "stageUpdates": [],
   "sameNameReview": {
     "replaced": [],
@@ -16,9 +13,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 141,
+  "scannedReleases": 155,
   "error": null,
-  "note": "Added 2 as approved: Luis Mendoza Fonseca, Rosmery Yambiel Castillo Fonseca",
+  "note": "Added 1 as approved: Brayan Fernando Seija-Quevedo",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
