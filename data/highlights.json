@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-09",
   "windowDays": 7,
-  "total": 183,
+  "total": 201,
   "rows": [
     {
       "id": "x-2130618480735232308-christopher-gonzalez-juis",
@@ -95,6 +95,18 @@
       "severityCrimes": [
         "Attack on police officer",
         "Attempted murder"
+      ]
+    },
+    {
+      "id": "x-2130740174355308822-carlos-merlos-ortiz",
+      "name": "Carlos Merlos Ortiz",
+      "when": "9 Dec 2026",
+      "severity": 155,
+      "severityReason": "Rape / sexual assault",
+      "severityCrimes": [
+        "Rape / sexual assault",
+        "Fraud (incl. voter fraud)",
+        "Illegal entry / reentry"
       ]
     },
     {
@@ -214,6 +226,18 @@
       ]
     },
     {
+      "id": "x-2130740181271769145-daniel-palos-espinoza",
+      "name": "Daniel Palos-Espinoza",
+      "when": "9 Dec 2026",
+      "severity": 125,
+      "severityReason": "Rape / sexual assault",
+      "severityCrimes": [
+        "Rape / sexual assault",
+        "Drug possession",
+        "Illegal entry / reentry"
+      ]
+    },
+    {
       "id": "doj-20261209-rosmery-yambiel-castillo-fonseca",
       "name": "Rosmery Yambiel Castillo Fonseca",
       "when": "9 Dec 2026",
@@ -280,20 +304,18 @@
       ]
     },
     {
-      "id": "x-2129017918117830859-raul-orozco-ramirez",
-      "name": "Raul Orozco-Ramirez",
-      "when": "4 Dec 2026",
-      "severity": 117,
-      "severityReason": "Armed robbery / aggravated assault",
+      "id": "x-2130720152895529085-fernando-lopez-cruz",
+      "name": "Fernando Lopez-Cruz",
+      "when": "9 Dec 2026",
+      "severity": 92,
+      "severityReason": "Child sex crime",
       "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Weapons",
-        "Illegal entry / reentry"
+        "Child sex crime"
       ]
     },
     {
-      "id": "x-2130720152895529085-fernando-lopez-cruz",
-      "name": "Fernando Lopez-Cruz",
+      "id": "x-2130740192877429163-viater-twiringiyimana",
+      "name": "Viater Twiringiyimana",
       "when": "9 Dec 2026",
       "severity": 92,
       "severityReason": "Child sex crime",
