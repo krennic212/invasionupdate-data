@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-09T17:53:35Z",
+  "updatedAt": "2026-12-09T19:09:42Z",
   "rows": 3466,
   "approved": 3432,
   "pending": 34,
-  "photos": 1760,
+  "photos": 1778,
   "reviewRows": 1344,
   "lastAddedAt": "2026-12-09T17:53:26Z",
   "lastAddedCount": 1,
   "lastAdded": [
     "Rosmery Yambiel Castillo Fonseca"
   ],
-  "harvestSha256": "2b8540cdbaf2ec8d6a4c86bbb3ace62fc1e49d2a30d385e3f7c26c614059ed77",
+  "harvestSha256": "d91da302dc090b8321c9148a867458bbd4039d8c2b06ba34704fd044c7773316",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
