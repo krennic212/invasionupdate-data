@@ -26981,5 +26981,26 @@
     "name": "Brayan Fernando Seija-Quevedo",
     "result": "none",
     "why": "multi-person release: no image names this person"
+  },
+  "dhs.gov/news/2026/12/09/sticky-bandit-ice-lodges-detainer-illegal-alien-charged-more-20-jewelry-robberies": {
+    "checkedAt": "2026-12-09T22:54:51.649Z",
+    "name": "Yosmar Galavis Altuve",
+    "result": "held",
+    "file": "dhs-20261209-yosmar-galavis-altuve.jpg",
+    "image": "https://www.dhs.gov/sites/default/files/2026-12/Grinch.png",
+    "bytes": 63426,
+    "why": "needs visual check"
+  },
+  "justice.gov/usao-mdga/pr/former-georgia-resident-convicted-phone-scam-targeting-older-americans": {
+    "checkedAt": "2026-12-09T22:54:51.817Z",
+    "name": "Himanshubhai Pravinkumar Barot",
+    "result": "none",
+    "why": "no single person-specific image in the release"
+  },
+  "justice.gov/usao-wdny/pr/homeland-security-task-force-investigation-leads-arrest-illegal-alien-possession": {
+    "checkedAt": "2026-12-09T22:54:51.914Z",
+    "name": "Muhammad Nadeem",
+    "result": "none",
+    "why": "no single person-specific image in the release"
   }
 }
