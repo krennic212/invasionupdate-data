@@ -1,8 +1,22 @@
 {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "windowDays": 7,
-  "total": 169,
+  "total": 174,
   "rows": [
+    {
+      "id": "x-2130618480735232308-christopher-gonzalez-juis",
+      "name": "Christopher Gonzalez-Juis",
+      "when": "9 Dec 2026",
+      "severity": 248,
+      "severityReason": "Attempted murder",
+      "severityCrimes": [
+        "Attempted murder",
+        "Armed robbery / aggravated assault",
+        "Weapons",
+        "Burglary / theft",
+        "Drug possession"
+      ]
+    },
     {
       "id": "dhs-20261207-gerald-anthony-king",
       "name": "Gerald Anthony King",
@@ -93,6 +107,18 @@
         "Armed robbery / aggravated assault",
         "Assault / battery",
         "Burglary / theft"
+      ]
+    },
+    {
+      "id": "x-2130452447894163854-angel-carbajal",
+      "name": "Angel Carbajal",
+      "when": "8 Dec 2026",
+      "severity": 144,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter",
+        "Assault / battery",
+        "DUI"
       ]
     },
     {
@@ -263,28 +289,6 @@
         "Weapons",
         "Drug possession",
         "DUI"
-      ]
-    },
-    {
-      "id": "x-2130400623312896429-roman-sanchez-madrigal",
-      "name": "Roman Sanchez-Madrigal",
-      "when": "8 Dec 2026",
-      "severity": 105,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Burglary / theft"
-      ]
-    },
-    {
-      "id": "x-2130064783684608341-angel-quintero-santos",
-      "name": "Angel Quintero Santos",
-      "when": "7 Dec 2026",
-      "severity": 105,
-      "severityReason": "Weapons",
-      "severityCrimes": [
-        "Weapons",
-        "Drug trafficking"
       ]
     },
     {

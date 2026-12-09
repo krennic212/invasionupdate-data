@@ -1,19 +1,20 @@
 {
-  "updatedAt": "2026-12-09T00:20:14Z",
-  "rows": 3450,
-  "approved": 3417,
+  "updatedAt": "2026-12-09T14:55:16Z",
+  "rows": 3456,
+  "approved": 3423,
   "pending": 33,
   "photos": 1760,
-  "reviewRows": 1341,
-  "lastAddedAt": "2026-12-09T00:20:07Z",
-  "lastAddedCount": 5,
+  "reviewRows": 1344,
+  "lastAddedAt": "2026-12-09T14:55:02Z",
+  "lastAddedCount": 6,
   "lastAdded": [
-    "Aniseto Rodriguez Due",
-    "Yoandris Hose Ruiz Bello",
-    "Carlos Alfredo Flores Rivera",
-    "Polad Omarov",
-    "Hernando Manuel De La Cruz Rivera Orjuela"
+    "Duy Nguyen",
+    "Christopher Gonzalez-Juis",
+    "Edgar Fernando Guerrero Romo",
+    "Juventino Gutierrez Prieto",
+    "Omar Luna-Hernandez",
+    "Angel Carbajal"
   ],
-  "harvestSha256": "4339bbdcc40fec8f52c89acbf6f990d69e9d09c0c35eb3fa2503a6cf5848c08d",
+  "harvestSha256": "5e8edeb0896084dbe6c8556c6565eb86ee7240448d48ea038c95d4ce7b7c0511",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
