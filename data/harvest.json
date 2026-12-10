@@ -10,6 +10,11 @@
     "office": "USAO_MD",
     "id": "x-2131040444628844920-adam-rundle",
     "when": "10 Dec 2026",
+    "severity": 60,
+    "severityReason": "Fraud (incl. voter fraud)",
+    "severityCrimes": [
+      "Fraud (incl. voter fraud)"
+    ],
     "text": "@USAO_MD Dec 10, 2026, as posted: A South African national and former Maryland resident pled guilty in federal court to a charge connected to defrauding a former business client and using those funds to speculate on cryptocurrency. Adam Rundle, 37, formerly of Annapolis, pled guilty to securities fraud after he made materially false statements to induce a client of his financial advisory business to obtain and invest $1.5 million in Robinvest, a purported investment fund. Announced with @FBIBaltimore Learn more at",
     "photo": "",
     "via": "@USAO_MD 2131040444628844920",

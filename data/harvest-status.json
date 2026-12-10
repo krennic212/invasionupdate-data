@@ -1,9 +1,8 @@
 {
-  "checkedAt": 1796914537919,
-  "checkedAtIso": "2026-12-10T14:55:37.919Z",
+  "checkedAt": 1796925361053,
+  "checkedAtIso": "2026-12-10T17:56:01.053Z",
   "added": [
-    "Angel Daniel Cruz-Sanchez",
-    "Yomely Maria Abreu Peralta"
+    "Operation Home Alone (operation, not a person)"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -14,9 +13,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 159,
+  "scannedReleases": 145,
   "error": null,
-  "note": "Added 2 as approved: Angel Daniel Cruz-Sanchez, Yomely Maria Abreu Peralta",
+  "note": "Added 1 as approved: Operation Home Alone (operation, not a person)",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
