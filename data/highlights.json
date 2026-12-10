@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-09",
   "windowDays": 7,
-  "total": 165,
+  "total": 172,
   "rows": [
     {
       "id": "x-2130618480735232308-christopher-gonzalez-juis",
@@ -281,13 +281,13 @@
       ]
     },
     {
-      "id": "x-2130064778349465950-carlos-alberto-hernandez-nava",
-      "name": "Carlos Alberto Hernandez Nava",
-      "when": "7 Dec 2026",
+      "id": "doj-20261209-daoming-gao",
+      "name": "Daoming Gao",
+      "when": "9 Dec 2026",
       "severity": 110,
-      "severityReason": "Armed robbery / aggravated assault",
+      "severityReason": "Kidnapping / human trafficking",
       "severityCrimes": [
-        "Armed robbery / aggravated assault",
+        "Kidnapping / human trafficking",
         "Assault / battery"
       ]
     },

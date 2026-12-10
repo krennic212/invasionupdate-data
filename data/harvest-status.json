@@ -1,27 +1,19 @@
 {
-  "checkedAt": 1796861922078,
-  "checkedAtIso": "2026-12-10T00:18:42.078Z",
-  "added": [
-    "German Klarian Hinojosa",
-    "CARLOS NAUN COREA-SUAZO",
-    "Allan Yoel Galavis-Najera",
-    "Sabino Santos-Mendez",
-    "José Luis Rodríguez-Núñez",
-    "Tiancheng Liu",
-    "Daoming Gao"
-  ],
-  "addedStatus": "pending",
+  "checkedAt": 1796862158309,
+  "checkedAtIso": "2026-12-10T00:22:38.309Z",
+  "added": [],
+  "addedStatus": "approved",
   "heldPending": [],
   "stageUpdates": [],
   "sameNameReview": {
     "replaced": [],
     "keptBoth": []
   },
-  "autoApprove": false,
+  "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 153,
+  "scannedReleases": 142,
   "error": null,
-  "note": "Added 7 as pending: German Klarian Hinojosa, CARLOS NAUN COREA-SUAZO, Allan Yoel Galavis-Najera, Sabino Santos-Mendez, José Luis Rodríguez-Núñez, Tiancheng Liu, Daoming Gao",
+  "note": "No new named people in official releases this run.",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
