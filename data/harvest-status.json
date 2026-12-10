@@ -1,8 +1,9 @@
 {
-  "checkedAt": 1796881084278,
-  "checkedAtIso": "2026-12-10T05:38:04.278Z",
+  "checkedAt": 1796914537919,
+  "checkedAtIso": "2026-12-10T14:55:37.919Z",
   "added": [
-    "Zhuowen Zhu"
+    "Angel Daniel Cruz-Sanchez",
+    "Yomely Maria Abreu Peralta"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -13,9 +14,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 142,
+  "scannedReleases": 159,
   "error": null,
-  "note": "Added 1 as approved: Zhuowen Zhu",
+  "note": "Added 2 as approved: Angel Daniel Cruz-Sanchez, Yomely Maria Abreu Peralta",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
