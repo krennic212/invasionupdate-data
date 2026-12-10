@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-10T17:56:07Z",
+  "updatedAt": "2026-12-10T19:05:43Z",
   "rows": 3507,
   "approved": 3474,
   "pending": 33,
-  "photos": 1778,
+  "photos": 1799,
   "reviewRows": 1347,
   "lastAddedAt": "2026-12-10T17:53:30Z",
   "lastAddedCount": 5,
@@ -14,6 +14,6 @@
     "Adam Rundle",
     "FELIX JIMENEZ"
   ],
-  "harvestSha256": "52c9cf0853b8b0ae76069b9d0778665dd7b54d3aa5f25011a37fbf7975bd46d7",
+  "harvestSha256": "f207abb6149f870decaae2099625c4db5d3304e721f66cf03fa5b36f4e2caab6",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
