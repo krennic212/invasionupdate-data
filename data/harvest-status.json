@@ -1,22 +1,27 @@
 {
-  "checkedAt": 1796856889263,
-  "checkedAtIso": "2026-12-09T22:54:49.263Z",
+  "checkedAt": 1796861922078,
+  "checkedAtIso": "2026-12-10T00:18:42.078Z",
   "added": [
-    "Yosmar Galavis Altuve",
-    "Himanshubhai Pravinkumar Barot"
+    "German Klarian Hinojosa",
+    "CARLOS NAUN COREA-SUAZO",
+    "Allan Yoel Galavis-Najera",
+    "Sabino Santos-Mendez",
+    "José Luis Rodríguez-Núñez",
+    "Tiancheng Liu",
+    "Daoming Gao"
   ],
-  "addedStatus": "approved",
+  "addedStatus": "pending",
   "heldPending": [],
   "stageUpdates": [],
   "sameNameReview": {
     "replaced": [],
     "keptBoth": []
   },
-  "autoApprove": true,
+  "autoApprove": false,
   "sentToReview": [],
-  "scannedReleases": 140,
+  "scannedReleases": 153,
   "error": null,
-  "note": "Added 2 as approved: Yosmar Galavis Altuve, Himanshubhai Pravinkumar Barot",
+  "note": "Added 7 as pending: German Klarian Hinojosa, CARLOS NAUN COREA-SUAZO, Allan Yoel Galavis-Najera, Sabino Santos-Mendez, José Luis Rodríguez-Núñez, Tiancheng Liu, Daoming Gao",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
