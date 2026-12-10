@@ -1,16 +1,19 @@
 {
-  "updatedAt": "2026-12-10T14:55:43Z",
-  "rows": 3502,
-  "approved": 3469,
+  "updatedAt": "2026-12-10T17:54:21Z",
+  "rows": 3507,
+  "approved": 3474,
   "pending": 33,
   "photos": 1778,
-  "reviewRows": 1346,
-  "lastAddedAt": "2026-12-10T14:55:37Z",
-  "lastAddedCount": 2,
+  "reviewRows": 1347,
+  "lastAddedAt": "2026-12-10T17:53:30Z",
+  "lastAddedCount": 5,
   "lastAdded": [
-    "Angel Daniel Cruz-Sanchez",
-    "Yomely Maria Abreu Peralta"
+    "Eric Sanchez",
+    "Oscar Alberto Lontero Escobar",
+    "Migran Sukiasyan",
+    "Adam Rundle",
+    "FELIX JIMENEZ"
   ],
-  "harvestSha256": "cfefdf8aa0ee62b04e75132a2bdbfe6a2bbae6c8b0d640a073052251dc1e208c",
+  "harvestSha256": "15506488432c854f0dd08707d521aca4d0b17baa832e1e2d7eb622ee345d89b8",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
