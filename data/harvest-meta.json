@@ -1,15 +1,16 @@
 {
-  "updatedAt": "2026-12-10T05:38:10Z",
-  "rows": 3497,
-  "approved": 3464,
+  "updatedAt": "2026-12-10T14:54:18Z",
+  "rows": 3500,
+  "approved": 3467,
   "pending": 33,
   "photos": 1778,
-  "reviewRows": 1345,
-  "lastAddedAt": "2026-12-10T05:38:04Z",
-  "lastAddedCount": 1,
+  "reviewRows": 1346,
+  "lastAddedAt": "2026-12-10T14:52:53Z",
+  "lastAddedCount": 2,
   "lastAdded": [
-    "Zhuowen Zhu"
+    "Hector Anibal Sochone-Ixcayo",
+    "Lucio Tomar"
   ],
-  "harvestSha256": "ae198a56634c97eb787b491c5c4d1c4d88659ada3451dd68288c38e745c647a4",
+  "harvestSha256": "bcaf7e018c73683bea40933037b9f70d52921d2a41fed3483441adc785677b0e",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
