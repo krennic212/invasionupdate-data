@@ -1,21 +1,15 @@
 {
-  "updatedAt": "2026-12-10T00:19:05Z",
-  "rows": 3496,
-  "approved": 3463,
+  "updatedAt": "2026-12-10T05:38:10Z",
+  "rows": 3497,
+  "approved": 3464,
   "pending": 33,
   "photos": 1778,
   "reviewRows": 1345,
-  "lastAddedAt": "2026-12-10T00:18:42Z",
-  "lastAddedCount": 7,
+  "lastAddedAt": "2026-12-10T05:38:04Z",
+  "lastAddedCount": 1,
   "lastAdded": [
-    "German Klarian Hinojosa",
-    "CARLOS NAUN COREA-SUAZO",
-    "Allan Yoel Galavis-Najera",
-    "Sabino Santos-Mendez",
-    "José Luis Rodríguez-Núñez",
-    "Tiancheng Liu",
-    "Daoming Gao"
+    "Zhuowen Zhu"
   ],
-  "harvestSha256": "c9c1833e96976e2b71dfcad3d64b95b2aad49f2c2a9c073943cc9d31c26e4ee2",
+  "harvestSha256": "ae198a56634c97eb787b491c5c4d1c4d88659ada3451dd68288c38e745c647a4",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
