@@ -1,19 +1,15 @@
 {
-  "updatedAt": "2026-12-10T19:05:43Z",
-  "rows": 3507,
-  "approved": 3474,
+  "updatedAt": "2026-12-10T19:07:27Z",
+  "rows": 3508,
+  "approved": 3475,
   "pending": 33,
   "photos": 1799,
   "reviewRows": 1347,
-  "lastAddedAt": "2026-12-10T17:53:30Z",
-  "lastAddedCount": 5,
+  "lastAddedAt": "2026-12-10T19:07:20Z",
+  "lastAddedCount": 1,
   "lastAdded": [
-    "Eric Sanchez",
-    "Oscar Alberto Lontero Escobar",
-    "Migran Sukiasyan",
-    "Adam Rundle",
-    "FELIX JIMENEZ"
+    "Carmen Cardenas-Garay"
   ],
-  "harvestSha256": "f207abb6149f870decaae2099625c4db5d3304e721f66cf03fa5b36f4e2caab6",
+  "harvestSha256": "629317b506924cc9e226e9f951df4b6e37094f1d8addcf6b53267f5c52785e9b",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

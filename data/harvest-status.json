@@ -1,8 +1,8 @@
 {
-  "checkedAt": 1796925361053,
-  "checkedAtIso": "2026-12-10T17:56:01.053Z",
+  "checkedAt": 1796929640285,
+  "checkedAtIso": "2026-12-10T19:07:20.285Z",
   "added": [
-    "Operation Home Alone (operation, not a person)"
+    "Carmen Cardenas-Garay"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -13,9 +13,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 145,
+  "scannedReleases": 147,
   "error": null,
-  "note": "Added 1 as approved: Operation Home Alone (operation, not a person)",
+  "note": "Added 1 as approved: Carmen Cardenas-Garay",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
