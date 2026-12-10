@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-10",
   "windowDays": 7,
-  "total": 183,
+  "total": 195,
   "rows": [
     {
       "id": "x-2130618480735232308-christopher-gonzalez-juis",
@@ -270,20 +270,21 @@
       ]
     },
     {
-      "id": "x-2130801599681540111-lucio-tomar",
-      "name": "Lucio Tomar",
-      "when": "9 Dec 2026",
+      "id": "x-2131146943564853686-jose-valle-cortez",
+      "name": "Jose Valle-Cortez",
+      "when": "10 Dec 2026",
       "severity": 113,
-      "severityReason": "Armed robbery / aggravated assault",
+      "severityReason": "Weapons",
       "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Weapons"
+        "Weapons",
+        "Assault / battery",
+        "Drug possession"
       ]
     },
     {
-      "id": "x-2129667199686086878-moussa-titouah",
-      "name": "Moussa Titouah",
-      "when": "6 Dec 2026",
+      "id": "x-2130801599681540111-lucio-tomar",
+      "name": "Lucio Tomar",
+      "when": "9 Dec 2026",
       "severity": 113,
       "severityReason": "Armed robbery / aggravated assault",
       "severityCrimes": [
@@ -419,6 +420,16 @@
       "severityReason": "Child sex crime",
       "severityCrimes": [
         "Child sex crime"
+      ]
+    },
+    {
+      "id": "x-2131112371687194890-diego-duchi-armijos",
+      "name": "Diego Duchi-Armijos",
+      "when": "10 Dec 2026",
+      "severity": 80,
+      "severityReason": "Violent crime against a child",
+      "severityCrimes": [
+        "Violent crime against a child"
       ]
     }
   ]

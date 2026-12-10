@@ -1,15 +1,28 @@
 {
-  "updatedAt": "2026-12-10T19:07:27Z",
-  "rows": 3508,
-  "approved": 3475,
+  "updatedAt": "2026-12-10T23:01:09Z",
+  "rows": 3522,
+  "approved": 3489,
   "pending": 33,
   "photos": 1799,
-  "reviewRows": 1347,
-  "lastAddedAt": "2026-12-10T19:07:20Z",
-  "lastAddedCount": 1,
+  "reviewRows": 1349,
+  "lastAddedAt": "2026-12-10T23:00:54Z",
+  "lastAddedCount": 14,
   "lastAdded": [
-    "Carmen Cardenas-Garay"
+    "Samuel Padilla Nava",
+    "Jose Ramon Farias Fuentes",
+    "Ibon Liliana Castillo-Saavedra",
+    "Adrain Fernando Areiza Ceballos",
+    "Ramon Arturo Nunez Leon",
+    "Agoday Barrera-Ramirez",
+    "Jose Alberto Gil-Barreras",
+    "Mario Alberto Reyna-Cantu",
+    "Jose Valle-Cortez",
+    "James Lamptey",
+    "Diego Duchi-Armijos",
+    "Estuardo Lima-Gomez",
+    "Osman Rolando Moncada-Rivera",
+    "Yun Chan"
   ],
-  "harvestSha256": "629317b506924cc9e226e9f951df4b6e37094f1d8addcf6b53267f5c52785e9b",
+  "harvestSha256": "e00621ef46b52b3960dca8929eb9c069f8d7e593e8cb9cb9ef7876a5e0843d3a",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
