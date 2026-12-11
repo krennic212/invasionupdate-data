@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-11T17:50:23Z",
+  "updatedAt": "2026-12-11T19:12:52Z",
   "rows": 3541,
   "approved": 3508,
   "pending": 33,
-  "photos": 1799,
+  "photos": 1815,
   "reviewRows": 1349,
   "lastAddedAt": "2026-12-11T17:50:13Z",
   "lastAddedCount": 3,
@@ -12,6 +12,6 @@
     "Karen Valeria Espinoza Suarez",
     "Lais Olivetti Silva"
   ],
-  "harvestSha256": "2c9785a30d8f244736a581beb41bee6f31d780375c6d0b7296b3c0e28b147fb9",
+  "harvestSha256": "531ba261879b66a36c5cced9673a91f440009ffc3a4fe3446091c32645e21fe2",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
