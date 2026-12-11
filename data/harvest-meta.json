@@ -1,19 +1,15 @@
 {
-  "updatedAt": "2026-12-11T14:56:59Z",
-  "rows": 3537,
-  "approved": 3504,
+  "updatedAt": "2026-12-11T17:48:04Z",
+  "rows": 3538,
+  "approved": 3505,
   "pending": 33,
   "photos": 1799,
   "reviewRows": 1349,
-  "lastAddedAt": "2026-12-11T14:55:46Z",
-  "lastAddedCount": 5,
+  "lastAddedAt": "2026-12-11T17:47:51Z",
+  "lastAddedCount": 1,
   "lastAdded": [
-    "Carlos Alexander Jordan",
-    "Renson Stanley Aguilar-Madrid",
-    "Aaron Corrales",
-    "Jonathan Cordova-Huezo",
-    "Ray Randy Irias Rivera"
+    "Juan Carlos Martinez-Alvarado"
   ],
-  "harvestSha256": "be2794b3104165798e38a24c0f3cd1628a39278a6ff3a86dd38e9ce6f026cf6a",
+  "harvestSha256": "2881ca90998e64745a391c9e6a5c4b5c30b5dd8892c10acde8c638af23b01374",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

@@ -1,5 +1,42 @@
 [
   {
+    "name": "Juan Carlos Martinez-Alvarado",
+    "city": "Not stated",
+    "crime": "Removed: @EROChicago removed Juan Carlos Martinez-Alvarado, 47, a criminal alien and MS13 gang member to El Salvador Dec. 4.",
+    "usa": "ICE X post Dec 11, 2026 (@EROChicago)",
+    "foreign": "Not stated in post",
+    "picked": "12/11/2026 (@EROChicago post)",
+    "entered": "Not stated",
+    "office": "EROChicago",
+    "id": "x-2131440330629054693-juan-carlos-martinez-alvarado",
+    "when": "11 Dec 2026",
+    "severity": 23,
+    "severityReason": "DUI",
+    "severityCrimes": [
+      "DUI"
+    ],
+    "text": "@EROChicago Dec 11, 2026, as posted: @EROChicago removed Juan Carlos Martinez-Alvarado, 47, a criminal alien and MS13 gang member to El Salvador Dec. 4. He has a criminal history that includes multiple DUIs. He has three prior removals from the US.",
+    "photo": "",
+    "via": "@EROChicago 2131440330629054693",
+    "sourceUrl": "https://x.com/EROChicago/status/2131440330629054693",
+    "voting": false,
+    "origin": "Not stated",
+    "confirmedBy": "ICE",
+    "lat": null,
+    "lon": null,
+    "status": "approved",
+    "tags": [
+      "Gang",
+      "MS-13"
+    ],
+    "priorArrests": null,
+    "priorArrestsPlus": false,
+    "priorArrestsQuote": null,
+    "priorReleases": null,
+    "priorConvictions": null,
+    "priorRemovals": 3
+  },
+  {
     "name": "Carlos Alexander Jordan",
     "city": "Not stated",
     "crime": "Convicted: • Carlos Alexander Jordan, 39, convicted of third-degree criminal sexual conduct involving a minor under the age of 16.",
