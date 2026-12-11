@@ -1,8 +1,10 @@
 {
-  "checkedAt": 1796974449739,
-  "checkedAtIso": "2026-12-11T07:34:09.739Z",
+  "checkedAt": 1797011413849,
+  "checkedAtIso": "2026-12-11T17:50:13.849Z",
   "added": [
-    "Operation Mall Madness DALLAS (operation, not a person)"
+    "Gloria Maria Suarez Meza",
+    "Karen Valeria Espinoza Suarez",
+    "Lais Olivetti Silva"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -13,9 +15,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 161,
+  "scannedReleases": 167,
   "error": null,
-  "note": "Added 1 as approved: Operation Mall Madness DALLAS (operation, not a person)",
+  "note": "Added 3 as approved: Gloria Maria Suarez Meza, Karen Valeria Espinoza Suarez, Lais Olivetti Silva",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

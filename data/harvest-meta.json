@@ -1,15 +1,17 @@
 {
-  "updatedAt": "2026-12-11T17:48:04Z",
-  "rows": 3538,
-  "approved": 3505,
+  "updatedAt": "2026-12-11T17:50:23Z",
+  "rows": 3541,
+  "approved": 3508,
   "pending": 33,
   "photos": 1799,
   "reviewRows": 1349,
-  "lastAddedAt": "2026-12-11T17:47:51Z",
-  "lastAddedCount": 1,
+  "lastAddedAt": "2026-12-11T17:50:13Z",
+  "lastAddedCount": 3,
   "lastAdded": [
-    "Juan Carlos Martinez-Alvarado"
+    "Gloria Maria Suarez Meza",
+    "Karen Valeria Espinoza Suarez",
+    "Lais Olivetti Silva"
   ],
-  "harvestSha256": "2881ca90998e64745a391c9e6a5c4b5c30b5dd8892c10acde8c638af23b01374",
+  "harvestSha256": "2c9785a30d8f244736a581beb41bee6f31d780375c6d0b7296b3c0e28b147fb9",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

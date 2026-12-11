@@ -27323,5 +27323,29 @@
     "name": "Lucas Eduardo Atehortua-Agudelo",
     "result": "none",
     "why": "multi-person release: no image names this person"
+  },
+  "ice.gov/news/releases/hsi-and-ero-omaha-arrest-motherdaughter-fugitive-team-wanted-100-foreign-warrants-and|gloria maria suarez meza": {
+    "checkedAt": "2026-12-11T17:50:16.242Z",
+    "name": "Gloria Maria Suarez Meza",
+    "result": "held",
+    "file": "ice-20261211-gloria-maria-suarez-meza.jpg",
+    "image": "https://www.ice.gov/sites/default/files/2026-12/261211Omaha-GloriaMariaSuarezMeza.jpg",
+    "bytes": 75908,
+    "why": "needs visual check"
+  },
+  "ice.gov/news/releases/hsi-and-ero-omaha-arrest-motherdaughter-fugitive-team-wanted-100-foreign-warrants-and|karen valeria espinoza suarez": {
+    "checkedAt": "2026-12-11T17:50:16.419Z",
+    "name": "Karen Valeria Espinoza Suarez",
+    "result": "held",
+    "file": "ice-20261211-karen-valeria-espinoza-suarez.jpg",
+    "image": "https://www.ice.gov/sites/default/files/2026-12/261211Omaha-KarenEspinozaSuarez.jpg",
+    "bytes": 73279,
+    "why": "needs visual check"
+  },
+  "justice.gov/usao-sc/pr/brazilian-woman-sentenced-29-years-federal-prison-sexual-exploitation-child": {
+    "checkedAt": "2026-12-11T17:50:16.565Z",
+    "name": "Lais Olivetti Silva",
+    "result": "none",
+    "why": "no single person-specific image in the release"
   }
 }
