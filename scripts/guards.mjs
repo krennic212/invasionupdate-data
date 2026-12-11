@@ -141,10 +141,19 @@ export const VICTIM_IDENTITY_POSSESSIVE = /\b(?:an?|another|the)\s+(?:real\s+|ac
 export const stripVictimIdentity = (s) => String(s || "").replace(VICTIM_IDENTITY, " ").replace(VICTIM_CITIZEN, " ").replace(VICTIM_IDENTITY_POSSESSIVE, " ");
 /** Krennic 2026-11-03: "with no United States citizenship" (usao-sdfl Apr 29, 2025), "no U.S. citizenship",
  *  "not a citizen of the United States" state non-citizen status. */
+/**
+ * 2026-12-10 (daily missed-cases check, standing OK for dry-run-clean rule fixes): "a non-U.S. citizen" /
+ * "non-United States citizen" states non-citizen status. The U.S.-citizen override matched the "U.S. citizen" inside
+ * "non-U.S. citizen" and held Eric Tano Tataw (USAO-MD / OPA Dec 10, 2026: "a non-U.S. citizen and Cameroonian national").
+ * Only the negated form is rewritten to "noncitizen" before the citizen tests; a plain "U.S. citizen" still blocks.
+ */
+const NEGATED_US_CITIZEN = /\bnon[-\s\u2010-\u2015]?(?:U\.\s?S\.|US|United States)\s+citizens?\b/gi;
+export const unnegateCitizen = (s) => String(s ?? "").replace(NEGATED_US_CITIZEN, "noncitizen");
+
 const NO_US_CITIZENSHIP = /\bno\s+(?:United States|U\.S\.)\s+citizenship\b|\bnot\s+a\s+citizen\s+of\s+the\s+United States\b/i;
 
 export function nonCitizenStated(sentence) {
-  const s = stripVictimIdentity(sentence);
+  const s = unnegateCitizen(stripVictimIdentity(sentence));
   // Ignore "falsely claiming to be a U.S. citizen" so real foreign-citizen wording still counts.
   const stripped = s.replace(/\b(?:falsely\s+)?claim(?:ing|ed|s)?\s+to\s+be\s+(?:a\s+)?(?:U\.S\.|United States|American)\s+citizen\b/gi, " ");
   if (/\bdual (national|citizen)|\bnaturali[sz]ed\b|\bU\.S\. citizen\b|\bUnited States citizen\b|\bAmerican citizen\b/i.test(stripped)) return false;
@@ -194,7 +203,7 @@ const CITIZEN_CLAIM = /\b(?:falsely\s+)?claim(?:ing|ed|s)?\s+to\s+be\s+(?:a\s+)?
 const CITIZEN_OVERRIDE = /\bdual (national|citizen)|\bnaturali[sz]ed\b|\bU\.S\. citizen\b|\bUnited States citizen\b|\bAmerican citizen\b/i;
 export function deportedStated(text) {
   const s = String(text || "").replace(/\s+/g, " ");
-  if (CITIZEN_OVERRIDE.test(stripVictimIdentity(s).replace(CITIZEN_CLAIM, " "))) return false;
+  if (CITIZEN_OVERRIDE.test(unnegateCitizen(stripVictimIdentity(s)).replace(CITIZEN_CLAIM, " "))) return false;
   // Blank forward-looking wording first so "will be deported" never counts.
   const t = s.replace(/\b(?:will|would|could|can|may|might|shall|to|must|should)\s+(?:also\s+|then\s+|soon\s+|likely\s+)?(?:be|get)\s+deported\b/gi, " ")
     .replace(/\b(?:faces?|facing|pending|awaiting|await|avoid(?:ed|ing)?|fight(?:ing|s)?|seek(?:s|ing)?)\s+(?:possible\s+|his\s+|her\s+)?deportation\b/gi, " ");
@@ -217,7 +226,7 @@ export function deportedStated(text) {
 const FOREIGN_NATIONAL = /\b(?!American\b|United\b|States\b|U\.S\.)[A-Z][a-z]+(?:\s+[A-Z][a-z]+)?\s+national\b/;
 export function nationalRemovedStated(text) {
   const s = String(text || "").replace(/\s+/g, " ");
-  if (CITIZEN_OVERRIDE.test(stripVictimIdentity(s).replace(CITIZEN_CLAIM, " "))) return false;
+  if (CITIZEN_OVERRIDE.test(unnegateCitizen(stripVictimIdentity(s)).replace(CITIZEN_CLAIM, " "))) return false;
   const nat = [...s.matchAll(new RegExp(FOREIGN_NATIONAL.source, "g"))].map((m) => m[0]);
   if (!nat.some((m) => !/\b(?:American|United|States|U\.S)\b/.test(m))) return false;
   const t = s
@@ -246,7 +255,7 @@ export function futureDeportationFor(name, text) {
   const n = String(name || "").replace(/\b(?:Jr|Sr|II|III|IV)\.?$/i, "").trim();
   const toks = n.split(/\s+/).filter(Boolean);
   if (toks.length < 2) return false;
-  if (CITIZEN_OVERRIDE.test(stripVictimIdentity(s).replace(CITIZEN_CLAIM, " "))) return false;
+  if (CITIZEN_OVERRIDE.test(unnegateCitizen(stripVictimIdentity(s)).replace(CITIZEN_CLAIM, " "))) return false;
   const surnames = new Set(toks.slice(1).map((t) => t.toLowerCase()));
   const aged = () => [...new Set([...s.matchAll(AGED_NAME)].map((m) => m[1].replace(/^(?:The|On|In|At|Defendant)\s+/, "").toLowerCase()))];
   WILL_DEPORT.lastIndex = 0;
@@ -294,7 +303,7 @@ function sharedSurname(toks, own) {
 }
 export function prosecutedAbroadFor(name, sentence, text = "") {
   const all = normAbroad(`${sentence} ${text}`);
-  if (CITIZEN_OVERRIDE.test(stripVictimIdentity(all).replace(CITIZEN_CLAIM, " "))) return "";
+  if (CITIZEN_OVERRIDE.test(unnegateCitizen(stripVictimIdentity(all)).replace(CITIZEN_CLAIM, " "))) return "";
   const m = all.match(NO_EXTRADITE);
   if (!m) return "";
   const country = ABROAD_ALIAS[m[1]] || m[1];
@@ -376,7 +385,7 @@ function nameRefersTo(person, found) {
  * Clean a span the same way the override test does, but keep string length so match indexes stay valid.
  */
 function cleanCitizenSpan(sentence) {
-  return stripVictimIdentity(sentence).replace(CITIZEN_CLAIM, (m) => " ".repeat(m.length));
+  return unnegateCitizen(stripVictimIdentity(sentence)).replace(CITIZEN_CLAIM, (m) => " ".repeat(m.length));
 }
 
 /**
@@ -539,7 +548,7 @@ export function titleNationalFor(name, title, sentence = "", releaseText = "", s
   if (singleDefendant === false) return false;
   if (singleDefendant !== true && isMultiDefendantRelease(title, sentence, releaseText)) return false;
   const all = `${title || ""} ${sentence || ""} ${releaseText || ""}`;
-  const cleaned = stripVictimIdentity(all).replace(CITIZEN_CLAIM, " ");
+  const cleaned = unnegateCitizen(stripVictimIdentity(all)).replace(CITIZEN_CLAIM, " ");
   if (TITLE_CITIZEN_TOO.test(cleaned) || CITIZEN_OVERRIDE.test(cleaned)) return false;
   return true;
 }
