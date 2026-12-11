@@ -1400,5 +1400,16 @@
     "people": [],
     "text": "TheJusticeDept 10 Dec 2026, as posted: area have been charged with various crimes involving the endangerment of minors following a coordinated law enforcement operation, Operation Home Alone, which was conducted through the efforts of federal, state, and local law enforcement agencies. Named operation. Posted count not stated in this text. Do not invent one.",
     "operation": true
+  },
+  {
+    "id": "op-thejusticedept-20261210-operation-mall-madness-dallas",
+    "name": "Operation Mall Madness DALLAS",
+    "when": "10 Dec 2026",
+    "place": "Not stated",
+    "posted": null,
+    "sourceUrl": "https://www.justice.gov/usao-ndtx/pr/homeland-security-task-force-investigation-leads-charges-against-eight-defendants",
+    "people": [],
+    "text": "TheJusticeDept 10 Dec 2026, as posted: Homeland Security Task Force investigation leads to charges against eight defendants in Operation Mall Madness DALLAS — United States Attorney Ryan Raybould announced today that eight defendants have been charged in separate federal cases stemming from Operation Mall Madness, a coordinated law enforcement initiative targeting drug trafficking and illegal firearm possession in the Dallas area. Named operation. Posted count not stated in this text. Do not invent one.",
+    "operation": true
   }
 ]

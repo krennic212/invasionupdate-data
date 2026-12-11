@@ -1,43 +1,21 @@
 {
-  "checkedAt": 1796949334383,
-  "checkedAtIso": "2026-12-11T00:35:34.383Z",
+  "checkedAt": 1796974449739,
+  "checkedAtIso": "2026-12-11T07:34:09.739Z",
   "added": [
-    "Lucas Eduardo Atehortua-Agudelo",
-    "Benigno Flores-Montoya",
-    "Darwin Jimenez-Vidal",
-    "Gustavo Alonso Barron Licerio",
-    "Arnulfo Moroyoqui-Rodriguez",
-    "Michael Wilson",
-    "Eder Antonio Cruz Nunez",
-    "Wilber Antonio Monzon Rodriguez",
-    "Jose Vinicio-De Jesus",
-    "Eric Tano Tataw"
+    "Operation Mall Madness DALLAS (operation, not a person)"
   ],
   "addedStatus": "approved",
   "heldPending": [],
   "stageUpdates": [],
   "sameNameReview": {
     "replaced": [],
-    "keptBoth": [
-      {
-        "reviewId": "x-2131048626407211137-eder-antonio-cruz-nunez",
-        "name": "Eder Antonio Cruz Nunez",
-        "liveId": "dhs-20261210-eder-antonio-cruz-nunez",
-        "why": "country not stated on both rows"
-      },
-      {
-        "reviewId": "x-2131145453442158923-eric-tano-tataw",
-        "name": "Eric Tano Tataw",
-        "liveId": "doj-20261210-eric-tano-tataw",
-        "why": "country not stated on both rows"
-      }
-    ]
+    "keptBoth": []
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 35,
-  "error": "DOJ API: 401 https://www.justice.gov/api/v1/press_releases.json?pagesize=40&sort=created&direction=DESC&parameters[title]=e&page=0",
-  "note": "Added 10 as approved: Lucas Eduardo Atehortua-Agudelo, Benigno Flores-Montoya, Darwin Jimenez-Vidal, Gustavo Alonso Barron Licerio, Arnulfo Moroyoqui-Rodriguez, Michael Wilson, Eder Antonio Cruz Nunez, Wilber Antonio Monzon Rodriguez, Jose Vinicio-De Jesus, Eric Tano Tataw",
+  "scannedReleases": 161,
+  "error": null,
+  "note": "Added 1 as approved: Operation Mall Madness DALLAS (operation, not a person)",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
