@@ -27503,5 +27503,14 @@
     "name": "Juan Carlos Martinez-Alvarado",
     "result": "none",
     "why": "removal scene on tarmac: two people (ERO officer beside him) plus a figure in the airplane doorway; not a headshot"
+  },
+  "ice.gov/news/releases/ballot-bluff-jamaican-national-pleads-guilty-faking-us-citizenship-order-vote": {
+    "checkedAt": "2026-12-11T19:14:43.630Z",
+    "name": "Cleon Evereth Murray",
+    "result": "held",
+    "file": "ice-20261211-cleon-evereth-murray.jpg",
+    "image": "https://www.ice.gov/sites/default/files/2026-12/261211miami-CleonEverethMurray.jpg",
+    "bytes": 4183,
+    "why": "needs visual check"
   }
 }

@@ -1,10 +1,8 @@
 {
-  "checkedAt": 1797011413849,
-  "checkedAtIso": "2026-12-11T17:50:13.849Z",
+  "checkedAt": 1797016481471,
+  "checkedAtIso": "2026-12-11T19:14:41.471Z",
   "added": [
-    "Gloria Maria Suarez Meza",
-    "Karen Valeria Espinoza Suarez",
-    "Lais Olivetti Silva"
+    "Cleon Evereth Murray"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -15,9 +13,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 167,
+  "scannedReleases": 135,
   "error": null,
-  "note": "Added 3 as approved: Gloria Maria Suarez Meza, Karen Valeria Espinoza Suarez, Lais Olivetti Silva",
+  "note": "Added 1 as approved: Cleon Evereth Murray",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
