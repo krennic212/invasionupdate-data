@@ -1,11 +1,24 @@
 {
-  "checkedAt": 1797016481471,
-  "checkedAtIso": "2026-12-11T19:14:41.471Z",
+  "checkedAt": 1797029728033,
+  "checkedAtIso": "2026-12-11T22:55:28.033Z",
   "added": [
-    "Cleon Evereth Murray"
+    "Halil Delibaslar",
+    "Juan Riquerbin Garcia Rivera",
+    "Helen Yaima Leyva Santiesteban",
+    "Adrian Rafael Pupo Perez",
+    "Hector Adolfo Canales-Carbajal",
+    "Jose Luis Malfavon Lopez",
+    "Jesus Antonio Gomez-Parra",
+    "Juan Carlos Solis-Castillo",
+    "Martin Antonio Hernandez",
+    "Jaime Jaimes-Cruz",
+    "Byron Alfredo Lazaro-Santos",
+    "Babak Bahizad"
   ],
   "addedStatus": "approved",
-  "heldPending": [],
+  "heldPending": [
+    "Babak Bahizad (suspect described as still at large)"
+  ],
   "stageUpdates": [],
   "sameNameReview": {
     "replaced": [],
@@ -13,9 +26,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 135,
+  "scannedReleases": 150,
   "error": null,
-  "note": "Added 1 as approved: Cleon Evereth Murray",
+  "note": "Added 12 as approved: Halil Delibaslar, Juan Riquerbin Garcia Rivera, Helen Yaima Leyva Santiesteban, Adrian Rafael Pupo Perez, Hector Adolfo Canales-Carbajal, Jose Luis Malfavon Lopez, Jesus Antonio Gomez-Parra, Juan Carlos Solis-Castillo, Martin Antonio Hernandez, Jaime Jaimes-Cruz, Byron Alfredo Lazaro-Santos, Babak Bahizad",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

@@ -27512,5 +27512,71 @@
     "image": "https://www.ice.gov/sites/default/files/2026-12/261211miami-CleonEverethMurray.jpg",
     "bytes": 4183,
     "why": "needs visual check"
+  },
+  "dhs.gov/news/2026/12/11/illegal-alien-tries-delay-deportation-flight-fake-bomb-threat": {
+    "checkedAt": "2026-12-11T22:55:29.913Z",
+    "name": "Halil Delibaslar",
+    "result": "none",
+    "why": "no single person-specific image in the release"
+  },
+  "justice.gov/usao-ma/pr/illegal-alien-sentenced-20-years-prison-drug-and-gun-charges": {
+    "checkedAt": "2026-12-11T22:55:30.016Z",
+    "name": "Juan Riquerbin Garcia Rivera",
+    "result": "none",
+    "why": "no single person-specific image in the release"
+  },
+  "justice.gov/usao-ndia/pr/federal-court-appeals-affirms-former-cuban-military-sergeants-fraud-and-money|helen yaima leyva santiesteban": {
+    "checkedAt": "2026-12-11T22:55:30.078Z",
+    "name": "Helen Yaima Leyva Santiesteban",
+    "result": "none",
+    "why": "multi-person release: no image names this person"
+  },
+  "justice.gov/usao-ndia/pr/federal-court-appeals-affirms-former-cuban-military-sergeants-fraud-and-money|adrian rafael pupo perez": {
+    "checkedAt": "2026-12-11T22:55:30.159Z",
+    "name": "Adrian Rafael Pupo Perez",
+    "result": "none",
+    "why": "multi-person release: no image names this person"
+  },
+  "justice.gov/usao-ndin/pr/honduran-national-sentenced-27-months-prison-immigration-offense": {
+    "checkedAt": "2026-12-11T22:55:30.213Z",
+    "name": "Hector Adolfo Canales-Carbajal",
+    "result": "none",
+    "why": "no single person-specific image in the release"
+  },
+  "justice.gov/usao-or/pr/mexico-based-drug-trafficker-sentenced-14-years-federal-prison-distributing": {
+    "checkedAt": "2026-12-11T22:55:30.269Z",
+    "name": "Jose Luis Malfavon Lopez",
+    "result": "none",
+    "why": "no single person-specific image in the release"
+  },
+  "justice.gov/usao-wdtx/pr/federal-prosecutors-add-more-300-immigration-cases-week-western-district-texas|jesus antonio gomez parra": {
+    "checkedAt": "2026-12-11T22:55:30.330Z",
+    "name": "Jesus Antonio Gomez-Parra",
+    "result": "none",
+    "why": "multi-person release: no image names this person"
+  },
+  "justice.gov/usao-wdtx/pr/federal-prosecutors-add-more-300-immigration-cases-week-western-district-texas|juan carlos solis castillo": {
+    "checkedAt": "2026-12-11T22:55:30.392Z",
+    "name": "Juan Carlos Solis-Castillo",
+    "result": "none",
+    "why": "multi-person release: no image names this person"
+  },
+  "justice.gov/usao-wdtx/pr/federal-prosecutors-add-more-300-immigration-cases-week-western-district-texas|martin antonio hernandez": {
+    "checkedAt": "2026-12-11T22:55:30.450Z",
+    "name": "Martin Antonio Hernandez",
+    "result": "none",
+    "why": "multi-person release: no image names this person"
+  },
+  "justice.gov/usao-wdtx/pr/federal-prosecutors-add-more-300-immigration-cases-week-western-district-texas|jaime jaimes cruz": {
+    "checkedAt": "2026-12-11T22:55:30.510Z",
+    "name": "Jaime Jaimes-Cruz",
+    "result": "none",
+    "why": "multi-person release: no image names this person"
+  },
+  "justice.gov/usao-wdtx/pr/federal-prosecutors-add-more-300-immigration-cases-week-western-district-texas|byron alfredo lazaro santos": {
+    "checkedAt": "2026-12-11T22:55:30.566Z",
+    "name": "Byron Alfredo Lazaro-Santos",
+    "result": "none",
+    "why": "multi-person release: no image names this person"
   }
 }
