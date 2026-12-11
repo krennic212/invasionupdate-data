@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-11",
   "windowDays": 7,
-  "total": 167,
+  "total": 183,
   "rows": [
     {
       "id": "x-2130618480735232308-christopher-gonzalez-juis",
@@ -30,6 +30,19 @@
       ]
     },
     {
+      "id": "x-2131458494398394568-marco-munoz-rodriguez",
+      "name": "Marco Munoz-Rodriguez",
+      "when": "11 Dec 2026",
+      "severity": 194,
+      "severityReason": "Rape / sexual assault",
+      "severityCrimes": [
+        "Rape / sexual assault",
+        "Armed robbery / aggravated assault",
+        "Drug possession",
+        "DUI"
+      ]
+    },
+    {
       "id": "ice-20261207-roberto-marroquin-rivera",
       "name": "Roberto Marroquin Rivera",
       "when": "7 Dec 2026",
@@ -53,6 +66,19 @@
       ]
     },
     {
+      "id": "x-2131457207502020977-antonio-lopez",
+      "name": "Antonio Lopez",
+      "when": "11 Dec 2026",
+      "severity": 171,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Weapons",
+        "Assault / battery",
+        "DUI"
+      ]
+    },
+    {
       "id": "x-2129606797644177606-jose-carrillo-mendoza",
       "name": "Jose Carrillo-Mendoza",
       "when": "6 Dec 2026",
@@ -61,6 +87,18 @@
       "severityCrimes": [
         "Murder / manslaughter",
         "Rape / sexual assault"
+      ]
+    },
+    {
+      "id": "x-2131457845069857276-marco-garcia",
+      "name": "Marco Garcia",
+      "when": "11 Dec 2026",
+      "severity": 158,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Weapons",
+        "Drug trafficking"
       ]
     },
     {
@@ -167,6 +205,17 @@
       ]
     },
     {
+      "id": "x-2131515586194665519-brayan-alberto-gonzalez-ruiz",
+      "name": "Brayan Alberto Gonzalez-Ruiz",
+      "when": "11 Dec 2026",
+      "severity": 127,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime",
+        "Burglary / theft"
+      ]
+    },
+    {
       "id": "x-2130740181271769145-daniel-palos-espinoza",
       "name": "Daniel Palos-Espinoza",
       "when": "9 Dec 2026",
@@ -246,52 +295,28 @@
       ]
     },
     {
-      "id": "doj-20261209-tiancheng-liu",
-      "name": "Tiancheng Liu",
-      "when": "9 Dec 2026",
-      "severity": 110,
-      "severityReason": "Kidnapping / human trafficking",
+      "id": "x-2131519026971205822-alexander-gomez-moheno",
+      "name": "Alexander Gomez Moheno",
+      "when": "11 Dec 2026",
+      "severity": 92,
+      "severityReason": "Child sex crime",
       "severityCrimes": [
-        "Kidnapping / human trafficking",
-        "Assault / battery"
-      ]
-    },
-    {
-      "id": "x-2130064778349465950-carlos-alberto-hernandez-nava",
-      "name": "Carlos Alberto Hernandez Nava",
-      "when": "7 Dec 2026",
-      "severity": 110,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Assault / battery"
-      ]
-    },
-    {
-      "id": "x-2130024917626200557-diego-andres-rodriguez-rojas",
-      "name": "Diego Andres Rodriguez-Rojas",
-      "when": "7 Dec 2026",
-      "severity": 110,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Assault / battery"
-      ]
-    },
-    {
-      "id": "x-2130024909191651597-estefania-hernandez-hernandez",
-      "name": "Estefania Hernandez-Hernandez",
-      "when": "7 Dec 2026",
-      "severity": 110,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Assault / battery"
+        "Child sex crime"
       ]
     },
     {
       "id": "x-2131392988496753025-carlos-alexander-jordan",
       "name": "Carlos Alexander Jordan",
+      "when": "11 Dec 2026",
+      "severity": 92,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "x-2131519017076601168-jose-dominguez-rivera",
+      "name": "Jose Dominguez Rivera",
       "when": "11 Dec 2026",
       "severity": 92,
       "severityReason": "Child sex crime",
