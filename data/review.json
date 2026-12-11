@@ -22,7 +22,14 @@
     "status": "pending",
     "holdReason": "not stated to be a non-citizen",
     "reviewReason": "held by guard: not stated to be a non-citizen",
-    "tags": []
+    "tags": [],
+    "sameNameAs": [
+      {
+        "id": "doj-20261210-eric-tano-tataw",
+        "decision": "kept both",
+        "why": "country not stated on both rows"
+      }
+    ]
   },
   {
     "name": "Edgar Moreno Isasaga",
@@ -72,7 +79,14 @@
     "status": "pending",
     "holdReason": "suspect described as still at large",
     "reviewReason": "held by guard: suspect described as still at large",
-    "tags": []
+    "tags": [],
+    "sameNameAs": [
+      {
+        "id": "dhs-20261210-eder-antonio-cruz-nunez",
+        "decision": "kept both",
+        "why": "country not stated on both rows"
+      }
+    ]
   },
   {
     "name": "Leon Orellana",

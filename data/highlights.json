@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-10",
   "windowDays": 7,
-  "total": 195,
+  "total": 157,
   "rows": [
     {
       "id": "x-2130618480735232308-christopher-gonzalez-juis",
@@ -33,17 +33,6 @@
       "id": "ice-20261207-roberto-marroquin-rivera",
       "name": "Roberto Marroquin Rivera",
       "when": "7 Dec 2026",
-      "severity": 182,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime",
-        "Rape / sexual assault"
-      ]
-    },
-    {
-      "id": "x-2128941816258994435-randi-fermin-vasquez-lopez",
-      "name": "Randi Fermin Vasquez-Lopez",
-      "when": "4 Dec 2026",
       "severity": 182,
       "severityReason": "Child sex crime",
       "severityCrimes": [
@@ -156,19 +145,6 @@
       ]
     },
     {
-      "id": "x-2128875222577406301-jorge-huerta-gomez",
-      "name": "Jorge Huerta-Gomez",
-      "when": "4 Dec 2026",
-      "severity": 140,
-      "severityReason": "Weapons",
-      "severityCrimes": [
-        "Weapons",
-        "Assault / battery",
-        "Burglary / theft",
-        "DUI"
-      ]
-    },
-    {
       "id": "x-2130716919707914433-jared-abdiel-sanchez-lopez",
       "name": "Jared Abdiel Sanchez-Lopez",
       "when": "9 Dec 2026",
@@ -214,18 +190,6 @@
       ]
     },
     {
-      "id": "x-2128806529306435771-claudia-y-salinas",
-      "name": "Claudia Y. Salinas",
-      "when": "4 Dec 2026",
-      "severity": 122,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Burglary / theft",
-        "Drug possession"
-      ]
-    },
-    {
       "id": "x-2130720140014788861-estuardo-perez-aguilar",
       "name": "Estuardo Perez-Aguilar",
       "when": "9 Dec 2026",
@@ -234,39 +198,6 @@
       "severityCrimes": [
         "Murder / manslaughter",
         "DUI"
-      ]
-    },
-    {
-      "id": "dhs-20261204-jorge-luis-herrera-erazo",
-      "name": "Jorge Luis Herrera-Erazo",
-      "when": "4 Dec 2026",
-      "severity": 120,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2128941821355073751-gabriel-vasquez-urias-elicio",
-      "name": "Gabriel Vasquez Urias Elicio",
-      "when": "4 Dec 2026",
-      "severity": 117,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime",
-        "DUI"
-      ]
-    },
-    {
-      "id": "x-2129017918117830859-raul-orozco-ramirez",
-      "name": "Raul Orozco-Ramirez",
-      "when": "4 Dec 2026",
-      "severity": 117,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Weapons",
-        "Illegal entry / reentry"
       ]
     },
     {
@@ -290,6 +221,72 @@
       "severityCrimes": [
         "Armed robbery / aggravated assault",
         "Weapons"
+      ]
+    },
+    {
+      "id": "x-2129667199686086878-moussa-titouah",
+      "name": "Moussa Titouah",
+      "when": "6 Dec 2026",
+      "severity": 113,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Weapons"
+      ]
+    },
+    {
+      "id": "doj-20261209-daoming-gao",
+      "name": "Daoming Gao",
+      "when": "9 Dec 2026",
+      "severity": 110,
+      "severityReason": "Kidnapping / human trafficking",
+      "severityCrimes": [
+        "Kidnapping / human trafficking",
+        "Assault / battery"
+      ]
+    },
+    {
+      "id": "doj-20261209-tiancheng-liu",
+      "name": "Tiancheng Liu",
+      "when": "9 Dec 2026",
+      "severity": 110,
+      "severityReason": "Kidnapping / human trafficking",
+      "severityCrimes": [
+        "Kidnapping / human trafficking",
+        "Assault / battery"
+      ]
+    },
+    {
+      "id": "x-2130064778349465950-carlos-alberto-hernandez-nava",
+      "name": "Carlos Alberto Hernandez Nava",
+      "when": "7 Dec 2026",
+      "severity": 110,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Assault / battery"
+      ]
+    },
+    {
+      "id": "x-2130024917626200557-diego-andres-rodriguez-rojas",
+      "name": "Diego Andres Rodriguez-Rojas",
+      "when": "7 Dec 2026",
+      "severity": 110,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Assault / battery"
+      ]
+    },
+    {
+      "id": "x-2130024909191651597-estefania-hernandez-hernandez",
+      "name": "Estefania Hernandez-Hernandez",
+      "when": "7 Dec 2026",
+      "severity": 110,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Assault / battery"
       ]
     },
     {
@@ -353,30 +350,20 @@
       ]
     },
     {
-      "id": "x-2128941813939724683-antonio-rocael-morales-francisco",
-      "name": "Antonio Rocael Morales Francisco",
-      "when": "4 Dec 2026",
-      "severity": 92,
+      "id": "doj-20261210-gustavo-alonso-barron-licerio",
+      "name": "Gustavo Alonso Barron Licerio",
+      "when": "10 Dec 2026",
+      "severity": 83,
       "severityReason": "Child sex crime",
       "severityCrimes": [
         "Child sex crime"
       ]
     },
     {
-      "id": "doj-20261204-daniel-robles-contreras",
-      "name": "Daniel Robles-Contreras",
-      "when": "4 Dec 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "dhs-20261204-felix-fernando-tapia-contreras",
-      "name": "Felix Fernando Tapia-Contreras",
-      "when": "4 Dec 2026",
-      "severity": 92,
+      "id": "cbp-20261210-wilber-antonio-monzon-rodriguez",
+      "name": "Wilber Antonio Monzon Rodriguez",
+      "when": "10 Dec 2026",
+      "severity": 83,
       "severityReason": "Child sex crime",
       "severityCrimes": [
         "Child sex crime"
@@ -406,16 +393,6 @@
       "id": "x-2129244412530078091-ignacio-sanchez-pablo",
       "name": "Ignacio Sanchez-Pablo",
       "when": "5 Dec 2026",
-      "severity": 83,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2128820819044262186-michee-manata",
-      "name": "Michee Manata",
-      "when": "4 Dec 2026",
       "severity": 83,
       "severityReason": "Child sex crime",
       "severityCrimes": [
