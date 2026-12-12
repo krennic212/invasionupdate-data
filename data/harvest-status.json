@@ -1,15 +1,9 @@
 {
-  "checkedAt": 1797034706747,
-  "checkedAtIso": "2026-12-12T00:18:26.747Z",
-  "added": [
-    "Gustavo Jhovany Romo Partida",
-    "Adrian Ivan Nunez-Ibarra",
-    "Guillermo Leyva Maldonado"
-  ],
+  "checkedAt": 1797060957409,
+  "checkedAtIso": "2026-12-12T07:35:57.409Z",
+  "added": [],
   "addedStatus": "approved",
-  "heldPending": [
-    "Guillermo Leyva Maldonado (not stated to be a non-citizen)"
-  ],
+  "heldPending": [],
   "stageUpdates": [],
   "sameNameReview": {
     "replaced": [],
@@ -17,9 +11,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 153,
+  "scannedReleases": 159,
   "error": null,
-  "note": "Added 3 as approved: Gustavo Jhovany Romo Partida, Adrian Ivan Nunez-Ibarra, Guillermo Leyva Maldonado",
+  "note": "No new named people in official releases this run.",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
