@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-11",
   "windowDays": 7,
-  "total": 190,
+  "total": 194,
   "rows": [
     {
       "id": "x-2130618480735232308-christopher-gonzalez-juis",
@@ -250,6 +250,17 @@
       ]
     },
     {
+      "id": "doj-20261211-elmer-vasquez-morales",
+      "name": "Elmer Vasquez-Morales",
+      "when": "11 Dec 2026",
+      "severity": 115,
+      "severityReason": "Attack on police officer",
+      "severityCrimes": [
+        "Attack on police officer",
+        "Assault / battery"
+      ]
+    },
+    {
       "id": "x-2131146943564853686-jose-valle-cortez",
       "name": "Jose Valle-Cortez",
       "when": "10 Dec 2026",
@@ -284,17 +295,6 @@
       ]
     },
     {
-      "id": "doj-20261209-daoming-gao",
-      "name": "Daoming Gao",
-      "when": "9 Dec 2026",
-      "severity": 110,
-      "severityReason": "Kidnapping / human trafficking",
-      "severityCrimes": [
-        "Kidnapping / human trafficking",
-        "Assault / battery"
-      ]
-    },
-    {
       "id": "x-2131519026971205822-alexander-gomez-moheno",
       "name": "Alexander Gomez Moheno",
       "when": "11 Dec 2026",
@@ -307,6 +307,16 @@
     {
       "id": "x-2131392988496753025-carlos-alexander-jordan",
       "name": "Carlos Alexander Jordan",
+      "when": "11 Dec 2026",
+      "severity": 92,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "doj-20261211-hassanbunhussein-abolore-lawal",
+      "name": "Hassanbunhussein Abolore Lawal",
       "when": "11 Dec 2026",
       "severity": 92,
       "severityReason": "Child sex crime",
@@ -438,16 +448,6 @@
       "id": "x-2130367053059989975-kevin-odil-mejia-garcia",
       "name": "Kevin Odil Mejia-Garcia",
       "when": "8 Dec 2026",
-      "severity": 83,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2129244412530078091-ignacio-sanchez-pablo",
-      "name": "Ignacio Sanchez-Pablo",
-      "when": "5 Dec 2026",
       "severity": 83,
       "severityReason": "Child sex crime",
       "severityCrimes": [
