@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "name": "Gustavo Jhovany Romo Partida",
+    "city": "San Diego, CA",
+    "crime": "Charged: On December 6, 2026, Gustavo Jhovany Romo Partida, a Mexican citizen, was arrested and charged with Importation of Controlled Substance.",
+    "usa": "DOJ release Dec 11, 2026: U.S. Attorney’s Office Filed 111 Border-Related Cases This Week",
+    "foreign": "Not stated in post",
+    "picked": "12/11/2026 (DOJ release)",
+    "entered": "Not stated",
+    "office": "TheJusticeDept",
+    "id": "doj-20261211-gustavo-jhovany-romo-partida",
+    "when": "11 Dec 2026",
+    "text": "DOJ Dec 11, 2026, as posted: On December 6, 2026, Gustavo Jhovany Romo Partida, a Mexican citizen, was arrested and charged with Importation of Controlled Substance.",
+    "photo": "",
+    "via": "justice.gov/usao-sdca/pr/us-attorneys-office-filed-111-border-related-cases-week-4",
+    "sourceUrl": "https://www.justice.gov/usao-sdca/pr/us-attorneys-office-filed-111-border-related-cases-week-4",
+    "voting": false,
+    "origin": "Mexico",
+    "confirmedBy": "DOJ",
+    "lat": 32.72,
+    "lon": -117.16
+  },
+  {
+    "name": "Adrian Ivan Nunez-Ibarra",
+    "city": "San Diego, CA",
+    "crime": "Charged: On December 7, 2026, Adrian Ivan Nunez-Ibarra, a Mexican citizen, was arrested and charged with Bringing in Aliens for Financial Gain.",
+    "usa": "DOJ release Dec 11, 2026: U.S. Attorney’s Office Filed 111 Border-Related Cases This Week",
+    "foreign": "Not stated in post",
+    "picked": "12/11/2026 (DOJ release)",
+    "entered": "Not stated",
+    "office": "TheJusticeDept",
+    "id": "doj-20261211-adrian-ivan-nunez-ibarra",
+    "when": "11 Dec 2026",
+    "text": "DOJ Dec 11, 2026, as posted: On December 7, 2026, Adrian Ivan Nunez-Ibarra, a Mexican citizen, was arrested and charged with Bringing in Aliens for Financial Gain.",
+    "photo": "",
+    "via": "justice.gov/usao-sdca/pr/us-attorneys-office-filed-111-border-related-cases-week-4",
+    "sourceUrl": "https://www.justice.gov/usao-sdca/pr/us-attorneys-office-filed-111-border-related-cases-week-4",
+    "voting": false,
+    "origin": "Mexico",
+    "confirmedBy": "DOJ",
+    "lat": 32.72,
+    "lon": -117.16
+  }
+]
