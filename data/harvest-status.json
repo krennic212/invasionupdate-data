@@ -1,19 +1,15 @@
 {
-  "checkedAt": 1797034377538,
-  "checkedAtIso": "2026-12-12T00:12:57.538Z",
+  "checkedAt": 1797034706747,
+  "checkedAtIso": "2026-12-12T00:18:26.747Z",
   "added": [
-    "Jose Ismael Padilla-Alvarez",
-    "Jose Baldemar Flores-Ascencio",
-    "Juan Castillo Velasquez",
-    "Francisco Joel Garcia Farias",
-    "Elmer Vasquez-Morales",
-    "Antonio Bernabe Lopez",
-    "Fredy Rodolfo Valle-Lara",
-    "Wilmer Martinez Varela",
-    "Hassanbunhussein Abolore Lawal"
+    "Gustavo Jhovany Romo Partida",
+    "Adrian Ivan Nunez-Ibarra",
+    "Guillermo Leyva Maldonado"
   ],
   "addedStatus": "approved",
-  "heldPending": [],
+  "heldPending": [
+    "Guillermo Leyva Maldonado (not stated to be a non-citizen)"
+  ],
   "stageUpdates": [],
   "sameNameReview": {
     "replaced": [],
@@ -21,9 +17,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 158,
+  "scannedReleases": 153,
   "error": null,
-  "note": "Added 9 as approved: Jose Ismael Padilla-Alvarez, Jose Baldemar Flores-Ascencio, Juan Castillo Velasquez, Francisco Joel Garcia Farias, Elmer Vasquez-Morales, Antonio Bernabe Lopez, Fredy Rodolfo Valle-Lara, Wilmer Martinez Varela, Hassanbunhussein Abolore Lawal",
+  "note": "Added 3 as approved: Gustavo Jhovany Romo Partida, Adrian Ivan Nunez-Ibarra, Guillermo Leyva Maldonado",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

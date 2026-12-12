@@ -1,23 +1,16 @@
 {
-  "updatedAt": "2026-12-12T00:13:05Z",
-  "rows": 3583,
-  "approved": 3549,
-  "pending": 34,
+  "updatedAt": "2026-12-12T00:18:36Z",
+  "rows": 3586,
+  "approved": 3551,
+  "pending": 35,
   "photos": 1815,
   "reviewRows": 1349,
-  "lastAddedAt": "2026-12-12T00:12:57Z",
-  "lastAddedCount": 9,
+  "lastAddedAt": "2026-12-12T00:18:26Z",
+  "lastAddedCount": 2,
   "lastAdded": [
-    "Jose Ismael Padilla-Alvarez",
-    "Jose Baldemar Flores-Ascencio",
-    "Juan Castillo Velasquez",
-    "Francisco Joel Garcia Farias",
-    "Elmer Vasquez-Morales",
-    "Antonio Bernabe Lopez",
-    "Fredy Rodolfo Valle-Lara",
-    "Wilmer Martinez Varela",
-    "Hassanbunhussein Abolore Lawal"
+    "Gustavo Jhovany Romo Partida",
+    "Adrian Ivan Nunez-Ibarra"
   ],
-  "harvestSha256": "314263bcbd2dcc5dbb22d252036935a954b86f4ba812e3bfc95c494418cc60fa",
+  "harvestSha256": "e48e88b6417ea8402742acae57c1ebfeedfb5bc98abdb0869b8dbced9a1af5a3",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
