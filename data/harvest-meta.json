@@ -1,17 +1,15 @@
 {
-  "updatedAt": "2026-12-12T14:47:56Z",
-  "rows": 3589,
-  "approved": 3554,
+  "updatedAt": "2026-12-12T17:47:48Z",
+  "rows": 3590,
+  "approved": 3555,
   "pending": 35,
   "photos": 1815,
   "reviewRows": 1350,
-  "lastAddedAt": "2026-12-12T14:47:55Z",
-  "lastAddedCount": 3,
+  "lastAddedAt": "2026-12-12T17:47:46Z",
+  "lastAddedCount": 1,
   "lastAdded": [
-    "Dalia Zepeda",
-    "Kevon Michael Beckford",
-    "Arturo Castro Zavaleta"
+    "Pedro Bernabe Rios"
   ],
-  "harvestSha256": "91bee96a731df7860fe86631bef2adc7eb415935ac232b65658aed145bd2af11",
+  "harvestSha256": "7f990334dba82f635c4401ef4c3e09809a7a9b9eb4a8f964e61333fffaabd92e",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
