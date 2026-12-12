@@ -1,16 +1,17 @@
 {
-  "updatedAt": "2026-12-12T00:18:36Z",
-  "rows": 3586,
-  "approved": 3551,
+  "updatedAt": "2026-12-12T14:47:56Z",
+  "rows": 3589,
+  "approved": 3554,
   "pending": 35,
   "photos": 1815,
-  "reviewRows": 1349,
-  "lastAddedAt": "2026-12-12T00:18:26Z",
-  "lastAddedCount": 2,
+  "reviewRows": 1350,
+  "lastAddedAt": "2026-12-12T14:47:55Z",
+  "lastAddedCount": 3,
   "lastAdded": [
-    "Gustavo Jhovany Romo Partida",
-    "Adrian Ivan Nunez-Ibarra"
+    "Dalia Zepeda",
+    "Kevon Michael Beckford",
+    "Arturo Castro Zavaleta"
   ],
-  "harvestSha256": "e48e88b6417ea8402742acae57c1ebfeedfb5bc98abdb0869b8dbced9a1af5a3",
+  "harvestSha256": "91bee96a731df7860fe86631bef2adc7eb415935ac232b65658aed145bd2af11",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
