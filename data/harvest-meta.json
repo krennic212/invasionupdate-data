@@ -1,15 +1,19 @@
 {
-  "updatedAt": "2026-12-12T19:11:22Z",
-  "rows": 3590,
-  "approved": 3555,
+  "updatedAt": "2026-12-12T22:53:47Z",
+  "rows": 3595,
+  "approved": 3560,
   "pending": 35,
   "photos": 1836,
   "reviewRows": 1350,
-  "lastAddedAt": "2026-12-12T17:47:46Z",
-  "lastAddedCount": 1,
+  "lastAddedAt": "2026-12-12T22:53:46Z",
+  "lastAddedCount": 5,
   "lastAdded": [
-    "Pedro Bernabe Rios"
+    "Gabriel Perez-Espinoza",
+    "Salah Salem Sarsour",
+    "Daniel Dominguez-Rodriguez",
+    "Florin Duduianu",
+    "Juan Ramirez Roseo"
   ],
-  "harvestSha256": "e93c9e2e4ceacf01e59edb5a4df6860b46f69aa286bfc0fb49404ce2ffc8037c",
+  "harvestSha256": "52971cfd5a78054cf685c18e30f321555ac0ed25f1b03beaf68eb5cd7b2dcfae",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

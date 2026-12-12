@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-12",
   "windowDays": 7,
-  "total": 199,
+  "total": 203,
   "rows": [
     {
       "id": "x-2130618480735232308-christopher-gonzalez-juis",
@@ -182,6 +182,18 @@
       ]
     },
     {
+      "id": "x-2131813835354857970-juan-ramirez-roseo",
+      "name": "Juan Ramirez Roseo",
+      "when": "12 Dec 2026",
+      "severity": 140,
+      "severityReason": "Rape / sexual assault",
+      "severityCrimes": [
+        "Rape / sexual assault",
+        "Assault / battery",
+        "DUI"
+      ]
+    },
+    {
       "id": "ice-20261207-jesus-ignacio-vitervo-rayo",
       "name": "Jesus Ignacio Vitervo-Rayo",
       "when": "7 Dec 2026",
@@ -281,17 +293,6 @@
         "Weapons",
         "Assault / battery",
         "Drug possession"
-      ]
-    },
-    {
-      "id": "x-2130801599681540111-lucio-tomar",
-      "name": "Lucio Tomar",
-      "when": "9 Dec 2026",
-      "severity": 113,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Weapons"
       ]
     },
     {
