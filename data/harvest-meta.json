@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-12T17:47:48Z",
+  "updatedAt": "2026-12-12T19:11:22Z",
   "rows": 3590,
   "approved": 3555,
   "pending": 35,
-  "photos": 1815,
+  "photos": 1836,
   "reviewRows": 1350,
   "lastAddedAt": "2026-12-12T17:47:46Z",
   "lastAddedCount": 1,
   "lastAdded": [
     "Pedro Bernabe Rios"
   ],
-  "harvestSha256": "7f990334dba82f635c4401ef4c3e09809a7a9b9eb4a8f964e61333fffaabd92e",
+  "harvestSha256": "e93c9e2e4ceacf01e59edb5a4df6860b46f69aa286bfc0fb49404ce2ffc8037c",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
