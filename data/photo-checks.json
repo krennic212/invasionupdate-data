@@ -27851,5 +27851,56 @@
     "image": "https://pbs.twimg.com/media/HZR80lhXcAAEjfE?format=jpg&name=orig",
     "bytes": 35904,
     "reviewed": "Viewed image: one adult man in navy shirt against plain wall, no text, no other people"
+  },
+  "x.com/erosanfrancisco/status/2131813835354857970": {
+    "checkedAt": "2026-12-13T19:09:28.392Z",
+    "name": "Juan Ramirez Roseo",
+    "result": "photo",
+    "file": "x-2131813835354857970-juan-ramirez-roseo.jpg",
+    "image": "https://pbs.twimg.com/media/HZNl06TWIAAORPi?format=png&name=orig",
+    "bytes": 7424,
+    "reviewed": "Viewed image: single booking photo of one adult man with mustache in dark hoodie against block wall; no text, no other faces"
+  },
+  "x.com/erolosangeles/status/2131841518105157675": {
+    "checkedAt": "2026-12-13T19:09:29.111Z",
+    "name": "Florin Duduianu",
+    "result": "photo",
+    "file": "x-2131841518105157675-florin-duduianu.jpg",
+    "image": "https://pbs.twimg.com/media/HZR9D_2XUAAR2NJ?format=png&name=orig",
+    "bytes": 19646,
+    "reviewed": "Viewed image: single booking photo of one bearded adult man in gray sweatshirt against block wall; no text, no other faces"
+  },
+  "x.com/eroneworleans/status/2131851835824546230": {
+    "checkedAt": "2026-12-13T19:09:29.631Z",
+    "name": "Daniel Dominguez-Rodriguez",
+    "result": "photo",
+    "file": "x-2131851835824546230-daniel-dominguez-rodriguez.jpg",
+    "image": "https://pbs.twimg.com/media/HY8nStxXcAA6mTL?format=png&name=orig",
+    "bytes": 13451,
+    "reviewed": "Viewed image: single booking photo of one adult man in dark hoodie in a DHS office; no text card, no other faces"
+  },
+  "x.com/eroseattle/status/2131871724081930309": {
+    "checkedAt": "2026-12-13T19:09:29.927Z",
+    "name": "Gabriel Perez-Espinoza",
+    "result": "none",
+    "why": "graphic card (Worst of the Worst text card), not a plain photo"
+  },
+  "x.com/erolosangeles/status/2132143510052544743": {
+    "checkedAt": "2026-12-13T19:09:30.557Z",
+    "name": "Bruno De Jesus Alvarez",
+    "result": "photo",
+    "file": "x-2132143510052544743-bruno-de-jesus-alvarez.jpg",
+    "image": "https://pbs.twimg.com/media/HZR9XiEXgAAIDv8?format=png&name=orig",
+    "bytes": 7228,
+    "reviewed": "Viewed image: single booking photo of one adult man in dark sweater against block wall; no text, no other faces"
+  },
+  "x.com/eroneworleans/status/2132156593928302599": {
+    "checkedAt": "2026-12-13T19:09:30.973Z",
+    "name": "Oscar Rolando Castillo-Gonzales",
+    "result": "photo",
+    "file": "x-2132156593928302599-oscar-rolando-castillo-gonzales.jpg",
+    "image": "https://pbs.twimg.com/media/HY8oKqWXgAAGtng?format=png&name=orig",
+    "bytes": 10042,
+    "reviewed": "Viewed image: single booking photo of one adult man in dark jacket against plain wall; no text, no other faces"
   }
 }

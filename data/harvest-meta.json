@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-13T17:48:47Z",
+  "updatedAt": "2026-12-13T19:09:31Z",
   "rows": 3597,
   "approved": 3562,
   "pending": 35,
-  "photos": 1836,
+  "photos": 1841,
   "reviewRows": 1350,
   "lastAddedAt": "2026-12-13T17:48:45Z",
   "lastAddedCount": 2,
@@ -11,6 +11,6 @@
     "Oscar Rolando Castillo-Gonzales",
     "Bruno De Jesus Alvarez"
   ],
-  "harvestSha256": "6c22cd1f37131cf1f41f967640642e5ccc5c010d26e376c38c698a80cf314d1d",
+  "harvestSha256": "e2d26b2da24828b30c7114679af364becfd25e2fc51bae505965593665eb5acc",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
