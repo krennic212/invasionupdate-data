@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-14T17:54:21Z",
+  "updatedAt": "2026-12-14T19:05:30Z",
   "rows": 3603,
   "approved": 3568,
   "pending": 35,
-  "photos": 1841,
+  "photos": 1845,
   "reviewRows": 1350,
   "lastAddedAt": "2026-12-14T17:54:20Z",
   "lastAddedCount": 3,
@@ -12,6 +12,6 @@
     "Francisca Vargas De Poncelis",
     "Dennis Factor Velasquez"
   ],
-  "harvestSha256": "d658ad51aaea2d26bc7ad2613d9c0a7b26d3827890bdf772f82c62b2e3fb7e8e",
+  "harvestSha256": "88480b367ec2beea76e042ddc3607db5b9e17f963e38171ae7bb560a3268a669",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

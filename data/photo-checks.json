@@ -27902,5 +27902,53 @@
     "image": "https://pbs.twimg.com/media/HY8oKqWXgAAGtng?format=png&name=orig",
     "bytes": 10042,
     "reviewed": "Viewed image: single booking photo of one adult man in dark jacket against plain wall; no text, no other faces"
+  },
+  "x.com/erosanfrancisco/status/2132177229979566439": {
+    "checkedAt": "2026-12-14T19:05:27.873Z",
+    "name": "Erick Josue Rosales-Chajon",
+    "result": "photo",
+    "file": "x-2132177229979566439-erick-josue-rosales-chajon.jpg",
+    "image": "https://pbs.twimg.com/media/HZNl9gKWoAAxJKR?format=png&name=orig",
+    "bytes": 8675,
+    "reviewed": "Viewed image: single photo of one adult man in a dark tank top seated in a vehicle back seat; no text card, no other faces"
+  },
+  "x.com/eroseattle/status/2132234112488689722": {
+    "checkedAt": "2026-12-14T19:05:28.147Z",
+    "name": "Angel Mendieta-Farfan",
+    "result": "none",
+    "why": "graphic card (Worst of the Worst text card), not a plain photo"
+  },
+  "x.com/eroboston/status/2132436999696941488": {
+    "checkedAt": "2026-12-14T19:05:28.712Z",
+    "name": "Richard Smith",
+    "result": "photo",
+    "file": "x-2132436999696941488-richard-smith.jpg",
+    "image": "https://pbs.twimg.com/media/HZfwDkUWEAAC4D7?format=png&name=orig",
+    "bytes": 6524,
+    "reviewed": "Viewed image: single headshot of one adult man with long locs against plain wall; no text, no other faces"
+  },
+  "x.com/erowashington/status/2132496562169552909": {
+    "checkedAt": "2026-12-14T19:05:28.959Z",
+    "name": "Dennis Factor Velasquez",
+    "result": "none",
+    "why": "graphic card with text (country, crimes, arrest place, name), not a plain photo"
+  },
+  "x.com/erolosangeles/status/2132497238668787996": {
+    "checkedAt": "2026-12-14T19:05:29.612Z",
+    "name": "Francisca Vargas De Poncelis",
+    "result": "photo",
+    "file": "x-2132497238668787996-francisca-vargas-de-poncelis.jpg",
+    "image": "https://pbs.twimg.com/media/HZgmQDOXQAAGoAK?format=jpg&name=orig",
+    "bytes": 41933,
+    "reviewed": "Viewed image: single booking photo of one adult woman in black sweater and pink turtleneck against plain wall; no text, no other faces"
+  },
+  "x.com/dhsgov/status/2132515883171905587": {
+    "checkedAt": "2026-12-14T19:05:30.126Z",
+    "name": "Juan Pablo Rivera-Escobedo",
+    "result": "photo",
+    "file": "x-2132515883171905587-juan-pablo-rivera-escobedo.jpg",
+    "image": "https://pbs.twimg.com/media/HZg35ORXQAAx2m3?format=jpg&name=orig",
+    "bytes": 14696,
+    "reviewed": "Viewed both images: image 1 is a single booking photo of one adult man against plain wall, no text, no other faces (used); image 2 is an arrest scene with blurred face and officers' hands (not used)"
   }
 }
