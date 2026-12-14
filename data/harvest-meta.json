@@ -1,15 +1,17 @@
 {
-  "updatedAt": "2026-12-14T14:53:02Z",
-  "rows": 3600,
-  "approved": 3565,
+  "updatedAt": "2026-12-14T17:54:21Z",
+  "rows": 3603,
+  "approved": 3568,
   "pending": 35,
   "photos": 1841,
   "reviewRows": 1350,
-  "lastAddedAt": "2026-12-14T14:53:01Z",
-  "lastAddedCount": 1,
+  "lastAddedAt": "2026-12-14T17:54:20Z",
+  "lastAddedCount": 3,
   "lastAdded": [
-    "Richard Smith"
+    "Juan Pablo Rivera-Escobedo",
+    "Francisca Vargas De Poncelis",
+    "Dennis Factor Velasquez"
   ],
-  "harvestSha256": "2150129b50e54c8de5154c7e0c3c6dec3570f998b3dfcc0c29bc5abe53ae33fa",
+  "harvestSha256": "d658ad51aaea2d26bc7ad2613d9c0a7b26d3827890bdf772f82c62b2e3fb7e8e",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-14",
   "windowDays": 7,
-  "total": 153,
+  "total": 156,
   "rows": [
     {
       "id": "x-2130618480735232308-christopher-gonzalez-juis",
@@ -28,6 +28,19 @@
         "Armed robbery / aggravated assault",
         "Drug possession",
         "DUI"
+      ]
+    },
+    {
+      "id": "x-2132515883171905587-juan-pablo-rivera-escobedo",
+      "name": "Juan Pablo Rivera-Escobedo",
+      "when": "14 Dec 2026",
+      "severity": 180,
+      "severityReason": "Fraud (incl. voter fraud)",
+      "severityCrimes": [
+        "Fraud (incl. voter fraud)",
+        "Weapons",
+        "Drug trafficking",
+        "Burglary / theft"
       ]
     },
     {
@@ -274,17 +287,6 @@
       "id": "x-2130740187047006397-juan-silva-rodriguez",
       "name": "Juan Silva Rodriguez",
       "when": "9 Dec 2026",
-      "severity": 105,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Burglary / theft"
-      ]
-    },
-    {
-      "id": "x-2130400623312896429-roman-sanchez-madrigal",
-      "name": "Roman Sanchez-Madrigal",
-      "when": "8 Dec 2026",
       "severity": 105,
       "severityReason": "Armed robbery / aggravated assault",
       "severityCrimes": [
