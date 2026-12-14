@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-14",
   "windowDays": 7,
-  "total": 156,
+  "total": 169,
   "rows": [
     {
       "id": "x-2130618480735232308-christopher-gonzalez-juis",
@@ -54,6 +54,17 @@
         "Weapons",
         "Assault / battery",
         "DUI"
+      ]
+    },
+    {
+      "id": "x-2132555724693942616-wesley-silva-barbosa",
+      "name": "Wesley Silva-Barbosa",
+      "when": "14 Dec 2026",
+      "severity": 165,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter",
+        "Armed robbery / aggravated assault"
       ]
     },
     {
@@ -161,6 +172,17 @@
       ]
     },
     {
+      "id": "x-2132587931818975545-gerardo-garcia-valencia",
+      "name": "Gerardo Garcia-Valencia",
+      "when": "14 Dec 2026",
+      "severity": 130,
+      "severityReason": "Rape / sexual assault",
+      "severityCrimes": [
+        "Rape / sexual assault",
+        "Assault / battery"
+      ]
+    },
+    {
       "id": "x-2131515586194665519-brayan-alberto-gonzalez-ruiz",
       "name": "Brayan Alberto Gonzalez-Ruiz",
       "when": "11 Dec 2026",
@@ -251,6 +273,17 @@
       ]
     },
     {
+      "id": "x-2132587944410034285-angel-daniel-meza-ponce",
+      "name": "Angel Daniel Meza-Ponce",
+      "when": "14 Dec 2026",
+      "severity": 110,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Assault / battery"
+      ]
+    },
+    {
       "id": "doj-20261209-daoming-gao",
       "name": "Daoming Gao",
       "when": "9 Dec 2026",
@@ -262,36 +295,13 @@
       ]
     },
     {
-      "id": "doj-20261209-tiancheng-liu",
-      "name": "Tiancheng Liu",
-      "when": "9 Dec 2026",
-      "severity": 110,
-      "severityReason": "Kidnapping / human trafficking",
+      "id": "x-2132587937028002207-santos-perez-correa",
+      "name": "Santos Perez Correa",
+      "when": "14 Dec 2026",
+      "severity": 92,
+      "severityReason": "Child sex crime",
       "severityCrimes": [
-        "Kidnapping / human trafficking",
-        "Assault / battery"
-      ]
-    },
-    {
-      "id": "doj-20261211-juan-riquerbin-garcia-rivera",
-      "name": "Juan Riquerbin Garcia Rivera",
-      "when": "11 Dec 2026",
-      "severity": 105,
-      "severityReason": "Weapons",
-      "severityCrimes": [
-        "Weapons",
-        "Drug trafficking"
-      ]
-    },
-    {
-      "id": "x-2130740187047006397-juan-silva-rodriguez",
-      "name": "Juan Silva Rodriguez",
-      "when": "9 Dec 2026",
-      "severity": 105,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Burglary / theft"
+        "Child sex crime"
       ]
     },
     {
