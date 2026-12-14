@@ -1,16 +1,15 @@
 {
-  "updatedAt": "2026-12-13T22:51:42Z",
-  "rows": 3599,
-  "approved": 3564,
+  "updatedAt": "2026-12-14T14:53:02Z",
+  "rows": 3600,
+  "approved": 3565,
   "pending": 35,
   "photos": 1841,
   "reviewRows": 1350,
-  "lastAddedAt": "2026-12-13T22:51:40Z",
-  "lastAddedCount": 2,
+  "lastAddedAt": "2026-12-14T14:53:01Z",
+  "lastAddedCount": 1,
   "lastAdded": [
-    "Angel Mendieta-Farfan",
-    "Erick Josue Rosales-Chajon"
+    "Richard Smith"
   ],
-  "harvestSha256": "0a4ea04a67b3ac18559f41601059b74973da6c1f6ee976eaa1c2cc9ca59d6723",
+  "harvestSha256": "2150129b50e54c8de5154c7e0c3c6dec3570f998b3dfcc0c29bc5abe53ae33fa",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
