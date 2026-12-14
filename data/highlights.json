@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-14",
   "windowDays": 7,
-  "total": 169,
+  "total": 183,
   "rows": [
     {
       "id": "x-2130618480735232308-christopher-gonzalez-juis",
@@ -41,6 +41,18 @@
         "Weapons",
         "Drug trafficking",
         "Burglary / theft"
+      ]
+    },
+    {
+      "id": "dhs-20261214-carlos-diaz-galvin",
+      "name": "Carlos Diaz-Galvin",
+      "when": "14 Dec 2026",
+      "severity": 175,
+      "severityReason": "Violent crime against a child",
+      "severityCrimes": [
+        "Violent crime against a child",
+        "Weapons",
+        "Assault / battery"
       ]
     },
     {
@@ -284,14 +296,23 @@
       ]
     },
     {
-      "id": "doj-20261209-daoming-gao",
-      "name": "Daoming Gao",
-      "when": "9 Dec 2026",
-      "severity": 110,
-      "severityReason": "Kidnapping / human trafficking",
+      "id": "dhs-20261214-david-roque-flores",
+      "name": "David Roque-Flores",
+      "when": "14 Dec 2026",
+      "severity": 92,
+      "severityReason": "Child sex crime",
       "severityCrimes": [
-        "Kidnapping / human trafficking",
-        "Assault / battery"
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "dhs-20261214-hector-cruz-machado",
+      "name": "Hector Cruz-Machado",
+      "when": "14 Dec 2026",
+      "severity": 92,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
       ]
     },
     {
