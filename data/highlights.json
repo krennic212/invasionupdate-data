@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-13",
   "windowDays": 7,
-  "total": 201,
+  "total": 152,
   "rows": [
     {
       "id": "x-2130618480735232308-christopher-gonzalez-juis",
@@ -18,18 +18,6 @@
       ]
     },
     {
-      "id": "dhs-20261207-gerald-anthony-king",
-      "name": "Gerald Anthony King",
-      "when": "7 Dec 2026",
-      "severity": 235,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter",
-        "Attempted murder",
-        "Weapons"
-      ]
-    },
-    {
       "id": "x-2131458494398394568-marco-munoz-rodriguez",
       "name": "Marco Munoz-Rodriguez",
       "when": "11 Dec 2026",
@@ -40,29 +28,6 @@
         "Armed robbery / aggravated assault",
         "Drug possession",
         "DUI"
-      ]
-    },
-    {
-      "id": "ice-20261207-roberto-marroquin-rivera",
-      "name": "Roberto Marroquin Rivera",
-      "when": "7 Dec 2026",
-      "severity": 182,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime",
-        "Rape / sexual assault"
-      ]
-    },
-    {
-      "id": "x-2130067393518964826-miguel-silva",
-      "name": "Miguel Silva",
-      "when": "7 Dec 2026",
-      "severity": 175,
-      "severityReason": "Violent crime against a child",
-      "severityCrimes": [
-        "Violent crime against a child",
-        "Weapons",
-        "Assault / battery"
       ]
     },
     {
@@ -88,17 +53,6 @@
         "Armed robbery / aggravated assault",
         "Weapons",
         "Drug trafficking"
-      ]
-    },
-    {
-      "id": "x-2130055973226115108-odalis-antonio-fernandez-rodriguez",
-      "name": "Odalis Antonio Fernandez Rodriguez",
-      "when": "7 Dec 2026",
-      "severity": 156,
-      "severityReason": "Attack on police officer",
-      "severityCrimes": [
-        "Attack on police officer",
-        "Attempted murder"
       ]
     },
     {
@@ -183,32 +137,9 @@
       ]
     },
     {
-      "id": "ice-20261207-jesus-ignacio-vitervo-rayo",
-      "name": "Jesus Ignacio Vitervo-Rayo",
-      "when": "7 Dec 2026",
-      "severity": 140,
-      "severityReason": "Violent crime against a child",
-      "severityCrimes": [
-        "Violent crime against a child",
-        "Assault / battery",
-        "Burglary / theft"
-      ]
-    },
-    {
       "id": "x-2130716919707914433-jared-abdiel-sanchez-lopez",
       "name": "Jared Abdiel Sanchez-Lopez",
       "when": "9 Dec 2026",
-      "severity": 132,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime",
-        "Assault / battery"
-      ]
-    },
-    {
-      "id": "x-2130024855844082134-magdaleno-villanueva-torres",
-      "name": "Magdaleno Villanueva-Torres",
-      "when": "7 Dec 2026",
       "severity": 132,
       "severityReason": "Child sex crime",
       "severityCrimes": [
@@ -296,6 +227,72 @@
       ]
     },
     {
+      "id": "x-2130801599681540111-lucio-tomar",
+      "name": "Lucio Tomar",
+      "when": "9 Dec 2026",
+      "severity": 113,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Weapons"
+      ]
+    },
+    {
+      "id": "doj-20261209-daoming-gao",
+      "name": "Daoming Gao",
+      "when": "9 Dec 2026",
+      "severity": 110,
+      "severityReason": "Kidnapping / human trafficking",
+      "severityCrimes": [
+        "Kidnapping / human trafficking",
+        "Assault / battery"
+      ]
+    },
+    {
+      "id": "doj-20261209-tiancheng-liu",
+      "name": "Tiancheng Liu",
+      "when": "9 Dec 2026",
+      "severity": 110,
+      "severityReason": "Kidnapping / human trafficking",
+      "severityCrimes": [
+        "Kidnapping / human trafficking",
+        "Assault / battery"
+      ]
+    },
+    {
+      "id": "doj-20261211-juan-riquerbin-garcia-rivera",
+      "name": "Juan Riquerbin Garcia Rivera",
+      "when": "11 Dec 2026",
+      "severity": 105,
+      "severityReason": "Weapons",
+      "severityCrimes": [
+        "Weapons",
+        "Drug trafficking"
+      ]
+    },
+    {
+      "id": "x-2130740187047006397-juan-silva-rodriguez",
+      "name": "Juan Silva Rodriguez",
+      "when": "9 Dec 2026",
+      "severity": 105,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Burglary / theft"
+      ]
+    },
+    {
+      "id": "x-2130400623312896429-roman-sanchez-madrigal",
+      "name": "Roman Sanchez-Madrigal",
+      "when": "8 Dec 2026",
+      "severity": 105,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Burglary / theft"
+      ]
+    },
+    {
       "id": "x-2131519026971205822-alexander-gomez-moheno",
       "name": "Alexander Gomez Moheno",
       "when": "11 Dec 2026",
@@ -369,46 +366,6 @@
       "id": "x-2130740192877429163-viater-twiringiyimana",
       "name": "Viater Twiringiyimana",
       "when": "9 Dec 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2130024847350874253-carlos-arturo-alvarez-sauceda",
-      "name": "Carlos Arturo Alvarez-Sauceda",
-      "when": "7 Dec 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2130024876991992189-saul-tair-ramirez-tolentino",
-      "name": "Saul Tair Ramirez-Tolentino",
-      "when": "7 Dec 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2130064780958544014-uriel-salazar-ortiz",
-      "name": "Uriel Salazar Ortiz",
-      "when": "7 Dec 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "doj-20261207-yoandris-hose-ruiz-bello",
-      "name": "Yoandris Hose Ruiz Bello",
-      "when": "7 Dec 2026",
       "severity": 92,
       "severityReason": "Child sex crime",
       "severityCrimes": [
