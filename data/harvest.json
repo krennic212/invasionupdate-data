@@ -65,7 +65,8 @@
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "tags": []
+    "tags": [],
+    "aka": "Alvory Carolina Chavez-Ramos"
   },
   {
     "name": "Jorge Mejias",
@@ -2799,41 +2800,6 @@
     "priorConvictions": null,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZSpSQDXUAImhrP?format=jpg&name=orig"
-  },
-  {
-    "name": "Alvory Carolina Chavez-Ramos",
-    "city": "Not stated",
-    "crime": "Arrested: @EROChicago arrested Alvory Carolina Chavez-Ramos, a criminal illegal alien from Guatemala.",
-    "usa": "ICE X post Dec 11, 2026 (@EROChicago)",
-    "foreign": "Not stated in post",
-    "picked": "12/11/2026 (@EROChicago post)",
-    "entered": "Not stated",
-    "office": "EROChicago",
-    "id": "x-2131518422202864034-alvory-carolina-chavez-ramos",
-    "when": "11 Dec 2026",
-    "severity": 86,
-    "severityReason": "Murder / manslaughter",
-    "severityCrimes": [
-      "Murder / manslaughter"
-    ],
-    "text": "@EROChicago Dec 11, 2026, as posted: @EROChicago arrested Alvory Carolina Chavez-Ramos, a criminal illegal alien from Guatemala. She served jail time after being convicted of felony involuntary manslaughter of a newborn & concealment of homicidal death, and will be held in ICE custody pending immigration proceedings",
-    "photo": "https://krennic212.github.io/invasionupdate-data/photos/x-2131518422202864034-alvory-carolina-chavez-ramos.jpg",
-    "via": "@EROChicago 2131518422202864034",
-    "sourceUrl": "https://x.com/EROChicago/status/2131518422202864034",
-    "voting": false,
-    "origin": "Guatemala",
-    "confirmedBy": "ICE",
-    "lat": null,
-    "lon": null,
-    "status": "approved",
-    "tags": [],
-    "priorArrests": null,
-    "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
-    "priorReleases": null,
-    "priorConvictions": null,
-    "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HZSsoR6WsAEScGL?format=png&name=orig"
   },
   {
     "name": "Jose Hernandez-Monzalvo",

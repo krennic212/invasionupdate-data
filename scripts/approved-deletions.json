@@ -68,5 +68,12 @@
     "approvedBy": "Krennic",
     "approvedAt": "2026-12-01T18:30:00-06:00",
     "reason": "Duplicate cleanup under Krennic's Nov 24, 2026 standing order (name/duplicate cleanups without asking). Same person and incident as live row dhs-20261112-jose-juan-garnica-naranjo (Mexican national who dragged an ICE officer with his vehicle during a Nov 10 Chicago Heights traffic stop; DHS release Nov 12, 2026). Kept the official DHS release row (full name, city, prior removals) with aka \"Jose Garnica-Naranjo\"."
+  },
+  {
+    "id": "x-2131518422202864034-alvory-carolina-chavez-ramos",
+    "name": "Alvory Carolina Chavez-Ramos",
+    "approvedBy": "Krennic",
+    "approvedAt": "2026-12-14T18:30:00-06:00",
+    "reason": "Duplicate cleanup under Krennic's Nov 24, 2026 standing order (name/duplicate cleanups without asking; \"remove duplicates, keep newer item if more detailed\"). Same person and case as live row dhs-20261214-alvory-chavez-ramos (Guatemalan, ICE Chicago arrest, involuntary manslaughter of a family member/newborn and concealment of homicidal death, Cook County IL; DHS Worst of the Worst release Dec 14, 2026). Kept the newer official DHS release row (conviction, city) with aka \"Alvory Carolina Chavez-Ramos\"."
   }
 ]
