@@ -1411,5 +1411,27 @@
     "people": [],
     "text": "TheJusticeDept 10 Dec 2026, as posted: Homeland Security Task Force investigation leads to charges against eight defendants in Operation Mall Madness DALLAS — United States Attorney Ryan Raybould announced today that eight defendants have been charged in separate federal cases stemming from Operation Mall Madness, a coordinated law enforcement initiative targeting drug trafficking and illegal firearm possession in the Dallas area. Named operation. Posted count not stated in this text. Do not invent one.",
     "operation": true
+  },
+  {
+    "id": "op-thejusticedept-20261214-operation-dystopia",
+    "name": "Operation Dystopia",
+    "when": "14 Dec 2026",
+    "place": "Not stated",
+    "posted": null,
+    "sourceUrl": "https://www.justice.gov/usao-id/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
+    "people": [],
+    "text": "TheJusticeDept 14 Dec 2026, as posted: “Operation Dystopia shows that when international partners work together, we can impose real cost on cyber criminals. Named operation. Posted count not stated in this text. Do not invent one.",
+    "operation": true
+  },
+  {
+    "id": "op-thejusticedept-20261213-operation-belt-fed-christmas",
+    "name": "Operation Belt-Fed Christmas",
+    "when": "13 Dec 2026",
+    "place": "Not stated",
+    "posted": null,
+    "sourceUrl": "https://www.justice.gov/usao-az/pr/20-indicted-homeland-security-task-forces-operation-belt-fed-christmas-resulting",
+    "people": [],
+    "text": "TheJusticeDept 13 Dec 2026, as posted: 20 Indicted in Homeland Security Task Force's Operation Belt-Fed Christmas, Resulting in Takedown of Network Responsible for Smuggling Hundreds of Firearms to Mexico PHOENIX, Ariz. Named operation. Posted count not stated in this text. Do not invent one.",
+    "operation": true
   }
 ]
