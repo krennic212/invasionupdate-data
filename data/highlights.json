@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-14",
   "windowDays": 7,
-  "total": 183,
+  "total": 163,
   "rows": [
     {
       "id": "x-2130618480735232308-christopher-gonzalez-juis",
@@ -134,18 +134,6 @@
       "severityCrimes": [
         "Murder / manslaughter",
         "Drug trafficking"
-      ]
-    },
-    {
-      "id": "x-2130452447894163854-angel-carbajal",
-      "name": "Angel Carbajal",
-      "when": "8 Dec 2026",
-      "severity": 144,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter",
-        "Assault / battery",
-        "DUI"
       ]
     },
     {
@@ -296,6 +284,17 @@
       ]
     },
     {
+      "id": "doj-20261209-daoming-gao",
+      "name": "Daoming Gao",
+      "when": "9 Dec 2026",
+      "severity": 110,
+      "severityReason": "Kidnapping / human trafficking",
+      "severityCrimes": [
+        "Kidnapping / human trafficking",
+        "Assault / battery"
+      ]
+    },
+    {
       "id": "dhs-20261214-david-roque-flores",
       "name": "David Roque-Flores",
       "when": "14 Dec 2026",
@@ -406,6 +405,86 @@
       ]
     },
     {
+      "id": "doj-20261214-edgar-moises-sanchez-ojeda",
+      "name": "Edgar Moises Sanchez-Ojeda",
+      "when": "14 Dec 2026",
+      "severity": 83,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "doj-20261214-erick-daniel-jaimes-torres",
+      "name": "Erick Daniel Jaimes Torres",
+      "when": "14 Dec 2026",
+      "severity": 83,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "doj-20261214-erwin-leonardo-palacios-castillo",
+      "name": "Erwin Leonardo Palacios-Castillo",
+      "when": "14 Dec 2026",
+      "severity": 83,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "doj-20261214-griesmary-vaamonde-camejo",
+      "name": "Griesmary Vaamonde Camejo",
+      "when": "14 Dec 2026",
+      "severity": 83,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "doj-20261214-harrison-aguirre-fajardo",
+      "name": "Harrison Aguirre Fajardo",
+      "when": "14 Dec 2026",
+      "severity": 83,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "doj-20261214-luis-adrian-caraballoladino",
+      "name": "Luis Adrian Caraballoladino",
+      "when": "14 Dec 2026",
+      "severity": 83,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "doj-20261214-willfer-arnalde-mendoza-perez",
+      "name": "Willfer Arnalde Mendoza-Perez",
+      "when": "14 Dec 2026",
+      "severity": 83,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "doj-20261214-yigneidy-naileth-monges-machado",
+      "name": "Yigneidy Naileth Monges Machado",
+      "when": "14 Dec 2026",
+      "severity": 83,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
       "id": "x-2132234112488689722-angel-mendieta-farfan",
       "name": "Angel Mendieta-Farfan",
       "when": "13 Dec 2026",
@@ -439,16 +518,6 @@
       "id": "doj-20261210-zuoyo-wu",
       "name": "Zuoyo Wu",
       "when": "10 Dec 2026",
-      "severity": 83,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2130367053059989975-kevin-odil-mejia-garcia",
-      "name": "Kevin Odil Mejia-Garcia",
-      "when": "8 Dec 2026",
       "severity": 83,
       "severityReason": "Child sex crime",
       "severityCrimes": [
