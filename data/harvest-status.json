@@ -1,9 +1,17 @@
 {
-  "checkedAt": 1797335872291,
-  "checkedAtIso": "2026-12-15T11:57:52.291Z",
+  "checkedAt": 1797375035327,
+  "checkedAtIso": "2026-12-15T22:50:35.328Z",
   "added": [
-    "Operation Dystopia (operation, not a person)",
-    "Operation Belt-Fed Christmas (operation, not a person)"
+    "Carlos Jose Chicas",
+    "Em Van Nguyen",
+    "Jesus Davila-Rodriguez",
+    "Noe Montalbo-Hernandez",
+    "Daniel Eduardo Lopez-Hernandez",
+    "Olamide Shanu",
+    "Wilfredo Portillo Aguirre",
+    "Edwin Antonio Pacheco-Rivera",
+    "Juan Capulin-Martinez",
+    "Jesus Eden Marin Garcia"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -14,9 +22,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 155,
+  "scannedReleases": 136,
   "error": null,
-  "note": "Added 2 as approved: Operation Dystopia (operation, not a person), Operation Belt-Fed Christmas (operation, not a person)",
+  "note": "Added 10 as approved: Carlos Jose Chicas, Em Van Nguyen, Jesus Davila-Rodriguez, Noe Montalbo-Hernandez, Daniel Eduardo Lopez-Hernandez, Olamide Shanu, Wilfredo Portillo Aguirre, Edwin Antonio Pacheco-Rivera, Juan Capulin-Martinez, Jesus Eden Marin Garcia",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

@@ -1,15 +1,24 @@
 {
-  "updatedAt": "2026-12-15T22:49:11Z",
-  "rows": 3661,
-  "approved": 3626,
+  "updatedAt": "2026-12-15T22:50:43Z",
+  "rows": 3671,
+  "approved": 3636,
   "pending": 35,
   "photos": 1856,
   "reviewRows": 1351,
-  "lastAddedAt": "2026-12-15T22:49:09Z",
-  "lastAddedCount": 1,
+  "lastAddedAt": "2026-12-15T22:50:35Z",
+  "lastAddedCount": 10,
   "lastAdded": [
-    "Miguel Camacho-Ramon"
+    "Carlos Jose Chicas",
+    "Em Van Nguyen",
+    "Jesus Davila-Rodriguez",
+    "Noe Montalbo-Hernandez",
+    "Daniel Eduardo Lopez-Hernandez",
+    "Olamide Shanu",
+    "Wilfredo Portillo Aguirre",
+    "Edwin Antonio Pacheco-Rivera",
+    "Juan Capulin-Martinez",
+    "Jesus Eden Marin Garcia"
   ],
-  "harvestSha256": "de03352d7cbb1659cffdaa7005efc190d3dc5fb1ecd13b4715e723b216900895",
+  "harvestSha256": "1d0f6fa585bab27e6200a5db34fe6db5b3b7afb054cd38e25551e7003c4292ba",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

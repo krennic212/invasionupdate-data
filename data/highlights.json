@@ -1,8 +1,22 @@
 {
   "asOf": "2026-12-15",
   "windowDays": 7,
-  "total": 171,
+  "total": 180,
   "rows": [
+    {
+      "id": "dhs-20261215-carlos-jose-chicas",
+      "name": "Carlos Jose Chicas",
+      "when": "15 Dec 2026",
+      "severity": 342,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter",
+        "Rape / sexual assault",
+        "Kidnapping / human trafficking",
+        "Assault / battery",
+        "Burglary / theft"
+      ]
+    },
     {
       "id": "x-2130618480735232308-christopher-gonzalez-juis",
       "name": "Christopher Gonzalez-Juis",
@@ -228,6 +242,17 @@
       ]
     },
     {
+      "id": "dhs-20261215-jesus-davila-rodriguez",
+      "name": "Jesus Davila-Rodriguez",
+      "when": "15 Dec 2026",
+      "severity": 121,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Assault / battery"
+      ]
+    },
+    {
       "id": "x-2130720140014788861-estuardo-perez-aguilar",
       "name": "Estuardo Perez-Aguilar",
       "when": "9 Dec 2026",
@@ -270,28 +295,6 @@
         "Weapons",
         "Assault / battery",
         "Drug possession"
-      ]
-    },
-    {
-      "id": "x-2130801599681540111-lucio-tomar",
-      "name": "Lucio Tomar",
-      "when": "9 Dec 2026",
-      "severity": 113,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Weapons"
-      ]
-    },
-    {
-      "id": "x-2132587944410034285-angel-daniel-meza-ponce",
-      "name": "Angel Daniel Meza-Ponce",
-      "when": "14 Dec 2026",
-      "severity": 110,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Assault / battery"
       ]
     },
     {
