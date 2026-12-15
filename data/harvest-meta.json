@@ -1,16 +1,15 @@
 {
-  "updatedAt": "2026-12-15T19:07:23Z",
-  "rows": 3651,
-  "approved": 3616,
+  "updatedAt": "2026-12-15T22:49:11Z",
+  "rows": 3661,
+  "approved": 3626,
   "pending": 35,
   "photos": 1856,
   "reviewRows": 1351,
-  "lastAddedAt": "2026-12-15T14:57:05Z",
-  "lastAddedCount": 2,
+  "lastAddedAt": "2026-12-15T22:49:09Z",
+  "lastAddedCount": 1,
   "lastAdded": [
-    "Claudia Okal",
-    "Esteban Hernandez-Juarez"
+    "Miguel Camacho-Ramon"
   ],
-  "harvestSha256": "6075cbf7e78eea344631ec8ccce286f4d8cc8cae8d3d2f36fdbf910a671a7ed5",
+  "harvestSha256": "de03352d7cbb1659cffdaa7005efc190d3dc5fb1ecd13b4715e723b216900895",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
