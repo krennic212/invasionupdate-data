@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-15",
   "windowDays": 7,
-  "total": 163,
+  "total": 165,
   "rows": [
     {
       "id": "x-2130618480735232308-christopher-gonzalez-juis",
@@ -77,6 +77,17 @@
       "severityCrimes": [
         "Murder / manslaughter",
         "Armed robbery / aggravated assault"
+      ]
+    },
+    {
+      "id": "x-2132663907307213189-esteban-hernandez-juarez",
+      "name": "Esteban Hernandez-Juarez",
+      "when": "14 Dec 2026",
+      "severity": 159,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter",
+        "Kidnapping / human trafficking"
       ]
     },
     {
@@ -280,17 +291,6 @@
       "severityReason": "Armed robbery / aggravated assault",
       "severityCrimes": [
         "Armed robbery / aggravated assault",
-        "Assault / battery"
-      ]
-    },
-    {
-      "id": "doj-20261209-daoming-gao",
-      "name": "Daoming Gao",
-      "when": "9 Dec 2026",
-      "severity": 110,
-      "severityReason": "Kidnapping / human trafficking",
-      "severityCrimes": [
-        "Kidnapping / human trafficking",
         "Assault / battery"
       ]
     },

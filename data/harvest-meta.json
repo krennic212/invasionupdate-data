@@ -1,29 +1,16 @@
 {
-  "updatedAt": "2026-12-15T00:19:38Z",
-  "rows": 3649,
-  "approved": 3614,
+  "updatedAt": "2026-12-15T14:57:07Z",
+  "rows": 3651,
+  "approved": 3616,
   "pending": 35,
   "photos": 1844,
   "reviewRows": 1351,
-  "lastAddedAt": "2026-12-15T00:19:30Z",
-  "lastAddedCount": 15,
+  "lastAddedAt": "2026-12-15T14:57:05Z",
+  "lastAddedCount": 2,
   "lastAdded": [
-    "Marcos Rodriguez-Sanchez",
-    "Deneiker Ramon Sanchez-Baracho",
-    "Edison J. Inozoa-Navarro",
-    "Artemio Hernandez",
-    "Dani Duvan Cordoba Munoz",
-    "Harrison Aguirre Fajardo",
-    "Edgar Moises Sanchez-Ojeda",
-    "Willfer Arnalde Mendoza-Perez",
-    "Erwin Leonardo Palacios-Castillo",
-    "Yigneidy Naileth Monges Machado",
-    "Erick Daniel Jaimes Torres",
-    "Luis Adrian Caraballoladino",
-    "Griesmary Vaamonde Camejo",
-    "Jesus Cervantes-Vasquez",
-    "Francisco Enrique Gonzalez-Hernandez"
+    "Claudia Okal",
+    "Esteban Hernandez-Juarez"
   ],
-  "harvestSha256": "9e259400cf4674752f607c18daba760c1c49b8d051ec6a5910ad5c6fa139f9b2",
+  "harvestSha256": "caefadeebac6d4311e75d5dea9a5f60ba8082a8820df39ddfe1304e1aefc5e31",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
