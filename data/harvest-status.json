@@ -1,9 +1,12 @@
 {
-  "checkedAt": 1797405693621,
-  "checkedAtIso": "2026-12-16T07:21:33.621Z",
+  "checkedAt": 1797445987240,
+  "checkedAtIso": "2026-12-16T18:33:07.240Z",
   "added": [
-    "Francisco Javier Chacoa-Pineda",
-    "Operation False Haven (operation, not a person)"
+    "Hiteshkumar Patel",
+    "Hector Hugo Alvarez Avila",
+    "Khayyam Arif Oglu Farajov",
+    "Cayetano De Jesus Molina-Mendez",
+    "Operation Mas Lechuga (operation, not a person)"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -16,7 +19,7 @@
   "sentToReview": [],
   "scannedReleases": 136,
   "error": null,
-  "note": "Added 2 as approved: Francisco Javier Chacoa-Pineda, Operation False Haven (operation, not a person)",
+  "note": "Added 5 as approved: Hiteshkumar Patel, Hector Hugo Alvarez Avila, Khayyam Arif Oglu Farajov, Cayetano De Jesus Molina-Mendez, Operation Mas Lechuga (operation, not a person)",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

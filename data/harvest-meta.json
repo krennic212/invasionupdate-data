@@ -1,15 +1,18 @@
 {
-  "updatedAt": "2026-12-16T07:21:39Z",
-  "rows": 3672,
-  "approved": 3637,
+  "updatedAt": "2026-12-16T18:33:16Z",
+  "rows": 3676,
+  "approved": 3641,
   "pending": 35,
   "photos": 1856,
   "reviewRows": 1351,
-  "lastAddedAt": "2026-12-16T07:21:33Z",
-  "lastAddedCount": 1,
+  "lastAddedAt": "2026-12-16T18:33:07Z",
+  "lastAddedCount": 4,
   "lastAdded": [
-    "Francisco Javier Chacoa-Pineda"
+    "Hiteshkumar Patel",
+    "Hector Hugo Alvarez Avila",
+    "Khayyam Arif Oglu Farajov",
+    "Cayetano De Jesus Molina-Mendez"
   ],
-  "harvestSha256": "1fa7366b040d46bbeff5dc8cbc59ba451307f975665204e912236078ecef3841",
+  "harvestSha256": "b6f7914addf7671b8b32f92b7228828f5134d47938d56f72367d0488225060d0",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
