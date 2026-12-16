@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "windowDays": 7,
-  "total": 180,
+  "total": 141,
   "rows": [
     {
       "id": "dhs-20261215-carlos-jose-chicas",
@@ -15,20 +15,6 @@
         "Kidnapping / human trafficking",
         "Assault / battery",
         "Burglary / theft"
-      ]
-    },
-    {
-      "id": "x-2130618480735232308-christopher-gonzalez-juis",
-      "name": "Christopher Gonzalez-Juis",
-      "when": "9 Dec 2026",
-      "severity": 248,
-      "severityReason": "Attempted murder",
-      "severityCrimes": [
-        "Attempted murder",
-        "Armed robbery / aggravated assault",
-        "Weapons",
-        "Burglary / theft",
-        "Drug possession"
       ]
     },
     {
@@ -117,18 +103,6 @@
       ]
     },
     {
-      "id": "x-2130740174355308822-carlos-merlos-ortiz",
-      "name": "Carlos Merlos Ortiz",
-      "when": "9 Dec 2026",
-      "severity": 155,
-      "severityReason": "Rape / sexual assault",
-      "severityCrimes": [
-        "Rape / sexual assault",
-        "Fraud (incl. voter fraud)",
-        "Illegal entry / reentry"
-      ]
-    },
-    {
       "id": "x-2131759331372593414-kevon-michael-beckford",
       "name": "Kevon Michael Beckford",
       "when": "12 Dec 2026",
@@ -137,40 +111,6 @@
       "severityCrimes": [
         "Rape / sexual assault",
         "Violent crime against a child"
-      ]
-    },
-    {
-      "id": "dhs-20261209-brayan-fernando-seija-quevedo",
-      "name": "Brayan Fernando Seija-Quevedo",
-      "when": "9 Dec 2026",
-      "severity": 152,
-      "severityReason": "Kidnapping / human trafficking",
-      "severityCrimes": [
-        "Kidnapping / human trafficking",
-        "Armed robbery / aggravated assault"
-      ]
-    },
-    {
-      "id": "x-2130720132800356490-roberto-gonzalez-carlos",
-      "name": "Roberto Gonzalez-Carlos",
-      "when": "9 Dec 2026",
-      "severity": 145,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter",
-        "Drug trafficking"
-      ]
-    },
-    {
-      "id": "x-2130681400944918863-carlos-cisneros-diaz",
-      "name": "Carlos Cisneros-Diaz",
-      "when": "9 Dec 2026",
-      "severity": 141,
-      "severityReason": "Kidnapping / human trafficking",
-      "severityCrimes": [
-        "Kidnapping / human trafficking",
-        "Armed robbery / aggravated assault",
-        "Illegal entry / reentry"
       ]
     },
     {
@@ -183,17 +123,6 @@
         "Rape / sexual assault",
         "Assault / battery",
         "DUI"
-      ]
-    },
-    {
-      "id": "x-2130716919707914433-jared-abdiel-sanchez-lopez",
-      "name": "Jared Abdiel Sanchez-Lopez",
-      "when": "9 Dec 2026",
-      "severity": 132,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime",
-        "Assault / battery"
       ]
     },
     {
@@ -219,29 +148,6 @@
       ]
     },
     {
-      "id": "x-2130740181271769145-daniel-palos-espinoza",
-      "name": "Daniel Palos-Espinoza",
-      "when": "9 Dec 2026",
-      "severity": 125,
-      "severityReason": "Rape / sexual assault",
-      "severityCrimes": [
-        "Rape / sexual assault",
-        "Drug possession",
-        "Illegal entry / reentry"
-      ]
-    },
-    {
-      "id": "doj-20261209-rosmery-yambiel-castillo-fonseca",
-      "name": "Rosmery Yambiel Castillo Fonseca",
-      "when": "9 Dec 2026",
-      "severity": 125,
-      "severityReason": "Alien smuggling",
-      "severityCrimes": [
-        "Alien smuggling",
-        "Fraud (incl. voter fraud)"
-      ]
-    },
-    {
       "id": "dhs-20261215-jesus-davila-rodriguez",
       "name": "Jesus Davila-Rodriguez",
       "when": "15 Dec 2026",
@@ -250,17 +156,6 @@
       "severityCrimes": [
         "Armed robbery / aggravated assault",
         "Assault / battery"
-      ]
-    },
-    {
-      "id": "x-2130720140014788861-estuardo-perez-aguilar",
-      "name": "Estuardo Perez-Aguilar",
-      "when": "9 Dec 2026",
-      "severity": 120,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter",
-        "DUI"
       ]
     },
     {
@@ -295,6 +190,102 @@
         "Weapons",
         "Assault / battery",
         "Drug possession"
+      ]
+    },
+    {
+      "id": "x-2132587944410034285-angel-daniel-meza-ponce",
+      "name": "Angel Daniel Meza-Ponce",
+      "when": "14 Dec 2026",
+      "severity": 110,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Assault / battery"
+      ]
+    },
+    {
+      "id": "x-2132587955516518856-enrique-cuatlapantzi-cruz",
+      "name": "Enrique Cuatlapantzi Cruz",
+      "when": "14 Dec 2026",
+      "severity": 105,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Burglary / theft"
+      ]
+    },
+    {
+      "id": "dhs-20261214-jose-luis-sandoval-miranda",
+      "name": "Jose Luis Sandoval-Miranda",
+      "when": "14 Dec 2026",
+      "severity": 105,
+      "severityReason": "Weapons",
+      "severityCrimes": [
+        "Weapons",
+        "Drug trafficking"
+      ]
+    },
+    {
+      "id": "dhs-20261214-yuniel-sardinas-zulueta",
+      "name": "Yuniel Sardinas-Zulueta",
+      "when": "14 Dec 2026",
+      "severity": 105,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Burglary / theft"
+      ]
+    },
+    {
+      "id": "doj-20261211-juan-riquerbin-garcia-rivera",
+      "name": "Juan Riquerbin Garcia Rivera",
+      "when": "11 Dec 2026",
+      "severity": 105,
+      "severityReason": "Weapons",
+      "severityCrimes": [
+        "Weapons",
+        "Drug trafficking"
+      ]
+    },
+    {
+      "id": "dhs-20261214-alvory-chavez-ramos",
+      "name": "Alvory Chavez-Ramos",
+      "when": "14 Dec 2026",
+      "severity": 95,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter"
+      ]
+    },
+    {
+      "id": "dhs-20261214-carlos-martinez-gonzalez",
+      "name": "Carlos Martinez-Gonzalez",
+      "when": "14 Dec 2026",
+      "severity": 95,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter"
+      ]
+    },
+    {
+      "id": "dhs-20261214-jorge-mejias",
+      "name": "Jorge Mejias",
+      "when": "14 Dec 2026",
+      "severity": 95,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter"
+      ]
+    },
+    {
+      "id": "x-2131112378872008923-james-lamptey",
+      "name": "James Lamptey",
+      "when": "10 Dec 2026",
+      "severity": 95,
+      "severityReason": "Fraud (incl. voter fraud)",
+      "severityCrimes": [
+        "Fraud (incl. voter fraud)",
+        "Burglary / theft"
       ]
     },
     {
@@ -391,26 +382,6 @@
       "id": "x-2131392988496753025-renson-stanley-aguilar-madrid",
       "name": "Renson Stanley Aguilar-Madrid",
       "when": "11 Dec 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2130720152895529085-fernando-lopez-cruz",
-      "name": "Fernando Lopez-Cruz",
-      "when": "9 Dec 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2130740192877429163-viater-twiringiyimana",
-      "name": "Viater Twiringiyimana",
-      "when": "9 Dec 2026",
       "severity": 92,
       "severityReason": "Child sex crime",
       "severityCrimes": [

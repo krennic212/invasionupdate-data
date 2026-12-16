@@ -1,17 +1,9 @@
 {
-  "checkedAt": 1797375035327,
-  "checkedAtIso": "2026-12-15T22:50:35.328Z",
+  "checkedAt": 1797405693621,
+  "checkedAtIso": "2026-12-16T07:21:33.621Z",
   "added": [
-    "Carlos Jose Chicas",
-    "Em Van Nguyen",
-    "Jesus Davila-Rodriguez",
-    "Noe Montalbo-Hernandez",
-    "Daniel Eduardo Lopez-Hernandez",
-    "Olamide Shanu",
-    "Wilfredo Portillo Aguirre",
-    "Edwin Antonio Pacheco-Rivera",
-    "Juan Capulin-Martinez",
-    "Jesus Eden Marin Garcia"
+    "Francisco Javier Chacoa-Pineda",
+    "Operation False Haven (operation, not a person)"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -24,7 +16,7 @@
   "sentToReview": [],
   "scannedReleases": 136,
   "error": null,
-  "note": "Added 10 as approved: Carlos Jose Chicas, Em Van Nguyen, Jesus Davila-Rodriguez, Noe Montalbo-Hernandez, Daniel Eduardo Lopez-Hernandez, Olamide Shanu, Wilfredo Portillo Aguirre, Edwin Antonio Pacheco-Rivera, Juan Capulin-Martinez, Jesus Eden Marin Garcia",
+  "note": "Added 2 as approved: Francisco Javier Chacoa-Pineda, Operation False Haven (operation, not a person)",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

@@ -1433,5 +1433,18 @@
     "people": [],
     "text": "TheJusticeDept 13 Dec 2026, as posted: 20 Indicted in Homeland Security Task Force's Operation Belt-Fed Christmas, Resulting in Takedown of Network Responsible for Smuggling Hundreds of Firearms to Mexico PHOENIX, Ariz. Named operation. Posted count not stated in this text. Do not invent one.",
     "operation": true
+  },
+  {
+    "id": "op-thejusticedept-20261215-operation-false-haven",
+    "name": "Operation False Haven",
+    "when": "15 Dec 2026",
+    "place": "Not stated",
+    "posted": null,
+    "sourceUrl": "https://www.justice.gov/usao-ednc/pr/illegal-alien-venezuelan-child-molester-sentenced-immigration-fraud",
+    "people": [
+      "doj-20261215-francisco-javier-chacoa-pineda"
+    ],
+    "text": "TheJusticeDept 15 Dec 2026, as posted: ICE ERO officers investigated the case as part of Operation False Haven, an ongoing initiative designed to target child molesters and other egregious felons who fraudulently obtain immigration benefits. Named operation. Posted count not stated in this text. Do not invent one.",
+    "operation": true
   }
 ]
