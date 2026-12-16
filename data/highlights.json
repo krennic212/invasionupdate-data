@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-16",
   "windowDays": 7,
-  "total": 145,
+  "total": 151,
   "rows": [
     {
       "id": "dhs-20261215-carlos-jose-chicas",
@@ -114,6 +114,17 @@
       ]
     },
     {
+      "id": "dhs-20261216-julio-esau-avalos-alvarado",
+      "name": "Julio Esau Avalos-Alvarado",
+      "when": "16 Dec 2026",
+      "severity": 147,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime",
+        "Weapons"
+      ]
+    },
+    {
       "id": "x-2131813835354857970-juan-ramirez-roseo",
       "name": "Juan Ramirez Roseo",
       "when": "12 Dec 2026",
@@ -145,6 +156,17 @@
       "severityCrimes": [
         "Child sex crime",
         "Burglary / theft"
+      ]
+    },
+    {
+      "id": "doj-20261216-yuniel-lima-santos",
+      "name": "Yuniel Lima-Santos",
+      "when": "16 Dec 2026",
+      "severity": 125,
+      "severityReason": "Alien smuggling",
+      "severityCrimes": [
+        "Alien smuggling",
+        "Fraud (incl. voter fraud)"
       ]
     },
     {
@@ -260,29 +282,9 @@
       ]
     },
     {
-      "id": "dhs-20261214-alvory-chavez-ramos",
-      "name": "Alvory Chavez-Ramos",
-      "when": "14 Dec 2026",
-      "severity": 95,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter"
-      ]
-    },
-    {
-      "id": "dhs-20261214-carlos-martinez-gonzalez",
-      "name": "Carlos Martinez-Gonzalez",
-      "when": "14 Dec 2026",
-      "severity": 95,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter"
-      ]
-    },
-    {
-      "id": "dhs-20261214-jorge-mejias",
-      "name": "Jorge Mejias",
-      "when": "14 Dec 2026",
+      "id": "dhs-20261216-esteban-macuil-manchia",
+      "name": "Esteban Macuil-Manchia",
+      "when": "16 Dec 2026",
       "severity": 95,
       "severityReason": "Murder / manslaughter",
       "severityCrimes": [

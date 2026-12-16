@@ -1459,5 +1459,35 @@
     ],
     "text": "TheJusticeDept 16 Dec 2026, as posted: ” This prosecution is part of Operation Mas Lechuga, a component of the Homeland Security Task Force (HSTF) established under Executive Order 14159, Protecting the American People Against Invasion. Named operation. Posted count not stated in this text. Do not invent one.",
     "operation": true
+  },
+  {
+    "id": "op-dhsgov-20261216-317",
+    "name": "DHSgov Houston operation",
+    "when": "16 Dec 2026",
+    "place": "Not stated",
+    "posted": 317,
+    "unnamed": 307,
+    "sourceUrl": "https://www.dhs.gov/news/2026/12/16/dhs-and-doj-announce-lawsuit-against-sanctuary-politicians-houston-texas-over",
+    "people": [
+      "dhs-20261216-arturo-hernandez-loredo",
+      "dhs-20261216-jesus-antonio-mancilla-hernandez",
+      "dhs-20261216-jesus-flores-perez",
+      "dhs-20261216-jose-alfredo-vasquez-garza",
+      "dhs-20261216-edwin-maldonado-funez"
+    ],
+    "text": "DHSgov 16 Dec 2026, as posted: Of that amount, 51,317 aliens were arrested in the Houston area of responsibility – accounting for more than one-fourth of the entire state. 317 total, 10 named on their own rows, 307 unnamed counted here.",
+    "heads": 307,
+    "operation": true
+  },
+  {
+    "id": "op-thejusticedept-20261216-operation-concho-valley",
+    "name": "Operation Concho Valley",
+    "when": "16 Dec 2026",
+    "place": "Not stated",
+    "posted": null,
+    "sourceUrl": "https://www.justice.gov/usao-ndtx/pr/homeland-security-task-force-final-operation-concho-valley-defendant-convicted-trial",
+    "people": [],
+    "text": "TheJusticeDept 16 Dec 2026, as posted: Homeland Security Task Force: Final Operation Concho Valley defendant convicted at trial for role in methamphetamine trafficking conspiracy SAN ANGELO, Texas — United States Attorney Ryan Raybould announced that a federal jury convicted Jeannetta Antonetta James Dec. Named operation. Posted count not stated in this text. Do not invent one.",
+    "operation": true
   }
 ]
