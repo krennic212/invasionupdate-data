@@ -378,8 +378,7 @@
     "confirmedBy": "DOJ",
     "lat": 36.17,
     "lon": -115.14,
-    "status": "pending",
-    "holdReason": "not stated to be a non-citizen",
+    "status": "approved",
     "tags": [
       "Gang",
       "MS-13"

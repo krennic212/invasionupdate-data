@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-17T00:16:28Z",
+  "updatedAt": "2026-12-17T00:18:04Z",
   "rows": 3708,
-  "approved": 3672,
-  "pending": 36,
+  "approved": 3673,
+  "pending": 35,
   "photos": 1856,
   "reviewRows": 1351,
   "lastAddedAt": "2026-12-17T00:16:17Z",
-  "lastAddedCount": 17,
+  "lastAddedCount": 18,
   "lastAdded": [
     "Cristina Gutierrez",
     "Lei Ye",
@@ -15,6 +15,7 @@
     "Zeno Higgs",
     "Merito Panigua Vincente",
     "Luis Reynaldo Reyes-Castillo",
+    "David Arturo Perez-Manchame",
     "Joel Vargas-Escobar",
     "Luis Armando Soto Avila",
     "Roberto Temoxtle-Garcia",
@@ -26,6 +27,6 @@
     "Plutarco Angulo Aguirre",
     "Mario Garcia Escobedo"
   ],
-  "harvestSha256": "88fbf592bc7daa4420c36f441bc47e2075d19f5d6bd0cdecb86e0ff187cd5795",
+  "harvestSha256": "e392303fe3a0e458006c5e9ff43b66e4dd7b92a036056ce77882aca38682b9a1",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
