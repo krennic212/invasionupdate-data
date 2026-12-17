@@ -1,7 +1,11 @@
 {
-  "checkedAt": 1797466736451,
-  "checkedAtIso": "2026-12-17T00:18:56.451Z",
-  "added": [],
+  "checkedAt": 1797532464440,
+  "checkedAtIso": "2026-12-17T18:34:24.441Z",
+  "added": [
+    "Amrinder Singh",
+    "JOEL ALBERTO HENRIQUEZ-HERRERA",
+    "David Martinez-Cerezo"
+  ],
   "addedStatus": "approved",
   "heldPending": [],
   "stageUpdates": [],
@@ -11,9 +15,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 159,
+  "scannedReleases": 144,
   "error": null,
-  "note": "No new named people in official releases this run.",
+  "note": "Added 3 as approved: Amrinder Singh, JOEL ALBERTO HENRIQUEZ-HERRERA, David Martinez-Cerezo",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
