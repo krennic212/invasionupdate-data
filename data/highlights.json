@@ -1,8 +1,22 @@
 {
   "asOf": "2026-12-16",
   "windowDays": 7,
-  "total": 134,
+  "total": 135,
   "rows": [
+    {
+      "id": "doj-20261216-david-arturo-perez-manchame",
+      "name": "David Arturo Perez-Manchame",
+      "when": "16 Dec 2026",
+      "severity": 409,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter",
+        "Child sex crime",
+        "Attempted murder",
+        "Kidnapping / human trafficking",
+        "Weapons"
+      ]
+    },
     {
       "id": "doj-20261216-joel-vargas-escobar",
       "name": "Joel Vargas-Escobar",
@@ -288,17 +302,6 @@
       "severityCrimes": [
         "Armed robbery / aggravated assault",
         "Assault / battery"
-      ]
-    },
-    {
-      "id": "x-2132587955516518856-enrique-cuatlapantzi-cruz",
-      "name": "Enrique Cuatlapantzi Cruz",
-      "when": "14 Dec 2026",
-      "severity": 105,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Burglary / theft"
       ]
     },
     {
