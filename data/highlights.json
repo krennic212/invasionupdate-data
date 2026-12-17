@@ -1,8 +1,36 @@
 {
   "asOf": "2026-12-16",
   "windowDays": 7,
-  "total": 118,
+  "total": 134,
   "rows": [
+    {
+      "id": "doj-20261216-joel-vargas-escobar",
+      "name": "Joel Vargas-Escobar",
+      "when": "16 Dec 2026",
+      "severity": 409,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter",
+        "Child sex crime",
+        "Attempted murder",
+        "Kidnapping / human trafficking",
+        "Weapons"
+      ]
+    },
+    {
+      "id": "doj-20261216-luis-reynaldo-reyes-castillo",
+      "name": "Luis Reynaldo Reyes-Castillo",
+      "when": "16 Dec 2026",
+      "severity": 409,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter",
+        "Child sex crime",
+        "Attempted murder",
+        "Kidnapping / human trafficking",
+        "Weapons"
+      ]
+    },
     {
       "id": "dhs-20261215-carlos-jose-chicas",
       "name": "Carlos Jose Chicas",
@@ -15,6 +43,31 @@
         "Kidnapping / human trafficking",
         "Assault / battery",
         "Burglary / theft"
+      ]
+    },
+    {
+      "id": "ice-20261216-plutarco-angulo-aguirre",
+      "name": "Plutarco Angulo Aguirre",
+      "when": "16 Dec 2026",
+      "severity": 242,
+      "severityReason": "Kidnapping / human trafficking",
+      "severityCrimes": [
+        "Kidnapping / human trafficking",
+        "Armed robbery / aggravated assault",
+        "Weapons",
+        "Burglary / theft"
+      ]
+    },
+    {
+      "id": "doj-20261215-jose-bilmar-cantarero-benitez",
+      "name": "Jose Bilmar Cantarero-Benitez",
+      "when": "15 Dec 2026",
+      "severity": 198,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter",
+        "Armed robbery / aggravated assault",
+        "Weapons"
       ]
     },
     {
@@ -122,6 +175,18 @@
       "severityCrimes": [
         "Child sex crime",
         "Weapons"
+      ]
+    },
+    {
+      "id": "doj-20261215-adin-aman-cantarero-benitez",
+      "name": "Adin Aman Cantarero-Benitez",
+      "when": "15 Dec 2026",
+      "severity": 140,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter",
+        "Weapons",
+        "Illegal entry / reentry"
       ]
     },
     {
@@ -234,59 +299,6 @@
       "severityCrimes": [
         "Armed robbery / aggravated assault",
         "Burglary / theft"
-      ]
-    },
-    {
-      "id": "dhs-20261214-jose-luis-sandoval-miranda",
-      "name": "Jose Luis Sandoval-Miranda",
-      "when": "14 Dec 2026",
-      "severity": 105,
-      "severityReason": "Weapons",
-      "severityCrimes": [
-        "Weapons",
-        "Drug trafficking"
-      ]
-    },
-    {
-      "id": "dhs-20261214-yuniel-sardinas-zulueta",
-      "name": "Yuniel Sardinas-Zulueta",
-      "when": "14 Dec 2026",
-      "severity": 105,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Burglary / theft"
-      ]
-    },
-    {
-      "id": "doj-20261211-juan-riquerbin-garcia-rivera",
-      "name": "Juan Riquerbin Garcia Rivera",
-      "when": "11 Dec 2026",
-      "severity": 105,
-      "severityReason": "Weapons",
-      "severityCrimes": [
-        "Weapons",
-        "Drug trafficking"
-      ]
-    },
-    {
-      "id": "dhs-20261216-esteban-macuil-manchia",
-      "name": "Esteban Macuil-Manchia",
-      "when": "16 Dec 2026",
-      "severity": 95,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter"
-      ]
-    },
-    {
-      "id": "dhs-20261214-alvory-chavez-ramos",
-      "name": "Alvory Chavez-Ramos",
-      "when": "14 Dec 2026",
-      "severity": 95,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter"
       ]
     },
     {

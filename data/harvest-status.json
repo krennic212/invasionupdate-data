@@ -1,9 +1,25 @@
 {
-  "checkedAt": 1797466175696,
-  "checkedAtIso": "2026-12-17T00:09:35.696Z",
+  "checkedAt": 1797466577073,
+  "checkedAtIso": "2026-12-17T00:16:17.074Z",
   "added": [
-    "Juan Carlos Orellana-Erazo",
-    "Oswaldo Ajqui-Ruiz"
+    "Cristina Gutierrez",
+    "Lei Ye",
+    "Adin Aman Cantarero-Benitez",
+    "Jose Bilmar Cantarero-Benitez",
+    "Zeno Higgs",
+    "Merito Panigua Vincente",
+    "Luis Reynaldo Reyes-Castillo",
+    "David Arturo Perez-Manchame",
+    "Joel Vargas-Escobar",
+    "Luis Armando Soto Avila",
+    "Roberto Temoxtle-Garcia",
+    "Britduer Paz-Silva",
+    "Elvin Isaac Vega-Zuniga",
+    "Sandro Perugorria Luna",
+    "Marco Ramirez",
+    "Serger Jimenez-Arias",
+    "Plutarco Angulo Aguirre",
+    "Mario Garcia Escobedo"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -16,7 +32,7 @@
   "sentToReview": [],
   "scannedReleases": 159,
   "error": null,
-  "note": "Added 2 as approved: Juan Carlos Orellana-Erazo, Oswaldo Ajqui-Ruiz",
+  "note": "Added 18 as approved: Cristina Gutierrez, Lei Ye, Adin Aman Cantarero-Benitez, Jose Bilmar Cantarero-Benitez, Zeno Higgs, Merito Panigua Vincente, Luis Reynaldo Reyes-Castillo, David Arturo Perez-Manchame, Joel Vargas-Escobar, Luis Armando Soto Avila, Roberto Temoxtle-Garcia, Britduer Paz-Silva, Elvin Isaac Vega-Zuniga, Sandro Perugorria Luna, Marco Ramirez, Serger Jimenez-Arias, Plutarco Angulo Aguirre, Mario Garcia Escobedo",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
