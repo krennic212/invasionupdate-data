@@ -1,10 +1,9 @@
 {
-  "checkedAt": 1797532464440,
-  "checkedAtIso": "2026-12-17T18:34:24.441Z",
+  "checkedAt": 1797536385102,
+  "checkedAtIso": "2026-12-17T19:39:45.102Z",
   "added": [
-    "Amrinder Singh",
-    "JOEL ALBERTO HENRIQUEZ-HERRERA",
-    "David Martinez-Cerezo"
+    "Tavoy Farquharson",
+    "Geovany Javier Alvarez Cruz"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -15,9 +14,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 144,
+  "scannedReleases": 136,
   "error": null,
-  "note": "Added 3 as approved: Amrinder Singh, JOEL ALBERTO HENRIQUEZ-HERRERA, David Martinez-Cerezo",
+  "note": "Added 2 as approved: Tavoy Farquharson, Geovany Javier Alvarez Cruz",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

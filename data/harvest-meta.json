@@ -1,17 +1,16 @@
 {
-  "updatedAt": "2026-12-17T18:34:32Z",
-  "rows": 3711,
-  "approved": 3676,
+  "updatedAt": "2026-12-17T19:39:53Z",
+  "rows": 3713,
+  "approved": 3678,
   "pending": 35,
   "photos": 1856,
   "reviewRows": 1351,
-  "lastAddedAt": "2026-12-17T18:34:24Z",
-  "lastAddedCount": 3,
+  "lastAddedAt": "2026-12-17T19:39:45Z",
+  "lastAddedCount": 2,
   "lastAdded": [
-    "Amrinder Singh",
-    "JOEL ALBERTO HENRIQUEZ-HERRERA",
-    "David Martinez-Cerezo"
+    "Tavoy Farquharson",
+    "Geovany Javier Alvarez Cruz"
   ],
-  "harvestSha256": "55c42e86453d7f9b4dac46ad8b28d76c8629a753b4c8b8610e737bc5b83a39a4",
+  "harvestSha256": "2e74a2036dc10954202ea4a16b801f3247855289be6e05e3def51bb957704d3c",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
