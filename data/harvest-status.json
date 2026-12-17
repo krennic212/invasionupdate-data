@@ -1,21 +1,9 @@
 {
-  "checkedAt": 1797460524264,
-  "checkedAtIso": "2026-12-16T22:35:24.264Z",
+  "checkedAt": 1797466175696,
+  "checkedAtIso": "2026-12-17T00:09:35.696Z",
   "added": [
-    "Esteban Macuil-Manchia",
-    "Julio Esau Avalos-Alvarado",
-    "Emmanuel Korpuh",
-    "Luis Alberto Flores-Ayala",
-    "Jose Gregorio Hernandez",
-    "Arturo Hernandez Loredo",
-    "Jesus Antonio Mancilla Hernandez",
-    "Jesus Flores Perez",
-    "Jose Alfredo Vasquez Garza",
-    "Edwin Maldonado-Funez",
-    "Yuniel Lima-Santos",
-    "Victor Hugo De La Rosa-Garza",
-    "DHSgov Houston operation (operation, not a person)",
-    "Operation Concho Valley (operation, not a person)"
+    "Juan Carlos Orellana-Erazo",
+    "Oswaldo Ajqui-Ruiz"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -26,9 +14,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 143,
+  "scannedReleases": 159,
   "error": null,
-  "note": "Added 14 as approved: Esteban Macuil-Manchia, Julio Esau Avalos-Alvarado, Emmanuel Korpuh, Luis Alberto Flores-Ayala, Jose Gregorio Hernandez, Arturo Hernandez Loredo, Jesus Antonio Mancilla Hernandez, Jesus Flores Perez, Jose Alfredo Vasquez Garza, Edwin Maldonado-Funez, Yuniel Lima-Santos, Victor Hugo De La Rosa-Garza, DHSgov Houston operation (operation, not a person), Operation Concho Valley (operation, not a person)",
+  "note": "Added 2 as approved: Juan Carlos Orellana-Erazo, Oswaldo Ajqui-Ruiz",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

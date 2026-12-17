@@ -1,26 +1,16 @@
 {
-  "updatedAt": "2026-12-16T22:35:35Z",
-  "rows": 3688,
-  "approved": 3653,
+  "updatedAt": "2026-12-17T00:09:46Z",
+  "rows": 3690,
+  "approved": 3655,
   "pending": 35,
   "photos": 1856,
   "reviewRows": 1351,
-  "lastAddedAt": "2026-12-16T22:35:24Z",
-  "lastAddedCount": 12,
+  "lastAddedAt": "2026-12-17T00:09:35Z",
+  "lastAddedCount": 2,
   "lastAdded": [
-    "Esteban Macuil-Manchia",
-    "Julio Esau Avalos-Alvarado",
-    "Emmanuel Korpuh",
-    "Luis Alberto Flores-Ayala",
-    "Jose Gregorio Hernandez",
-    "Arturo Hernandez Loredo",
-    "Jesus Antonio Mancilla Hernandez",
-    "Jesus Flores Perez",
-    "Jose Alfredo Vasquez Garza",
-    "Edwin Maldonado-Funez",
-    "Yuniel Lima-Santos",
-    "Victor Hugo De La Rosa-Garza"
+    "Juan Carlos Orellana-Erazo",
+    "Oswaldo Ajqui-Ruiz"
   ],
-  "harvestSha256": "241c75260ad8d3b14425e8fe2bb160924c4ea8a2d284cf0cce9709441c4f7309",
+  "harvestSha256": "0f478e3a1ccf596abf7831eeadfd9d2b7705a81d07739a7eb4d4d0ea4d07b176",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

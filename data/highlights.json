@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-16",
   "windowDays": 7,
-  "total": 151,
+  "total": 118,
   "rows": [
     {
       "id": "dhs-20261215-carlos-jose-chicas",
@@ -215,18 +215,6 @@
       ]
     },
     {
-      "id": "x-2131146943564853686-jose-valle-cortez",
-      "name": "Jose Valle-Cortez",
-      "when": "10 Dec 2026",
-      "severity": 113,
-      "severityReason": "Weapons",
-      "severityCrimes": [
-        "Weapons",
-        "Assault / battery",
-        "Drug possession"
-      ]
-    },
-    {
       "id": "x-2132587944410034285-angel-daniel-meza-ponce",
       "name": "Angel Daniel Meza-Ponce",
       "when": "14 Dec 2026",
@@ -285,6 +273,16 @@
       "id": "dhs-20261216-esteban-macuil-manchia",
       "name": "Esteban Macuil-Manchia",
       "when": "16 Dec 2026",
+      "severity": 95,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter"
+      ]
+    },
+    {
+      "id": "dhs-20261214-alvory-chavez-ramos",
+      "name": "Alvory Chavez-Ramos",
+      "when": "14 Dec 2026",
       "severity": 95,
       "severityReason": "Murder / manslaughter",
       "severityCrimes": [
@@ -479,46 +477,6 @@
       "severityReason": "Child sex crime",
       "severityCrimes": [
         "Child sex crime"
-      ]
-    },
-    {
-      "id": "doj-20261210-gustavo-alonso-barron-licerio",
-      "name": "Gustavo Alonso Barron Licerio",
-      "when": "10 Dec 2026",
-      "severity": 83,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "cbp-20261210-wilber-antonio-monzon-rodriguez",
-      "name": "Wilber Antonio Monzon Rodriguez",
-      "when": "10 Dec 2026",
-      "severity": 83,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "doj-20261210-zuoyo-wu",
-      "name": "Zuoyo Wu",
-      "when": "10 Dec 2026",
-      "severity": 83,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2131112371687194890-diego-duchi-armijos",
-      "name": "Diego Duchi-Armijos",
-      "when": "10 Dec 2026",
-      "severity": 80,
-      "severityReason": "Violent crime against a child",
-      "severityCrimes": [
-        "Violent crime against a child"
       ]
     }
   ]
