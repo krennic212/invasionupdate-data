@@ -22,7 +22,14 @@
     "status": "pending",
     "holdReason": "suspect described as still at large",
     "reviewReason": "held by guard: suspect described as still at large",
-    "tags": []
+    "tags": [],
+    "sameNameAs": [
+      {
+        "id": "ice-20261218-christian-rodriguez-montoya",
+        "decision": "kept both",
+        "why": "same country but too few case words in common (officers, allegedly, vehicle)"
+      }
+    ]
   },
   {
     "name": "Eswin Mejia",

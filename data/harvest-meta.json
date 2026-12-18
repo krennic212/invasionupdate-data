@@ -1,21 +1,16 @@
 {
-  "updatedAt": "2026-12-18T17:54:40Z",
-  "rows": 3766,
-  "approved": 3731,
+  "updatedAt": "2026-12-18T17:56:34Z",
+  "rows": 3768,
+  "approved": 3733,
   "pending": 35,
   "photos": 1856,
   "reviewRows": 1354,
-  "lastAddedAt": "2026-12-18T17:54:13Z",
-  "lastAddedCount": 7,
+  "lastAddedAt": "2026-12-18T17:56:25Z",
+  "lastAddedCount": 2,
   "lastAdded": [
-    "LUIS ENRIQUE CASTRO MALDONADO",
-    "Tien Van Nguyen",
-    "Javier Valencia-Plaza",
-    "Daniel Ruiz-Figueroa",
-    "Salvador Cruz-Romo",
-    "Jose Fonseca-Hernandez",
-    "Michael Nunez"
+    "Christian Rodriguez-Montoya",
+    "Amadou Kane Diallo"
   ],
-  "harvestSha256": "1a790dade17173850fad1e079834a5a46b7ddf45c626d2c03c7412112827009b",
+  "harvestSha256": "02ea28d498febfffa7f8fa62ac663f99c76618047783f7404dd5eedc1c2e3d00",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
