@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "windowDays": 7,
-  "total": 114,
+  "total": 143,
   "rows": [
     {
       "id": "doj-20261216-david-arturo-perez-manchame",
@@ -110,6 +110,18 @@
       ]
     },
     {
+      "id": "x-2133665723201532405-domingo-antonio-castillo",
+      "name": "Domingo Antonio Castillo",
+      "when": "17 Dec 2026",
+      "severity": 170,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Fraud (incl. voter fraud)",
+        "Assault / battery"
+      ]
+    },
+    {
       "id": "x-2132555724693942616-wesley-silva-barbosa",
       "name": "Wesley Silva-Barbosa",
       "when": "14 Dec 2026",
@@ -118,6 +130,18 @@
       "severityCrimes": [
         "Murder / manslaughter",
         "Armed robbery / aggravated assault"
+      ]
+    },
+    {
+      "id": "x-2133264141989339150-lorenzo-garcia-marquez",
+      "name": "Lorenzo Garcia-Marquez",
+      "when": "16 Dec 2026",
+      "severity": 160,
+      "severityReason": "Attack on police officer",
+      "severityCrimes": [
+        "Attack on police officer",
+        "Weapons",
+        "Burglary / theft"
       ]
     },
     {
@@ -143,6 +167,18 @@
       ]
     },
     {
+      "id": "x-2133296830331203651-daniel-ramos-santoyo",
+      "name": "Daniel Ramos Santoyo",
+      "when": "16 Dec 2026",
+      "severity": 149,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Assault / battery",
+        "Burglary / theft"
+      ]
+    },
+    {
       "id": "dhs-20261216-julio-esau-avalos-alvarado",
       "name": "Julio Esau Avalos-Alvarado",
       "when": "16 Dec 2026",
@@ -151,6 +187,18 @@
       "severityCrimes": [
         "Child sex crime",
         "Weapons"
+      ]
+    },
+    {
+      "id": "x-2133665721347645606-humberto-gonzalez-lopez",
+      "name": "Humberto Gonzalez Lopez",
+      "when": "17 Dec 2026",
+      "severity": 140,
+      "severityReason": "Weapons",
+      "severityCrimes": [
+        "Weapons",
+        "Drug trafficking",
+        "Burglary / theft"
       ]
     },
     {
@@ -223,6 +271,18 @@
       ]
     },
     {
+      "id": "x-2133683673325040006-ignacio-rodriguez-cepeda",
+      "name": "Ignacio Rodriguez-Cepeda",
+      "when": "17 Dec 2026",
+      "severity": 117,
+      "severityReason": "Weapons",
+      "severityCrimes": [
+        "Weapons",
+        "Assault / battery",
+        "Burglary / theft"
+      ]
+    },
+    {
       "id": "doj-20261216-hector-hugo-alvarez-avila",
       "name": "Hector Hugo Alvarez Avila",
       "when": "16 Dec 2026",
@@ -235,69 +295,34 @@
       ]
     },
     {
-      "id": "x-2132177229979566439-erick-josue-rosales-chajon",
-      "name": "Erick Josue Rosales-Chajon",
-      "when": "13 Dec 2026",
-      "severity": 113,
-      "severityReason": "Attempted murder",
+      "id": "x-2133296827994939485-jimmy-torres-hoyos",
+      "name": "Jimmy Torres-Hoyos",
+      "when": "16 Dec 2026",
+      "severity": 115,
+      "severityReason": "Fraud (incl. voter fraud)",
       "severityCrimes": [
-        "Attempted murder",
-        "Assault / battery"
+        "Fraud (incl. voter fraud)",
+        "Weapons"
       ]
     },
     {
-      "id": "x-2132587944410034285-angel-daniel-meza-ponce",
-      "name": "Angel Daniel Meza-Ponce",
-      "when": "14 Dec 2026",
-      "severity": 110,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Assault / battery"
-      ]
-    },
-    {
-      "id": "doj-20261217-geovany-javier-alvarez-cruz",
-      "name": "Geovany Javier Alvarez Cruz",
+      "id": "x-2133665719510503500-manuel-diaz-delgado",
+      "name": "Manuel Diaz-Delgado",
       "when": "17 Dec 2026",
-      "severity": 105,
-      "severityReason": "Weapons",
+      "severity": 101,
+      "severityReason": "Child sex crime",
       "severityCrimes": [
-        "Weapons",
-        "Drug trafficking"
+        "Child sex crime"
       ]
     },
     {
-      "id": "x-2132587955516518856-enrique-cuatlapantzi-cruz",
-      "name": "Enrique Cuatlapantzi Cruz",
-      "when": "14 Dec 2026",
-      "severity": 105,
-      "severityReason": "Armed robbery / aggravated assault",
+      "id": "x-2133296825587380482-ursus-anibal-garcia-navarro",
+      "name": "Ursus Anibal Garcia-Navarro",
+      "when": "16 Dec 2026",
+      "severity": 92,
+      "severityReason": "Child sex crime",
       "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Burglary / theft"
-      ]
-    },
-    {
-      "id": "dhs-20261214-jose-luis-sandoval-miranda",
-      "name": "Jose Luis Sandoval-Miranda",
-      "when": "14 Dec 2026",
-      "severity": 105,
-      "severityReason": "Weapons",
-      "severityCrimes": [
-        "Weapons",
-        "Drug trafficking"
-      ]
-    },
-    {
-      "id": "dhs-20261214-yuniel-sardinas-zulueta",
-      "name": "Yuniel Sardinas-Zulueta",
-      "when": "14 Dec 2026",
-      "severity": 105,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Burglary / theft"
+        "Child sex crime"
       ]
     },
     {
