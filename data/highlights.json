@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-18",
   "windowDays": 7,
-  "total": 142,
+  "total": 149,
   "rows": [
     {
       "id": "doj-20261216-david-arturo-perez-manchame",
@@ -82,6 +82,18 @@
         "Murder / manslaughter",
         "Armed robbery / aggravated assault",
         "Weapons"
+      ]
+    },
+    {
+      "id": "x-2133966000207065393-michael-nunez",
+      "name": "Michael Nunez",
+      "when": "18 Dec 2026",
+      "severity": 185,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter",
+        "Weapons",
+        "Burglary / theft"
       ]
     },
     {
@@ -271,6 +283,18 @@
       ]
     },
     {
+      "id": "x-2133966853495992429-tien-van-nguyen",
+      "name": "Tien Van Nguyen",
+      "when": "18 Dec 2026",
+      "severity": 117,
+      "severityReason": "Weapons",
+      "severityCrimes": [
+        "Weapons",
+        "Assault / battery",
+        "Burglary / theft"
+      ]
+    },
+    {
       "id": "x-2133683673325040006-ignacio-rodriguez-cepeda",
       "name": "Ignacio Rodriguez-Cepeda",
       "when": "17 Dec 2026",
@@ -283,33 +307,20 @@
       ]
     },
     {
-      "id": "doj-20261216-hector-hugo-alvarez-avila",
-      "name": "Hector Hugo Alvarez Avila",
-      "when": "16 Dec 2026",
-      "severity": 115,
-      "severityReason": "Fraud (incl. voter fraud)",
-      "severityCrimes": [
-        "Fraud (incl. voter fraud)",
-        "Drug trafficking",
-        "Illegal entry / reentry"
-      ]
-    },
-    {
-      "id": "x-2133296827994939485-jimmy-torres-hoyos",
-      "name": "Jimmy Torres-Hoyos",
-      "when": "16 Dec 2026",
-      "severity": 115,
-      "severityReason": "Fraud (incl. voter fraud)",
-      "severityCrimes": [
-        "Fraud (incl. voter fraud)",
-        "Weapons"
-      ]
-    },
-    {
       "id": "x-2133665719510503500-manuel-diaz-delgado",
       "name": "Manuel Diaz-Delgado",
       "when": "17 Dec 2026",
       "severity": 101,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "x-2133966010856485154-salvador-cruz-romo",
+      "name": "Salvador Cruz-Romo",
+      "when": "18 Dec 2026",
+      "severity": 92,
       "severityReason": "Child sex crime",
       "severityCrimes": [
         "Child sex crime"
