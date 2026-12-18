@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-17",
   "windowDays": 7,
-  "total": 140,
+  "total": 114,
   "rows": [
     {
       "id": "doj-20261216-david-arturo-perez-manchame",
@@ -85,19 +85,6 @@
       ]
     },
     {
-      "id": "x-2131458494398394568-marco-munoz-rodriguez",
-      "name": "Marco Munoz-Rodriguez",
-      "when": "11 Dec 2026",
-      "severity": 194,
-      "severityReason": "Rape / sexual assault",
-      "severityCrimes": [
-        "Rape / sexual assault",
-        "Armed robbery / aggravated assault",
-        "Drug possession",
-        "DUI"
-      ]
-    },
-    {
       "id": "x-2132515883171905587-juan-pablo-rivera-escobedo",
       "name": "Juan Pablo Rivera-Escobedo",
       "when": "14 Dec 2026",
@@ -123,19 +110,6 @@
       ]
     },
     {
-      "id": "x-2131457207502020977-antonio-lopez",
-      "name": "Antonio Lopez",
-      "when": "11 Dec 2026",
-      "severity": 171,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Weapons",
-        "Assault / battery",
-        "DUI"
-      ]
-    },
-    {
       "id": "x-2132555724693942616-wesley-silva-barbosa",
       "name": "Wesley Silva-Barbosa",
       "when": "14 Dec 2026",
@@ -155,18 +129,6 @@
       "severityCrimes": [
         "Murder / manslaughter",
         "Kidnapping / human trafficking"
-      ]
-    },
-    {
-      "id": "x-2131457845069857276-marco-garcia",
-      "name": "Marco Garcia",
-      "when": "11 Dec 2026",
-      "severity": 158,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Weapons",
-        "Drug trafficking"
       ]
     },
     {
@@ -227,13 +189,14 @@
       ]
     },
     {
-      "id": "x-2131515586194665519-brayan-alberto-gonzalez-ruiz",
-      "name": "Brayan Alberto Gonzalez-Ruiz",
-      "when": "11 Dec 2026",
-      "severity": 127,
-      "severityReason": "Child sex crime",
+      "id": "dhs-20261217-quoc-phu-pham",
+      "name": "Quoc Phu Pham",
+      "when": "17 Dec 2026",
+      "severity": 125,
+      "severityReason": "Drug trafficking",
       "severityCrimes": [
-        "Child sex crime",
+        "Drug trafficking",
+        "Assault / battery",
         "Burglary / theft"
       ]
     },
@@ -272,17 +235,6 @@
       ]
     },
     {
-      "id": "doj-20261211-elmer-vasquez-morales",
-      "name": "Elmer Vasquez-Morales",
-      "when": "11 Dec 2026",
-      "severity": 115,
-      "severityReason": "Attack on police officer",
-      "severityCrimes": [
-        "Attack on police officer",
-        "Assault / battery"
-      ]
-    },
-    {
       "id": "x-2132177229979566439-erick-josue-rosales-chajon",
       "name": "Erick Josue Rosales-Chajon",
       "when": "13 Dec 2026",
@@ -302,6 +254,50 @@
       "severityCrimes": [
         "Armed robbery / aggravated assault",
         "Assault / battery"
+      ]
+    },
+    {
+      "id": "doj-20261217-geovany-javier-alvarez-cruz",
+      "name": "Geovany Javier Alvarez Cruz",
+      "when": "17 Dec 2026",
+      "severity": 105,
+      "severityReason": "Weapons",
+      "severityCrimes": [
+        "Weapons",
+        "Drug trafficking"
+      ]
+    },
+    {
+      "id": "x-2132587955516518856-enrique-cuatlapantzi-cruz",
+      "name": "Enrique Cuatlapantzi Cruz",
+      "when": "14 Dec 2026",
+      "severity": 105,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Burglary / theft"
+      ]
+    },
+    {
+      "id": "dhs-20261214-jose-luis-sandoval-miranda",
+      "name": "Jose Luis Sandoval-Miranda",
+      "when": "14 Dec 2026",
+      "severity": 105,
+      "severityReason": "Weapons",
+      "severityCrimes": [
+        "Weapons",
+        "Drug trafficking"
+      ]
+    },
+    {
+      "id": "dhs-20261214-yuniel-sardinas-zulueta",
+      "name": "Yuniel Sardinas-Zulueta",
+      "when": "14 Dec 2026",
+      "severity": 105,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Burglary / theft"
       ]
     },
     {
@@ -338,66 +334,6 @@
       "id": "x-2132587937028002207-santos-perez-correa",
       "name": "Santos Perez Correa",
       "when": "14 Dec 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2131519026971205822-alexander-gomez-moheno",
-      "name": "Alexander Gomez Moheno",
-      "when": "11 Dec 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2131392988496753025-carlos-alexander-jordan",
-      "name": "Carlos Alexander Jordan",
-      "when": "11 Dec 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "doj-20261211-hassanbunhussein-abolore-lawal",
-      "name": "Hassanbunhussein Abolore Lawal",
-      "when": "11 Dec 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2131519017076601168-jose-dominguez-rivera",
-      "name": "Jose Dominguez Rivera",
-      "when": "11 Dec 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "doj-20261211-lais-olivetti-silva",
-      "name": "Lais Olivetti Silva",
-      "when": "11 Dec 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2131392988496753025-renson-stanley-aguilar-madrid",
-      "name": "Renson Stanley Aguilar-Madrid",
-      "when": "11 Dec 2026",
       "severity": 92,
       "severityReason": "Child sex crime",
       "severityCrimes": [

@@ -1,9 +1,21 @@
 {
-  "checkedAt": 1797536385102,
-  "checkedAtIso": "2026-12-17T19:39:45.102Z",
+  "checkedAt": 1797559463975,
+  "checkedAtIso": "2026-12-18T02:04:23.975Z",
   "added": [
-    "Tavoy Farquharson",
-    "Geovany Javier Alvarez Cruz"
+    "Reynaldo Rondon-Goria",
+    "Miguel Navas-Hernandez",
+    "Quoc Phu Pham",
+    "Jose Manuel Aviles-Villa",
+    "Rithy Mam",
+    "Edickson Salazar Cortes",
+    "Joviniano Cruz-Perez",
+    "Gervin Aldana-Oroman",
+    "Jose Dimas Guerra-Castro",
+    "Yeison Cordon Noriega",
+    "Jason Paredes Manzanares",
+    "Tapan Trivedi",
+    "JOSE SUAZO-VIERA",
+    "Cesar Rivera-Rodriguez"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -14,9 +26,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 136,
+  "scannedReleases": 144,
   "error": null,
-  "note": "Added 2 as approved: Tavoy Farquharson, Geovany Javier Alvarez Cruz",
+  "note": "Added 14 as approved: Reynaldo Rondon-Goria, Miguel Navas-Hernandez, Quoc Phu Pham, Jose Manuel Aviles-Villa, Rithy Mam, Edickson Salazar Cortes, Joviniano Cruz-Perez, Gervin Aldana-Oroman, Jose Dimas Guerra-Castro, Yeison Cordon Noriega, Jason Paredes Manzanares, Tapan Trivedi, JOSE SUAZO-VIERA, Cesar Rivera-Rodriguez",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
