@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-18",
   "windowDays": 7,
-  "total": 150,
+  "total": 164,
   "rows": [
     {
       "id": "doj-20261216-david-arturo-perez-manchame",
@@ -238,6 +238,17 @@
       ]
     },
     {
+      "id": "x-2134016621631160682-geanderson-vieira-dos-reis",
+      "name": "Geanderson Vieira Dos Reis",
+      "when": "18 Dec 2026",
+      "severity": 130,
+      "severityReason": "Attempted murder",
+      "severityCrimes": [
+        "Attempted murder",
+        "Drug trafficking"
+      ]
+    },
+    {
       "id": "x-2132587931818975545-gerardo-garcia-valencia",
       "name": "Gerardo Garcia-Valencia",
       "when": "14 Dec 2026",
@@ -272,6 +283,17 @@
       ]
     },
     {
+      "id": "x-2134050146434642426-fernando-archundia-bustos",
+      "name": "Fernando Archundia Bustos",
+      "when": "18 Dec 2026",
+      "severity": 122,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter",
+        "Assault / battery"
+      ]
+    },
+    {
       "id": "dhs-20261215-jesus-davila-rodriguez",
       "name": "Jesus Davila-Rodriguez",
       "when": "15 Dec 2026",
@@ -283,27 +305,13 @@
       ]
     },
     {
-      "id": "x-2133966853495992429-tien-van-nguyen",
-      "name": "Tien Van Nguyen",
+      "id": "x-2133997878314258484-ariel-irak-contreras-moreno",
+      "name": "Ariel Irak Contreras Moreno",
       "when": "18 Dec 2026",
-      "severity": 117,
-      "severityReason": "Weapons",
+      "severity": 101,
+      "severityReason": "Child sex crime",
       "severityCrimes": [
-        "Weapons",
-        "Assault / battery",
-        "Burglary / theft"
-      ]
-    },
-    {
-      "id": "x-2133683673325040006-ignacio-rodriguez-cepeda",
-      "name": "Ignacio Rodriguez-Cepeda",
-      "when": "17 Dec 2026",
-      "severity": 117,
-      "severityReason": "Weapons",
-      "severityCrimes": [
-        "Weapons",
-        "Assault / battery",
-        "Burglary / theft"
+        "Child sex crime"
       ]
     },
     {
@@ -371,6 +379,26 @@
       "name": "Santos Perez Correa",
       "when": "14 Dec 2026",
       "severity": 92,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "x-2134046046762434933-jose-marlos-reyes",
+      "name": "Jose Marlos-Reyes",
+      "when": "18 Dec 2026",
+      "severity": 83,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "x-2134015156825014327-michael-alexander-guerrero-disla",
+      "name": "Michael Alexander Guerrero-Disla",
+      "when": "18 Dec 2026",
+      "severity": 83,
       "severityReason": "Child sex crime",
       "severityCrimes": [
         "Child sex crime"
