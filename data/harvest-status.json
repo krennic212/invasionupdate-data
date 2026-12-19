@@ -1,29 +1,32 @@
 {
-  "checkedAt": 1797616585344,
-  "checkedAtIso": "2026-12-18T17:56:25.344Z",
+  "checkedAt": 1797640245262,
+  "checkedAtIso": "2026-12-19T00:30:45.262Z",
   "added": [
-    "Christian Rodriguez-Montoya",
-    "Amadou Kane Diallo"
+    "Christopher A. Bravo Marin",
+    "Rosendo Gonzalez Mora",
+    "Fermin Munoz-Gonzalez",
+    "Jorge Amilcar Bonilla Diaz",
+    "Tracy Anne Oakes",
+    "Daniel Edmund Duggan",
+    "Keilin Lugo Ramirez",
+    "Wilson Garcia Hernandez",
+    "Artem Vladimirovich Revenskii",
+    "Armando Gomez-Navarro",
+    "Jephte Estivene",
+    "Kastus Shlyk"
   ],
   "addedStatus": "approved",
   "heldPending": [],
   "stageUpdates": [],
   "sameNameReview": {
     "replaced": [],
-    "keptBoth": [
-      {
-        "reviewId": "x-2133950222292439497-christian-rodriguez-montoya",
-        "name": "Christian Rodriguez-Montoya",
-        "liveId": "ice-20261218-christian-rodriguez-montoya",
-        "why": "same country but too few case words in common (officers, allegedly, vehicle)"
-      }
-    ]
+    "keptBoth": []
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 149,
+  "scannedReleases": 147,
   "error": null,
-  "note": "Added 2 as approved: Christian Rodriguez-Montoya, Amadou Kane Diallo",
+  "note": "Added 12 as approved: Christopher A. Bravo Marin, Rosendo Gonzalez Mora, Fermin Munoz-Gonzalez, Jorge Amilcar Bonilla Diaz, Tracy Anne Oakes, Daniel Edmund Duggan, Keilin Lugo Ramirez, Wilson Garcia Hernandez, Artem Vladimirovich Revenskii, Armando Gomez-Navarro, Jephte Estivene, Kastus Shlyk",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
