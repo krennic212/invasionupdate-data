@@ -1,16 +1,15 @@
 {
-  "updatedAt": "2026-12-19T14:46:43Z",
-  "rows": 3804,
-  "approved": 3768,
+  "updatedAt": "2026-12-19T17:56:28Z",
+  "rows": 3805,
+  "approved": 3769,
   "pending": 36,
   "photos": 1856,
-  "reviewRows": 1354,
-  "lastAddedAt": "2026-12-19T14:46:34Z",
-  "lastAddedCount": 2,
+  "reviewRows": 1355,
+  "lastAddedAt": "2026-12-19T17:56:19Z",
+  "lastAddedCount": 1,
   "lastAdded": [
-    "Josue Israel Castillo-Ochoa",
-    "Hector Sanchez-Aguas"
+    "David Dana"
   ],
-  "harvestSha256": "b83758163a2b6af1208ed4ea3a151a1e48cba7f421920401697222b22b97b43f",
+  "harvestSha256": "4704dff0c13f4851dc50140e22787c7620309a3010db13012a1dcaa79d21af17",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
