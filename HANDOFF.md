@@ -837,3 +837,6 @@ Parser / guard fixes (scripts/parse.mjs, scripts/guards.mjs; tests in scripts/li
 ## 2026-11-03 ~5:55 PM CST — daily missed-cases check
 - Added Cledis German Romero (D. Mass. Nov 3, MassHealth fraud; release: Dominican man unlawfully residing in Salem) via data/pending.json.
 - Skipped: three people in ICE's Nov 3 Monterey County Jail release (called "suspected" illegal aliens, never taken into ICE custody, two released); Abner Estrada Cruz (EDCA, "of Honduras", extradited; release never states his citizenship).
+
+## 2026-12-18 daily missed-cases check
+- Added 12 missed official rows via data/pending.json: Christopher A. Bravo Marin (usao-mn), Rosendo Gonzalez Mora (usao-sdms), Fermin Munoz-Gonzalez (usao-or), Jorge Amilcar Bonilla Diaz (usao-ct), Tracy Anne Oakes (usao-ks), Daniel Edmund Duggan (opa), Keilin Lugo Ramirez (usao-sdtx), Wilson Garcia Hernandez (usao-wdva), Artem Vladimirovich Revenskii (usao-cdca), Armando Gomez-Navarro (usao-sdms), Jephte Estivene (dhs.gov Dec 17), Kastus Shlyk (usao-sdoh Dec 16). Tests 414/414.
