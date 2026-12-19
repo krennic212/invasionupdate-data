@@ -1,20 +1,16 @@
 {
-  "updatedAt": "2026-12-19T01:59:11Z",
-  "rows": 3802,
-  "approved": 3766,
+  "updatedAt": "2026-12-19T14:46:43Z",
+  "rows": 3804,
+  "approved": 3768,
   "pending": 36,
   "photos": 1856,
   "reviewRows": 1354,
-  "lastAddedAt": "2026-12-19T01:59:04Z",
-  "lastAddedCount": 6,
+  "lastAddedAt": "2026-12-19T14:46:34Z",
+  "lastAddedCount": 2,
   "lastAdded": [
-    "Miguel Nunez-Leyva",
-    "Miguel Gutierrez-Guzman",
-    "Eduardo Rodriguez-Bautista",
-    "Jose Luis Roldan-Gil",
-    "Wascar Arturo Valdez Quinones",
-    "Dauriel Zapoteca Rueda"
+    "Josue Israel Castillo-Ochoa",
+    "Hector Sanchez-Aguas"
   ],
-  "harvestSha256": "2e8b1ffe2c1aeb520e9edd85e767f7dc91b8921a487705f76733e323363dd840",
+  "harvestSha256": "b83758163a2b6af1208ed4ea3a151a1e48cba7f421920401697222b22b97b43f",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
