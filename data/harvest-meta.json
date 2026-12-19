@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-19T17:56:28Z",
+  "updatedAt": "2026-12-19T19:09:02Z",
   "rows": 3805,
   "approved": 3769,
   "pending": 36,
-  "photos": 1856,
+  "photos": 1899,
   "reviewRows": 1355,
   "lastAddedAt": "2026-12-19T17:56:19Z",
   "lastAddedCount": 1,
   "lastAdded": [
     "David Dana"
   ],
-  "harvestSha256": "4704dff0c13f4851dc50140e22787c7620309a3010db13012a1dcaa79d21af17",
+  "harvestSha256": "3d874427b81a0f0c2c9c238e853ae5044924fef4538abb28c2be3f9fe9798645",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
