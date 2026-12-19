@@ -1,15 +1,18 @@
 {
-  "updatedAt": "2026-12-19T19:09:02Z",
-  "rows": 3805,
-  "approved": 3769,
+  "updatedAt": "2026-12-19T22:49:37Z",
+  "rows": 3809,
+  "approved": 3773,
   "pending": 36,
   "photos": 1899,
   "reviewRows": 1355,
-  "lastAddedAt": "2026-12-19T17:56:19Z",
-  "lastAddedCount": 1,
+  "lastAddedAt": "2026-12-19T22:49:28Z",
+  "lastAddedCount": 4,
   "lastAdded": [
-    "David Dana"
+    "Norberto Vargas-Flores",
+    "Ramiro Paniagua-Penaloza",
+    "Neri Eliseo Gonzalez-Ordonez",
+    "Juan Magano-Torres"
   ],
-  "harvestSha256": "3d874427b81a0f0c2c9c238e853ae5044924fef4538abb28c2be3f9fe9798645",
+  "harvestSha256": "059b7adeb3311e596d9ca5b26c36d1c82fdfe0260f8e5f23e5f0e21ce65128d0",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
