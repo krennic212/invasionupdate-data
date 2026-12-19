@@ -1,22 +1,20 @@
 {
-  "checkedAt": 1797640245262,
-  "checkedAtIso": "2026-12-19T00:30:45.262Z",
+  "checkedAt": 1797645544291,
+  "checkedAtIso": "2026-12-19T01:59:04.291Z",
   "added": [
-    "Christopher A. Bravo Marin",
-    "Rosendo Gonzalez Mora",
-    "Fermin Munoz-Gonzalez",
-    "Jorge Amilcar Bonilla Diaz",
-    "Tracy Anne Oakes",
-    "Daniel Edmund Duggan",
-    "Keilin Lugo Ramirez",
-    "Wilson Garcia Hernandez",
-    "Artem Vladimirovich Revenskii",
-    "Armando Gomez-Navarro",
-    "Jephte Estivene",
-    "Kastus Shlyk"
+    "Miguel Nunez-Leyva",
+    "Miguel Gutierrez-Guzman",
+    "Eduardo Rodriguez-Bautista",
+    "Jose Luis Roldan-Gil",
+    "Wascar Arturo Valdez Quinones",
+    "Dauriel Zapoteca Rueda",
+    "Athena Rivera Bradshaw",
+    "Operation Near Vallejo Playground Matthew Shotwell (operation, not a person)"
   ],
   "addedStatus": "approved",
-  "heldPending": [],
+  "heldPending": [
+    "Athena Rivera Bradshaw (not stated to be a non-citizen)"
+  ],
   "stageUpdates": [],
   "sameNameReview": {
     "replaced": [],
@@ -24,9 +22,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 147,
+  "scannedReleases": 148,
   "error": null,
-  "note": "Added 12 as approved: Christopher A. Bravo Marin, Rosendo Gonzalez Mora, Fermin Munoz-Gonzalez, Jorge Amilcar Bonilla Diaz, Tracy Anne Oakes, Daniel Edmund Duggan, Keilin Lugo Ramirez, Wilson Garcia Hernandez, Artem Vladimirovich Revenskii, Armando Gomez-Navarro, Jephte Estivene, Kastus Shlyk",
+  "note": "Added 8 as approved: Miguel Nunez-Leyva, Miguel Gutierrez-Guzman, Eduardo Rodriguez-Bautista, Jose Luis Roldan-Gil, Wascar Arturo Valdez Quinones, Dauriel Zapoteca Rueda, Athena Rivera Bradshaw, Operation Near Vallejo Playground Matthew Shotwell (operation, not a person)",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
