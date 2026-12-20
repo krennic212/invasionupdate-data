@@ -1,20 +1,9 @@
 {
-  "checkedAt": 1797645544291,
-  "checkedAtIso": "2026-12-19T01:59:04.291Z",
-  "added": [
-    "Miguel Nunez-Leyva",
-    "Miguel Gutierrez-Guzman",
-    "Eduardo Rodriguez-Bautista",
-    "Jose Luis Roldan-Gil",
-    "Wascar Arturo Valdez Quinones",
-    "Dauriel Zapoteca Rueda",
-    "Athena Rivera Bradshaw",
-    "Operation Near Vallejo Playground Matthew Shotwell (operation, not a person)"
-  ],
+  "checkedAt": 1797731294687,
+  "checkedAtIso": "2026-12-20T01:48:14.687Z",
+  "added": [],
   "addedStatus": "approved",
-  "heldPending": [
-    "Athena Rivera Bradshaw (not stated to be a non-citizen)"
-  ],
+  "heldPending": [],
   "stageUpdates": [],
   "sameNameReview": {
     "replaced": [],
@@ -22,9 +11,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 148,
+  "scannedReleases": 142,
   "error": null,
-  "note": "Added 8 as approved: Miguel Nunez-Leyva, Miguel Gutierrez-Guzman, Eduardo Rodriguez-Bautista, Jose Luis Roldan-Gil, Wascar Arturo Valdez Quinones, Dauriel Zapoteca Rueda, Athena Rivera Bradshaw, Operation Near Vallejo Playground Matthew Shotwell (operation, not a person)",
+  "note": "No new named people in official releases this run.",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

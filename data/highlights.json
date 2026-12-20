@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-19",
   "windowDays": 7,
-  "total": 173,
+  "total": 170,
   "rows": [
     {
       "id": "doj-20261216-david-arturo-perez-manchame",
@@ -489,16 +489,6 @@
       "id": "doj-20261214-yigneidy-naileth-monges-machado",
       "name": "Yigneidy Naileth Monges Machado",
       "when": "14 Dec 2026",
-      "severity": 83,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2132234112488689722-angel-mendieta-farfan",
-      "name": "Angel Mendieta-Farfan",
-      "when": "13 Dec 2026",
       "severity": 83,
       "severityReason": "Child sex crime",
       "severityCrimes": [
