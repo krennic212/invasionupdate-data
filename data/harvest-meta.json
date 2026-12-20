@@ -1,18 +1,15 @@
 {
-  "updatedAt": "2026-12-19T22:49:37Z",
-  "rows": 3809,
-  "approved": 3773,
+  "updatedAt": "2026-12-20T17:48:22Z",
+  "rows": 3810,
+  "approved": 3774,
   "pending": 36,
   "photos": 1899,
   "reviewRows": 1355,
-  "lastAddedAt": "2026-12-19T22:49:28Z",
-  "lastAddedCount": 4,
+  "lastAddedAt": "2026-12-20T17:48:16Z",
+  "lastAddedCount": 1,
   "lastAdded": [
-    "Norberto Vargas-Flores",
-    "Ramiro Paniagua-Penaloza",
-    "Neri Eliseo Gonzalez-Ordonez",
-    "Juan Magano-Torres"
+    "Milton Bate-Lopez"
   ],
-  "harvestSha256": "059b7adeb3311e596d9ca5b26c36d1c82fdfe0260f8e5f23e5f0e21ce65128d0",
+  "harvestSha256": "0006ac71b578bf1ec30b1798aa24f41c6c3ab518d6b3af1e80fd2393b9697ff9",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
