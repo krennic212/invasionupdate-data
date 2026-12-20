@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-20",
   "windowDays": 7,
-  "total": 171,
+  "total": 173,
   "rows": [
     {
       "id": "doj-20261216-david-arturo-perez-manchame",
@@ -97,6 +97,19 @@
       ]
     },
     {
+      "id": "x-2134714196717879473-juan-jose-curiel",
+      "name": "Juan Jose Curiel",
+      "when": "20 Dec 2026",
+      "severity": 180,
+      "severityReason": "Violent crime against a child",
+      "severityCrimes": [
+        "Violent crime against a child",
+        "Weapons",
+        "Assault / battery",
+        "DUI"
+      ]
+    },
+    {
       "id": "x-2132515883171905587-juan-pablo-rivera-escobedo",
       "name": "Juan Pablo Rivera-Escobedo",
       "when": "14 Dec 2026",
@@ -142,6 +155,19 @@
       "severityCrimes": [
         "Murder / manslaughter",
         "Armed robbery / aggravated assault"
+      ]
+    },
+    {
+      "id": "x-2134770828172529897-martin-rivera-reyes",
+      "name": "Martin Rivera-Reyes",
+      "when": "20 Dec 2026",
+      "severity": 162,
+      "severityReason": "Fraud (incl. voter fraud)",
+      "severityCrimes": [
+        "Fraud (incl. voter fraud)",
+        "Weapons",
+        "Burglary / theft",
+        "Drug possession"
       ]
     },
     {
@@ -279,30 +305,6 @@
       "severityCrimes": [
         "Armed robbery / aggravated assault",
         "Assault / battery"
-      ]
-    },
-    {
-      "id": "x-2133966853495992429-tien-van-nguyen",
-      "name": "Tien Van Nguyen",
-      "when": "18 Dec 2026",
-      "severity": 117,
-      "severityReason": "Weapons",
-      "severityCrimes": [
-        "Weapons",
-        "Assault / battery",
-        "Burglary / theft"
-      ]
-    },
-    {
-      "id": "x-2133683673325040006-ignacio-rodriguez-cepeda",
-      "name": "Ignacio Rodriguez-Cepeda",
-      "when": "17 Dec 2026",
-      "severity": 117,
-      "severityReason": "Weapons",
-      "severityCrimes": [
-        "Weapons",
-        "Assault / battery",
-        "Burglary / theft"
       ]
     },
     {

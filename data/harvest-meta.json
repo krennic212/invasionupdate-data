@@ -1,15 +1,16 @@
 {
-  "updatedAt": "2026-12-20T17:48:22Z",
-  "rows": 3810,
-  "approved": 3774,
+  "updatedAt": "2026-12-20T22:47:00Z",
+  "rows": 3812,
+  "approved": 3776,
   "pending": 36,
   "photos": 1899,
   "reviewRows": 1355,
-  "lastAddedAt": "2026-12-20T17:48:16Z",
-  "lastAddedCount": 1,
+  "lastAddedAt": "2026-12-20T22:46:49Z",
+  "lastAddedCount": 2,
   "lastAdded": [
-    "Milton Bate-Lopez"
+    "Martin Rivera-Reyes",
+    "Juan Jose Curiel"
   ],
-  "harvestSha256": "0006ac71b578bf1ec30b1798aa24f41c6c3ab518d6b3af1e80fd2393b9697ff9",
+  "harvestSha256": "0f5e860118802277033eddf8dccb1e3f0bb74598bff9a683adabdac70110f4c1",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
