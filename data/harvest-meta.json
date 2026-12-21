@@ -1,16 +1,15 @@
 {
-  "updatedAt": "2026-12-21T14:53:16Z",
-  "rows": 3814,
-  "approved": 3778,
+  "updatedAt": "2026-12-21T14:55:41Z",
+  "rows": 3815,
+  "approved": 3779,
   "pending": 36,
   "photos": 1899,
   "reviewRows": 1355,
-  "lastAddedAt": "2026-12-21T14:53:08Z",
-  "lastAddedCount": 2,
+  "lastAddedAt": "2026-12-21T14:55:31Z",
+  "lastAddedCount": 1,
   "lastAdded": [
-    "Dhanyel Guilherme Medeiros Silva",
-    "Olvin Galvez-Arias"
+    "Daniel Frias Rodriguez"
   ],
-  "harvestSha256": "930451585eae18ae714961dcb10b7d6cea04828bc69cd3c2087f8a061cb51d20",
+  "harvestSha256": "82b0467d9297dc96b422d783d755661ee3f9d5a1d8580b55a15ef97cb56d6425",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

@@ -1,7 +1,9 @@
 {
-  "checkedAt": 1797818294717,
-  "checkedAtIso": "2026-12-21T01:58:14.717Z",
-  "added": [],
+  "checkedAt": 1797864931118,
+  "checkedAtIso": "2026-12-21T14:55:31.118Z",
+  "added": [
+    "Daniel Frias Rodriguez"
+  ],
   "addedStatus": "approved",
   "heldPending": [],
   "stageUpdates": [],
@@ -11,9 +13,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 150,
+  "scannedReleases": 163,
   "error": null,
-  "note": "No new named people in official releases this run.",
+  "note": "Added 1 as approved: Daniel Frias Rodriguez",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
