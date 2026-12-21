@@ -10,6 +10,11 @@
     "office": "TheJusticeDept",
     "id": "doj-20261221-juan-francisco-gonzalez-de-leon",
     "when": "21 Dec 2026",
+    "severity": 50,
+    "severityReason": "Drug trafficking",
+    "severityCrimes": [
+      "Drug trafficking"
+    ],
     "text": "DOJ Dec 21, 2026, as posted: LAKE CHARLES – On December 10, 2026, United States District Judge James D. Cain, Jr. sentenced Juan Francisco Gonzalez De Leon, 29, of Mexico, to 57 months (4 years and 9 months) in federal prison for Conspiracy to Possess a Controlled Substance with Intent to Distribute, followed by five years of supervised release.",
     "photo": "",
     "via": "@USAO_WDLA 2135050146014474305",
