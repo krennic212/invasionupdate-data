@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-20T22:47:00Z",
-  "rows": 3812,
-  "approved": 3776,
+  "updatedAt": "2026-12-21T14:53:16Z",
+  "rows": 3814,
+  "approved": 3778,
   "pending": 36,
   "photos": 1899,
   "reviewRows": 1355,
-  "lastAddedAt": "2026-12-20T22:46:49Z",
+  "lastAddedAt": "2026-12-21T14:53:08Z",
   "lastAddedCount": 2,
   "lastAdded": [
-    "Martin Rivera-Reyes",
-    "Juan Jose Curiel"
+    "Dhanyel Guilherme Medeiros Silva",
+    "Olvin Galvez-Arias"
   ],
-  "harvestSha256": "0f5e860118802277033eddf8dccb1e3f0bb74598bff9a683adabdac70110f4c1",
+  "harvestSha256": "930451585eae18ae714961dcb10b7d6cea04828bc69cd3c2087f8a061cb51d20",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
