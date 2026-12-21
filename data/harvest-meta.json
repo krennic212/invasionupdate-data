@@ -1,18 +1,26 @@
 {
-  "updatedAt": "2026-12-21T22:30:10Z",
-  "rows": 3820,
-  "approved": 3784,
+  "updatedAt": "2026-12-21T22:55:29Z",
+  "rows": 3832,
+  "approved": 3796,
   "pending": 36,
   "photos": 1899,
   "reviewRows": 1355,
-  "lastAddedAt": "2026-12-21T22:29:59Z",
-  "lastAddedCount": 4,
+  "lastAddedAt": "2026-12-21T22:54:07Z",
+  "lastAddedCount": 12,
   "lastAdded": [
-    "Rafael Ruelas Armenta",
-    "MARCIAL I. ARTEAGA-CARRION",
-    "Michael Suazo Tejada",
-    "HERNANDEZ CASTILLO"
+    "Doboul Deng",
+    "Juan Antonio Garcia-Osequeda",
+    "Rafael Mondragon Loza",
+    "Will Emilio Vasquez-Vasquez",
+    "Lazaro Mondragon-Suarez",
+    "Eugeniu Grigoriev",
+    "Adolfo Ortiz-Ortiz",
+    "Amine Cherif Iskandar Koussaye",
+    "Tobias Abundez Villalobos",
+    "Raul Antonio Escobar-Paz",
+    "Jose Luis Hernandez-Orzona",
+    "Leidy Mariana Ossa Villamizar"
   ],
-  "harvestSha256": "27044127cc9370a2347901c1a796cb3d615a2d8df50bf5ceea294638cb4877ad",
+  "harvestSha256": "be66220e1fc7ada8730f8699d30ae7b99d65a480b83ad04e3ce002e12631af86",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
