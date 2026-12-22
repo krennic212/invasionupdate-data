@@ -1522,5 +1522,18 @@
     "people": [],
     "text": "TheJusticeDept 18 Dec 2026, as posted: Drug Trafficking Operation Near Vallejo Playground Matthew Shotwell, 45, of Vallejo, and Brandon Burnett, 32, of San Francisco, were charged in a nine-count indictment with conspiring to possess and distribute MDMA and cocaine within 1,000 feet of a playground and with multiple distributions of those drugs near the playground. Named operation. Posted count not stated in this text. Do not invent one.",
     "operation": true
+  },
+  {
+    "id": "op-usbpchieftca-20261222-10",
+    "name": "USBPChiefTCA Not stated operation",
+    "when": "22 Dec 2026",
+    "place": "Not stated",
+    "posted": 10,
+    "unnamed": 10,
+    "sourceUrl": "https://x.com/USBPChiefTCA/status/2135359719095308786",
+    "text": "USBPChiefTCA 22 Dec 2026, as posted: Relentless… Willcox Border Patrol agents arrested 10 illegal aliens and two U. 10 total, 0 named on their own rows, 10 unnamed counted here.",
+    "heads": 10,
+    "operation": true,
+    "people": []
   }
 ]
