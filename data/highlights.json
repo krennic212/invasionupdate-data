@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-21",
   "windowDays": 7,
-  "total": 151,
+  "total": 144,
   "rows": [
     {
       "id": "doj-20261216-david-arturo-perez-manchame",
@@ -46,20 +46,6 @@
       ]
     },
     {
-      "id": "dhs-20261215-carlos-jose-chicas",
-      "name": "Carlos Jose Chicas",
-      "when": "15 Dec 2026",
-      "severity": 342,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter",
-        "Rape / sexual assault",
-        "Kidnapping / human trafficking",
-        "Assault / battery",
-        "Burglary / theft"
-      ]
-    },
-    {
       "id": "ice-20261216-plutarco-angulo-aguirre",
       "name": "Plutarco Angulo Aguirre",
       "when": "16 Dec 2026",
@@ -95,18 +81,6 @@
         "Armed robbery / aggravated assault",
         "Burglary / theft",
         "DUI"
-      ]
-    },
-    {
-      "id": "doj-20261215-jose-bilmar-cantarero-benitez",
-      "name": "Jose Bilmar Cantarero-Benitez",
-      "when": "15 Dec 2026",
-      "severity": 198,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter",
-        "Armed robbery / aggravated assault",
-        "Weapons"
       ]
     },
     {
@@ -207,18 +181,6 @@
       ]
     },
     {
-      "id": "doj-20261215-adin-aman-cantarero-benitez",
-      "name": "Adin Aman Cantarero-Benitez",
-      "when": "15 Dec 2026",
-      "severity": 140,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter",
-        "Weapons",
-        "Illegal entry / reentry"
-      ]
-    },
-    {
       "id": "doj-20261221-hernandez-castillo",
       "name": "HERNANDEZ CASTILLO",
       "when": "21 Dec 2026",
@@ -275,17 +237,6 @@
       ]
     },
     {
-      "id": "dhs-20261215-jesus-davila-rodriguez",
-      "name": "Jesus Davila-Rodriguez",
-      "when": "15 Dec 2026",
-      "severity": 121,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Assault / battery"
-      ]
-    },
-    {
       "id": "x-2135133221197340715-doboul-deng",
       "name": "Doboul Deng",
       "when": "21 Dec 2026",
@@ -309,6 +260,53 @@
       ]
     },
     {
+      "id": "x-2133683673325040006-ignacio-rodriguez-cepeda",
+      "name": "Ignacio Rodriguez-Cepeda",
+      "when": "17 Dec 2026",
+      "severity": 117,
+      "severityReason": "Weapons",
+      "severityCrimes": [
+        "Weapons",
+        "Assault / battery",
+        "Burglary / theft"
+      ]
+    },
+    {
+      "id": "doj-20261216-hector-hugo-alvarez-avila",
+      "name": "Hector Hugo Alvarez Avila",
+      "when": "16 Dec 2026",
+      "severity": 115,
+      "severityReason": "Fraud (incl. voter fraud)",
+      "severityCrimes": [
+        "Fraud (incl. voter fraud)",
+        "Drug trafficking",
+        "Illegal entry / reentry"
+      ]
+    },
+    {
+      "id": "x-2133296827994939485-jimmy-torres-hoyos",
+      "name": "Jimmy Torres-Hoyos",
+      "when": "16 Dec 2026",
+      "severity": 115,
+      "severityReason": "Fraud (incl. voter fraud)",
+      "severityCrimes": [
+        "Fraud (incl. voter fraud)",
+        "Weapons"
+      ]
+    },
+    {
+      "id": "x-2133989169315876926-ngo-hieu-dinh-nguyen",
+      "name": "Ngo Hieu Dinh Nguyen",
+      "when": "18 Dec 2026",
+      "severity": 113,
+      "severityReason": "Fraud (incl. voter fraud)",
+      "severityCrimes": [
+        "Fraud (incl. voter fraud)",
+        "Burglary / theft",
+        "Drug possession"
+      ]
+    },
+    {
       "id": "x-2133997878314258484-ariel-irak-contreras-moreno",
       "name": "Ariel Irak Contreras Moreno",
       "when": "18 Dec 2026",
@@ -329,8 +327,38 @@
       ]
     },
     {
+      "id": "dhs-20261221-adan-reyes-castillo",
+      "name": "Adan Reyes-Castillo",
+      "when": "21 Dec 2026",
+      "severity": 92,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "dhs-20261221-adrian-tobon-flores",
+      "name": "Adrian Tobon-Flores",
+      "when": "21 Dec 2026",
+      "severity": 92,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
       "id": "x-2135109796663894108-lazaro-mondragon-suarez",
       "name": "Lazaro Mondragon-Suarez",
+      "when": "21 Dec 2026",
+      "severity": 92,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "dhs-20261221-oscar-noe-gamez",
+      "name": "Oscar Noe Gamez",
       "when": "21 Dec 2026",
       "severity": 92,
       "severityReason": "Child sex crime",
@@ -352,16 +380,6 @@
       "id": "x-2133296825587380482-ursus-anibal-garcia-navarro",
       "name": "Ursus Anibal Garcia-Navarro",
       "when": "16 Dec 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2132944025145475255-jose-manuel-melendez-salinas",
-      "name": "Jose Manuel Melendez Salinas",
-      "when": "15 Dec 2026",
       "severity": 92,
       "severityReason": "Child sex crime",
       "severityCrimes": [
