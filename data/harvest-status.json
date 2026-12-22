@@ -1,13 +1,13 @@
 {
-  "checkedAt": 1797972443740,
-  "checkedAtIso": "2026-12-22T20:47:23.740Z",
+  "checkedAt": 1797980295404,
+  "checkedAtIso": "2026-12-22T22:58:15.404Z",
   "added": [
-    "Gilbert Guzman-Morales"
+    "Romulo Ferreira De Oliveira",
+    "Alex Ostin Caceres-Euceda",
+    "Operation Long Reach (operation, not a person)"
   ],
   "addedStatus": "approved",
-  "heldPending": [
-    "Gilbert Guzman-Morales (not stated to be a non-citizen)"
-  ],
+  "heldPending": [],
   "stageUpdates": [],
   "sameNameReview": {
     "replaced": [],
@@ -15,9 +15,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 152,
+  "scannedReleases": 154,
   "error": null,
-  "note": "Added 1 as approved: Gilbert Guzman-Morales",
+  "note": "Added 3 as approved: Romulo Ferreira De Oliveira, Alex Ostin Caceres-Euceda, Operation Long Reach (operation, not a person)",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
