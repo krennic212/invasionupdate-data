@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-22",
   "windowDays": 7,
-  "total": 151,
+  "total": 154,
   "rows": [
     {
       "id": "doj-20261216-david-arturo-perez-manchame",
@@ -295,14 +295,13 @@
       ]
     },
     {
-      "id": "x-2133989169315876926-ngo-hieu-dinh-nguyen",
-      "name": "Ngo Hieu Dinh Nguyen",
-      "when": "18 Dec 2026",
+      "id": "doj-20261221-robin-antonio-rivas-fernandez",
+      "name": "Robin Antonio Rivas Fernandez",
+      "when": "21 Dec 2026",
       "severity": 113,
-      "severityReason": "Fraud (incl. voter fraud)",
+      "severityReason": "Murder / manslaughter",
       "severityCrimes": [
-        "Fraud (incl. voter fraud)",
-        "Burglary / theft",
+        "Murder / manslaughter",
         "Drug possession"
       ]
     },

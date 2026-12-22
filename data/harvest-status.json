@@ -1,8 +1,9 @@
 {
-  "checkedAt": 1797951352261,
-  "checkedAtIso": "2026-12-22T14:55:52.261Z",
+  "checkedAt": 1797962122779,
+  "checkedAtIso": "2026-12-22T17:55:22.779Z",
   "added": [
-    "Mario Cesar Dos Santos"
+    "Robin Antonio Rivas Fernandez",
+    "Operation Counterpunch (operation, not a person)"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -13,9 +14,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 149,
+  "scannedReleases": 148,
   "error": null,
-  "note": "Added 1 as approved: Mario Cesar Dos Santos",
+  "note": "Added 2 as approved: Robin Antonio Rivas Fernandez, Operation Counterpunch (operation, not a person)",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

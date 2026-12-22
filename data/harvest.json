@@ -1,5 +1,40 @@
 [
   {
+    "name": "Robin Antonio Rivas Fernandez",
+    "city": "New York",
+    "crime": "Charged: FERNANDEZ, 58, of Spain, is charged with one count of intentional killing while engaged in a narcotics conspiracy, which carries a mandatory minimum sentence of 20 years in prison and a maximum sentence of life in prison or death.",
+    "usa": "DOJ release Dec 21, 2026: Spanish National Extradited To The United States To Face Charges For 1990 Execution-Style Murder In The Bronx",
+    "foreign": "Not stated in post",
+    "picked": "12/21/2026 (DOJ release)",
+    "entered": "Not stated",
+    "office": "TheJusticeDept",
+    "id": "doj-20261221-robin-antonio-rivas-fernandez",
+    "when": "21 Dec 2026",
+    "severity": 113,
+    "severityReason": "Murder / manslaughter",
+    "severityCrimes": [
+      "Murder / manslaughter",
+      "Drug possession"
+    ],
+    "text": "DOJ Dec 21, 2026, as posted: United States Attorney for the Southern District of New York, Jamie McDonald, Assistant Director in Charge of the New York Field Office of the Federal Bureau of Investigation (“FBI”), James C. Barnacle, Jr., and Commissioner of the New York City Police Department (“NYPD”), Jessica S. Tisch, announced today the unsealing of an Indictment charging ROBIN ANTONIO RIVAS FERNANDEZ, a/k/a “Kadafy,” with intentional killing while engaged in a narcotics conspiracy in connection with the November 1, 1990, murder of the victim in the Bronx. FERNANDEZ was extradited from Spain to the United States on Friday, December 18, 2026, and presented before U.S. Magistrate Judge Barbara C. Moses earlier today.",
+    "photo": "",
+    "via": "justice.gov/usao-sdny/pr/spanish-national-extradited-united-states-face-charges-1990-execution-style-murder",
+    "sourceUrl": "https://www.justice.gov/usao-sdny/pr/spanish-national-extradited-united-states-face-charges-1990-execution-style-murder",
+    "voting": false,
+    "origin": "Spain",
+    "confirmedBy": "DOJ",
+    "lat": 40.7128,
+    "lon": -74.006,
+    "status": "approved",
+    "priorArrests": null,
+    "priorArrestsPlus": false,
+    "priorArrestsQuote": null,
+    "priorReleases": null,
+    "priorConvictions": null,
+    "priorRemovals": null,
+    "tags": []
+  },
+  {
     "name": "Victor Barahona Duran",
     "aka": [
       "TRISTE",
@@ -15,6 +50,11 @@
     "office": "TheJusticeDept",
     "id": "doj-20261217-victor-barahona-duran",
     "when": "17 Dec 2026",
+    "severity": 50,
+    "severityReason": "Weapons",
+    "severityCrimes": [
+      "Weapons"
+    ],
     "text": "DOJ Dec 17, 2026, as posted: Victor Barahona Duran, a/k/a “TRISTE,” a/k/a “ENRIQUE,” a/k/a “SILENCE,” 27, an alleged illegal alien living in Chelsea, is charged with dealing in firearms without a license;",
     "photo": "",
     "via": "@ICEgov 2135427828523073604",
@@ -51,6 +91,11 @@
     "office": "TheJusticeDept",
     "id": "doj-20261217-jose-ayala-rosales",
     "when": "17 Dec 2026",
+    "severity": 50,
+    "severityReason": "Weapons",
+    "severityCrimes": [
+      "Weapons"
+    ],
     "text": "DOJ Dec 17, 2026, as posted: Jose Ayala Rosales, a/k/a “MENCHITO,” 19, an alleged illegal alien living in Chelsea, is charged with dealing in firearms without a license;",
     "photo": "",
     "via": "@ICEgov 2135427828523073604",
