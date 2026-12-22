@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-22",
   "windowDays": 7,
-  "total": 154,
+  "total": 169,
   "rows": [
     {
       "id": "doj-20261216-david-arturo-perez-manchame",
@@ -192,6 +192,18 @@
       ]
     },
     {
+      "id": "x-2135498669608902839-artemio-gonzalez",
+      "name": "Artemio Gonzalez",
+      "when": "22 Dec 2026",
+      "severity": 130,
+      "severityReason": "Weapons",
+      "severityCrimes": [
+        "Weapons",
+        "Drug trafficking",
+        "DUI"
+      ]
+    },
+    {
       "id": "x-2134016621631160682-geanderson-vieira-dos-reis",
       "name": "Geanderson Vieira Dos Reis",
       "when": "18 Dec 2026",
@@ -295,17 +307,6 @@
       ]
     },
     {
-      "id": "doj-20261221-robin-antonio-rivas-fernandez",
-      "name": "Robin Antonio Rivas Fernandez",
-      "when": "21 Dec 2026",
-      "severity": 113,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter",
-        "Drug possession"
-      ]
-    },
-    {
       "id": "x-2133997878314258484-ariel-irak-contreras-moreno",
       "name": "Ariel Irak Contreras Moreno",
       "when": "18 Dec 2026",
@@ -320,6 +321,26 @@
       "name": "Manuel Diaz-Delgado",
       "when": "17 Dec 2026",
       "severity": 101,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "x-2135498645999112333-elder-antonio-lopez-fletes",
+      "name": "Elder Antonio Lopez Fletes",
+      "when": "22 Dec 2026",
+      "severity": 92,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "x-2135508553351733347-jiaxin-tin",
+      "name": "Jiaxin Tin",
+      "when": "22 Dec 2026",
+      "severity": 92,
       "severityReason": "Child sex crime",
       "severityCrimes": [
         "Child sex crime"

@@ -1,15 +1,28 @@
 {
-  "updatedAt": "2026-12-22T20:47:30Z",
-  "rows": 3859,
-  "approved": 3822,
+  "updatedAt": "2026-12-22T22:56:51Z",
+  "rows": 3874,
+  "approved": 3837,
   "pending": 37,
   "photos": 1899,
   "reviewRows": 1357,
-  "lastAddedAt": "2026-12-22T17:55:22Z",
-  "lastAddedCount": 1,
+  "lastAddedAt": "2026-12-22T22:56:16Z",
+  "lastAddedCount": 14,
   "lastAdded": [
-    "Robin Antonio Rivas Fernandez"
+    "Jiaxin Tin",
+    "Jesus Castaneda-Mendoza",
+    "Artemio Gonzalez",
+    "Ibis Preciado-Rivera",
+    "Jose Gerardo Pena-Carvajal",
+    "Noel Antonio Zeron",
+    "Jesus Alonso Franco-Pena",
+    "Ovidio Bautista-Reyes",
+    "Mario Alexander Vallecillo Ruiz",
+    "Josue Miseal Bernal Martinez",
+    "Brayan Adolfo Mendez-Soto",
+    "Elder Antonio Lopez Fletes",
+    "Edwin Doblado-Navarro",
+    "Victor Garcia-Garcia"
   ],
-  "harvestSha256": "3d21240c6d006e2a9bacfaff18505b341ef57d1263a82a7e95c5fbbae4b8122c",
+  "harvestSha256": "4631166480869182abc07feadd2757fb3deb5aa2b876d4f21501c48dfe2d1d8c",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
