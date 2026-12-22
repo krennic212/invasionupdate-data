@@ -1535,5 +1535,18 @@
     "heads": 10,
     "operation": true,
     "people": []
+  },
+  {
+    "id": "op-hsi_sanantonio-20261222-11",
+    "name": "HSI_SanAntonio Not stated operation",
+    "when": "22 Dec 2026",
+    "place": "Not stated",
+    "posted": 11,
+    "unnamed": 11,
+    "sourceUrl": "https://x.com/HSI_SanAntonio/status/2135396438851129856",
+    "text": "HSI_SanAntonio 22 Dec 2026, as posted: An additional 11 illegal aliens were arrested as part of the case. 11 total, 0 named on their own rows, 11 unnamed counted here.",
+    "heads": 11,
+    "operation": true,
+    "people": []
   }
 ]

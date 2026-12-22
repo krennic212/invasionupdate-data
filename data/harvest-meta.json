@@ -1,15 +1,17 @@
 {
-  "updatedAt": "2026-12-22T14:56:02Z",
-  "rows": 3852,
-  "approved": 3816,
+  "updatedAt": "2026-12-22T17:53:43Z",
+  "rows": 3857,
+  "approved": 3821,
   "pending": 36,
   "photos": 1899,
-  "reviewRows": 1356,
-  "lastAddedAt": "2026-12-22T14:55:52Z",
-  "lastAddedCount": 1,
+  "reviewRows": 1357,
+  "lastAddedAt": "2026-12-22T17:51:59Z",
+  "lastAddedCount": 3,
   "lastAdded": [
-    "Mario Cesar Dos Santos"
+    "Eugenio Villasenor-Rosales",
+    "Isaias Velasquez",
+    "Ismael Enrique Amaya Rodriguez"
   ],
-  "harvestSha256": "77aed40d51abdbab2c9e4d37fea84011cc71aa2c0e5c154523e5f2db4d90302a",
+  "harvestSha256": "b215b9223c6f3a10709b827442e998e59992c93dc738346d4d2507aaacd074c1",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
