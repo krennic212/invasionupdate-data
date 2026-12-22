@@ -1,5 +1,41 @@
 [
   {
+    "name": "Mario Cesar Dos Santos",
+    "city": "Florida",
+    "crime": "Convicted: Ocala, FL – Mario Cesar Dos Santos, Jr. (50, Massachusetts) has been sentenced by United States District Judge Thomas P. Barber to two years and six months in federal prison for wire fraud and fraudulent use of government agency seals. Dos Santos is a Brazilian national who came to the United States in 2016.",
+    "usa": "DOJ release Dec 21, 2026: Brazilian National Sentenced to Federal Prison for Wire Fraud and Fraudulent Use of Government Seals",
+    "foreign": "Not stated in post",
+    "picked": "12/21/2026 (DOJ release)",
+    "entered": "Entered illegally 2016, as posted.",
+    "office": "TheJusticeDept",
+    "id": "doj-20261221-mario-cesar-dos-santos",
+    "when": "21 Dec 2026",
+    "severity": 60,
+    "severityReason": "Fraud (incl. voter fraud)",
+    "severityCrimes": [
+      "Fraud (incl. voter fraud)"
+    ],
+    "text": "DOJ Dec 21, 2026, as posted: Ocala, FL – Mario Cesar Dos Santos, Jr. (50, Massachusetts) has been sentenced by United States District Judge Thomas P. Barber to two years and six months in federal prison for wire fraud and fraudulent use of government agency seals. Dos Santos is a Brazilian national who came to the United States in 2016.",
+    "photo": "",
+    "via": "justice.gov/usao-mdfl/pr/brazilian-national-sentenced-federal-prison-wire-fraud-and-fraudulent-use-government",
+    "sourceUrl": "https://www.justice.gov/usao-mdfl/pr/brazilian-national-sentenced-federal-prison-wire-fraud-and-fraudulent-use-government",
+    "voting": false,
+    "origin": "Brazil",
+    "confirmedBy": "DOJ",
+    "lat": 27.6648,
+    "lon": -81.5158,
+    "status": "approved",
+    "priorArrests": null,
+    "priorArrestsPlus": false,
+    "priorArrestsQuote": null,
+    "priorReleases": null,
+    "priorConvictions": null,
+    "priorRemovals": null,
+    "tags": [
+      "Entered under Obama"
+    ]
+  },
+  {
     "name": "Renel Renisha Percentie",
     "aka": [
       "Renisha Réné Rockefeller",
@@ -14,6 +50,11 @@
     "office": "TheJusticeDept",
     "id": "doj-20261222-renel-renisha-percentie",
     "when": "22 Dec 2026",
+    "severity": 54,
+    "severityReason": "Fraud (incl. voter fraud)",
+    "severityCrimes": [
+      "Fraud (incl. voter fraud)"
+    ],
     "text": "DOJ Dec 22, 2026, as posted: An illegal alien from the Bahamas was charged via criminal complaint in Pecos on criminal charges related to her alleged voter fraud. Percentie is charged with one count of false claim of United States citizenship to register to vote.",
     "photo": "",
     "via": "@USAO_WDTX 2135368459550597202",

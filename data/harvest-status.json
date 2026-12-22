@@ -1,22 +1,8 @@
 {
-  "checkedAt": 1797911247271,
-  "checkedAtIso": "2026-12-22T03:47:27.271Z",
+  "checkedAt": 1797951352261,
+  "checkedAtIso": "2026-12-22T14:55:52.261Z",
   "added": [
-    "Emeterio Cortez-Gonzaga",
-    "Inder Jit Singh Sidhu",
-    "Bertin Rodriguez-Reyes",
-    "Adrian Tobon-Flores",
-    "Adan Reyes-Castillo",
-    "Oscar Noe Gamez",
-    "Rafael Dominguez-Garcia",
-    "Wualter Jesus Soto-Travieso",
-    "Sabino Zuniga-Torres",
-    "Gustavo Mendieta-Galeana",
-    "Henry Reynaldo Molina-Bonilla",
-    "Alejandro Ruiz-Gutierrez",
-    "Alexander Vladimirovich Malkov",
-    "Atem Makwei Bol",
-    "Edin Gamez-Barrios"
+    "Mario Cesar Dos Santos"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -27,9 +13,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 144,
+  "scannedReleases": 149,
   "error": null,
-  "note": "Added 15 as approved: Emeterio Cortez-Gonzaga, Inder Jit Singh Sidhu, Bertin Rodriguez-Reyes, Adrian Tobon-Flores, Adan Reyes-Castillo, Oscar Noe Gamez, Rafael Dominguez-Garcia, Wualter Jesus Soto-Travieso, Sabino Zuniga-Torres, Gustavo Mendieta-Galeana, Henry Reynaldo Molina-Bonilla, Alejandro Ruiz-Gutierrez, Alexander Vladimirovich Malkov, Atem Makwei Bol, Edin Gamez-Barrios",
+  "note": "Added 1 as approved: Mario Cesar Dos Santos",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

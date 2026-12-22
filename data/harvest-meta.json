@@ -1,17 +1,15 @@
 {
-  "updatedAt": "2026-12-22T14:53:57Z",
-  "rows": 3851,
-  "approved": 3815,
+  "updatedAt": "2026-12-22T14:56:02Z",
+  "rows": 3852,
+  "approved": 3816,
   "pending": 36,
   "photos": 1899,
   "reviewRows": 1356,
-  "lastAddedAt": "2026-12-22T14:52:08Z",
-  "lastAddedCount": 3,
+  "lastAddedAt": "2026-12-22T14:55:52Z",
+  "lastAddedCount": 1,
   "lastAdded": [
-    "Wilfredo Manuel Baez Guerrero",
-    "Iurii Medvedev",
-    "Norlan Raudales-Aleman"
+    "Mario Cesar Dos Santos"
   ],
-  "harvestSha256": "625f9bdde2f1d947d2f93a6561e00ad237541c19f94567272ea2417bfc93565c",
+  "harvestSha256": "77aed40d51abdbab2c9e4d37fea84011cc71aa2c0e5c154523e5f2db4d90302a",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
