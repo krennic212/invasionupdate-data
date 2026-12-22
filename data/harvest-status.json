@@ -1,12 +1,13 @@
 {
-  "checkedAt": 1797962122779,
-  "checkedAtIso": "2026-12-22T17:55:22.779Z",
+  "checkedAt": 1797972443740,
+  "checkedAtIso": "2026-12-22T20:47:23.740Z",
   "added": [
-    "Robin Antonio Rivas Fernandez",
-    "Operation Counterpunch (operation, not a person)"
+    "Gilbert Guzman-Morales"
   ],
   "addedStatus": "approved",
-  "heldPending": [],
+  "heldPending": [
+    "Gilbert Guzman-Morales (not stated to be a non-citizen)"
+  ],
   "stageUpdates": [],
   "sameNameReview": {
     "replaced": [],
@@ -14,9 +15,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 148,
+  "scannedReleases": 152,
   "error": null,
-  "note": "Added 2 as approved: Robin Antonio Rivas Fernandez, Operation Counterpunch (operation, not a person)",
+  "note": "Added 1 as approved: Gilbert Guzman-Morales",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

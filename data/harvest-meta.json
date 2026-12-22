@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22T17:55:30Z",
-  "rows": 3858,
+  "updatedAt": "2026-12-22T20:47:30Z",
+  "rows": 3859,
   "approved": 3822,
-  "pending": 36,
+  "pending": 37,
   "photos": 1899,
   "reviewRows": 1357,
   "lastAddedAt": "2026-12-22T17:55:22Z",
@@ -10,6 +10,6 @@
   "lastAdded": [
     "Robin Antonio Rivas Fernandez"
   ],
-  "harvestSha256": "761f838c4760dead9869f7b9c57d97db37728bf3edfef34b887a49b23b7282cd",
+  "harvestSha256": "3d21240c6d006e2a9bacfaff18505b341ef57d1263a82a7e95c5fbbae4b8122c",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
