@@ -1,13 +1,8 @@
 {
-  "checkedAt": 1797995739465,
-  "checkedAtIso": "2026-12-23T03:15:39.465Z",
+  "checkedAt": 1798052600175,
+  "checkedAtIso": "2026-12-23T19:03:20.175Z",
   "added": [
-    "Henry Giovany Lopez-Vasquez",
-    "Agustin Mo-Chocoj",
-    "Miguel Angel Salazar-Gabriel",
-    "Emilio Benito Bermudez-Balmaceda",
-    "Juan Lopez-Villegas",
-    "Henry Josue Navarro-Zuniga"
+    "Hugo Ibarra-Morales"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -18,9 +13,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 139,
+  "scannedReleases": 130,
   "error": null,
-  "note": "Added 6 as approved: Henry Giovany Lopez-Vasquez, Agustin Mo-Chocoj, Miguel Angel Salazar-Gabriel, Emilio Benito Bermudez-Balmaceda, Juan Lopez-Villegas, Henry Josue Navarro-Zuniga",
+  "note": "Added 1 as approved: Hugo Ibarra-Morales",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

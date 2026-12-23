@@ -1,23 +1,15 @@
 {
-  "updatedAt": "2026-12-23T19:01:42Z",
-  "rows": 3894,
-  "approved": 3857,
+  "updatedAt": "2026-12-23T19:03:30Z",
+  "rows": 3895,
+  "approved": 3858,
   "pending": 37,
   "photos": 1899,
   "reviewRows": 1359,
-  "lastAddedAt": "2026-12-23T17:51:58Z",
-  "lastAddedCount": 9,
+  "lastAddedAt": "2026-12-23T19:03:20Z",
+  "lastAddedCount": 1,
   "lastAdded": [
-    "Simon Montoya-Osorio",
-    "Edgar Gomez-Roblero",
-    "Martin Larios-Ramos",
-    "Brian Pizarro-Gill",
-    "Felix Emilio Carrillo-Fuentes",
-    "Santtys Jose Silva-Alvarez",
-    "Wilson Pacheco-Flores",
-    "Eber Guillermo Perez Lopez",
-    "Orbin Wadi Barnica"
+    "Hugo Ibarra-Morales"
   ],
-  "harvestSha256": "b21f3131da7a8a87e1b5784cc0a4565958a00f508919fbcdfc306995f722fa7f",
+  "harvestSha256": "4f714c66d4e5ef86c0cad344e7cd6d110db0299695d9ff7c912e6e00404ce0e7",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
