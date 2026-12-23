@@ -1,8 +1,12 @@
 {
-  "checkedAt": 1798052600175,
-  "checkedAtIso": "2026-12-23T19:03:20.175Z",
+  "checkedAt": 1798066559662,
+  "checkedAtIso": "2026-12-23T22:55:59.662Z",
   "added": [
-    "Hugo Ibarra-Morales"
+    "Ciro Ajualip",
+    "Luis Enrique Ayala-Rivas",
+    "Eligio Gonzalo Juarez-Real",
+    "Erson Santizo-Perez",
+    "Operation Allies Refuge (operation, not a person)"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -13,9 +17,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 130,
+  "scannedReleases": 153,
   "error": null,
-  "note": "Added 1 as approved: Hugo Ibarra-Morales",
+  "note": "Added 5 as approved: Ciro Ajualip, Luis Enrique Ayala-Rivas, Eligio Gonzalo Juarez-Real, Erson Santizo-Perez, Operation Allies Refuge (operation, not a person)",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
