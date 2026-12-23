@@ -1,63 +1,8 @@
 {
   "asOf": "2026-12-22",
   "windowDays": 7,
-  "total": 170,
+  "total": 141,
   "rows": [
-    {
-      "id": "doj-20261216-david-arturo-perez-manchame",
-      "name": "David Arturo Perez-Manchame",
-      "when": "16 Dec 2026",
-      "severity": 409,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter",
-        "Child sex crime",
-        "Attempted murder",
-        "Kidnapping / human trafficking",
-        "Weapons"
-      ]
-    },
-    {
-      "id": "doj-20261216-joel-vargas-escobar",
-      "name": "Joel Vargas-Escobar",
-      "when": "16 Dec 2026",
-      "severity": 409,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter",
-        "Child sex crime",
-        "Attempted murder",
-        "Kidnapping / human trafficking",
-        "Weapons"
-      ]
-    },
-    {
-      "id": "doj-20261216-luis-reynaldo-reyes-castillo",
-      "name": "Luis Reynaldo Reyes-Castillo",
-      "when": "16 Dec 2026",
-      "severity": 409,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter",
-        "Child sex crime",
-        "Attempted murder",
-        "Kidnapping / human trafficking",
-        "Weapons"
-      ]
-    },
-    {
-      "id": "ice-20261216-plutarco-angulo-aguirre",
-      "name": "Plutarco Angulo Aguirre",
-      "when": "16 Dec 2026",
-      "severity": 242,
-      "severityReason": "Kidnapping / human trafficking",
-      "severityCrimes": [
-        "Kidnapping / human trafficking",
-        "Armed robbery / aggravated assault",
-        "Weapons",
-        "Burglary / theft"
-      ]
-    },
     {
       "id": "x-2135131194412933358-juan-antonio-garcia-osequeda",
       "name": "Juan Antonio Garcia-Osequeda",
@@ -134,41 +79,6 @@
       ]
     },
     {
-      "id": "x-2133264141989339150-lorenzo-garcia-marquez",
-      "name": "Lorenzo Garcia-Marquez",
-      "when": "16 Dec 2026",
-      "severity": 160,
-      "severityReason": "Attack on police officer",
-      "severityCrimes": [
-        "Attack on police officer",
-        "Weapons",
-        "Burglary / theft"
-      ]
-    },
-    {
-      "id": "x-2133296830331203651-daniel-ramos-santoyo",
-      "name": "Daniel Ramos Santoyo",
-      "when": "16 Dec 2026",
-      "severity": 149,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Assault / battery",
-        "Burglary / theft"
-      ]
-    },
-    {
-      "id": "dhs-20261216-julio-esau-avalos-alvarado",
-      "name": "Julio Esau Avalos-Alvarado",
-      "when": "16 Dec 2026",
-      "severity": 147,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime",
-        "Weapons"
-      ]
-    },
-    {
       "id": "x-2133665721347645606-humberto-gonzalez-lopez",
       "name": "Humberto Gonzalez Lopez",
       "when": "17 Dec 2026",
@@ -227,17 +137,6 @@
       ]
     },
     {
-      "id": "doj-20261216-yuniel-lima-santos",
-      "name": "Yuniel Lima-Santos",
-      "when": "16 Dec 2026",
-      "severity": 125,
-      "severityReason": "Alien smuggling",
-      "severityCrimes": [
-        "Alien smuggling",
-        "Fraud (incl. voter fraud)"
-      ]
-    },
-    {
       "id": "x-2134050146434642426-fernando-archundia-bustos",
       "name": "Fernando Archundia Bustos",
       "when": "18 Dec 2026",
@@ -284,26 +183,81 @@
       ]
     },
     {
-      "id": "doj-20261216-hector-hugo-alvarez-avila",
-      "name": "Hector Hugo Alvarez Avila",
-      "when": "16 Dec 2026",
-      "severity": 115,
-      "severityReason": "Fraud (incl. voter fraud)",
+      "id": "doj-20261221-robin-antonio-rivas-fernandez",
+      "name": "Robin Antonio Rivas Fernandez",
+      "when": "21 Dec 2026",
+      "severity": 113,
+      "severityReason": "Murder / manslaughter",
       "severityCrimes": [
-        "Fraud (incl. voter fraud)",
-        "Drug trafficking",
-        "Illegal entry / reentry"
+        "Murder / manslaughter",
+        "Drug possession"
       ]
     },
     {
-      "id": "x-2133296827994939485-jimmy-torres-hoyos",
-      "name": "Jimmy Torres-Hoyos",
-      "when": "16 Dec 2026",
-      "severity": 115,
+      "id": "x-2133989169315876926-ngo-hieu-dinh-nguyen",
+      "name": "Ngo Hieu Dinh Nguyen",
+      "when": "18 Dec 2026",
+      "severity": 113,
       "severityReason": "Fraud (incl. voter fraud)",
       "severityCrimes": [
         "Fraud (incl. voter fraud)",
-        "Weapons"
+        "Burglary / theft",
+        "Drug possession"
+      ]
+    },
+    {
+      "id": "x-2133997880193241374-rodolfo-martinez-garza",
+      "name": "Rodolfo Martinez-Garza",
+      "when": "18 Dec 2026",
+      "severity": 110,
+      "severityReason": "Fraud (incl. voter fraud)",
+      "severityCrimes": [
+        "Fraud (incl. voter fraud)",
+        "Drug trafficking"
+      ]
+    },
+    {
+      "id": "x-2133723669872710089-antonio-de-gaona-cruz",
+      "name": "Antonio De Gaona-Cruz",
+      "when": "17 Dec 2026",
+      "severity": 110,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Assault / battery"
+      ]
+    },
+    {
+      "id": "x-2135498648389882040-brayan-adolfo-mendez-soto",
+      "name": "Brayan Adolfo Mendez-Soto",
+      "when": "22 Dec 2026",
+      "severity": 105,
+      "severityReason": "Weapons",
+      "severityCrimes": [
+        "Weapons",
+        "Drug trafficking"
+      ]
+    },
+    {
+      "id": "x-2135498674046390447-jesus-castaneda-mendoza",
+      "name": "Jesus Castaneda-Mendoza",
+      "when": "22 Dec 2026",
+      "severity": 105,
+      "severityReason": "Weapons",
+      "severityCrimes": [
+        "Weapons",
+        "Drug trafficking"
+      ]
+    },
+    {
+      "id": "doj-20261217-geovany-javier-alvarez-cruz",
+      "name": "Geovany Javier Alvarez Cruz",
+      "when": "17 Dec 2026",
+      "severity": 105,
+      "severityReason": "Weapons",
+      "severityCrimes": [
+        "Weapons",
+        "Drug trafficking"
       ]
     },
     {
@@ -321,6 +275,27 @@
       "name": "Manuel Diaz-Delgado",
       "when": "17 Dec 2026",
       "severity": 101,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "dhs-20261221-atem-makwei-bol",
+      "name": "Atem Makwei Bol",
+      "when": "21 Dec 2026",
+      "severity": 100,
+      "severityReason": "Armed robbery / aggravated assault",
+      "severityCrimes": [
+        "Armed robbery / aggravated assault",
+        "Drug possession"
+      ]
+    },
+    {
+      "id": "dhs-20261222-agustin-mo-chocoj",
+      "name": "Agustin Mo-Chocoj",
+      "when": "22 Dec 2026",
+      "severity": 92,
       "severityReason": "Child sex crime",
       "severityCrimes": [
         "Child sex crime"
@@ -390,16 +365,6 @@
       "id": "x-2133966010856485154-salvador-cruz-romo",
       "name": "Salvador Cruz-Romo",
       "when": "18 Dec 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2133296825587380482-ursus-anibal-garcia-navarro",
-      "name": "Ursus Anibal Garcia-Navarro",
-      "when": "16 Dec 2026",
       "severity": 92,
       "severityReason": "Child sex crime",
       "severityCrimes": [

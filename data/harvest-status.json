@@ -1,10 +1,13 @@
 {
-  "checkedAt": 1797980295404,
-  "checkedAtIso": "2026-12-22T22:58:15.404Z",
+  "checkedAt": 1797995739465,
+  "checkedAtIso": "2026-12-23T03:15:39.465Z",
   "added": [
-    "Romulo Ferreira De Oliveira",
-    "Alex Ostin Caceres-Euceda",
-    "Operation Long Reach (operation, not a person)"
+    "Henry Giovany Lopez-Vasquez",
+    "Agustin Mo-Chocoj",
+    "Miguel Angel Salazar-Gabriel",
+    "Emilio Benito Bermudez-Balmaceda",
+    "Juan Lopez-Villegas",
+    "Henry Josue Navarro-Zuniga"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -15,9 +18,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 154,
+  "scannedReleases": 139,
   "error": null,
-  "note": "Added 3 as approved: Romulo Ferreira De Oliveira, Alex Ostin Caceres-Euceda, Operation Long Reach (operation, not a person)",
+  "note": "Added 6 as approved: Henry Giovany Lopez-Vasquez, Agustin Mo-Chocoj, Miguel Angel Salazar-Gabriel, Emilio Benito Bermudez-Balmaceda, Juan Lopez-Villegas, Henry Josue Navarro-Zuniga",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
