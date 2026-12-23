@@ -1,20 +1,17 @@
 {
-  "updatedAt": "2026-12-23T03:15:50Z",
-  "rows": 3882,
-  "approved": 3845,
+  "updatedAt": "2026-12-23T14:56:28Z",
+  "rows": 3885,
+  "approved": 3848,
   "pending": 37,
   "photos": 1899,
   "reviewRows": 1357,
-  "lastAddedAt": "2026-12-23T03:15:39Z",
-  "lastAddedCount": 6,
+  "lastAddedAt": "2026-12-23T14:56:16Z",
+  "lastAddedCount": 3,
   "lastAdded": [
-    "Henry Giovany Lopez-Vasquez",
-    "Agustin Mo-Chocoj",
-    "Miguel Angel Salazar-Gabriel",
-    "Emilio Benito Bermudez-Balmaceda",
-    "Juan Lopez-Villegas",
-    "Henry Josue Navarro-Zuniga"
+    "Junior Antonio Lozano Herrera",
+    "Carmen Brenda Hernandez-Lopez",
+    "Patrick Yassir Rojas Poma"
   ],
-  "harvestSha256": "4c9d83f4ae06848df2200d1541af520b2282904ca6224149be38f392e213c793",
+  "harvestSha256": "910b4cb600e75fe7ed3bd7c32653ac38528024d235fc02c17fc203e43a6d5a18",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
