@@ -145,6 +145,8 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === resolvePath(process.ar
     const geo = await fillGeoFile(HARVEST);
     const pruned = pruneReviewOfLive(JSON.parse(readFileSync(HARVEST, "utf8")), JSON.parse(readFileSync(REVIEW, "utf8")));
     if (pruned.removed.length) writeFileSync(REVIEW, `${JSON.stringify(pruned.review, null, 2)}\n`);
+    const { applyEntryFile } = await import("./entry-method.mjs");
+    applyEntryFile(HARVEST); // entry method / administration (scripts/entry-method.mjs)
     applyTagsFiles({ harvest: HARVEST, review: REVIEW });
     writeSeverityFiles(HARVEST, HARVEST.replace(/[^/\\]*$/, "highlights.json"));
     if (HARVEST === "data/harvest.json" && existsSync("data/harvest-meta.json")) writeMetaFile();

@@ -1,0 +1,49 @@
+{
+  "_meta": {
+    "version": 1,
+    "description": "Researched U.S. entry-method facts for Invasion Update rows, keyed by the row's `id` in data/harvest.json. scripts/entry-method.mjs merges these into data/harvest.json on every harvest / X-scan run (an entry here overrides the conservative parser that reads the row's own `entered` text). Only add a fact a cited source states; never guess a method, year, or administration. Leave a field out when the source does not state it.",
+    "key": "row id exactly as in data/harvest.json (e.g. x-<postId>-<name-slug>)",
+    "entryFields": {
+      "name": "optional; the row's name, for human review",
+      "entryMethod": "one of entryMethodValues; omit if the source does not state how the person entered",
+      "entryAdmin": "one of entryAdminValues; ONLY when an entry date/year, a program, or a named administration tied to the entry establishes it. Jan 20 1993-Jan 19 2001 Clinton; Jan 20 1989-Jan 19 1993 and Jan 20 2001-Jan 19 2009 Bush; Jan 20 2009-Jan 19 2017 Obama; Jan 20 2017-Jan 19 2021 and Jan 20 2025 on Trump; Jan 20 2021-Jan 19 2025 Biden. A bare year that straddles an inauguration (1989, 1993, 2001, 2009, 2017, 2021, 2025) is not enough. A removal/deportation date never sets it.",
+      "entryYear": "integer year of the entry itself, only when stated",
+      "entered": "short plain-text summary of the entry fact, e.g. \"Crossed the border illegally 12/22/2022 and released by the Biden administration (Melugin, citing federal sources)\". Used to fill the row's `entered` when it is \"Not stated\" (or shorter).",
+      "enteredSource": "required https URL of the source that states the entry fact",
+      "entrySourceType": "one of entrySourceTypeValues: official = government / court source (incl. official agency X posts); news = credible mainstream news article; journalist_x = a journalist's X post reporting official details (e.g. Bill Melugin)",
+      "quote": "optional; the exact sentence from the source that states the entry fact",
+      "addedBy": "optional; who added it (e.g. muse)",
+      "addedAt": "optional; ISO date"
+    },
+    "entryMethodValues": [
+      "Biden refugee",
+      "CHNV parole",
+      "CBP One",
+      "Biden parole / release",
+      "Gotaway",
+      "Illegal entry",
+      "Prior removal / reentry",
+      "Visa overstay",
+      "TPS",
+      "DACA",
+      "LPR",
+      "Asylum / border release",
+      "Other"
+    ],
+    "entryAdminValues": [
+      "Biden",
+      "Trump",
+      "Obama",
+      "Bush",
+      "Clinton"
+    ],
+    "entrySourceTypeValues": [
+      "official",
+      "news",
+      "journalist_x"
+    ],
+    "allowedSources": "Official government / court sources, credible mainstream news articles, and journalist X posts reporting DHS/ICE/official details. Always cite the URL.",
+    "afterEditing": "Run `node scripts/entry-method.mjs && node scripts/tags.mjs && node scripts/write-meta.mjs && npm test && node scripts/validate.mjs` before committing. Unknown ids or bad values fail `node scripts/entry-method.mjs --check`."
+  },
+  "entries": {}
+}

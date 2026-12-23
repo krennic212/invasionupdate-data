@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:52:55Z",
+  "updatedAt": "2026-12-23T19:01:42Z",
   "rows": 3894,
   "approved": 3857,
   "pending": 37,
@@ -18,6 +18,6 @@
     "Eber Guillermo Perez Lopez",
     "Orbin Wadi Barnica"
   ],
-  "harvestSha256": "8090efe46fa8383084e5e09cddef0e7dd275eaeb646a0fff7595c47e9650db41",
+  "harvestSha256": "b21f3131da7a8a87e1b5784cc0a4565958a00f508919fbcdfc306995f722fa7f",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

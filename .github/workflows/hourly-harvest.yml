@@ -61,6 +61,10 @@ jobs:
         run: node scripts/photos.mjs
       - name: Severity scores (severity / severityReason / severityCrimes on every row) + data/highlights.json
         run: node scripts/severity.mjs
+      # Entry method / administration (entryMethod / entryAdmin / entryYear / entrySourceType) from data/entry-enrichment.json
+      # (cited research) or the row's own stated `entered` text; never guessed (Krennic 2026-12-23).
+      - name: Entry method / administration
+        run: node scripts/entry-method.mjs
       - name: Tags (CHNV / DACA / Entered under Biden / Entered under Obama) from each row's own words
         run: node scripts/tags.mjs
       - name: Prior arrests / releases / convictions / removals (fills only rows that lack the fields; official wording only)
