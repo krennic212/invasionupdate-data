@@ -1,18 +1,15 @@
 {
-  "updatedAt": "2026-12-23T22:56:08Z",
-  "rows": 3913,
-  "approved": 3876,
+  "updatedAt": "2026-12-24T14:56:41Z",
+  "rows": 3914,
+  "approved": 3877,
   "pending": 37,
   "photos": 1899,
   "reviewRows": 1359,
-  "lastAddedAt": "2026-12-23T22:55:59Z",
-  "lastAddedCount": 4,
+  "lastAddedAt": "2026-12-24T14:56:36Z",
+  "lastAddedCount": 1,
   "lastAdded": [
-    "Ciro Ajualip",
-    "Luis Enrique Ayala-Rivas",
-    "Eligio Gonzalo Juarez-Real",
-    "Erson Santizo-Perez"
+    "Yohalbert Pastor Palacios Jimenez"
   ],
-  "harvestSha256": "e8d27e3ee0fab73b035b6ba44904378695da01f657a27b23aee08caeaea8320a",
+  "harvestSha256": "a4f2ead033ac69b3e8245664d9345e4894f396aefa5253dba3e860794c8450ca",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
