@@ -1,7 +1,17 @@
 {
-  "checkedAt": 1798081674510,
-  "checkedAtIso": "2026-12-24T03:07:54.510Z",
-  "added": [],
+  "checkedAt": 1798134966607,
+  "checkedAtIso": "2026-12-24T17:56:06.607Z",
+  "added": [
+    "Oscar Manuel Castanos Garcia",
+    "Gerardo Heriberto Nuñez Nuñez",
+    "Edward Jose Puello Garcia",
+    "Joel Francisco Mathilda Leon",
+    "Luis German Santos Burgos",
+    "Su Yuanmiao",
+    "Huang Xingshan",
+    "Jiang Wen Jie",
+    "Raymond Coolen"
+  ],
   "addedStatus": "approved",
   "heldPending": [],
   "stageUpdates": [],
@@ -11,9 +21,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 135,
+  "scannedReleases": 134,
   "error": null,
-  "note": "No new named people in official releases this run.",
+  "note": "Added 9 as approved: Oscar Manuel Castanos Garcia, Gerardo Heriberto Nuñez Nuñez, Edward Jose Puello Garcia, Joel Francisco Mathilda Leon, Luis German Santos Burgos, Su Yuanmiao, Huang Xingshan, Jiang Wen Jie, Raymond Coolen",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
