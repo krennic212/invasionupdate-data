@@ -1,23 +1,16 @@
 {
-  "updatedAt": "2026-12-24T17:56:17Z",
-  "rows": 3923,
-  "approved": 3886,
+  "updatedAt": "2026-12-24T22:47:49Z",
+  "rows": 3925,
+  "approved": 3888,
   "pending": 37,
   "photos": 1899,
   "reviewRows": 1359,
-  "lastAddedAt": "2026-12-24T17:56:06Z",
-  "lastAddedCount": 9,
+  "lastAddedAt": "2026-12-24T22:47:45Z",
+  "lastAddedCount": 2,
   "lastAdded": [
-    "Oscar Manuel Castanos Garcia",
-    "Gerardo Heriberto Nuñez Nuñez",
-    "Edward Jose Puello Garcia",
-    "Joel Francisco Mathilda Leon",
-    "Luis German Santos Burgos",
-    "Su Yuanmiao",
-    "Huang Xingshan",
-    "Jiang Wen Jie",
-    "Raymond Coolen"
+    "Juan Valdez-Valadez",
+    "Eduardo Alfredo Vasquez-Lopez"
   ],
-  "harvestSha256": "b627fcdedf5269b23f708fb405ccfab06fe3dd05460378596915905edde0c8ab",
+  "harvestSha256": "6a1c4bf74a248e07d00f91742d57fc6415898fe17f0b017260a85bc163d908dc",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
