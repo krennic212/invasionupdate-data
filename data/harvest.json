@@ -4311,8 +4311,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 3,
-    "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HZ1fzipXEAACtGp?format=png&name=orig"
+    "priorRemovals": 1,
+    "photoSourceUrl": "https://pbs.twimg.com/media/HZ1fzipXEAACtGp?format=png&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "convicted of assault, DUI, and illegal reentry.",
+        "url": "https://x.com/EROLosAngeles/status/2134118773263102010",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Hector Sanchez-Aguas",
@@ -14071,8 +14078,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HZHqaEgaYAAm4lK?format=png&name=orig"
+    "priorRemovals": 1,
+    "photoSourceUrl": "https://pbs.twimg.com/media/HZHqaEgaYAAm4lK?format=png&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "felony reentry of deported alien.",
+        "url": "https://x.com/EROSanDiego/status/2131391049629360160",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Jonathan Cordova-Huezo",
@@ -17040,11 +17054,18 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZC2u3ia4AAS0aa?format=png&name=orig",
     "orderedRemovedDate": "2011",
     "orderedRemovedQuote": "His 2011 removal order was reinstated, and he was removed to Mexico in August.",
-    "orderedRemovedSource": "https://x.com/EROLosAngeles/status/2130467465511522389"
+    "orderedRemovedSource": "https://x.com/EROLosAngeles/status/2130467465511522389",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "another 48 months for illegal reentry.",
+        "url": "https://x.com/EROLosAngeles/status/2130467465511522389",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Omar Luna-Hernandez",
@@ -17079,11 +17100,18 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZC2m6kakAArD5A?format=png&name=orig",
     "orderedRemovedDate": "2010",
     "orderedRemovedQuote": "His 2010 Removal Order was reinstated, and he was removed to Mexico in August.",
-    "orderedRemovedSource": "https://x.com/EROLosAngeles/status/2130459915281985980"
+    "orderedRemovedSource": "https://x.com/EROLosAngeles/status/2130459915281985980",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "another 13 months in 2026 for illegal reentry.",
+        "url": "https://x.com/EROLosAngeles/status/2130459915281985980",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Angel Carbajal",
@@ -35890,8 +35918,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HPuMeyqWIAEkl8O?format=jpg&name=orig"
+    "priorRemovals": 1,
+    "photoSourceUrl": "https://pbs.twimg.com/media/HPuMeyqWIAEkl8O?format=jpg&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "convictions for homicide – negligent manslaughter – vehicle and illegal re-entry.",
+        "url": "https://x.com/DHSgov/status/2088417315901595896",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Ramon Gregorio Herrera-Ruiz",
@@ -36874,11 +36909,16 @@
     "priorArrestsQuote": "legal re-entry, and arrests for driving under the influence of liquor.",
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "photoSourceUrl": "https://pbs.twimg.com/media/HPn-ksUXAAAVbBM?format=jpg&name=orig",
     "priorSources": {
       "priorArrests": {
         "quote": "legal re-entry, and arrests for driving under the influence of liquor.",
+        "url": "https://x.com/DHSgov/status/2087979811259941137",
+        "kind": "official"
+      },
+      "priorRemovals": {
+        "quote": "convictions for voluntary manslaughter and illegal re-entry",
         "url": "https://x.com/DHSgov/status/2087979811259941137",
         "kind": "official"
       }
@@ -41807,11 +41847,18 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "orderedRemovedDate": "2003",
     "orderedRemovedQuote": "In 2003, he was ordered removed from the US.",
     "orderedRemovedSource": "https://x.com/EROElPaso/status/2079975809964724448",
-    "photoSourceUrl": "https://pbs.twimg.com/media/HN2O-bGaEAA-AxA?format=jpg&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HN2O-bGaEAA-AxA?format=jpg&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "convicted for illegally importing marijuana in El Paso & illegal re-entry into the US.",
+        "url": "https://x.com/EROElPaso/status/2079975809964724448",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Keenen Kolensie",
@@ -47944,7 +47991,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 3,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "His convictions include ATTEMPTED HOMICIDE, ILLEGAL REENTRY and POSSESSION OF NARCOTICS EQUIPMENT.",
+        "url": "https://x.com/ICEgov/status/2007952735912464773",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Alberto Olegario Avitia",
@@ -52667,7 +52721,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 3,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "convicted of illegal reentry, probation violation and extreme DUI.",
+        "url": "https://x.com/ERO__Phoenix/status/2104586935008456984",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://x.com/ERO__Phoenix/status/2104586935008456984",
     "entrySourceType": "official",
@@ -59896,8 +59957,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 1,
-    "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HQ0V9MLXcAAC4Lf?format=png&name=orig"
+    "priorRemovals": 1,
+    "photoSourceUrl": "https://pbs.twimg.com/media/HQ0V9MLXcAAC4Lf?format=png&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "now faces prosecution for illegal reentry.",
+        "url": "https://x.com/EROSaltLakeCity/status/2093474206298378739",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Oleksandr Kryvoruchko",
@@ -65485,11 +65553,18 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "orderedRemovedDate": "2013",
     "orderedRemovedQuote": "...Aguilar-Lopez, a criminal illegal alien from Mexico has a 2013 final removal order and pending charges for DUI, traffic offense and public...",
     "orderedRemovedSource": "https://x.com/ICEgov/status/2016177205475184751",
-    "photoSourceUrl": "https://pbs.twimg.com/media/G_rmesNXcAAYdpt?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/G_rmesNXcAAYdpt?format=png&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "ILLEGAL REENTRY X3",
+        "url": "https://x.com/ICEgov/status/2016177205475184751",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Kao Vang",
@@ -67389,7 +67464,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 1,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "sentenced ... for illegal reentry by a deported alien after a conviction for an aggravated felony.",
+        "url": "https://www.justice.gov/usao-mdfl/pr/previously-deported-alien-sentenced-four-years-federal-prison-illegally-re-entering",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-mdfl/pr/previously-deported-alien-sentenced-four-years-federal-prison-illegally-re-entering",
     "entrySourceType": "official",
@@ -79442,8 +79524,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-11/261117dc-8.png",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He’s been convicted of burglary and illegal reentry.",
+        "url": "https://www.ice.gov/news/releases/ice-deports-plane-full-violent-criminal-illegal-aliens-brazil-colombia-weekend-flight",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.ice.gov/news/releases/ice-deports-plane-full-violent-criminal-illegal-aliens-brazil-colombia-weekend-flight",
     "entrySourceType": "official",
@@ -80909,7 +80998,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 4,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He has convictions for assault, DUI, false imprisonment, and illegal reentry.",
+        "url": "https://x.com/EROLosAngeles/status/2122817393542246579",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Juan Pablo Tapia Avila",
@@ -93242,7 +93338,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Conde has convictions for possession of 2,000 pounds of marijuana and illegal re-entry.",
+        "url": "https://x.com/EROLosAngeles/status/2118069520552132698",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Kevin Ramirez-Gomez",
@@ -136269,7 +136372,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 3,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "convicted of DUI, importation of marijuana and illegal reentry.",
+        "url": "https://x.com/ERO__Phoenix/status/2108225918443352261",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://x.com/ERO__Phoenix/status/2108225918443352261",
     "entrySourceType": "official",
@@ -138290,10 +138400,15 @@
     "priorArrestsQuote": "llegal reentry, and an arrest for DUI. He has been deported from the United States.",
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "priorSources": {
       "priorArrests": {
         "quote": "llegal reentry, and an arrest for DUI. He has been deported from the United States.",
+        "url": "https://x.com/EROSanFrancisco/status/2106066932948770880",
+        "kind": "official"
+      },
+      "priorRemovals": {
+        "quote": "He has felony convictions for domestic violence and illegal reentry",
         "url": "https://x.com/EROSanFrancisco/status/2106066932948770880",
         "kind": "official"
       }
@@ -140636,7 +140751,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 3,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "convicted of aggravated assault, narcotics transportation, and illegal re-entry",
+        "url": "https://www.dhs.gov/news/2026/10/05/worst-worst-ice-arrests-murderers-pedophiles-sexual-assailants-and-drug-traffickers",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.dhs.gov/news/2026/10/05/worst-worst-ice-arrests-murderers-pedophiles-sexual-assailants-and-drug-traffickers",
     "entrySourceType": "official",
@@ -141210,7 +141332,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 3,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "convicted of larceny, alien smuggling, and illegal re-entry",
+        "url": "https://www.dhs.gov/news/2026/09/21/worst-worst-over-weekend-ice-arrests-murderers-pedophiles-and-rapists",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.dhs.gov/news/2026/09/21/worst-worst-over-weekend-ice-arrests-murderers-pedophiles-and-rapists",
     "entrySourceType": "official",
