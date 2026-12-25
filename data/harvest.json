@@ -16403,13 +16403,20 @@
     "lat": 38.8307,
     "lon": -77.2142,
     "status": "approved",
-    "priorArrests": null,
+    "priorArrests": 5,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "additional arrests for rape of a victim less than 13 years old, lewd or lascivious acts with a minor, larceny, trespassing, and obstructing justice.",
     "priorReleases": null,
     "priorConvictions": 2,
     "priorRemovals": null,
-    "tags": []
+    "tags": [],
+    "priorSources": {
+      "priorArrests": {
+        "quote": "additional arrests for rape of a victim less than 13 years old, lewd or lascivious acts with a minor, larceny, trespassing, and obstructing justice.",
+        "url": "https://www.dhs.gov/news/2026/12/09/sanctuary-insanity-dhs-condemns-governor-spanberger-and-fairfax-county-virginia",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Luis Mendoza Fonseca",
@@ -24353,9 +24360,9 @@
     "lon": -77.3064,
     "status": "pending",
     "holdReason": "suspect described as still at large",
-    "priorArrests": null,
+    "priorArrests": 6,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "His criminal history includes prior arrests for THREE counts of assault and battery – family member, TWO counts of drug possession – Schedule I or II, and damage phone line to prevent summoning law enforcement.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": 1,
@@ -24363,6 +24370,11 @@
     "priorSources": {
       "priorRemovals": {
         "quote": "Amaya-Perez illegally entered the United States through Texas in May 2018, was arrested by the U.S. Border Patrol, and was ultimately deported by the Trump Administration.",
+        "url": "https://www.dhs.gov/news/2026/12/03/sanctuary-insanity-dhs-calls-out-fairfax-county-sanctuary-politicians-releasing",
+        "kind": "official"
+      },
+      "priorArrests": {
+        "quote": "His criminal history includes prior arrests for THREE counts of assault and battery – family member, TWO counts of drug possession – Schedule I or II, and damage phone line to prevent summoning law enforcement.",
         "url": "https://www.dhs.gov/news/2026/12/03/sanctuary-insanity-dhs-calls-out-fairfax-county-sanctuary-politicians-releasing",
         "kind": "official"
       }
@@ -48327,16 +48339,23 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 4,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "His criminal history includes arrests for: ASSAULT & BATTERY ON A PREGNANT WOMAN; ASSAULT & BATTERY ON A HOUSEHOLD MEMBER; DESTRUCTION OF PROPERTY; WITNESS INTIMIDATION",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
     "orderedRemovedDate": "2016-11-09",
     "orderedRemovedQuote": "An immigration judge ordered him removed on Nov. 9, 2016.",
     "orderedRemovedSource": "https://www.ice.gov/news/releases/operation-angels-honor-14-day-nationwide-ice-operation-honor-laken-riley-results-more",
-    "photoSourceUrl": "https://pbs.twimg.com/media/G80CH7cXQAAggjM?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/G80CH7cXQAAggjM?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "His criminal history includes arrests for: ASSAULT & BATTERY ON A PREGNANT WOMAN; ASSAULT & BATTERY ON A HOUSEHOLD MEMBER; DESTRUCTION OF PROPERTY; WITNESS INTIMIDATION",
+        "url": "https://x.com/ICEgov/status/2003261035143102554",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Alexander Orbes-Armendariz",
@@ -48409,13 +48428,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 5,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "His criminal history includes arrests for: DOMESTIC VIOLENCE; ASSAULT WITH A DEADLY WEAPON WITH A CHILD PRESENT; ARMED WITH A DEADLY WEAPON WITH INTENT TO KILL; ASSAULTING A WOMAN; INTERFERING WITH AN EMERGENCY CALL",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/G80B1ekXoAAYkmZ?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/G80B1ekXoAAYkmZ?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "His criminal history includes arrests for: DOMESTIC VIOLENCE; ASSAULT WITH A DEADLY WEAPON WITH A CHILD PRESENT; ARMED WITH A DEADLY WEAPON WITH INTENT TO KILL; ASSAULTING A WOMAN; INTERFERING WITH AN EMERGENCY CALL",
+        "url": "https://x.com/ICEgov/status/2003261030189748527",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Cruz Sarinana-Castaneda",
@@ -64228,13 +64254,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "a criminal history that includes arrests for: Aggravated assault w/deadly weapon; Battery on a law enforcement officer",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/G_y8lC8WMAA3f3k?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/G_y8lC8WMAA3f3k?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "a criminal history that includes arrests for: Aggravated assault w/deadly weapon; Battery on a law enforcement officer",
+        "url": "https://x.com/ICEgov/status/2016694080688775258",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Jhonny Ramon Delgado Garcia",
@@ -70958,13 +70991,20 @@
       "Gang",
       "MS-13"
     ],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "an arrest for cruelty toward child.",
     "priorReleases": null,
     "priorConvictions": 1,
     "priorRemovals": null,
-    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-11/MS-13.png"
+    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-11/MS-13.png",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "an arrest for cruelty toward child.",
+        "url": "https://www.dhs.gov/news/2026/11/23/ice-arrests-illegal-alien-ms-13-member-california-whose-criminal-history-includes",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Hector Alejandro Mucija-Hernandez",
@@ -78069,13 +78109,20 @@
       "Gang",
       "MS-13"
     ],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "He had been arrested on June 16, 2025, by the Colleyville Police Department for manufacturing or distributing a controlled substance and unlawfully carrying a weapon.",
     "priorReleases": null,
     "priorConvictions": 1,
     "priorRemovals": null,
-    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-11/TX3.png"
+    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-11/TX3.png",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "He had been arrested on June 16, 2025, by the Colleyville Police Department for manufacturing or distributing a controlled substance and unlawfully carrying a weapon.",
+        "url": "https://www.dhs.gov/news/2026/11/18/dhs-denounces-texas-officials-allegedly-planning-end-cooperation-ice",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Rufino Varela-Flores",
@@ -78181,13 +78228,20 @@
     "status": "approved",
     "operationId": "op-dhsgov-20261118-2026",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for public intoxication and disorderly conduct in Texas.",
     "priorReleases": null,
     "priorConvictions": 2,
     "priorRemovals": null,
-    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-11/TX9.png"
+    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-11/TX9.png",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for public intoxication and disorderly conduct in Texas.",
+        "url": "https://www.dhs.gov/news/2026/11/18/dhs-denounces-texas-officials-allegedly-planning-end-cooperation-ice",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Daniel Torres Rodriguez",
@@ -78217,13 +78271,20 @@
     "tags": [
       "Gang"
     ],
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for assault causing bodily injury to family member and liquor violation in Texas.",
     "priorReleases": null,
     "priorConvictions": 4,
     "priorRemovals": 5,
-    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-11/TX16.png"
+    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-11/TX16.png",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for assault causing bodily injury to family member and liquor violation in Texas.",
+        "url": "https://www.dhs.gov/news/2026/11/18/dhs-denounces-texas-officials-allegedly-planning-end-cooperation-ice",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Jonathan Josue Rivera-Caceres",
@@ -79309,12 +79370,19 @@
     "status": "pending",
     "holdReason": "suspect described as still at large",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "His criminal history includes a prior arrest for third-degree assault: with intent to cause physical injury.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "His criminal history includes a prior arrest for third-degree assault: with intent to cause physical injury.",
+        "url": "https://www.dhs.gov/news/2026/11/17/sanctuary-insanity-dhs-calls-out-sanctuary-politicians-new-york-releasing-illegal",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Harjinder Singh",
@@ -83311,12 +83379,19 @@
     "tags": [
       "Gang"
     ],
-    "priorArrests": null,
+    "priorArrests": 4,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "prior arrests for participating in criminal street gang, assault with a deadly weapon, robbery, and theft.",
     "priorReleases": null,
     "priorConvictions": 1,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "prior arrests for participating in criminal street gang, assault with a deadly weapon, robbery, and theft.",
+        "url": "https://www.dhs.gov/news/2026/11/13/sanctuary-insanity-dhs-blasts-sanctuary-california-releasing-illegal-alien-gang",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Jose Juan Garnica-Naranjo",
@@ -99032,13 +99107,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "had a prior arrest for driving under the influence.",
     "priorReleases": null,
     "priorConvictions": 1,
     "priorRemovals": 2,
     "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-11/261102huntsville_JuanBatzCastro.png",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "had a prior arrest for driving under the influence.",
+        "url": "https://www.ice.gov/news/releases/ice-arrests-more-180-illegal-aliens-during-5-day-operation-alabama",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.ice.gov/news/releases/ice-arrests-more-180-illegal-aliens-during-5-day-operation-alabama",
     "entrySourceType": "official",
@@ -99181,13 +99263,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "prior arrests for leaving the scene of an accident and domestic violence.",
     "priorReleases": null,
     "priorConvictions": 4,
     "priorRemovals": 5,
     "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-11/261102huntsville_FelixCortezOrtiz.png",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "prior arrests for leaving the scene of an accident and domestic violence.",
+        "url": "https://www.ice.gov/news/releases/ice-arrests-more-180-illegal-aliens-during-5-day-operation-alabama",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.ice.gov/news/releases/ice-arrests-more-180-illegal-aliens-during-5-day-operation-alabama",
     "entrySourceType": "official",
@@ -101838,13 +101927,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for assault and criminal damage.",
     "priorReleases": null,
     "priorConvictions": 1,
     "priorRemovals": null,
-    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-10/FL4.png"
+    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-10/FL4.png",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for assault and criminal damage.",
+        "url": "https://www.dhs.gov/news/2026/10/30/dhs-highlights-worst-illegal-aliens-arrested-florida",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Pedro Alvarez Rodriguez",
@@ -104889,12 +104985,19 @@
       "Entered under Biden"
     ],
     "holdReason": "suspect described as still at large: ICE Oct 30, 2026 says he was released and is \"now on the loose\" (https://www.ice.gov/news/releases/illegal-alien-accused-assaulting-nypd-officer-released-now-loose). Krennic guard: hold at-large suspects.",
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "He had been arrested and released twice before and remains AT LARGE.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "He had been arrested and released twice before and remains AT LARGE.",
+        "url": "https://x.com/ICEgov/status/2115612227109810392",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Hector Ferneli Pichardo Restituyo",
@@ -110864,16 +110967,23 @@
     "lon": -85.67,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 17,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for felony armed robbery, FOUR counts of assault, FOUR counts of trespassing, TWO counts of property damage, felony possession of weapon, shoplifting, larceny, resisting officer, obstructing justice, and escape/violate electronic monitoring.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
     "orderedRemovedDate": "2025-01-27",
     "orderedRemovedQuote": "He was issued a final order of removal by an Immigration Judge on January 27, 2025.",
     "orderedRemovedSource": "https://www.dhs.gov/news/2026/10/26/dhs-highlights-worst-illegal-aliens-arrested-michigan",
-    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-10/MI1.png"
+    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-10/MI1.png",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for felony armed robbery, FOUR counts of assault, FOUR counts of trespassing, TWO counts of property damage, felony possession of weapon, shoplifting, larceny, resisting officer, obstructing justice, and escape/violate electronic monitoring.",
+        "url": "https://www.dhs.gov/news/2026/10/26/dhs-highlights-worst-illegal-aliens-arrested-michigan",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Sarah Jane Hulbert",
@@ -110900,13 +111010,20 @@
     "lon": -83.0604,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 11,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for driving under the influence of liquor, TWO counts of intimidation/physical harm, FOUR counts of forgery, TWO counts of harassment, obstructing police, and computer fraud.",
     "priorReleases": null,
     "priorConvictions": 2,
     "priorRemovals": null,
-    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-10/MI2.png"
+    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-10/MI2.png",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for driving under the influence of liquor, TWO counts of intimidation/physical harm, FOUR counts of forgery, TWO counts of harassment, obstructing police, and computer fraud.",
+        "url": "https://www.dhs.gov/news/2026/10/26/dhs-highlights-worst-illegal-aliens-arrested-michigan",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Kelvin Ramon Castillo Rodriguez",
@@ -111644,9 +111761,9 @@
     "tags": [],
     "enteredSource": "Arrested: Olbin Omar Lopez-Orellana, a previously-deported illegal alien from Honduras, was arrested by ICE in Eatonton, Georgia on October 14.",
     "photoHold": "Viewed image: other people visible in the background",
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for third-degree cruelty to children and driving without a valid license.",
     "priorReleases": null,
     "priorConvictions": 6,
     "priorRemovals": 1,
@@ -111656,6 +111773,11 @@
     "priorSources": {
       "priorRemovals": {
         "quote": "Olbin Omar Lopez-Orellana, a previously-deported illegal alien from Honduras",
+        "url": "https://www.dhs.gov/news/2026/10/24/dhs-highlights-worst-illegal-aliens-arrested-georgia",
+        "kind": "official"
+      },
+      "priorArrests": {
+        "quote": "arrests for third-degree cruelty to children and driving without a valid license.",
         "url": "https://www.dhs.gov/news/2026/10/24/dhs-highlights-worst-illegal-aliens-arrested-georgia",
         "kind": "official"
       }
@@ -111691,13 +111813,20 @@
     "status": "approved",
     "tags": [],
     "enteredSource": "Arrested: Jorge Chipoco, an illegal alien from Peru, was arrested by ICE in Lawrenceville, Georgia on October 13.",
-    "priorArrests": null,
+    "priorArrests": 7,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for TWO counts of simple assault, third-degree cruelty to children, battery – family violence, criminal mischief – property damage, obstruction of the administration of law, and harassment – striking or offensive conduct.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
     "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-10/GA2.png",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for TWO counts of simple assault, third-degree cruelty to children, battery – family violence, criminal mischief – property damage, obstruction of the administration of law, and harassment – striking or offensive conduct.",
+        "url": "https://www.dhs.gov/news/2026/10/24/dhs-highlights-worst-illegal-aliens-arrested-georgia",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.dhs.gov/news/2026/10/24/dhs-highlights-worst-illegal-aliens-arrested-georgia",
     "entrySourceType": "official",
@@ -111729,13 +111858,20 @@
     "status": "approved",
     "tags": [],
     "enteredSource": "Arrested: Rigoberto Gabriel Toj, an illegal alien from Guatemala, was arrested by ICE in Decatur, Georgia on October 18.",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "His criminal history includes an arrest for felony aggravated assault family-strongarm.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
     "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-10/GA3.png",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "His criminal history includes an arrest for felony aggravated assault family-strongarm.",
+        "url": "https://www.dhs.gov/news/2026/10/24/dhs-highlights-worst-illegal-aliens-arrested-georgia",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.dhs.gov/news/2026/10/24/dhs-highlights-worst-illegal-aliens-arrested-georgia",
     "entrySourceType": "official",
@@ -111767,13 +111903,20 @@
     "status": "approved",
     "tags": [],
     "enteredSource": "Arrested: Selvin Cruz Gallo, an illegal alien from Honduras, was arrested by ICE in Mableton, Georgia on October 13.",
-    "priorArrests": null,
+    "priorArrests": 5,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for driving under the influence of alcohol, simple battery – family violence, manufacturing, sale, or possession of fictitious operator's license, driving without a valid license, and failure to show identification.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
     "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-10/GA4.png",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for driving under the influence of alcohol, simple battery – family violence, manufacturing, sale, or possession of fictitious operator's license, driving without a valid license, and failure to show identification.",
+        "url": "https://www.dhs.gov/news/2026/10/24/dhs-highlights-worst-illegal-aliens-arrested-georgia",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.dhs.gov/news/2026/10/24/dhs-highlights-worst-illegal-aliens-arrested-georgia",
     "entrySourceType": "official",
@@ -116539,14 +116682,21 @@
     "tags": [
       "Gang"
     ],
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for possession of a firearm and distribution of methamphetamine.",
     "priorReleases": null,
     "priorConvictions": 5,
     "priorRemovals": 2,
     "photoSourceUrl": "https://pbs.twimg.com/media/HVL3bgQXcAEKGq8.jpg",
-    "photoPostUrl": "https://x.com/DHSgov/status/2113023233997852679"
+    "photoPostUrl": "https://x.com/DHSgov/status/2113023233997852679",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for possession of a firearm and distribution of methamphetamine.",
+        "url": "https://www.dhs.gov/news/2026/10/21/dhs-highlights-worst-illegal-aliens-arrested-south-carolina",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Jose Manuel Munoz Ramos",
@@ -116573,13 +116723,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "an arrest for first-degree domestic violence.",
     "priorReleases": null,
     "priorConvictions": 1,
     "priorRemovals": 3,
-    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-10/SC2.png"
+    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-10/SC2.png",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "an arrest for first-degree domestic violence.",
+        "url": "https://www.dhs.gov/news/2026/10/21/dhs-highlights-worst-illegal-aliens-arrested-south-carolina",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Marvin Jonathan Ignacio Lopez-Portuguez",
@@ -116606,13 +116763,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "His criminal history includes an arrest for second-degree assault and battery.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-10/SC4.png"
+    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-10/SC4.png",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "His criminal history includes an arrest for second-degree assault and battery.",
+        "url": "https://www.dhs.gov/news/2026/10/21/dhs-highlights-worst-illegal-aliens-arrested-south-carolina",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Elias Izquiero Manuel",
@@ -116640,13 +116804,20 @@
     "status": "approved",
     "tags": [],
     "enteredSource": "Arrested: Elias Izquiero Manuel, an illegal alien from Mexico, arrested by ICE on October 18.",
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for felony pointing and presenting a firearm and threatening an official.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
     "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-10/SC1.png",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for felony pointing and presenting a firearm and threatening an official.",
+        "url": "https://www.dhs.gov/news/2026/10/21/dhs-highlights-worst-illegal-aliens-arrested-south-carolina",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.dhs.gov/news/2026/10/21/dhs-highlights-worst-illegal-aliens-arrested-south-carolina",
     "entrySourceType": "official",
@@ -117298,12 +117469,19 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for battery and domestic violence.",
     "priorReleases": null,
     "priorConvictions": 1,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for battery and domestic violence.",
+        "url": "https://www.dhs.gov/news/2026/10/21/illegal-aliens-caught-stealing-snap-benefits-defrauding-american-taxpayer-are-just",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Rubstony Junior Theodore",
@@ -117882,12 +118060,19 @@
     "photoSourceUrl": "https://pbs.twimg.com/media/HVGCiCCXcAEaBMF.jpg",
     "tags": [],
     "enteredSource": "Homeland Security on X: &quot;Francis Martinez Alvarez, an illegal alien from Honduras, arrested by ICE in New Hanover County, North Carolina on September 30.",
-    "priorArrests": null,
+    "priorArrests": 4,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for first-degree kidnapping, discharging a weapon at an occupied property, assault, and second-degree trespass.",
     "priorReleases": null,
     "priorConvictions": 2,
     "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for first-degree kidnapping, discharging a weapon at an occupied property, assault, and second-degree trespass.",
+        "url": "https://x.com/DHSgov/status/2112613244515074331",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://x.com/DHSgov/status/2112613244515074331",
     "entrySourceType": "official",
