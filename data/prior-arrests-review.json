@@ -312,6 +312,16 @@
       "sourceUrl": "https://www.dailywire.com/news/investigation-into-notorious-anti-ice-activist-leads-feds-to-her-illegal-mother",
       "sourceName": "Daily Wire",
       "quote": "The agency said she has two prior convictions for theft and felony fraud and was ordered to pay $47,000 in restitution."
+    },
+    {
+      "rowId": "doj-20261028-francisco-hernandez-ramos",
+      "name": "Francisco Hernandez-Ramos",
+      "field": "priorRemovals",
+      "count": 5,
+      "quote": "Hernandez-Ramos had been deported from the United States five times and was previously convicted...",
+      "sourceUrl": "https://www.beloitdailynews.com/news/crime/mexican-national-sentenced-for-illegal-re-entry-into-u-s/article_83f3564f-64b5-4cfd-91eb-137d99785d70.html",
+      "outlet": "Beloit Daily News",
+      "confidence": "high: corroborated by Lake & McHenry County Scanner and Northwest Herald reporting on the Oct 28, 2026 federal sentencing"
     }
   ]
 }
