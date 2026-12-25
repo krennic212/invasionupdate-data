@@ -321,6 +321,16 @@
       "sourceUrl": "https://newsroomamerica.com/a/L71BZMnoD2GUgIKeVQtk3FFu6SF/u_s_immigration_and_customs_enforcement_deported_oscar_sanchez_corona_a_mexican_national_with_convictions_for_drug_paraphernalia_property_damage_and_driving_without_a_license_after_his_arrest_in_shawnee_kansas_dhs_said.html",
       "outlet": "Newsroom America (repost of DHS statement; attributes the line to a DHS spokesperson)",
       "confidence": "medium: DHS Kansas release on the row does not mention the earlier deportation"
+    },
+    {
+      "rowId": "doj-20261028-francisco-hernandez-ramos",
+      "name": "Francisco Hernandez-Ramos",
+      "field": "priorConvictions",
+      "count": 4,
+      "quote": "Hernandez-Ramos had been deported from the United States five times and was previously convicted of criminal sexual assault of a minor, attempted possession of child pornography, illegal entry, and illegal re-entry to the United States.",
+      "sourceUrl": "https://www.beloitdailynews.com/news/crime/mexican-national-sentenced-for-illegal-re-entry-into-u-s/article_83f3564f-64b5-4cfd-91eb-137d99785d70.html",
+      "outlet": "Beloit Daily News (reports the DOJ sentencing announcement)",
+      "confidence": "medium: news report of the federal sentencing; the stored DOJ text does not list the prior convictions"
     }
   ]
 }

@@ -16230,13 +16230,20 @@
     "lon": -119.2801,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "He has previous arrests for carrying a concealed weapon in a vehicle and vehicle theft",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HYu4r5haUAAiCgT?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HYu4r5haUAAiCgT?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "He has previous arrests for carrying a concealed weapon in a vehicle and vehicle theft",
+        "url": "https://x.com/EROSanFrancisco/status/2130729692600696950",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Brayan Fernando Seija-Quevedo",
@@ -35075,13 +35082,20 @@
     "lon": -71.0684,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "prior arrests for rape of a child and indecent assault and battery on a child under 14",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HP7KMDOXYAA6bzD?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HP7KMDOXYAA6bzD?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "prior arrests for rape of a child and indecent assault and battery on a child under 14",
+        "url": "https://x.com/EROBoston/status/2089329855229788462",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Angel Cruz Ortiz",
@@ -44519,13 +44533,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "a rap sheet featuring an arrest for ASSAULT & BATTERY",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HDtTQ9oWUAErbW3?format=jpg&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HDtTQ9oWUAErbW3?format=jpg&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "a rap sheet featuring an arrest for ASSAULT & BATTERY",
+        "url": "https://x.com/ICEgov/status/2034313113638469934",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Carlos Arody Cuevas De La Cruz",
@@ -48111,13 +48132,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 3,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "Her rap sheet includes arrests for TORTURE/WILLFUL CHILD ABUSE, DOMESTIC VIOLENCE and ASSAULT",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/G80BTgPWQAAcFrA?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/G80BTgPWQAAcFrA?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "Her rap sheet includes arrests for TORTURE/WILLFUL CHILD ABUSE, DOMESTIC VIOLENCE and ASSAULT",
+        "url": "https://x.com/ICEgov/status/2003261016478748743",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Jose Solorzano-Chavez",
@@ -114458,12 +114486,19 @@
     "status": "approved",
     "photoSourceUrl": "https://pbs.twimg.com/media/HVL-axIaUAAQeTM.png",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 3,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "Monzon has previous arrests for domestic violence, domestic battery, and illegal entry",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "Monzon has previous arrests for domestic violence, domestic battery, and illegal entry",
+        "url": "https://x.com/EROLosAngeles/status/2113121416229101695",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Amilcar Casia",
@@ -114496,12 +114531,19 @@
     "status": "approved",
     "photoSourceUrl": "https://pbs.twimg.com/media/HVL-DYbasAAdjnt.png",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 6,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "Casia has previous arrests for invading privacy with a concealed camcorder, DUI, possession of a controlled substance, battery, vehicle theft, and arson",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "Casia has previous arrests for invading privacy with a concealed camcorder, DUI, possession of a controlled substance, battery, vehicle theft, and arson",
+        "url": "https://x.com/EROLosAngeles/status/2113090714011570644",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Tomas Cavas-Sanchez",
@@ -122028,12 +122070,19 @@
     "status": "approved",
     "photoSourceUrl": "https://pbs.twimg.com/media/HVBc27kWcAAVV6Y.png",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "Padilla has previous arrests for possession of narcotics for sale narcotic",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "Padilla has previous arrests for possession of narcotics for sale narcotic",
+        "url": "https://x.com/EROLosAngeles/status/2112410985088565275",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Juan Pablo Arellano Calderon",
@@ -122065,12 +122114,19 @@
     "status": "approved",
     "photoSourceUrl": "https://pbs.twimg.com/media/HVBcp1nXYAA9-CJ.png",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 4,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "Arellano has previous arrests for possession of a narcotics, assault, domestic battery, and assault with a deadly weapon",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "Arellano has previous arrests for possession of a narcotics, assault, domestic battery, and assault with a deadly weapon",
+        "url": "https://x.com/EROLosAngeles/status/2112395633940382179",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Florentino Ortiz Vivar",
@@ -122101,12 +122157,19 @@
     "status": "approved",
     "photoSourceUrl": "https://pbs.twimg.com/media/HVBcFc_W8AExY3_.png",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "previous arrests for DUI and lewd or lascivious acts with a child under 14",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "previous arrests for DUI and lewd or lascivious acts with a child under 14",
+        "url": "https://x.com/EROLosAngeles/status/2112319633269112918",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Gaye Tyndale-Simpson",
@@ -129818,12 +129881,19 @@
     "status": "approved",
     "photoSourceUrl": "https://pbs.twimg.com/media/HUiq7DKWgAAenMF?format=jpg&name=orig",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "Zhao has previous arrests for DUI and disorderly conduct",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "Zhao has previous arrests for DUI and disorderly conduct",
+        "url": "https://x.com/EROLosAngeles/status/2110154365612724583",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Primitivo Velasquez",
@@ -136331,12 +136401,19 @@
     "lon": -118.25,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 3,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "He has previous arrests for sexual battery, robbery, and driving without a license",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "He has previous arrests for sexual battery, robbery, and driving without a license",
+        "url": "https://x.com/EROLosAngeles/status/2106105184703148235",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Jose Valdez -Valles",
