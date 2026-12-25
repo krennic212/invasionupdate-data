@@ -331,6 +331,16 @@
       "sourceUrl": "https://www.beloitdailynews.com/news/crime/mexican-national-sentenced-for-illegal-re-entry-into-u-s/article_83f3564f-64b5-4cfd-91eb-137d99785d70.html",
       "outlet": "Beloit Daily News (reports the DOJ sentencing announcement)",
       "confidence": "medium: news report of the federal sentencing; the stored DOJ text does not list the prior convictions"
+    },
+    {
+      "rowId": "x-2084226600120287555-miguel-angel-bermol-hermitano",
+      "name": "Miguel Angel Bermol-Hermitano",
+      "field": "priorArrests",
+      "count": 3,
+      "quote": "According to ICE, his criminal history includes arrests for hit and run with property damage, unlicensed operation of a motor vehicle and receiving stolen property.",
+      "sourceUrl": "https://fallriverreporter.com/immigration-and-customs-enforcement-boston-announces-previously-removed-mexican-national-arrested-in-fall-river/",
+      "outlet": "Fall River Reporter",
+      "confidence": "medium: local news quoting ICE; the official ERO Boston post text is cut off after hit and run with property damage"
     }
   ]
 }
