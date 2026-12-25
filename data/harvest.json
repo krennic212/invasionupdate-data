@@ -47034,13 +47034,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for two counts of giving a false name to a peace officer",
     "priorReleases": null,
     "priorConvictions": 1,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/G-uUjEHbQAQ1FTw?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/G-uUjEHbQAQ1FTw?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for two counts of giving a false name to a peace officer",
+        "url": "https://x.com/ICEgov/status/2011865244155482217",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Mong Cheng",
