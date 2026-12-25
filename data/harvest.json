@@ -38980,7 +38980,10 @@
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HO5NBwEWwAAybSo?format=jpg&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HO5NBwEWwAAybSo?format=jpg&name=orig",
+    "orderedRemovedDate": "2023-01-24",
+    "orderedRemovedQuote": "ICE Harlingen arrested and deported Micaela Santos-Santiago, an illegal alien from Mexico, with a final removal order from Jan. 24, 2023.",
+    "orderedRemovedSource": "https://x.com/EroHarlingen/status/2085004145111539732"
   },
   {
     "name": "Fabiano Silvino Dos Santos",
@@ -40025,7 +40028,10 @@
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HN7zs6lawAAqL3x?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HN7zs6lawAAqL3x?format=png&name=orig",
+    "orderedRemovedDate": "2023",
+    "orderedRemovedQuote": "He has been under a final order of removal since 2023.",
+    "orderedRemovedSource": "https://x.com/EROSanFrancisco/status/2081787197343273052"
   },
   {
     "name": "Frantz Marc",
@@ -40248,7 +40254,10 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "orderedRemovedDate": "2002",
+    "orderedRemovedQuote": "Lotakhoon was convicted of second-degree murder in 2000 and was sentenced to 19 years prison and has a final order of removal from 2002.",
+    "orderedRemovedSource": "https://x.com/EROSanFrancisco/status/2080702801962025380"
   },
   {
     "name": "Felix Lazaro Aldama-Gihon",
@@ -58328,7 +58337,10 @@
     "priorConvictions": null,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HQ6b83EWAAAWRnB.png",
-    "photoPostUrl": "https://x.com/EROChicago/status/2093782559725441029"
+    "photoPostUrl": "https://x.com/EROChicago/status/2093782559725441029",
+    "orderedRemovedDate": "2014-01-09",
+    "orderedRemovedQuote": "ICE KC officers also arrested Juan Islas-Suarez, 44, an illegal alien from Mexico who was granted a final order of removal from a Department of Justice immigration judge Jan. 9, 2014.",
+    "orderedRemovedSource": "https://x.com/HSIChicago/status/2093780794728722478"
   },
   {
     "name": "John Franklin Ruiz Zelaya",
@@ -61014,7 +61026,10 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "orderedRemovedDate": "1999",
+    "orderedRemovedQuote": "Jor Yang, a criminal illegal alien from Laos, has a final removal order from 1999.",
+    "orderedRemovedSource": "https://x.com/ICEgov/status/2025391392722182355"
   },
   {
     "name": "Manuel Antonio Junes Guadamuz",
@@ -62530,6 +62545,9 @@
     "priorConvictions": null,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HAKw9H2XUAAvKqj?format=png&name=orig",
+    "orderedRemovedDate": "2022",
+    "orderedRemovedQuote": "Jose Luis Rivera-Santillan, a previously deported criminal illegal alien from Mexico, has a final removal order from 2022 and pending DUI charge.",
+    "orderedRemovedSource": "https://x.com/ICEgov/status/2018370149582000572",
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://x.com/ICEgov/status/2018370149582000572",
     "entrySourceType": "official",
@@ -62939,6 +62957,9 @@
     "priorConvictions": null,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/G_3c-MyXsAEXb-y?format=png&name=orig",
+    "orderedRemovedDate": "2021",
+    "orderedRemovedQuote": "In addition to his convictions, he also has a final removal order from 2021",
+    "orderedRemovedSource": "https://x.com/ICEgov/status/2017011171098771671",
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://x.com/ICEgov/status/2017011171098771671",
     "entrySourceType": "official",
@@ -64827,7 +64848,10 @@
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/G1eFT3jXwAAdrm-?format=jpg&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/G1eFT3jXwAAdrm-?format=jpg&name=orig",
+    "orderedRemovedDate": "2021",
+    "orderedRemovedQuote": "A dangerous criminal alien returned to ICE custody Sept. 19 & is pending a removal order from 2021.",
+    "orderedRemovedSource": "https://x.com/HSISeattle/status/1970190036583751864"
   },
   {
     "name": "Aurelio Perez Gamez",
@@ -108919,7 +108943,10 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "orderedRemovedDate": "2025",
+    "orderedRemovedQuote": "He has had a final order of removal since 2025 and is now in ICE custody.",
+    "orderedRemovedSource": "https://x.com/ICEgov/status/2114745990850760860"
   },
   {
     "name": "Jose Vasquez-Mendoza",
@@ -109397,6 +109424,9 @@
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
+    "orderedRemovedDate": "2006-08-01",
+    "orderedRemovedQuote": "FATOUMATA NIANG, a Mauritanian illegal alien who has had a final deportation order since 8/1/2006 and entered the country illegally as a gotaway.",
+    "orderedRemovedSource": "https://x.com/BillMelugin_/status/2114462070351733239",
     "entryMethod": "Gotaway",
     "entrySourceUrl": "https://x.com/BillMelugin_/status/2114462070351733239",
     "entrySourceType": "journalist_x",
@@ -139152,7 +139182,10 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "orderedRemovedDate": "2022-11-16",
+    "orderedRemovedQuote": "ordered removed Nov. 16, 2022.",
+    "orderedRemovedSource": "https://www.ice.gov/news/releases/ice-baltimore-arrests-guatemalan-alien-deadly-weapons-charges"
   },
   {
     "name": "Moises Alberto Figueroa-Bonilla",
@@ -139721,7 +139754,10 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "orderedRemovedDate": "2024-03-20",
+    "orderedRemovedQuote": "An immigration judge in New York ordered him removed in absentia March 20, 2024.",
+    "orderedRemovedSource": "https://www.ice.gov/news/releases/ice-removes-criminal-illegal-alien-wanted-rape-ecuador"
   },
   {
     "name": "Jonathan Stanley Garcia Vasquez",
