@@ -19825,14 +19825,21 @@
     "lat": null,
     "lon": null,
     "status": "approved",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "He was arrested for drunk driving, leaving the scene of an accident and cocaine possession.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
     "tags": [],
-    "photoHold": "needs visual check"
+    "photoHold": "needs visual check",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "He was arrested for drunk driving, leaving the scene of an accident and cocaine possession.",
+        "url": "https://www.ice.gov/news/releases/ice-law-enforcement-partners-arrest-dozens-indiana-during-targeted-enforcement",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Jesus Ignacio Vitervo-Rayo",
@@ -19862,14 +19869,21 @@
     "lat": null,
     "lon": null,
     "status": "approved",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "He’s been arrested for domestic battery in the presence of a child, battery resulting in bodily injury, domestic battery on a child, child neglect, breaking and entering and criminal mischief.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
     "tags": [],
-    "photoHold": "needs visual check"
+    "photoHold": "needs visual check",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "He’s been arrested for domestic battery in the presence of a child, battery resulting in bodily injury, domestic battery on a child, child neglect, breaking and entering and criminal mischief.",
+        "url": "https://www.ice.gov/news/releases/ice-law-enforcement-partners-arrest-dozens-indiana-during-targeted-enforcement",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Guillermo Hernandez Arechiaga",
@@ -21061,12 +21075,19 @@
     "status": "approved",
     "tags": [],
     "photoHold": "needs visual check",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "has been arrested for driving under the influence, failure to appear, and unlawful possession or receipt of controlled substances.",
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "has been arrested for driving under the influence, failure to appear, and unlawful possession or receipt of controlled substances.",
+        "url": "https://www.ice.gov/news/releases/ice-removes-100-drug-dealers-violent-criminal-illegal-aliens-nicaragua-nov-12",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Elvi Hunter-Putchie",
@@ -21096,12 +21117,19 @@
     "status": "approved",
     "tags": [],
     "photoHold": "needs visual check",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "Hunter-Putchie, arrested for domestic violence and violating the conditions of his pretrial release.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "Hunter-Putchie, arrested for domestic violence and violating the conditions of his pretrial release.",
+        "url": "https://www.ice.gov/news/releases/ice-removes-100-drug-dealers-violent-criminal-illegal-aliens-nicaragua-nov-12",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Kenet Aron Espinoza-Valdivia",
@@ -28105,9 +28133,9 @@
     "lat": null,
     "lon": null,
     "status": "approved",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "His criminal history includes an arrest for driving while intoxicated.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
@@ -28116,7 +28144,14 @@
       "MS-13"
     ],
     "photoSourceUrl": "https://pbs.twimg.com/media/HYalWl0W8AIR5Nd.jpg",
-    "photoPostUrl": "https://x.com/DHSgov/status/2127569684832645518"
+    "photoPostUrl": "https://x.com/DHSgov/status/2127569684832645518",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "His criminal history includes an arrest for driving while intoxicated.",
+        "url": "https://www.dhs.gov/news/2026/11/30/dhs-condemns-sanctuary-politicians-loudoun-county-virginia-allegedly-planning-end",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Eduardo Lopez-Gonzalez",
@@ -28142,9 +28177,9 @@
     "lat": null,
     "lon": null,
     "status": "approved",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "an arrest for hit and run",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
@@ -28153,7 +28188,14 @@
     "photoPostUrl": "https://x.com/DHSgov/status/2127569691518661084",
     "orderedRemovedDate": "2024-09-23",
     "orderedRemovedQuote": "An Immigration Judge issued him a final order of removal on September 23, 2024.",
-    "orderedRemovedSource": "https://x.com/DHSgov/status/2127569691518661084"
+    "orderedRemovedSource": "https://x.com/DHSgov/status/2127569691518661084",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "an arrest for hit and run",
+        "url": "https://www.dhs.gov/news/2026/11/30/dhs-condemns-sanctuary-politicians-loudoun-county-virginia-allegedly-planning-end",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Jose Pineda Marinero",
@@ -28179,13 +28221,20 @@
     "lat": null,
     "lon": null,
     "status": "approved",
-    "priorArrests": null,
+    "priorArrests": 7,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for TWO counts of felony malicious wounding, felony assault on a law enforcement officer, judge, doctor, firefighter, or emergency person, assault and battery, driving while intoxicated, felony forgery of public records, and employing or using a forged public record as true",
     "priorReleases": null,
     "priorConvictions": 4,
     "priorRemovals": null,
-    "tags": []
+    "tags": [],
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for TWO counts of felony malicious wounding, felony assault on a law enforcement officer, judge, doctor, firefighter, or emergency person, assault and battery, driving while intoxicated, felony forgery of public records, and employing or using a forged public record as true",
+        "url": "https://www.dhs.gov/news/2026/11/30/dhs-condemns-sanctuary-politicians-loudoun-county-virginia-allegedly-planning-end",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Rolando Sanchez Vasquez",
