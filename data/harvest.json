@@ -5146,16 +5146,23 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "In December he was further arrested for a traffic offense.",
     "priorReleases": null,
     "priorConvictions": 2,
     "priorRemovals": null,
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://x.com/ICEgov/status/2134035140687052847",
     "entrySourceType": "official",
-    "entryBasis": "entered"
+    "entryBasis": "entered",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "In December he was further arrested for a traffic offense.",
+        "url": "https://x.com/ICEgov/status/2134035140687052847",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Carlos Ortega Alvarez",
