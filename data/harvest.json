@@ -51847,7 +51847,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HTi2urAXkAARtSw?format=png&name=orig"
   },
@@ -85830,12 +85830,19 @@
     "status": "approved",
     "tags": [],
     "photoSourceUrl": "https://pbs.twimg.com/media/HW6915rXcAAIcjR?format=png&name=orig",
-    "priorArrests": null,
+    "priorArrests": 3,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "His criminal history includes convictions for first-degree criminal trespass, third-degree assault- physical injury, and probation violation, and arrests for third-degree assault- elderly, disabled, pregnant, or otherwise vulnerable person, disorderly conduct, and violation of probation.",
     "priorReleases": null,
-    "priorConvictions": null,
-    "priorRemovals": null
+    "priorConvictions": 3,
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "His criminal history includes convictions for first-degree criminal trespass, third-degree assault- physical injury, and probation violation, and arrests for third-degree assault- elderly, disabled, pregnant, or otherwise vulnerable person, disorderly conduct, and violation of probation.",
+        "url": "https://x.com/EROBoston/status/2120841489471389910",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Cong Anh Nguyen",
