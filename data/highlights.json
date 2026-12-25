@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-24",
   "windowDays": 7,
-  "total": 138,
+  "total": 107,
   "rows": [
     {
       "id": "x-2135131194412933358-juan-antonio-garcia-osequeda",
@@ -26,18 +26,6 @@
         "Armed robbery / aggravated assault",
         "Burglary / theft",
         "DUI"
-      ]
-    },
-    {
-      "id": "x-2133966000207065393-michael-nunez",
-      "name": "Michael Nunez",
-      "when": "18 Dec 2026",
-      "severity": 185,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter",
-        "Weapons",
-        "Burglary / theft"
       ]
     },
     {
@@ -101,28 +89,6 @@
       ]
     },
     {
-      "id": "x-2134016621631160682-geanderson-vieira-dos-reis",
-      "name": "Geanderson Vieira Dos Reis",
-      "when": "18 Dec 2026",
-      "severity": 130,
-      "severityReason": "Attempted murder",
-      "severityCrimes": [
-        "Attempted murder",
-        "Drug trafficking"
-      ]
-    },
-    {
-      "id": "x-2134050146434642426-fernando-archundia-bustos",
-      "name": "Fernando Archundia Bustos",
-      "when": "18 Dec 2026",
-      "severity": 122,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter",
-        "Assault / battery"
-      ]
-    },
-    {
       "id": "x-2135133221197340715-doboul-deng",
       "name": "Doboul Deng",
       "when": "21 Dec 2026",
@@ -134,18 +100,6 @@
       ]
     },
     {
-      "id": "x-2133966853495992429-tien-van-nguyen",
-      "name": "Tien Van Nguyen",
-      "when": "18 Dec 2026",
-      "severity": 117,
-      "severityReason": "Weapons",
-      "severityCrimes": [
-        "Weapons",
-        "Assault / battery",
-        "Burglary / theft"
-      ]
-    },
-    {
       "id": "doj-20261221-robin-antonio-rivas-fernandez",
       "name": "Robin Antonio Rivas Fernandez",
       "when": "21 Dec 2026",
@@ -154,29 +108,6 @@
       "severityCrimes": [
         "Murder / manslaughter",
         "Drug possession"
-      ]
-    },
-    {
-      "id": "x-2133989169315876926-ngo-hieu-dinh-nguyen",
-      "name": "Ngo Hieu Dinh Nguyen",
-      "when": "18 Dec 2026",
-      "severity": 113,
-      "severityReason": "Fraud (incl. voter fraud)",
-      "severityCrimes": [
-        "Fraud (incl. voter fraud)",
-        "Burglary / theft",
-        "Drug possession"
-      ]
-    },
-    {
-      "id": "x-2133997880193241374-rodolfo-martinez-garza",
-      "name": "Rodolfo Martinez-Garza",
-      "when": "18 Dec 2026",
-      "severity": 110,
-      "severityReason": "Fraud (incl. voter fraud)",
-      "severityCrimes": [
-        "Fraud (incl. voter fraud)",
-        "Drug trafficking"
       ]
     },
     {
@@ -212,30 +143,9 @@
       ]
     },
     {
-      "id": "x-2133997878314258484-ariel-irak-contreras-moreno",
-      "name": "Ariel Irak Contreras Moreno",
-      "when": "18 Dec 2026",
-      "severity": 101,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
       "id": "dhs-20261221-atem-makwei-bol",
       "name": "Atem Makwei Bol",
       "when": "21 Dec 2026",
-      "severity": 100,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Drug possession"
-      ]
-    },
-    {
-      "id": "x-2133997882114179192-pedro-alberto-moreno-medina",
-      "name": "Pedro Alberto Moreno-Medina",
-      "when": "18 Dec 2026",
       "severity": 100,
       "severityReason": "Armed robbery / aggravated assault",
       "severityCrimes": [
@@ -277,6 +187,37 @@
     {
       "id": "dhs-20261221-bertin-rodriguez-reyes",
       "name": "Bertin Rodriguez-Reyes",
+      "when": "21 Dec 2026",
+      "severity": 95,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter"
+      ]
+    },
+    {
+      "id": "dhs-20261221-emeterio-cortez-gonzaga",
+      "name": "Emeterio Cortez-Gonzaga",
+      "when": "21 Dec 2026",
+      "severity": 95,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter"
+      ]
+    },
+    {
+      "id": "x-2135109792821833728-eugeniu-grigoriev",
+      "name": "Eugeniu Grigoriev",
+      "when": "21 Dec 2026",
+      "severity": 95,
+      "severityReason": "Fraud (incl. voter fraud)",
+      "severityCrimes": [
+        "Fraud (incl. voter fraud)",
+        "Burglary / theft"
+      ]
+    },
+    {
+      "id": "dhs-20261221-inder-jit-singh-sidhu",
+      "name": "Inder Jit Singh Sidhu",
       "when": "21 Dec 2026",
       "severity": 95,
       "severityReason": "Murder / manslaughter",
@@ -375,39 +316,9 @@
       ]
     },
     {
-      "id": "x-2133966010856485154-salvador-cruz-romo",
-      "name": "Salvador Cruz-Romo",
-      "when": "18 Dec 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
       "id": "x-2134378236469772605-ramiro-paniagua-penaloza",
       "name": "Ramiro Paniagua-Penaloza",
       "when": "19 Dec 2026",
-      "severity": 83,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2134046046762434933-jose-marlos-reyes",
-      "name": "Jose Marlos-Reyes",
-      "when": "18 Dec 2026",
-      "severity": 83,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2134015156825014327-michael-alexander-guerrero-disla",
-      "name": "Michael Alexander Guerrero-Disla",
-      "when": "18 Dec 2026",
       "severity": 83,
       "severityReason": "Child sex crime",
       "severityCrimes": [
