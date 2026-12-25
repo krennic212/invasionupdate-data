@@ -21561,10 +21561,17 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "orderedRemovedDate": "2020-02",
     "orderedRemovedQuote": "A removal ordered against Lopez-Hernandez was entered in February 2020 and he was subsequently removed from the United States.",
     "orderedRemovedSource": "https://www.justice.gov/usao-wdnc/pr/illegal-alien-honduras-sentenced-illegal-reentry-and-firearms-offenses",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Lopez-Hernandez was previously deported from the United States in July 2023.",
+        "url": "https://www.justice.gov/usao-wdnc/pr/illegal-alien-honduras-sentenced-illegal-reentry-and-firearms-offenses",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-wdnc/pr/illegal-alien-honduras-sentenced-illegal-reentry-and-firearms-offenses",
     "entrySourceType": "official",
@@ -43506,7 +43513,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "he was removed from the United States on May 19, 2017, pursuant to a final order of removal.",
+        "url": "https://www.justice.gov/usao-edva/pr/illegal-alien-el-salvador-sentenced-prison-reentering-united-states-following-his",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Rolbert Joachin",
@@ -58055,10 +58069,15 @@
     "priorArrestsQuote": "Cruz-Hernandez had already been arrested on four prior occasions for driving under the influence.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "priorSources": {
       "priorArrests": {
         "quote": "Cruz-Hernandez had already been arrested on four prior occasions for driving under the influence.",
+        "url": "https://www.justice.gov/usao-wdmo/pr/illegal-alien-mexico-sentenced-federal-prison-immigration-violation",
+        "kind": "official"
+      },
+      "priorRemovals": {
+        "quote": "Cruz-Hernandez is a citizen of Mexico and in the United States illegally after having been previously deported to Mexico in 2019.",
         "url": "https://www.justice.gov/usao-wdmo/pr/illegal-alien-mexico-sentenced-federal-prison-immigration-violation",
         "kind": "official"
       }
@@ -70209,7 +70228,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "on March 3, 2026, law enforcement encountered Lopez-Perez in Talbot County, Maryland, after a prior removal.",
+        "url": "https://www.justice.gov/usao-md/pr/previously-removed-illegal-aliens-charged-after-returning-us-including-individuals",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Danny Edelio Hernandez-Figeroa",
