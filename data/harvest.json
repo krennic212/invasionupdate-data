@@ -107636,19 +107636,19 @@
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "entryMethod": "Illegal entry",
-    "entryAdmin": "Biden",
-    "entryYear": 2023,
-    "entrySourceUrl": "https://x.com/DHSgov/status/2115426482117869659",
-    "entrySourceType": "official",
-    "entryBasis": "entered",
     "priorSources": {
       "priorArrests": {
         "quote": "previous arrests for domestic violence, criminal damage to property, felony retail theft, driving with an expired license, marijuana possession, and several traffic misdemeanors",
         "url": "https://x.com/DHSgov/status/2115426482117869659",
         "kind": "official"
       }
-    }
+    },
+    "entryMethod": "Illegal entry",
+    "entryAdmin": "Biden",
+    "entryYear": 2023,
+    "entrySourceUrl": "https://x.com/DHSgov/status/2115426482117869659",
+    "entrySourceType": "official",
+    "entryBasis": "entered"
   },
   {
     "name": "Jose Perez-Antonio",
