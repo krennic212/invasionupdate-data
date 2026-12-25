@@ -3981,12 +3981,19 @@
     "lon": -121.6894,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 5,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "He has arrests for DUI; assault w/firearm; carrying a loaded firearm; concealed weapon in vehicle; and child abuse",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "He has arrests for DUI; assault w/firearm; carrying a loaded firearm; concealed weapon in vehicle; and child abuse",
+        "url": "https://x.com/EROSanFrancisco/status/2134714196717879473",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Milton Bate-Lopez",
@@ -5812,13 +5819,20 @@
     "lon": -71.44,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 3,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for possession of a controlled substance, domestic violence, and disorderly conduct",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HZ0U4lwWgAAaM8Y?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HZ0U4lwWgAAaM8Y?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for possession of a controlled substance, domestic violence, and disorderly conduct",
+        "url": "https://x.com/EROBoston/status/2133884948775887227",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Lemy Virgile",
@@ -6849,13 +6863,20 @@
     "lon": -121.9999,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 3,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "He has arrests for assault with a deadly weapon against an officer or firefighter; possessing, making, or selling a dangerous weapon; and grand theft",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HZnpTkbbsAAbYP4?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HZnpTkbbsAAbYP4?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "He has arrests for assault with a deadly weapon against an officer or firefighter; possessing, making, or selling a dangerous weapon; and grand theft",
+        "url": "https://x.com/EROSanFrancisco/status/2133264141989339150",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Angel Guerrero-De Alejandro",
@@ -11464,13 +11485,20 @@
     "lon": -121.763,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "He has arrests for hit-and-run with property damage",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HZNmLRxWsAEi4GG?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HZNmLRxWsAEi4GG?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "He has arrests for hit-and-run with property damage",
+        "url": "https://x.com/EROSanFrancisco/status/2132539617798930861",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Juan Pablo Rivera-Escobedo",
@@ -11502,13 +11530,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 4,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for possession of a weapon, distribution of a controlled substance, vehicle theft, and fraud",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HZg35ORXQAAx2m3?format=jpg&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HZg35ORXQAAx2m3?format=jpg&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for possession of a weapon, distribution of a controlled substance, vehicle theft, and fraud",
+        "url": "https://x.com/DHSgov/status/2132515883171905587",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Francisca Vargas De Poncelis",
@@ -11677,13 +11712,20 @@
     "lon": -122.2304,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 3,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for attempted murder, conspiracy to commit crime, assault with a deadly weapon",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HZNl9gKWoAAxJKR?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HZNl9gKWoAAxJKR?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for attempted murder, conspiracy to commit crime, assault with a deadly weapon",
+        "url": "https://x.com/EROSanFrancisco/status/2132177229979566439",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Oscar Rolando Castillo-Gonzales",
@@ -11919,13 +11961,20 @@
     "lon": -118.9143,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 5,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for assault with intent to rape, sexual battery, rape, inflict corporal injury, and DUI",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HZNl06TWIAAORPi?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HZNl06TWIAAORPi?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for assault with intent to rape, sexual battery, rape, inflict corporal injury, and DUI",
+        "url": "https://x.com/EROSanFrancisco/status/2131813835354857970",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Pedro Bernabe Rios",
@@ -20694,13 +20743,20 @@
     "lon": -118.9143,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for DUI and driving with a suspended license",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HYeN-pYaIAA4fbn?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HYeN-pYaIAA4fbn?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for DUI and driving with a suspended license",
+        "url": "https://x.com/EROSanFrancisco/status/2129278379425955923",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Ignacio Sanchez-Pablo",
@@ -22212,13 +22268,20 @@
     "lon": -118.8284,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 3,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for burglary, vehicle theft, and DUI",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HYeN0XBaIAAb7zZ?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HYeN0XBaIAAb7zZ?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for burglary, vehicle theft, and DUI",
+        "url": "https://x.com/EROSanFrancisco/status/2128915990775771564",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Jacob Hillhouse",
@@ -23927,13 +23990,20 @@
     "lon": -122.3203,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "He has arrests for a traffic offense and battery",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HYeNjSpacAAUCGd.png"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HYeNjSpacAAUCGd.png",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "He has arrests for a traffic offense and battery",
+        "url": "https://x.com/EROSanFrancisco/status/2128554609689940155",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Jean Derolis",
@@ -25620,13 +25690,20 @@
     "lon": -122.3203,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 3,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "He has arrests for obstruction, disorderly conduct, and shoplifting",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HYeNadVaEAETW04?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HYeNadVaEAETW04?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "He has arrests for obstruction, disorderly conduct, and shoplifting",
+        "url": "https://x.com/EROSanFrancisco/status/2128190711908499564",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Franklin Benjamin Reyes Velasco",
@@ -25698,9 +25775,9 @@
     "lat": 38.9067,
     "lon": -77.5102,
     "status": "approved",
-    "priorArrests": null,
+    "priorArrests": 5,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for TWO counts of assault and battery, abuse and neglect of children, concealment/price altering merchandise, and fraudulent use of birth certificate/driver’s license",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
@@ -25710,6 +25787,13 @@
     ],
     "photoSourceUrl": "https://pbs.twimg.com/media/HYjlUuNWQAE8AkS.jpg",
     "photoPostUrl": "https://x.com/SecMullinDHS/status/2128202971930632665",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for TWO counts of assault and battery, abuse and neglect of children, concealment/price altering merchandise, and fraudulent use of birth certificate/driver’s license",
+        "url": "https://www.dhs.gov/news/2026/12/02/dhs-calls-out-governor-spanberger-and-virginia-sanctuary-politicians-allowing",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.dhs.gov/news/2026/12/02/dhs-calls-out-governor-spanberger-and-virginia-sanctuary-politicians-allowing",
     "entrySourceType": "official",
@@ -25742,15 +25826,22 @@
     "lat": 38.8458,
     "lon": -77.3242,
     "status": "approved",
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for indecent liberties with a child by custodian and driving while intoxicated",
     "priorReleases": null,
     "priorConvictions": 2,
     "priorRemovals": null,
     "tags": [],
     "photoSourceUrl": "https://pbs.twimg.com/media/HYjlVIaW8AEOSH3.jpg",
-    "photoPostUrl": "https://x.com/SecMullinDHS/status/2128202978746384725"
+    "photoPostUrl": "https://x.com/SecMullinDHS/status/2128202978746384725",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for indecent liberties with a child by custodian and driving while intoxicated",
+        "url": "https://www.dhs.gov/news/2026/12/02/dhs-calls-out-governor-spanberger-and-virginia-sanctuary-politicians-allowing",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Melvin Elias Sorto Funes",
@@ -25780,15 +25871,22 @@
     "lat": 38.8462,
     "lon": -77.3064,
     "status": "approved",
-    "priorArrests": null,
+    "priorArrests": 3,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for assault and battery, driving while intoxicated, and monument damage",
     "priorReleases": null,
     "priorConvictions": 10,
     "priorRemovals": null,
     "tags": [],
     "photoSourceUrl": "https://pbs.twimg.com/media/HYjlVhHWMAENFQU.jpg",
     "photoPostUrl": "https://x.com/SecMullinDHS/status/2128202985586974958",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for assault and battery, driving while intoxicated, and monument damage",
+        "url": "https://www.dhs.gov/news/2026/12/02/dhs-calls-out-governor-spanberger-and-virginia-sanctuary-politicians-allowing",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.dhs.gov/news/2026/12/02/dhs-calls-out-governor-spanberger-and-virginia-sanctuary-politicians-allowing",
     "entrySourceType": "official",
@@ -25902,9 +26000,9 @@
     "lat": 38.8307,
     "lon": -77.2142,
     "status": "approved",
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for credit card theft and unauthorized use of a vehicle",
     "priorReleases": null,
     "priorConvictions": 10,
     "priorRemovals": null,
@@ -25914,6 +26012,13 @@
     ],
     "photoSourceUrl": "https://pbs.twimg.com/media/HYjlWhpXwAAskmr.jpg",
     "photoPostUrl": "https://x.com/SecMullinDHS/status/2128203002557432021",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for credit card theft and unauthorized use of a vehicle",
+        "url": "https://www.dhs.gov/news/2026/12/02/dhs-calls-out-governor-spanberger-and-virginia-sanctuary-politicians-allowing",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.dhs.gov/news/2026/12/02/dhs-calls-out-governor-spanberger-and-virginia-sanctuary-politicians-allowing",
     "entrySourceType": "official",
@@ -35194,13 +35299,20 @@
     "lon": -71.2508,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 3,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for drug possession, assault and battery on a family or household member, and unlicensed operation",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HPyNCZ0W4AEVuks?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HPyNCZ0W4AEVuks?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for drug possession, assault and battery on a family or household member, and unlicensed operation",
+        "url": "https://x.com/EROBoston/status/2088699544557003008",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Sergio Zuniga-Medina",
@@ -39714,13 +39826,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 3,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for Domestic Abuse Battery, Cruelty to Juvenile, and Simple Assault",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HOQ1__wXMAEzUK5?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HOQ1__wXMAEzUK5?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for Domestic Abuse Battery, Cruelty to Juvenile, and Simple Assault",
+        "url": "https://x.com/ERONewOrleans/status/2083192456854872502",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Daniel Narcisse",
@@ -39783,13 +39902,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "Arteaga has arrests for assault and drug possession with intent to distribute",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": 2,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HOWMVDIaoAAPy6s?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HOWMVDIaoAAPy6s?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "Arteaga has arrests for assault and drug possession with intent to distribute",
+        "url": "https://x.com/EROSanFrancisco/status/2082904061977010647",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Joel Hernandez",
@@ -44613,13 +44739,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for strangulation/suffocation and domestic violence",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HDtQwmVWYAcrTAD?format=jpg&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HDtQwmVWYAcrTAD?format=jpg&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for strangulation/suffocation and domestic violence",
+        "url": "https://x.com/ICEgov/status/2034313099235192939",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Praney Sa Em",
@@ -45765,13 +45898,20 @@
       "Gang",
       "TdA"
     ],
-    "priorArrests": null,
+    "priorArrests": 5,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for... • HOMICIDE • ASSAULT • CRUELTY TOWARD A CHILD • DOMESTIC VIOLENCE • PROPERTY DAMAGE",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/G_Ihaq5WoAM27Ng?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/G_Ihaq5WoAM27Ng?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for... • HOMICIDE • ASSAULT • CRUELTY TOWARD A CHILD • DOMESTIC VIOLENCE • PROPERTY DAMAGE",
+        "url": "https://x.com/ICEgov/status/2013710796748968267",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Pao Xiong",
@@ -47178,13 +47318,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 3,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for human trafficking, child sexual exploitation and assault",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/G970huGXoAASpnk?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/G970huGXoAASpnk?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for human trafficking, child sexual exploitation and assault",
+        "url": "https://x.com/ICEgov/status/2008311346358587804",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Eusebio Gomez-Salcedo",
@@ -47764,13 +47911,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 5,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for ASSAULT ON AN OFFICER, DRUG POSSESSION, LARCENY, POSSESSION OF STOLEN PROPERTY and RESISTING ARREST",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/G80Cy1tXYAAtGdf?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/G80Cy1tXYAAtGdf?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for ASSAULT ON AN OFFICER, DRUG POSSESSION, LARCENY, POSSESSION OF STOLEN PROPERTY and RESISTING ARREST",
+        "url": "https://x.com/ICEgov/status/2003261047277584740",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Luz Valencia-Bernal",
@@ -47839,12 +47993,19 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 4,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for: • AGGRAVATED ROBBERY • FIREARM OFFENSE • METH POSSESSION • ILLEGAL REENTRY",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for: • AGGRAVATED ROBBERY • FIREARM OFFENSE • METH POSSESSION • ILLEGAL REENTRY",
+        "url": "https://x.com/ICEgov/status/2003261041896226895",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Fredy Garcia-Canan",
@@ -47874,15 +48035,22 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 4,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for: • AGGRAVATED BATTERY • BODILY HARM WITH A DEADLY WEAPON • UNLAWFUL FIREARM DISCHARGE • CHILD ENDANGERMENT",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
     "orderedRemovedDate": "2024-07-03",
     "orderedRemovedQuote": "An immigration judge ordered him removed on July 3, 2024.",
-    "orderedRemovedSource": "https://www.ice.gov/news/releases/operation-angels-honor-14-day-nationwide-ice-operation-honor-laken-riley-results-more"
+    "orderedRemovedSource": "https://www.ice.gov/news/releases/operation-angels-honor-14-day-nationwide-ice-operation-honor-laken-riley-results-more",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for: • AGGRAVATED BATTERY • BODILY HARM WITH A DEADLY WEAPON • UNLAWFUL FIREARM DISCHARGE • CHILD ENDANGERMENT",
+        "url": "https://x.com/ICEgov/status/2003261037680972161",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Fernando Manzanares-Cruz",
@@ -47950,13 +48118,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 5,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for: • DOMESTIC ASSAULT • STRANGULATION • ASSAULT WITH A WEAPON • RECKLESS ENDANGERMENT • RESISTING ARREST",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/G80CAETWwAAFljj?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/G80CAETWwAAFljj?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for: • DOMESTIC ASSAULT • STRANGULATION • ASSAULT WITH A WEAPON • RECKLESS ENDANGERMENT • RESISTING ARREST",
+        "url": "https://x.com/ICEgov/status/2003261032442298762",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Jose Jimenez-Munoz",
@@ -48057,13 +48232,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 4,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for RAPE, ASSAULT, UNLAWFUL IMPRISONMENT and OBSTRUCTION OF BREATHING/CIRCULATION",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/G80Bi4wWkAACkqC?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/G80Bi4wWkAACkqC?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for RAPE, ASSAULT, UNLAWFUL IMPRISONMENT and OBSTRUCTION OF BREATHING/CIRCULATION",
+        "url": "https://x.com/ICEgov/status/2003261024527643068",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Braulio Rosas-Ayala",
@@ -48212,13 +48394,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for: • CHILD SEX ABUSE • SEXUAL ASSAULT OF A CHILD UNDER 13 BY A GUARDIAN",
     "priorReleases": null,
     "priorConvictions": 1,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/G80BDUIXMAAyp4Z?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/G80BDUIXMAAyp4Z?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for: • CHILD SEX ABUSE • SEXUAL ASSAULT OF A CHILD UNDER 13 BY A GUARDIAN",
+        "url": "https://x.com/ICEgov/status/2003261011164561649",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Carlos Gomez-Diaz",
@@ -48421,13 +48610,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for attempted murder and felony parole violations",
     "priorReleases": null,
     "priorConvictions": 1,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/GwaywKMbEAAkg4z?format=jpg&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/GwaywKMbEAAkg4z?format=jpg&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for attempted murder and felony parole violations",
+        "url": "https://x.com/HSILosAngeles/status/1947500851049992390",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Naeem Riaz Tyab",
@@ -51041,13 +51237,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 3,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "He has arrests for DUI, driving with a suspended license related to a DUI, and hit-and-run with death or injury",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HTF0VozXIAAAaam?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HTF0VozXIAAAaam?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "He has arrests for DUI, driving with a suspended license related to a DUI, and hit-and-run with death or injury",
+        "url": "https://x.com/EROSanFrancisco/status/2105707312962756938",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Juan Sanchez-Palacios",
@@ -54996,13 +55199,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 3,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for assault, DUI and impaired driving with a child passenger",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HSI7n1OXIAEoW1-?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HSI7n1OXIAEoW1-?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for assault, DUI and impaired driving with a child passenger",
+        "url": "https://x.com/ICEgov/status/2099305934069637321",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Teofilo Adame-Zapata",
@@ -58365,13 +58575,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for course of sexual conduct against a child and act in manner to injure child less than 17",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HRKUr_BW8AA2_pu?format=jpg&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HRKUr_BW8AA2_pu?format=jpg&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for course of sexual conduct against a child and act in manner to injure child less than 17",
+        "url": "https://x.com/DHSgov/status/2094900770734846134",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Michel Reinoso-Gomez",
@@ -69592,12 +69809,19 @@
     "status": "approved",
     "tags": [],
     "photoSourceUrl": "https://pbs.twimg.com/media/HX440uYWYAAnZrd?format=png&name=orig",
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for assault and battery on a family/household member, and felony breaking and entering at nighttime",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for assault and battery on a family/household member, and felony breaking and entering at nighttime",
+        "url": "https://x.com/EROBoston/status/2125198657003958776",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Hamid Mahmud",
@@ -82518,12 +82742,19 @@
     "status": "approved",
     "tags": [],
     "photoSourceUrl": "https://pbs.twimg.com/media/HXPvTHFXwAAN232?format=png&name=orig",
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for selling cocaine & aggravated battery (weapon/injury)",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for selling cocaine & aggravated battery (weapon/injury)",
+        "url": "https://x.com/EROMiami/status/2122303005642866820",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Heriberto Jimenez-Alvarado",
@@ -94605,13 +94836,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 6,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for attempted murder, vehicle theft, possession of a stolen vehicle, obstructing a public officer, evading a peace officer, and carrying a loaded firearm in public",
     "priorReleases": null,
     "priorConvictions": 2,
     "priorRemovals": null,
-    "photoHold": "Viewed image: possible other person visible in the background"
+    "photoHold": "Viewed image: possible other person visible in the background",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for attempted murder, vehicle theft, possession of a stolen vehicle, obstructing a public officer, evading a peace officer, and carrying a loaded firearm in public",
+        "url": "https://www.dhs.gov/news/2026/11/02/dhs-blasts-california-sanctuary-politicians-releasing-nearly-24000-criminal-illegal",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Samuel Darling Cruz Florino",
@@ -94719,13 +94957,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 7,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for homicide, aggravated assault with a gun, firing weapon, conspiracy to commit battery, possession of controlled substance, driving while under the influence, and driving without a license",
     "priorReleases": null,
     "priorConvictions": 1,
     "priorRemovals": null,
-    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-11/CA11.png"
+    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-11/CA11.png",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for homicide, aggravated assault with a gun, firing weapon, conspiracy to commit battery, possession of controlled substance, driving while under the influence, and driving without a license",
+        "url": "https://www.dhs.gov/news/2026/11/02/dhs-blasts-california-sanctuary-politicians-releasing-nearly-24000-criminal-illegal",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Wilber Ismael Ortez-Ramos",
@@ -94755,13 +95000,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 3,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for murder, cruelty to child: possible injury or death, and mayhem",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-11/CA12.png"
+    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-11/CA12.png",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for murder, cruelty to child: possible injury or death, and mayhem",
+        "url": "https://www.dhs.gov/news/2026/11/02/dhs-blasts-california-sanctuary-politicians-releasing-nearly-24000-criminal-illegal",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Gunpreet Singh",
@@ -96344,12 +96596,19 @@
     "status": "approved",
     "tags": [],
     "photoSourceUrl": "https://pbs.twimg.com/media/HWJK4LnXAAA0njS?format=jpg&name=orig",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for hit and run",
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for hit and run",
+        "url": "https://x.com/EroHarlingen/status/2117337267870298299",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Luis Bohorquez-Ramos",
@@ -111141,12 +111400,19 @@
     "status": "approved",
     "photoSourceUrl": "https://pbs.twimg.com/media/HVaUqGiWUAAtGzr?format=png&name=orig",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 3,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for weapons possession, fraud and possessing stolen property",
     "priorReleases": null,
     "priorConvictions": 1,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for weapons possession, fraud and possessing stolen property",
+        "url": "https://x.com/ICEgov/status/2114040528018817156",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Edgar Michicoj-Perez",
@@ -114115,9 +114381,9 @@
     "lon": -93.0977,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 5,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for possession of a dangerous weapon, operating while under the influence, eluding, criminal mischief,and interfering with official acts",
     "priorReleases": null,
     "priorConvictions": 3,
     "priorRemovals": null,
@@ -114125,7 +114391,14 @@
     "orderedRemovedQuote": "...in September 2012 after an Immigration Judge issued him a final order of removal on September 5, 2012.",
     "orderedRemovedSource": "https://www.dhs.gov/news/2026/10/22/dhs-highlights-worst-illegal-aliens-arrested-iowa",
     "photoSourceUrl": "https://pbs.twimg.com/media/HVQQ_BFWoAAqaIs.png",
-    "photoPostUrl": "https://x.com/DHSgov/status/2113332831040524610"
+    "photoPostUrl": "https://x.com/DHSgov/status/2113332831040524610",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for possession of a dangerous weapon, operating while under the influence, eluding, criminal mischief,and interfering with official acts",
+        "url": "https://www.dailysignal.com/2026/10/22/exclusive-meet-the-worst-criminal-aliens-arrested-in-iowa-ahead-of-trumps-midterm-rally/",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Sidney Pino-Becquer",
@@ -121078,16 +121351,23 @@
     "tags": [
       "Gang"
     ],
-    "priorArrests": null,
+    "priorArrests": 3,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for inflict corporal injury on spouse/cohabitant, possession of a controlled substance, and shoplifting",
     "priorReleases": null,
     "priorConvictions": 1,
     "priorRemovals": null,
     "orderedRemovedDate": "2025-03-27",
     "orderedRemovedQuote": "An Immigration Judge issued him a final order of removal on March 27, 2025.",
     "orderedRemovedSource": "https://www.dhs.gov/news/2026/10/16/secretary-mullin-oversees-deportation-flights-out-arizona",
-    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-10/AZ10.png"
+    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-10/AZ10.png",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for inflict corporal injury on spouse/cohabitant, possession of a controlled substance, and shoplifting",
+        "url": "https://www.dhs.gov/news/2026/10/16/secretary-mullin-oversees-deportation-flights-out-arizona",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "German Garcia-Ordonez",
@@ -121196,9 +121476,9 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for sex assault on a child in a position of trust – victim under 15 and sex assault on a child – pattern of abuse",
     "priorReleases": null,
     "priorConvictions": 3,
     "priorRemovals": 2,
@@ -121208,6 +121488,11 @@
     "priorSources": {
       "priorRemovals": {
         "quote": "He illegally re-entered the country at an unknown date and location and was deported for a second time after an Immigration Judge issued him a final order of removal",
+        "url": "https://www.dhs.gov/news/2026/10/16/secretary-mullin-oversees-deportation-flights-out-arizona",
+        "kind": "official"
+      },
+      "priorArrests": {
+        "quote": "arrests for sex assault on a child in a position of trust – victim under 15 and sex assault on a child – pattern of abuse",
         "url": "https://www.dhs.gov/news/2026/10/16/secretary-mullin-oversees-deportation-flights-out-arizona",
         "kind": "official"
       }
@@ -125196,12 +125481,19 @@
     "status": "approved",
     "photoSourceUrl": "https://pbs.twimg.com/media/HUsiADabQAAEX8k.png",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for assault/threat to injure",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for assault/threat to injure",
+        "url": "https://x.com/ERODenver/status/2111230714872299786",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Taralynn Bosco",
@@ -131641,12 +131933,19 @@
     "status": "approved",
     "photoSourceUrl": "https://pbs.twimg.com/media/HUcEtRyaMAAIutF?format=png&name=orig",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 6,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "He has arrests for theft, domestic violence, assault w/ deadly weapon, criminal threats, DUI, and resisting law enforcement",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "He has arrests for theft, domestic violence, assault w/ deadly weapon, criminal threats, DUI, and resisting law enforcement",
+        "url": "https://x.com/EROSanFrancisco/status/2109695592888713517",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Hacina Saadi",
@@ -133439,12 +133738,19 @@
     "tags": [
       "Gang"
     ],
-    "priorArrests": null,
+    "priorArrests": 6,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for strangulation, rape, sexual assault, burglary, grand larceny, and drug possession",
     "priorReleases": 4,
     "priorConvictions": null,
-    "priorRemovals": 1
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for strangulation, rape, sexual assault, burglary, grand larceny, and drug possession",
+        "url": "https://www.dhs.gov/news/2026/10/09/dhs-debunks-new-york-sanctuary-politicians-lies-about-ice-shooting-illegal-alien",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Gabriel Aguilar-Benitez",
@@ -139917,9 +140223,9 @@
     "status": "approved",
     "tags": [],
     "enteredSource": "Entered through Texas in March 2006.",
-    "priorArrests": null,
+    "priorArrests": 3,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for assault, robbery, and fraudulent use of a birth certificate",
     "priorReleases": null,
     "priorConvictions": 2,
     "priorRemovals": 3,
@@ -139929,6 +140235,11 @@
     "priorSources": {
       "priorRemovals": {
         "quote": "After illegally entering the country for a THIRD time at an unknown date and location, he was deported for a third time on January 19, 2024.",
+        "url": "https://www.dhs.gov/news/2026/09/17/make-america-safe-again-ice-deports-murderers-pedophiles-and-drunk-drivers",
+        "kind": "official"
+      },
+      "priorArrests": {
+        "quote": "arrests for assault, robbery, and fraudulent use of a birth certificate",
         "url": "https://www.dhs.gov/news/2026/09/17/make-america-safe-again-ice-deports-murderers-pedophiles-and-drunk-drivers",
         "kind": "official"
       }
@@ -140275,13 +140586,20 @@
     "lon": -89.9343,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "DHS lists arrests for child endangerment and DUI",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-09/Memphis2.png"
+    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-09/Memphis2.png",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "DHS lists arrests for child endangerment and DUI",
+        "url": "https://www.dhs.gov/news/2026/09/01/more-120-illegal-aliens-arrested-memphis-nightclub",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Ricardo N Rodriguez Arteaga",
