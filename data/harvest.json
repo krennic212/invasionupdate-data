@@ -72152,7 +72152,7 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 3
   },
   {
     "name": "Saul Avalos-Orona",
@@ -72280,7 +72280,7 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 2
   },
   {
     "name": "Gustavo Ignacio Salas Ortega",
@@ -123421,7 +123421,7 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-wdtx/pr/western-district-texas-us-attorneys-office-files-nearly-500-immigration-cases-through",
     "entrySourceType": "official",
