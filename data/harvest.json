@@ -8981,9 +8981,9 @@
     "lat": 37.9643,
     "lon": -91.8318,
     "status": "approved",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "On April 4, 2026, De La Rosa-Garza was arrested for driving while intoxicated in Pettis County, Missouri.",
     "priorReleases": null,
     "priorConvictions": 1,
     "priorRemovals": 2,
@@ -8991,6 +8991,11 @@
     "priorSources": {
       "priorRemovals": {
         "quote": "In April 2015, De La Rosa-Garza was removed to Mexico. After serving his sentence, in May 2019, De La Rosa-Garza was again removed to Mexico.",
+        "url": "https://www.justice.gov/usao-wdmo/pr/mexican-national-prior-felony-conviction-sentenced-illegally-reentering-united-states",
+        "kind": "official"
+      },
+      "priorArrests": {
+        "quote": "On April 4, 2026, De La Rosa-Garza was arrested for driving while intoxicated in Pettis County, Missouri.",
         "url": "https://www.justice.gov/usao-wdmo/pr/mexican-national-prior-felony-conviction-sentenced-illegally-reentering-united-states",
         "kind": "official"
       }
@@ -87946,12 +87951,19 @@
     "lon": -74.01,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "In 2013, Sobirov was arrested for, and admitted to, the murder of his then-girlfriend in Thailand, stuffing her in a suitcase, and dumping the suitcase in a canal, according to press reports. ... He was also arrested by the NYPD for harassing communication and was subject to a 2024 restraining order issued by the Kings County Criminal Court.",
     "priorReleases": null,
     "priorConvictions": 1,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "In 2013, Sobirov was arrested for, and admitted to, the murder of his then-girlfriend in Thailand, stuffing her in a suitcase, and dumping the suitcase in a canal, according to press reports. ... He was also arrested by the NYPD for harassing communication and was subject to a 2024 restraining order issued by the Kings County Criminal Court.",
+        "url": "https://www.ice.gov/news/releases/ice-new-york-city-arrests-internationally-wanted-killer",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Julio Cesar Zuniga Luna",
@@ -90250,15 +90262,20 @@
     "lon": -99.9018,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "Prior to his September removal, Armenta-Ortega was arrested for his second DWI.",
     "priorReleases": null,
     "priorConvictions": 2,
     "priorRemovals": 4,
     "priorSources": {
       "priorRemovals": {
         "quote": "charged with illegal re-entry after being deported for the fourth time on Sept. 21.",
+        "url": "https://www.justice.gov/usao-wdtx/pr/over-235-new-federal-immigration-cases-filed-western-district-texas",
+        "kind": "official"
+      },
+      "priorArrests": {
+        "quote": "Prior to his September removal, Armenta-Ortega was arrested for his second DWI.",
         "url": "https://www.justice.gov/usao-wdtx/pr/over-235-new-federal-immigration-cases-filed-western-district-texas",
         "kind": "official"
       }
@@ -90327,15 +90344,20 @@
     "lon": -99.9018,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "He was arrested for this third DWI in December 2025 and convicted of fleeing from police and reckless driving.",
     "priorReleases": null,
     "priorConvictions": 2,
     "priorRemovals": 3,
     "priorSources": {
       "priorRemovals": {
         "quote": "convicted of fleeing from police and reckless driving. He’s been previously removed from the U.S. three times.",
+        "url": "https://www.justice.gov/usao-wdtx/pr/over-235-new-federal-immigration-cases-filed-western-district-texas",
+        "kind": "official"
+      },
+      "priorArrests": {
+        "quote": "He was arrested for this third DWI in December 2025 and convicted of fleeing from police and reckless driving.",
         "url": "https://www.justice.gov/usao-wdtx/pr/over-235-new-federal-immigration-cases-filed-western-district-texas",
         "kind": "official"
       }
