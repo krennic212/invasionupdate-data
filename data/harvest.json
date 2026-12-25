@@ -24122,8 +24122,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
-    "tags": []
+    "priorRemovals": 1,
+    "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Amaya-Perez illegally entered the United States through Texas in May 2018, was arrested by the U.S. Border Patrol, and was ultimately deported by the Trump Administration.",
+        "url": "https://www.dhs.gov/news/2026/12/03/sanctuary-insanity-dhs-calls-out-fairfax-county-sanctuary-politicians-releasing",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Anthony Clarke",
@@ -24450,7 +24457,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null
   },
   {
@@ -37532,7 +37539,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 6,
     "priorRemovals": null
   },
   {
@@ -46119,7 +46126,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/G_CqrjbXYAAks7Z?format=png&name=orig"
   },
@@ -46871,7 +46878,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/G-UUYF8XwAALs5X?format=png&name=orig"
   },
@@ -47335,7 +47342,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null
   },
   {
@@ -47367,7 +47374,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 3,
     "priorRemovals": null
   },
   {
@@ -67910,7 +67917,14 @@
     "priorArrestsQuote": "...ntered at an unknown date and location. On five occasions in 2026, the NYPD arrested Florentino-Maldanado on a variety of ch... + ...ging a detainer for him all five times. Two more times in November 2026, the NYPD arrested Florentino-Maldanado and then released ...",
     "priorReleases": 7,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Florentino-Maldanado illegally entered the United States in March 2022 under the Biden administration, was deported to Mexico, and later reentered at an unknown date and location.",
+        "url": "https://www.dhs.gov/news/2026/11/24/sanctuary-calamity-dhs-calls-new-york-sanctuary-politicians-not-release-criminal",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entryAdmin": "Biden",
     "entryYear": 2022,
@@ -69295,7 +69309,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He had previously been removed from the United States in 2023 and had not obtained permission to reenter or remain in the country.",
+        "url": "https://www.justice.gov/usao-wdmo/pr/guatemalan-national-pleads-guilty-immigration-related-charges",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Juan Ernesto Chan-Lopez",
@@ -71538,7 +71559,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He was previously removed from the U.S. on at least one occasion with the most recent being June 1, 2016.",
+        "url": "https://www.justice.gov/usao-ndoh/pr/illegal-aliens-sentenced-immigration-offenses",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-ndoh/pr/illegal-aliens-sentenced-immigration-offenses",
     "entrySourceType": "official",
@@ -71576,7 +71604,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He was previously removed from the U.S. on at least one occasion with the most recent being June 23, 2014.",
+        "url": "https://www.justice.gov/usao-ndoh/pr/illegal-aliens-sentenced-immigration-offenses",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-ndoh/pr/illegal-aliens-sentenced-immigration-offenses",
     "entrySourceType": "official",
@@ -71614,7 +71649,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He was previously removed from the U.S. on at least one occasion with the most recent being on Nov. 13, 2019.",
+        "url": "https://www.justice.gov/usao-ndoh/pr/illegal-aliens-sentenced-immigration-offenses",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-ndoh/pr/illegal-aliens-sentenced-immigration-offenses",
     "entrySourceType": "official",
@@ -76662,7 +76704,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
@@ -76696,7 +76738,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
@@ -76730,7 +76772,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
@@ -82663,7 +82705,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
@@ -88360,7 +88402,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "a previously removed criminal illegal alien from Guatemala",
+        "url": "https://x.com/EROBoston/status/2119392875662152148",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://x.com/EROBoston/status/2119392875662152148",
     "entrySourceType": "official",
@@ -98376,7 +98425,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 4,
     "priorRemovals": null,
     "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-11/261102huntsville_LuisRodriguezGuzman.png"
   },
@@ -102801,7 +102850,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
@@ -111246,7 +111295,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 3,
     "priorRemovals": 7,
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-wdtx/pr/over-250-new-immigration-cases-filed-week-western-district-texas",
@@ -121401,7 +121450,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 4,
     "priorRemovals": 1,
     "priorSources": {
       "priorRemovals": {
@@ -122183,7 +122232,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 3,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HVBhDs1WgAA7VSt.jpg",
     "photoPostUrl": "https://x.com/DHSgov/status/2112295177897320458"
@@ -129273,7 +129322,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null
   },
   {
@@ -129905,7 +129954,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HUncCNZaUAA2U4C.jpg",
     "photoPostUrl": "https://x.com/DHSgov/status/2110460219591414248"
@@ -129941,7 +129990,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HUnfRC2asAAftyI.jpg",
     "photoPostUrl": "https://x.com/DHSgov/status/2110463390930100467"
@@ -129977,7 +130026,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HUnfXDHbwAAhUKn.jpg",
     "photoPostUrl": "https://x.com/DHSgov/status/2110463499620999345"
@@ -130013,7 +130062,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
@@ -140888,7 +140937,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
