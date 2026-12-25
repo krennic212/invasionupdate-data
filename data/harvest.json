@@ -432,8 +432,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
-    "tags": []
+    "priorRemovals": 1,
+    "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "was indicted on one count of unlawful reentry after deportation.",
+        "url": "https://www.justice.gov/usao-ks/pr/federal-grand-jury-indicts-attica-man-producing-child-pornography",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Luis Enrique Ayala-Rivas",
@@ -500,8 +507,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
-    "tags": []
+    "priorRemovals": 1,
+    "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "was indicted on one count of unlawful reentry after deportation.",
+        "url": "https://www.justice.gov/usao-ks/pr/federal-grand-jury-indicts-attica-man-producing-child-pornography",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Erson Santizo-Perez",
@@ -534,8 +548,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
-    "tags": []
+    "priorRemovals": 1,
+    "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "was indicted on one count of unlawful reentry after deportation.",
+        "url": "https://www.justice.gov/usao-ks/pr/federal-grand-jury-indicts-attica-man-producing-child-pornography",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Eduardo Vasquez-Martinez",
@@ -9407,8 +9428,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "pleading guilty to Illegal Re-entry after Removal or Deportation.",
+        "url": "https://www.justice.gov/usao-sdga/pr/illegal-aliens-face-immediate-deportation-immigration-violations-4",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-sdga/pr/illegal-aliens-face-immediate-deportation-immigration-violations-4",
     "entrySourceType": "official",
@@ -9445,8 +9473,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "pleading guilty to Illegal Re-entry after Removal or Deportation.",
+        "url": "https://www.justice.gov/usao-sdga/pr/illegal-aliens-face-immediate-deportation-immigration-violations-4",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-sdga/pr/illegal-aliens-face-immediate-deportation-immigration-violations-4",
     "entrySourceType": "official",
@@ -9483,8 +9518,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "pleading guilty to Illegal Re-entry after Removal or Deportation.",
+        "url": "https://www.justice.gov/usao-sdga/pr/illegal-aliens-face-immediate-deportation-immigration-violations-4",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-sdga/pr/illegal-aliens-face-immediate-deportation-immigration-violations-4",
     "entrySourceType": "official",
@@ -14392,7 +14434,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "indicted by the December term of the federal Grand Jury in the Southern District of Georgia for Re-entry after Removal or Deportation, a charge applied to an illegal alien present in the United States after at least one prior removal.",
+        "url": "https://www.justice.gov/usao-sdga/pr/grand-jury-has-indicted-several-defendants-immigration-violations",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-sdga/pr/grand-jury-has-indicted-several-defendants-immigration-violations",
     "entrySourceType": "official",
@@ -14430,7 +14479,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "indicted by the December term of the federal Grand Jury in the Southern District of Georgia for Re-entry after Removal or Deportation, a charge applied to an illegal alien present in the United States after at least one prior removal.",
+        "url": "https://www.justice.gov/usao-sdga/pr/grand-jury-has-indicted-several-defendants-immigration-violations",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-sdga/pr/grand-jury-has-indicted-several-defendants-immigration-violations",
     "entrySourceType": "official",
@@ -14468,7 +14524,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "indicted by the December term of the federal Grand Jury in the Southern District of Georgia for Re-entry after Removal or Deportation, a charge applied to an illegal alien present in the United States after at least one prior removal.",
+        "url": "https://www.justice.gov/usao-sdga/pr/grand-jury-has-indicted-several-defendants-immigration-violations",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-sdga/pr/grand-jury-has-indicted-several-defendants-immigration-violations",
     "entrySourceType": "official",
@@ -21121,8 +21184,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 1,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "charged by criminal complaint with illegal reentry after removal subsequent to a felony conviction",
+        "url": "https://www.justice.gov/usao-wdny/pr/illegal-alien-charged-illegal-reentry-following-felony-conviction",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-wdny/pr/illegal-alien-charged-illegal-reentry-following-felony-conviction",
     "entrySourceType": "official",
@@ -24559,8 +24629,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
-    "tags": []
+    "priorRemovals": 1,
+    "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "was indicted on one count of unlawful reentry after deportation.",
+        "url": "https://www.justice.gov/usao-ks/pr/indian-national-accused-conspiracy-impersonating-federal-agents-commit-fraud",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Maximo Hernandez-Hernandez",
@@ -24593,8 +24670,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
-    "tags": []
+    "priorRemovals": 1,
+    "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "was indicted on one count of unlawful reentry after deportation.",
+        "url": "https://www.justice.gov/usao-ks/pr/indian-national-accused-conspiracy-impersonating-federal-agents-commit-fraud",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Luis Gerardo Pinera-Burciaga",
@@ -24627,8 +24711,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
-    "tags": []
+    "priorRemovals": 1,
+    "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "was indicted on one count of unlawful reentry after deportation.",
+        "url": "https://www.justice.gov/usao-ks/pr/indian-national-accused-conspiracy-impersonating-federal-agents-commit-fraud",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Rafael Rosales-Arroyo",
@@ -24704,8 +24795,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
-    "tags": []
+    "priorRemovals": 1,
+    "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "was indicted on one count of unlawful reentry after deportation.",
+        "url": "https://www.justice.gov/usao-ks/pr/indian-national-accused-conspiracy-impersonating-federal-agents-commit-fraud",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Leonel Sierra-Espinobarros",
@@ -38202,8 +38300,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 3,
-    "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HO_G62dboAA7z6U?format=jpg&name=orig"
+    "priorRemovals": 1,
+    "photoSourceUrl": "https://pbs.twimg.com/media/HO_G62dboAA7z6U?format=jpg&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Tamayo is pending prosecution for 8 USC 1326 – Illegal Re-Entry after removal.",
+        "url": "https://x.com/EROSanDiego/status/2086085268524941313",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Irving Axel Romero Lozano",
@@ -75370,7 +75475,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "pleading guilty to Illegal Re-entry after Removal or Deportation.",
+        "url": "https://www.justice.gov/usao-sdga/pr/illegal-aliens-face-immediate-deportation-immigration-violations-3",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-sdga/pr/illegal-aliens-face-immediate-deportation-immigration-violations-3",
     "entrySourceType": "official",
@@ -75408,7 +75520,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "pleading guilty to Illegal Re-entry after Removal or Deportation.",
+        "url": "https://www.justice.gov/usao-sdga/pr/illegal-aliens-face-immediate-deportation-immigration-violations-3",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-sdga/pr/illegal-aliens-face-immediate-deportation-immigration-violations-3",
     "entrySourceType": "official",
@@ -75446,7 +75565,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "pleading guilty to Illegal Re-entry after Removal or Deportation.",
+        "url": "https://www.justice.gov/usao-sdga/pr/illegal-aliens-face-immediate-deportation-immigration-violations-3",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-sdga/pr/illegal-aliens-face-immediate-deportation-immigration-violations-3",
     "entrySourceType": "official",
@@ -75484,7 +75610,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "pleading guilty to Illegal Re-entry after Removal or Deportation.",
+        "url": "https://www.justice.gov/usao-sdga/pr/illegal-aliens-face-immediate-deportation-immigration-violations-3",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-sdga/pr/illegal-aliens-face-immediate-deportation-immigration-violations-3",
     "entrySourceType": "official",
@@ -75522,7 +75655,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "pleading guilty to Illegal Re-entry after Removal or Deportation.",
+        "url": "https://www.justice.gov/usao-sdga/pr/illegal-aliens-face-immediate-deportation-immigration-violations-3",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-sdga/pr/illegal-aliens-face-immediate-deportation-immigration-violations-3",
     "entrySourceType": "official",
@@ -92326,7 +92466,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "indicted on one count of possession of a firearm by an illegal alien and one count of unlawful reentry after deportation.",
+        "url": "https://www.justice.gov/usao-ks/pr/california-woman-indicted-disrupting-flight-causing-diversion-wichita",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Isabel Teletor-Gutierrez",
@@ -92360,7 +92507,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "was indicted on one count of unlawful reentry after deportation.",
+        "url": "https://www.justice.gov/usao-ks/pr/california-woman-indicted-disrupting-flight-causing-diversion-wichita",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Liang Xiong",
@@ -114400,7 +114554,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "was indicted on one count of unlawful reentry after deportation.",
+        "url": "https://www.justice.gov/usao-ks/pr/five-convicted-felons-indicted-illegal-firearm-possession",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Omar Tovar-Rodriguez",
@@ -114516,7 +114677,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "pleading guilty to Illegal Re-entry after Removal or Deportation.",
+        "url": "https://www.justice.gov/usao-sdga/pr/illegal-aliens-face-immediate-deportation-immigration-violations-2",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-sdga/pr/illegal-aliens-face-immediate-deportation-immigration-violations-2",
     "entrySourceType": "official",
@@ -114556,7 +114724,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "pleading guilty to Illegal Re-entry after Removal or Deportation.",
+        "url": "https://www.justice.gov/usao-sdga/pr/illegal-aliens-face-immediate-deportation-immigration-violations-2",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-sdga/pr/illegal-aliens-face-immediate-deportation-immigration-violations-2",
     "entrySourceType": "official",
