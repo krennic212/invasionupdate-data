@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-25T14:48:09Z",
-  "rows": 3926,
-  "approved": 3889,
+  "updatedAt": "2026-12-25T22:55:46Z",
+  "rows": 3927,
+  "approved": 3890,
   "pending": 37,
   "photos": 1899,
   "reviewRows": 1359,
-  "lastAddedAt": "2026-12-25T14:48:05Z",
+  "lastAddedAt": "2026-12-25T22:55:41Z",
   "lastAddedCount": 1,
   "lastAdded": [
-    "Fnu Ankit"
+    "Franklin Gurrola"
   ],
-  "harvestSha256": "6cfb0e0f00b90058af4904e6ec8c030dedb79f8d36580b519850a1e6d44e9378",
+  "harvestSha256": "102991345d9129b60683989b558b52c3e5a9c1bb02d30b5f63c0d55cfec7ecb3",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
