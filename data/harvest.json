@@ -5964,13 +5964,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "Thanks to witnesses, the Haitian national was arrested the same day.",
     "priorReleases": null,
     "priorConvictions": 1,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HZyxkAqWgAIOmeF?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HZyxkAqWgAIOmeF?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "Thanks to witnesses, the Haitian national was arrested the same day.",
+        "url": "https://x.com/ICEgov/status/2133775557896675691",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Antonio De Gaona-Cruz",
