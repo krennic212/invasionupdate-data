@@ -1044,8 +1044,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 1,
-    "priorRemovals": null,
-    "tags": []
+    "priorRemovals": 2,
+    "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He was deported in 1992, but he returned immediately. In 1995, he was sentenced to four years in prison in California for a drug trafficking offense while in possession of a firearm. He was deported in 1999 but again returned immediately.",
+        "url": "https://www.justice.gov/usao-edmi/pr/federal-judge-sentences-mexican-national-illegal-reentry-after-aggravated-felony",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Simon Montoya-Osorio",
@@ -3859,7 +3866,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": 1,
     "tags": [],
     "priorSources": {
@@ -4455,7 +4462,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 6,
     "priorRemovals": 9,
     "tags": []
   },
@@ -4877,9 +4884,9 @@
     "lon": -72.9279,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "In July 2013, Bonilla was arrested in Danbury on a charge of assault in the first degree.",
     "priorReleases": null,
     "priorConvictions": 1,
     "priorRemovals": 2,
@@ -4889,6 +4896,11 @@
     "priorSources": {
       "priorRemovals": {
         "quote": "In November 2015, U.S. Immigration and Customs Enforcement (ICE) removed Bonilla to El Salvador.",
+        "url": "https://www.justice.gov/usao-ct/pr/salvadoran-national-charged-illegally-reentering-us",
+        "kind": "official"
+      },
+      "priorArrests": {
+        "quote": "In July 2013, Bonilla was arrested in Danbury on a charge of assault in the first degree.",
         "url": "https://www.justice.gov/usao-ct/pr/salvadoran-national-charged-illegally-reentering-us",
         "kind": "official"
       }
@@ -9098,9 +9110,9 @@
     "lat": 27.6648,
     "lon": -81.5158,
     "status": "approved",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "In 2013, Molina-Mendez was encountered by law enforcement again following his arrest for possession of a firearm by a convicted felon and other charges.",
     "priorReleases": null,
     "priorConvictions": 2,
     "priorRemovals": 3,
@@ -9108,6 +9120,11 @@
     "priorSources": {
       "priorRemovals": {
         "quote": "He was deported in July 2009... Following his sentence for that conviction, Molina-Mendez was deported to Honduras in July 2016... In 2018, after his release from federal prison, he was again deported to Honduras.",
+        "url": "https://www.justice.gov/usao-mdfl/pr/honduran-national-sentenced-36-months-prison-illegal-reentry",
+        "kind": "official"
+      },
+      "priorArrests": {
+        "quote": "In 2013, Molina-Mendez was encountered by law enforcement again following his arrest for possession of a firearm by a convicted felon and other charges.",
         "url": "https://www.justice.gov/usao-mdfl/pr/honduran-national-sentenced-36-months-prison-illegal-reentry",
         "kind": "official"
       }
@@ -12801,8 +12818,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Canales-Carbajal was arrested in the Northern District of Indiana in June 2026 after having previously been removed from the United States in December 2024.",
+        "url": "https://www.justice.gov/usao-ndin/pr/honduran-national-sentenced-27-months-prison-immigration-offense",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-ndin/pr/honduran-national-sentenced-27-months-prison-immigration-offense",
     "entrySourceType": "official",
@@ -15033,10 +15057,17 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
-    "priorRemovals": null,
+    "priorConvictions": 1,
+    "priorRemovals": 1,
     "xPost": "https://x.com/USAO_CT/status/2131063248950837517",
-    "tags": []
+    "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Jimenez, who was deported to the Dominican Republic in 2019 after he was convicted of a prior federal offense",
+        "url": "https://www.justice.gov/usao-ct/pr/illegal-alien-sentenced-more-5-years-federal-prison-trafficking-cocaine",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Eric Sanchez",
@@ -17225,7 +17256,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 7,
     "priorRemovals": 5,
     "xPost": "https://x.com/USAO_NV/status/2130407073158779033",
     "tags": []
@@ -18765,7 +18796,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "tags": []
   },
@@ -21605,7 +21636,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Authorities first removed him in 2016, but he unlawfully returned three times.",
+        "url": "https://www.justice.gov/usao-sdtx/pr/border-enforcement-actions-continue-nearly-500-more-people-charged-operation-take-back",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-sdtx/pr/border-enforcement-actions-continue-nearly-500-more-people-charged-operation-take-back",
     "entrySourceType": "official",
@@ -21642,8 +21680,15 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
-    "priorRemovals": null,
+    "priorConvictions": 1,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "authorities previously removed him May 16 before discovering him again near Mission. The charges allege he has a prior conviction for endangering sexual conduct.",
+        "url": "https://www.justice.gov/usao-sdtx/pr/border-enforcement-actions-continue-nearly-500-more-people-charged-operation-take-back",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-sdtx/pr/border-enforcement-actions-continue-nearly-500-more-people-charged-operation-take-back",
     "entrySourceType": "official",
@@ -21727,7 +21772,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 1,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He was removed from the United States in July 2023.",
+        "url": "https://www.justice.gov/usao-sdoh/pr/mexican-illegal-aliens-criminal-histories-involving-assault-domestic-violence-drug",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Adinazio Vinicius Soares Dias-Barbosa",
@@ -25068,12 +25120,22 @@
     "status": "approved",
     "tags": [],
     "photoHold": "needs visual check",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "By 2004, he had been arrested, convicted and sentenced for his crime.",
     "priorReleases": null,
     "priorConvictions": 1,
     "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "By 2004, he had been arrested, convicted and sentenced for his crime.",
+        "url": "https://www.ice.gov/news/releases/ice-continues-picking-sex-offenders-and-violent-criminal-aliens-across-nation-week",
+        "kind": "official"
+      }
+    },
+    "orderedRemovedDate": "2006",
+    "orderedRemovedQuote": "In 2006, an immigration judge ordered his removal.",
+    "orderedRemovedSource": "https://www.ice.gov/news/releases/ice-continues-picking-sex-offenders-and-violent-criminal-aliens-across-nation-week",
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.ice.gov/news/releases/ice-continues-picking-sex-offenders-and-violent-criminal-aliens-across-nation-week",
     "entrySourceType": "official",
@@ -27581,7 +27643,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "tags": []
   },
@@ -28001,7 +28063,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 9,
     "priorRemovals": null
   },
   {
@@ -67362,7 +67424,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": 1,
     "priorSources": {
       "priorRemovals": {
@@ -70644,7 +70706,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 2,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Authorities previously removed Chinchilla-Osorio, in November 2018 and April 2019.",
+        "url": "https://www.justice.gov/usao-md/pr/previously-removed-illegal-aliens-charged-after-returning-us-including-individuals",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Bayron Leopoldo Perez Batres",
@@ -70712,7 +70781,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": 1,
     "priorSources": {
       "priorRemovals": {
@@ -70954,7 +71023,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Authorities removed Hernandez-Figeroa from the U.S. in 2022.",
+        "url": "https://www.justice.gov/usao-md/pr/previously-removed-illegal-aliens-charged-after-returning-us-including-individuals",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Luis Samuel Rios-Rodriguez",
@@ -70987,8 +71063,15 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
-    "priorRemovals": null
+    "priorConvictions": 1,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Authorities removed Rios-Rodruigez from the U.S. in 2017 but Rios-Rodriguez unlawfully returned. Then, in 2023, he was found in the United States and convicted of attempted first-degree state murder charges in Montgomery County, Maryland.",
+        "url": "https://www.justice.gov/usao-md/pr/previously-removed-illegal-aliens-charged-after-returning-us-including-individuals",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Lucas Gallegos Vasquez",
@@ -74211,7 +74294,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 5,
     "priorRemovals": null
   },
   {
@@ -75235,7 +75318,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
@@ -80105,7 +80188,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": 1,
     "priorSources": {
       "priorRemovals": {
@@ -80148,7 +80231,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": 1,
     "priorSources": {
       "priorRemovals": {
@@ -80191,7 +80274,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": 1,
     "priorSources": {
       "priorRemovals": {
@@ -80236,7 +80319,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": 1,
     "priorSources": {
       "priorRemovals": {
@@ -81179,7 +81262,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": 4,
     "priorSources": {
       "priorRemovals": {
@@ -81341,8 +81424,15 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
-    "priorRemovals": null
+    "priorConvictions": 5,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Almeida-Casas was removed from the United States on June 26, 2017.",
+        "url": "https://www.justice.gov/usao-de/pr/previously-removed-colombian-national-five-burglary-convictions-sentenced-federal-prison",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Jose Carlos Miranda Morales",
@@ -81514,7 +81604,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": 1,
     "priorSources": {
       "priorRemovals": {
@@ -81769,7 +81859,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 4,
     "priorRemovals": 2,
     "priorSources": {
       "priorRemovals": {
@@ -89814,8 +89904,15 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
-    "priorRemovals": null,
+    "priorConvictions": 4,
+    "priorRemovals": 4,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He was recently deported for the fourth time through Dallas on Oct. 6, following a conviction for his second DWI. Villanueva-Garcia has also been previously convicted for improper entry by an alien and for bail jumping.",
+        "url": "https://www.justice.gov/usao-wdtx/pr/over-235-new-federal-immigration-cases-filed-western-district-texas",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-wdtx/pr/over-235-new-federal-immigration-cases-filed-western-district-texas",
     "entrySourceType": "official",
@@ -89852,7 +89949,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-wdtx/pr/over-235-new-federal-immigration-cases-filed-western-district-texas",
@@ -89890,7 +89987,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": 4,
     "priorSources": {
       "priorRemovals": {
@@ -89933,7 +90030,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 4,
     "priorRemovals": 5
   },
   {
@@ -89967,8 +90064,15 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
-    "priorRemovals": null,
+    "priorConvictions": 2,
+    "priorRemovals": 3,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "convicted of fleeing from police and reckless driving. He’s been previously removed from the U.S. three times.",
+        "url": "https://www.justice.gov/usao-wdtx/pr/over-235-new-federal-immigration-cases-filed-western-district-texas",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-wdtx/pr/over-235-new-federal-immigration-cases-filed-western-district-texas",
     "entrySourceType": "official",
@@ -90039,8 +90143,15 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
-    "priorRemovals": null,
+    "priorConvictions": 1,
+    "priorRemovals": 2,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "In December 2019, he was convicted of harboring aliens and sentenced to more than three years in prison. He was deported for the second time on Nov. 16, 2022.",
+        "url": "https://www.justice.gov/usao-wdtx/pr/over-235-new-federal-immigration-cases-filed-western-district-texas",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-wdtx/pr/over-235-new-federal-immigration-cases-filed-western-district-texas",
     "entrySourceType": "official",
@@ -90077,7 +90188,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 4,
     "priorRemovals": 6,
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-wdtx/pr/over-235-new-federal-immigration-cases-filed-western-district-texas",
@@ -90922,7 +91033,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 7,
     "priorRemovals": 6
   },
   {
@@ -93802,7 +93913,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 3,
     "priorRemovals": 1,
     "priorSources": {
       "priorRemovals": {
@@ -93945,8 +94056,15 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
-    "priorRemovals": null
+    "priorConvictions": 4,
+    "priorRemovals": 5,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Hernandez-Ramos had been deported from the United States five times and was previously convicted of criminal sexual assault of a minor, attempted possession of child pornography, illegal entry, and illegal re-entry of a removed alien.",
+        "url": "https://www.justice.gov/usao-ndil/pr/illegal-alien-sentenced-three-years-federal-prison-illegally-re-entering-united-states",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Emuobosan Emmanuella Hall",
@@ -94169,7 +94287,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": 1,
     "priorSources": {
       "priorRemovals": {
@@ -99274,7 +99392,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 3,
     "priorRemovals": 7,
     "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-11/261102huntsville_PedroGomezMatias.png",
     "entryMethod": "Prior removal / reentry",
@@ -100341,12 +100459,19 @@
     "lon": -83,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "prior arrests for domestic violence and aggravated menacing.",
     "priorReleases": null,
     "priorConvictions": 1,
-    "priorRemovals": 5
+    "priorRemovals": 5,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "prior arrests for domestic violence and aggravated menacing.",
+        "url": "https://www.justice.gov/usao-sdoh/pr/grand-jury-indicts-illegal-alien-mexico-who-has-criminal-history-involving-assault",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Aaron Nieves-Carrillo",
@@ -101008,7 +101133,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 4,
     "priorRemovals": 3,
     "priorSources": {
       "priorRemovals": {
@@ -101049,7 +101174,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 4,
     "priorRemovals": 1,
     "priorSources": {
       "priorRemovals": {
@@ -101094,7 +101219,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 6,
     "priorRemovals": 8,
     "priorSources": {
       "priorRemovals": {
@@ -106798,7 +106923,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 3,
     "priorRemovals": null
   },
   {
@@ -106834,7 +106959,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
@@ -106909,7 +107034,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 5,
     "priorRemovals": null
   },
   {
@@ -118707,13 +118832,20 @@
     "status": "approved",
     "tags": [],
     "operationId": "op-eroboston-20261019-82",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "He was also arrested for two counts of indecent exposure and two counts of indecent assault and battery on a child under 14.",
     "priorReleases": null,
     "priorConvictions": 2,
     "priorRemovals": null,
-    "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-10/261019boston_JoaoManuelMatosFerreira.png"
+    "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-10/261019boston_JoaoManuelMatosFerreira.png",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "He was also arrested for two counts of indecent exposure and two counts of indecent assault and battery on a child under 14.",
+        "url": "https://www.ice.gov/news/releases/ice-boston-arrests-82-illegal-aliens-during-3-day-operation-massachusetts",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Cristopher Paul Augui Cajas",
@@ -118743,13 +118875,20 @@
     "status": "approved",
     "tags": [],
     "operationId": "op-eroboston-20261019-82",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "He was also arrested for two counts of assault, disorderly conduct, leaving the scene of property damage, and indecent exposure.",
     "priorReleases": null,
     "priorConvictions": 2,
     "priorRemovals": null,
-    "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-10/261019boston_ChristopherPaulAuguiCajas.png"
+    "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-10/261019boston_ChristopherPaulAuguiCajas.png",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "He was also arrested for two counts of assault, disorderly conduct, leaving the scene of property damage, and indecent exposure.",
+        "url": "https://www.ice.gov/news/releases/ice-boston-arrests-82-illegal-aliens-during-3-day-operation-massachusetts",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Marlon Alexis Portillo-Garcia",
@@ -118816,12 +118955,19 @@
     "tags": [],
     "operationId": "op-eroboston-20261019-82",
     "photoHold": "Viewed image: other people visible in the background behind glass",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "Ricardo Faustin, a criminal illegal alien from Haiti who was arrested for five counts of extortion by threat of injury, six counts of larceny over $1,200 by false pretense, larceny under $1,200, larceny by single scheme, and conspiracy.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "Ricardo Faustin, a criminal illegal alien from Haiti who was arrested for five counts of extortion by threat of injury, six counts of larceny over $1,200 by false pretense, larceny under $1,200, larceny by single scheme, and conspiracy.",
+        "url": "https://www.ice.gov/news/releases/ice-boston-arrests-82-illegal-aliens-during-3-day-operation-massachusetts",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Moises Anwar Arellano-Alba",
