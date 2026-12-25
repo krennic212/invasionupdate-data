@@ -67950,7 +67950,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Pesina-Galindo is a citizen of Mexico who had previously been removed from the United States on or about September 12, 2014, via Brownsville, Texas.",
+        "url": "https://www.justice.gov/usao-mdpa/pr/mexican-national-sentenced-355-days-prison-illegal-reentry",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-mdpa/pr/mexican-national-sentenced-355-days-prison-illegal-reentry",
     "entrySourceType": "official",
@@ -115614,12 +115621,24 @@
     "tags": [],
     "enteredSource": "Sullivan, United States Attorney for the District of Connecticut, announced that FERNANDO GONCALVES DOS SANTOS, 38, a citizen of Brazil, was sentenced today by U.S.",
     "stage": "Sentenced",
-    "priorArrests": null,
+    "priorArrests": 3,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "in January 2023, Danbury Police arrested Goncalves in connection with a domestic incident. At the time he did not have lawful status in the U.S. Danbury Police arrested Goncalves again in March 2023 for violating a protective order, and in May 2023 for threatening and for violating a protective order.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "in January 2023, Danbury Police arrested Goncalves in connection with a domestic incident. At the time he did not have lawful status in the U.S. Danbury Police arrested Goncalves again in March 2023 for violating a protective order, and in May 2023 for threatening and for violating a protective order.",
+        "url": "https://www.justice.gov/usao-ct/pr/brazilian-national-who-illegally-reentered-us-sentenced",
+        "kind": "official"
+      },
+      "priorRemovals": {
+        "quote": "On November 17, 2023, he was removed to Brazil.",
+        "url": "https://www.justice.gov/usao-ct/pr/brazilian-national-who-illegally-reentered-us-sentenced",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-ct/pr/brazilian-national-who-illegally-reentered-us-sentenced",
     "entrySourceType": "official",
