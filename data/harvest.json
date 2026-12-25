@@ -3832,8 +3832,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Frias Rodriguez was previously removed from the United States through New Orleans, Louisiana, on July 16, 2013, after a conviction for an aggravated felony.",
+        "url": "https://www.justice.gov/usao-mdpa/pr/dominican-national-charged-illegal-reentry-2",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-mdpa/pr/dominican-republic-citizen-sentenced-prison-illegal-reentry",
     "entrySourceType": "official",
@@ -7988,7 +7995,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Vargas-Escobar – who previously had been deported to El Salvador and illegally re-entered the United States – had been a fugitive from justice for nearly four years.",
+        "url": "https://www.justice.gov/opa/pr/high-ranking-ms-13-leader-and-fugitive-wanted-multiple-murders-found-and-arrested-long",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "David Arturo Perez-Manchame",
@@ -8877,9 +8891,16 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 2,
     "operationId": "op-thejusticedept-20261216-operation-mas-lechuga",
-    "tags": []
+    "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "illegally reentering the United States after being removed on June 9, 2010, and again June 13, 2010",
+        "url": "https://www.justice.gov/usao-ednc/pr/ednc-us-attorney-hstf-takedown-mexican-drug-trafficking-organization-co-conspirators",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Khayyam Arif Oglu Farajov",
@@ -9347,8 +9368,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
-    "tags": []
+    "priorRemovals": 1,
+    "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "pleaded guilty to illegally re-entering the United States after being deported",
+        "url": "https://www.justice.gov/usao-edtx/pr/illegal-alien-prior-violent-felony-and-sexual-assault-convictions-sentenced-federal",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Miguel Camacho-Ramon",
@@ -14071,7 +14099,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "encountered Moroyoqui-Rodriguez, a previously removed alien, in a remote area of the desert near Cowlic, Arizona",
+        "url": "https://www.justice.gov/usao-az/pr/mexican-national-convicted-trial-illegal-reentry-after-deportation",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-az/pr/mexican-national-convicted-trial-illegal-reentry-after-deportation",
     "entrySourceType": "official",
@@ -27652,7 +27687,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "was sentenced on Nov. 19, 2026 in federal court in Boston for drug charges after previously serving a federal prison sentence for drug distribution and being deported in 2023",
+        "url": "https://www.justice.gov/usao-ma/pr/illegal-alien-sentenced-six-years-prison-distributing-fentanyl",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Luis Angel Rodriguez-Celaya",
@@ -42668,7 +42710,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "who unlawfully reentered the U.S. after being removed in 2009",
+        "url": "https://x.com/ERONewark/status/2077533090352673152",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Florin Serdaru",
@@ -42954,7 +43003,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 2,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Alvarez-Villanueva was removed from the United States on Oct. 18, 2002. ... He was removed from the United States again on June 30, 2017.",
+        "url": "https://www.justice.gov/usao-edva/pr/illegal-alien-honduras-sentenced-over-three-years-prison-illegally-reentering-united",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Ruhuan Zhen",
@@ -44259,7 +44315,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He illegally snuck back into the U.S. after being deported — a felony offense.",
+        "url": "https://x.com/ICEgov/status/2034412093491834925",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Felix Domingo Perez Camacho",
@@ -45158,7 +45221,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Joel Guerra Eraso, 41, was removed from the United States in 2013, after which he unlawfully reentered the United States.",
+        "url": "https://www.justice.gov/usao-edva/pr/guatemalan-national-who-attempted-kill-his-wife-sentenced-illegally-reentering-united",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Omar Ahmed-Jama",
@@ -59949,7 +60019,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 2,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Following his conviction, Tejada-Santamaria was deported on Jan. 13, 2016. On April 1, 2016, Tejada-Santamaria was arrested for illegally reentry, and on May 18, 2016, was again removed from the United States.",
+        "url": "https://www.justice.gov/usao-edva/pr/salvadoran-national-pleads-guilty-illegally-reentering-united-states",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Maksim Silnikau",
@@ -60082,7 +60159,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Wheatley had previously been removed from the United States to the British Virgin Islands on May 9, 2026, after being ordered removed by an Immigration Judge.",
+        "url": "https://x.com/HSISanJuan/status/2074295543174422553",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://x.com/HSISanJuan/status/2074295543174422553",
     "entrySourceType": "official",
@@ -66447,7 +66531,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Afterward, he was removed from the United States to Mexico in 2020.",
+        "url": "https://www.justice.gov/usao-mdfl/pr/illegal-alien-sentenced-nearly-six-years-illegal-reentry-united-states-after-previous",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-mdfl/pr/illegal-alien-sentenced-nearly-six-years-illegal-reentry-united-states-after-previous",
     "entrySourceType": "official",
@@ -66565,7 +66656,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "was found in the United States after having been deported and removed therefrom on or about August 22, 2007",
+        "url": "https://www.justice.gov/usao-edla/pr/mexican-national-indicted-reentry-removed-alien",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Juan Ricardo Palacio Escobar",
@@ -69627,7 +69725,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "VELASQUEZ BERNARDEZ, an alien, was found in the United States after having been deported and removed therefrom on or about October 23, 2020",
+        "url": "https://www.justice.gov/usao-edla/pr/honduran-citizen-and-convicted-felon-indicted-illegal-re-entry",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Jesus Romero-Morales",
@@ -72704,7 +72809,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 6,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "was found near Knippa on Nov. 8, after being deported in January for the sixth time",
+        "url": "https://www.justice.gov/usao-wdtx/pr/federal-prosecutors-add-more-560-immigration-cases-through-first-half-november-western",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Eduardo Jurado-Resendiz",
@@ -72736,7 +72848,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "was found near Carrizo Springs on Nov. 5 after being deported in October",
+        "url": "https://www.justice.gov/usao-wdtx/pr/federal-prosecutors-add-more-560-immigration-cases-through-first-half-november-western",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Jonatan Galindo-Cardenas",
@@ -79257,7 +79376,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "despite having been removed Oct. 2, 2009",
+        "url": "https://www.justice.gov/usao-sdtx/pr/operation-take-back-america-efforts-continue-295-more-cases-filed-border-enforcement",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Kelvin Liranzo Roman",
@@ -80275,7 +80401,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "after being previously deported on March 28, 2007",
+        "url": "https://www.justice.gov/usao-edla/pr/honduran-illegal-alien-charged-illegal-re-entry-removed-alien",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-edla/pr/honduran-illegal-alien-charged-illegal-re-entry-removed-alien",
     "entrySourceType": "official",
@@ -80521,7 +80654,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "despite having been removed Aug. 24, 2011",
+        "url": "https://www.justice.gov/usao-sdtx/pr/operation-take-back-america-efforts-continue-295-more-cases-filed-border-enforcement",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Willan Enrique Galvez Valdivieso",
@@ -83940,7 +84080,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Umana-Gonzalez was an alien illegally present in the United States after having been previously deported in January 2002 and did not have permission to return to the United States.",
+        "url": "https://www.justice.gov/usao-wdmo/pr/el-salvadoran-national-pleads-guilty-immigration-violation",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Raymond Jones",
@@ -91939,7 +92086,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "after previously being deported on December 4, 2013",
+        "url": "https://www.justice.gov/usao-edla/pr/guatemalan-illegal-alien-guilty-illegal-reentry-removed-alien",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Gilberto Paz Madrid",
@@ -92678,7 +92832,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "an El Salvadoran national who authorities allegedly discovered unlawfully in the country near Mission, despite his March 19, 2025, removal.",
+        "url": "https://www.justice.gov/usao-sdtx/pr/operation-take-back-america-efforts-continue-217-new-cases-filed-related-efforts",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Yuriana Julia Pelaez Calderón",
@@ -98389,7 +98550,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "SANTOS-MEZA, an alien, was found in the United States after having been deported and removed therefrom on or about September 9, 2016",
+        "url": "https://www.justice.gov/usao-edla/pr/honduran-illegal-alien-indicted-illegal-reentry-removed-alien-0",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://x.com/EDLAnews/status/2117306862831866007",
     "entrySourceType": "official",
@@ -99820,7 +99988,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Santos-Umana was deported for the first time in April.",
+        "url": "https://www.justice.gov/usao-wdtx/pr/us-attorneys-office-exceeds-250-new-immigration-cases-another-week-western-district",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-wdtx/pr/us-attorneys-office-exceeds-250-new-immigration-cases-another-week-western-district",
     "entrySourceType": "official",
@@ -99858,7 +100033,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 8,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He was just deported in August for the eighth time.",
+        "url": "https://www.justice.gov/usao-wdtx/pr/us-attorneys-office-exceeds-250-new-immigration-cases-another-week-western-district",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-wdtx/pr/us-attorneys-office-exceeds-250-new-immigration-cases-another-week-western-district",
     "entrySourceType": "official",
@@ -121086,7 +121268,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He was deported for the first time on May 20 through Harlingen",
+        "url": "https://www.justice.gov/usao-wdtx/pr/western-district-texas-us-attorneys-office-files-nearly-500-immigration-cases-through",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-wdtx/pr/western-district-texas-us-attorneys-office-files-nearly-500-immigration-cases-through",
     "entrySourceType": "official",
@@ -121127,7 +121316,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "was arrested near Comstock after just being removed from the U.S. on Sept. 11 through Harlingen.",
+        "url": "https://www.justice.gov/usao-wdtx/pr/western-district-texas-us-attorneys-office-files-nearly-500-immigration-cases-through",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Julian Garcia-Soto",
@@ -125626,7 +125822,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Miguel Dario Bautista Jimenez, a citizen of the Dominican Republic, was removed from the United States in or around 2013, following a criminal conviction in New York for an aggravated felony.",
+        "url": "https://www.justice.gov/usao-nj/pr/foreign-national-pleads-guilty-illegally-obtaining-us-citizenship-and-us-passport",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-nj/pr/foreign-national-pleads-guilty-illegally-obtaining-us-citizenship-and-us-passport",
     "entrySourceType": "official",
