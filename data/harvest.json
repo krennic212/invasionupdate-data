@@ -40835,12 +40835,19 @@
     "lon": -71.0377,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 4,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "His criminal history includes arrests for possession of a Class A controlled substance, unsafe operation of a motor vehicle, marked lanes violation... and improper use of a mobile phone by a motor vehicle operator.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "His criminal history includes arrests for possession of a Class A controlled substance, unsafe operation of a motor vehicle, marked lanes violation... and improper use of a mobile phone by a motor vehicle operator.",
+        "url": "https://x.com/EROBoston/status/2081783501884371311",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Diego Presa-Presa",

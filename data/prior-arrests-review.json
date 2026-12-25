@@ -341,6 +341,26 @@
       "sourceUrl": "https://fallriverreporter.com/immigration-and-customs-enforcement-boston-announces-previously-removed-mexican-national-arrested-in-fall-river/",
       "outlet": "Fall River Reporter",
       "confidence": "medium: local news quoting ICE; the official ERO Boston post text is cut off after hit and run with property damage"
+    },
+    {
+      "rowId": "x-2087498302124142619-carlos-de-souza",
+      "name": "Carlos De Souza",
+      "field": "priorArrests",
+      "count": 6,
+      "quote": "ICE Boston arrested a Brazilian illegal immigrant in Everett on Aug. 11, saying his criminal history includes assault and battery with a dangerous weapon, disorderly conduct, family assault, intimidating a witness, malicious destruction of property and failure to appear.",
+      "sourceUrl": "https://www.massdailynews.com/2026/08/12/ice-boston-nabs-brazilian-illegal-alien-everett-arrests",
+      "outlet": "Mass Daily News",
+      "confidence": "medium: local news quoting ICE; the official ERO Boston post text is cut off after assault and battery family abuse"
+    },
+    {
+      "rowId": "x-2081026425663218072-hilario-mendoza-lopez",
+      "name": "Hilario Mendoza Lopez",
+      "field": "priorArrests",
+      "count": 4,
+      "quote": "His criminal history includes arrests for assault and battery on a family or household member, assault and battery with a dangerous weapon, violation of a restraining order, and violation of an abuse prevention act, ICE said.",
+      "sourceUrl": "https://www.massdailynews.com/2026/07/25/ice-boston-hauls-guatemalan-illegal-immigrant-off-brockton",
+      "outlet": "Mass Daily News",
+      "confidence": "medium: local news quoting ICE; the official ERO Boston post text is cut off after assault and battery with a dangerous weapon"
     }
   ]
 }
