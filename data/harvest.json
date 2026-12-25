@@ -42785,7 +42785,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "ICE ERO Newark arrested Jorge Vega-Meza, a once removed criminal illegal alien from Mexico.",
+        "url": "https://x.com/ERONewark/status/2075568973773684944",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Fidel Rodriguez Lemus",
@@ -105452,7 +105459,10 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "orderedRemovedDate": "2026-10-02",
+    "orderedRemovedQuote": "He was ordered deported by an immigration judge Oct. 2 and removed to Honduras Oct. 19.",
+    "orderedRemovedSource": "https://x.com/EROHouston/status/2115484105957884185"
   },
   {
     "name": "Glen Madric Reyes",
@@ -136362,7 +136372,10 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "orderedRemovedDate": "2026-09-09",
+    "orderedRemovedQuote": "on Sept. 9 he was ordered removed by an immigration judge",
+    "orderedRemovedSource": "https://x.com/EroHarlingen/status/2106013833651192305"
   },
   {
     "name": "Diony Edith Ramirez Patino",
