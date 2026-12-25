@@ -9661,7 +9661,10 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "orderedRemovedDate": "2026-11-24",
+    "orderedRemovedQuote": "Hernandez-Juarez was ordered removed from the U.S. Nov. 24, 2026",
+    "orderedRemovedSource": "https://x.com/EROChicago/status/2132663907307213189"
   },
   {
     "name": "Francisco Enrique Gonzalez-Hernandez",
@@ -12342,7 +12345,10 @@
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "tags": []
+    "tags": [],
+    "orderedRemovedDate": "2026-11-09",
+    "orderedRemovedQuote": "An Immigration Judge issued him a final order of removal on November 9, 2026.",
+    "orderedRemovedSource": "https://www.dhs.gov/news/2026/12/11/illegal-alien-tries-delay-deportation-flight-fake-bomb-threat"
   },
   {
     "name": "Juan Riquerbin Garcia Rivera",
@@ -13869,7 +13875,10 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "orderedRemovedDate": "2024-01-30",
+    "orderedRemovedQuote": "Cruz Nunez illegally entered the United States through Texas in December 2018. An Immigration Judge issued him a final order of removal on January 30, 2024, after he failed to show up for his immigration hearing.",
+    "orderedRemovedSource": "https://www.dhs.gov/news/2026/12/10/deadly-evasion-illegal-aliens-evade-arrest-ice-law-enforcement-and-cause-fatal"
   },
   {
     "name": "Michael Wilson",
@@ -15267,7 +15276,10 @@
     "priorConvictions": null,
     "priorRemovals": null,
     "tags": [],
-    "photoHold": "needs visual check"
+    "photoHold": "needs visual check",
+    "orderedRemovedDate": "2023-11-03",
+    "orderedRemovedQuote": "An Immigration Judge issued him a final order of removal on November 3, 2023.",
+    "orderedRemovedSource": "https://www.dhs.gov/news/2026/12/09/sticky-bandit-ice-lodges-detainer-illegal-alien-charged-more-20-jewelry-robberies"
   },
   {
     "name": "Himanshubhai Pravinkumar Barot",
@@ -15754,7 +15766,10 @@
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HZH2ObyXsAAP8H1?format=jpg&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HZH2ObyXsAAP8H1?format=jpg&name=orig",
+    "orderedRemovedDate": "2010-11-23",
+    "orderedRemovedQuote": "He was ordered removed by an immigration judge Nov. 23, 2010, and deported but illegally reentered the U.S.",
+    "orderedRemovedSource": "https://x.com/EroHarlingen/status/2130754847741710835"
   },
   {
     "name": "Jheisson Rizo",
@@ -16544,7 +16559,10 @@
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HZC2u3ia4AAS0aa?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HZC2u3ia4AAS0aa?format=png&name=orig",
+    "orderedRemovedDate": "2011",
+    "orderedRemovedQuote": "His 2011 removal order was reinstated, and he was removed to Mexico in August.",
+    "orderedRemovedSource": "https://x.com/EROLosAngeles/status/2130467465511522389"
   },
   {
     "name": "Omar Luna-Hernandez",
@@ -16580,7 +16598,10 @@
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HZC2m6kakAArD5A?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HZC2m6kakAArD5A?format=png&name=orig",
+    "orderedRemovedDate": "2010",
+    "orderedRemovedQuote": "His 2010 Removal Order was reinstated, and he was removed to Mexico in August.",
+    "orderedRemovedSource": "https://x.com/EROLosAngeles/status/2130459915281985980"
   },
   {
     "name": "Angel Carbajal",
@@ -17896,7 +17917,10 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "orderedRemovedDate": "2020-03-18",
+    "orderedRemovedQuote": "He entered the U.S. on an unknown date at an unknown location and has had a final order of removal since March 18, 2020.",
+    "orderedRemovedSource": "https://www.ice.gov/news/releases/ice-arrests-convicted-child-rapist-pennsylvania"
   },
   {
     "name": "Yury Carolina Uzcategui Gutierrez",
@@ -21295,6 +21319,9 @@
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
+    "orderedRemovedDate": "2020-02",
+    "orderedRemovedQuote": "A removal ordered against Lopez-Hernandez was entered in February 2020 and he was subsequently removed from the United States.",
+    "orderedRemovedSource": "https://www.justice.gov/usao-wdnc/pr/illegal-alien-honduras-sentenced-illegal-reentry-and-firearms-offenses",
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-wdnc/pr/illegal-alien-honduras-sentenced-illegal-reentry-and-firearms-offenses",
     "entrySourceType": "official",
@@ -26550,7 +26577,10 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "orderedRemovedDate": "2009",
+    "orderedRemovedQuote": "Ordered removed in 2009, will remain in ICE custody until removed.",
+    "orderedRemovedSource": "https://x.com/EROSeattle/status/2127885462161535031"
   },
   {
     "name": "Alejandro Rivera Ramirez",

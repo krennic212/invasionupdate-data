@@ -272,6 +272,28 @@
       "outlet": "X: @patrick_laidlaw (reporter) quoting DHS spokesperson",
       "confidence": "medium: reporter quoting DHS",
       "addedBy": "Grok Bot 2026-11-27"
+    },
+    {
+      "rowId": "x-2134372864451133892-neri-eliseo-gonzalez-ordonez",
+      "name": "Neri Eliseo Gonzalez-Ordonez",
+      "field": "orderedRemovedDate",
+      "value": "2010-10",
+      "quote": "A federal immigration judge ordered Gonzalez-Ordonez deported in October 2010, and ICE removed him to Guatemala the following month.",
+      "sourceUrl": "https://www.foxnews.com/politics/watch-inside-ice-hunt-criminal-illegal-aliens-agents-bust-child-predator-freed-dc-suburb",
+      "outlet": "Fox News Digital (ICE ride-along report)",
+      "confidence": "high: Fox News Digital report from an ICE ride-along; not an agency URL",
+      "addedBy": "Grok Bot 2026-12-24"
+    },
+    {
+      "rowId": "x-2134035140687052847-salvador-torres",
+      "name": "Salvador Torres",
+      "field": "orderedRemovedDate",
+      "value": "2000-05-14",
+      "quote": "In May 2000, Torres-Don was removed after illegally entering the country. He illegally reentered the country at an unknown time a place—a felony. On May 14, 2000, he was ordered removed.",
+      "sourceUrl": "https://www.kxan.com/news/local/family-questions-medical-care-for-man-held-at-pearsall-ice-facility/",
+      "outlet": "KXAN quoting DHS spokesperson",
+      "confidence": "high: direct DHS spokesperson statement to KXAN; row lists name as Salvador Torres (full surname Torres-Don)",
+      "addedBy": "Grok Bot 2026-12-24"
     }
   ]
 }
