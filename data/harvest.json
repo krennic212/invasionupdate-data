@@ -2615,9 +2615,9 @@
     "lon": -103.5081,
     "xPost": "https://x.com/USAO_WDTX/status/2135368459550597202",
     "status": "approved",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "In March, Percentie was arrested on an unrelated state charge in Ector County.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
@@ -2629,7 +2629,14 @@
     "entryYear": 2022,
     "entrySourceUrl": "https://www.justice.gov/usao-wdtx/pr/illegal-alien-charged-voter-fraud-western-district-texas",
     "entrySourceType": "official",
-    "entryBasis": "entered"
+    "entryBasis": "entered",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "In March, Percentie was arrested on an unrelated state charge in Ector County.",
+        "url": "https://www.justice.gov/usao-wdtx/pr/illegal-alien-charged-voter-fraud-western-district-texas",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Wilfredo Manuel Baez Guerrero",
@@ -15679,12 +15686,19 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "According to court documents, COREA-SUAZO was arrested on August 2, 2026, by the Slidell Police Department for driving while intoxicated.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": 4
+    "priorRemovals": 4,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "According to court documents, COREA-SUAZO was arrested on August 2, 2026, by the Slidell Police Department for driving while intoxicated.",
+        "url": "https://www.justice.gov/usao-edla/pr/honduran-national-sentenced-illegal-reentry-removed-alien-1",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "German Klarian Hinojosa",
@@ -81550,15 +81564,20 @@
     "lon": -82.9071,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "Perez-Ventura was arrested on local charges after driving left of center and colliding with another vehicle.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": 1,
     "priorSources": {
       "priorRemovals": {
         "quote": "Johan Perez-Ventura, 27, was deported from the United States in February 2019 near Houston, Texas.",
+        "url": "https://www.justice.gov/usao-sdoh/pr/illegal-alien-guatemala-who-caused-head-collision-sentenced-2-years-prison-illegally",
+        "kind": "official"
+      },
+      "priorArrests": {
+        "quote": "Perez-Ventura was arrested on local charges after driving left of center and colliding with another vehicle.",
         "url": "https://www.justice.gov/usao-sdoh/pr/illegal-alien-guatemala-who-caused-head-collision-sentenced-2-years-prison-illegally",
         "kind": "official"
       }
@@ -143278,14 +143297,21 @@
     "sourceUrl": "https://www.ice.gov/news/releases/ice-removes-criminal-alien-involved-one-phillys-most-shocking-acts-violence",
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "On Nov. 11, 1994, Khathavong was arrested by the Philadelphia Police Department for his role in the brutal murder of Polec, 16, who was savagely beaten to death by a mob of suburban teenagers in the Fox Chase neighborhood of Philadelphia.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/GxJNPEiXoAAoUsu.jpg",
-    "photoPostUrl": "https://x.com/HSIPhiladelphia/status/1950707670169932074"
+    "photoPostUrl": "https://x.com/HSIPhiladelphia/status/1950707670169932074",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "On Nov. 11, 1994, Khathavong was arrested by the Philadelphia Police Department for his role in the brutal murder of Polec, 16, who was savagely beaten to death by a mob of suburban teenagers in the Fox Chase neighborhood of Philadelphia.",
+        "url": "https://www.ice.gov/news/releases/ice-removes-criminal-alien-involved-one-phillys-most-shocking-acts-violence",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Amos Sheik Massaquoi",
