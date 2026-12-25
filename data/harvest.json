@@ -128010,12 +128010,19 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "His criminal history includes a conviction for sex crimes against an underage teenager and an arrest for domestic assault.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "His criminal history includes a conviction for sex crimes against an underage teenager and an arrest for domestic assault.",
+        "url": "https://www.dhs.gov/news/2026/10/16/ice-hsi-investigation-leads-conviction-illegal-alien-child-pornography-minnesota",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Becerra-Del Rio",
@@ -141547,13 +141554,20 @@
     "lon": -89.9343,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "whose criminal history includes a conviction for larceny and an arrest for commercial sex – homosexual prostitution.",
     "priorReleases": null,
     "priorConvictions": 1,
     "priorRemovals": null,
-    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-09/Memphis1.png"
+    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-09/Memphis1.png",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "whose criminal history includes a conviction for larceny and an arrest for commercial sex – homosexual prostitution.",
+        "url": "https://www.dhs.gov/news/2026/09/01/more-120-illegal-aliens-arrested-memphis-nightclub",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Pingxiang Li",
