@@ -4344,13 +4344,20 @@
     "lat": 31.9686,
     "lon": -99.9018,
     "status": "approved",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "Nunez-Leyva had been arrested for assault causing bodily injury of a family member in May",
     "priorReleases": null,
     "priorConvictions": 7,
     "priorRemovals": null,
-    "tags": []
+    "tags": [],
+    "priorSources": {
+      "priorArrests": {
+        "quote": "Nunez-Leyva had been arrested for assault causing bodily injury of a family member in May",
+        "url": "https://www.justice.gov/usao-wdtx/pr/another-week-over-300-new-federal-immigration-cases-western-district-texas",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Miguel Gutierrez-Guzman",
@@ -12986,8 +12993,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 3,
-    "priorRemovals": null,
-    "tags": []
+    "priorRemovals": 1,
+    "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Byron Alfredo Lazaro-Santos was recently deported for the first time on September 29.",
+        "url": "https://www.justice.gov/usao-wdtx/pr/federal-prosecutors-add-more-300-immigration-cases-week-western-district-texas",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Babak Bahizad",
@@ -21435,7 +21449,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Despite only one deportation in 2014, Escobar-Gutierrez has a long list of criminal convictions",
+        "url": "https://www.justice.gov/usao-wdtx/pr/more-700-federal-immigration-cases-added-western-district-texas-just-2-weeks",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-wdtx/pr/more-700-federal-immigration-cases-added-western-district-texas-just-2-weeks",
     "entrySourceType": "official",
@@ -33287,7 +33308,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 1,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "ICE already deported Tista once, after he was convicted of illegal weapons possession in 2009.",
+        "url": "https://x.com/ICEgov/status/2090560818244907323",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Jankaeo Vilayvanh",
@@ -39768,9 +39796,9 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "he was deported in 2004 after Michigan’s Roseville Police Department arrested him for retail fraud and referred him to ICE.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": 1,
@@ -39778,6 +39806,11 @@
     "priorSources": {
       "priorRemovals": {
         "quote": "It’s unclear when Hernandez last entered the U.S., but he was deported in 2004 after Michigan’s Roseville Police Department arrested him for retail fraud and referred him to ICE.",
+        "url": "https://x.com/ICEgov/status/2091512082852176090",
+        "kind": "official"
+      },
+      "priorArrests": {
+        "quote": "he was deported in 2004 after Michigan’s Roseville Police Department arrested him for retail fraud and referred him to ICE.",
         "url": "https://x.com/ICEgov/status/2091512082852176090",
         "kind": "official"
       }
