@@ -7262,8 +7262,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "The defendant had previously been convicted of second-degree murder, an aggravated felony, in Miami-Dade County, Florida, and was removed from the United States following service of his sentence.",
+        "url": "https://www.justice.gov/usao-edny/pr/convicted-murderer-who-illegally-re-entered-united-states-after-deportation-sentenced",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-edny/pr/convicted-murderer-who-illegally-re-entered-united-states-after-deportation-sentenced",
     "entrySourceType": "official",
@@ -7408,8 +7415,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
-    "tags": []
+    "priorRemovals": 1,
+    "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "JOSE SUAZO-VIERA re-entered the United States sometime prior to October 8, 2024, after having been previously removed on or about October 21, 2016.",
+        "url": "https://www.justice.gov/usao-edla/pr/honduran-national-guilty-illegal-reentry-removed-alien-1",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Cesar Rivera-Rodriguez",
@@ -7624,8 +7638,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Immigration records indicate that he was previously removed from the United States to Mexico in December 2020.",
+        "url": "https://www.justice.gov/usao-wdtx/pr/another-week-over-300-new-federal-immigration-cases-western-district-texas",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-wdtx/pr/self-admitted-sicario-and-mexican-felon-arrested-lampasas-charged-illegal-re-entry",
     "entrySourceType": "official",
