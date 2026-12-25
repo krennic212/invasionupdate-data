@@ -1,16 +1,15 @@
 {
-  "updatedAt": "2026-12-25T12:49:25Z",
-  "rows": 3925,
-  "approved": 3888,
+  "updatedAt": "2026-12-25T14:48:09Z",
+  "rows": 3926,
+  "approved": 3889,
   "pending": 37,
   "photos": 1899,
   "reviewRows": 1359,
-  "lastAddedAt": "2026-12-24T22:47:45Z",
-  "lastAddedCount": 2,
+  "lastAddedAt": "2026-12-25T14:48:05Z",
+  "lastAddedCount": 1,
   "lastAdded": [
-    "Juan Valdez-Valadez",
-    "Eduardo Alfredo Vasquez-Lopez"
+    "Fnu Ankit"
   ],
-  "harvestSha256": "15dd6465951b1ce4a18d5513446d16343dee68f083dc5e04e2f2dd7210014fd8",
+  "harvestSha256": "6cfb0e0f00b90058af4904e6ec8c030dedb79f8d36580b519850a1e6d44e9378",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
