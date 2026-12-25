@@ -47406,13 +47406,20 @@
       "Gang",
       "MS-13"
     ],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "Jose Miguel Reyes Jovel, a criminal illegal alien from El Salvador, was also arrested for aggravated homicide in El Salvador in 2011.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/G-p8V6DW0AACNo-?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/G-p8V6DW0AACNo-?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "Jose Miguel Reyes Jovel, a criminal illegal alien from El Salvador, was also arrested for aggravated homicide in El Salvador in 2011.",
+        "url": "https://x.com/ICEgov/status/2011560017288446218",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Cesar Mendoza Hernandez",
@@ -53427,15 +53434,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "who has been arrested for unlawfully carrying a weapon and convicted of felony resisting arrest.",
     "priorReleases": null,
     "priorConvictions": 1,
     "priorRemovals": 1,
     "priorSources": {
       "priorRemovals": {
         "quote": "arrested Omar Diaz Romero, a previously deported criminal illegal alien from Mexico",
+        "url": "https://x.com/EROHouston/status/2103175743748612176",
+        "kind": "official"
+      },
+      "priorArrests": {
+        "quote": "who has been arrested for unlawfully carrying a weapon and convicted of felony resisting arrest.",
         "url": "https://x.com/EROHouston/status/2103175743748612176",
         "kind": "official"
       }
