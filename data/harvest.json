@@ -6350,7 +6350,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": 1,
     "priorSources": {
       "priorRemovals": {
@@ -11535,7 +11535,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZgmQDOXQAAGoAK?format=jpg&name=orig"
   },
@@ -14917,7 +14917,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
@@ -19078,7 +19078,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HY93q2GXkAAdvQx?format=jpg&name=orig"
   },
@@ -19113,7 +19113,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HY9sMeCXkAAU3OR?format=jpg&name=orig"
   },
@@ -40658,7 +40658,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "orderedRemovedDate": "2019",
     "orderedRemovedQuote": "...permanent resident Felix Lazaro Aldama-Gihon. ✈️With a 2019 final removal order, he’s getting deported!",
@@ -49818,7 +49818,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
@@ -65752,7 +65752,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/GzcEJsyXcAAm0KW?format=jpg&name=orig"
   },
@@ -82619,7 +82619,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": 1,
     "priorSources": {
       "priorRemovals": {
@@ -82992,7 +82992,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": 1,
     "priorSources": {
       "priorRemovals": {
@@ -121318,7 +121318,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 3,
     "priorRemovals": null
   },
   {
@@ -124300,7 +124300,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Guajardo was recently arrested for cocaine possession, illegal entry and being illegally present in the U.S. after a previous deportation.",
+        "url": "https://x.com/EroHarlingen/status/2112185751060554121",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://x.com/EroHarlingen/status/2112185751060554121",
     "entrySourceType": "official",
