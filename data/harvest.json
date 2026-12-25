@@ -132065,7 +132065,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "The defendant had previously been removed from the U.S. in April 2012, after he was encountered by the U.S. Border Patrol near Laredo, Texas.",
+        "url": "https://www.justice.gov/usao-edpa/pr/four-foreign-nationals-sentenced-february-illegally-reentering-united-states-after",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://x.com/ICEgov/status/2108687297793372571",
     "entrySourceType": "official",
@@ -138235,12 +138242,19 @@
       "Gang",
       "TdA"
     ],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "Mejia Ortega has a prior arrest for felony indecency with a child by sexual contact out of Dallas County.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "Mejia Ortega has a prior arrest for felony indecency with a child by sexual contact out of Dallas County.",
+        "url": "https://www.ice.gov/news/releases/ice-arrests-121-during-summer-enforcement-initiative-texas-lake-community-including-2",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Juan Rodriguez",
