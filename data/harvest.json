@@ -4047,7 +4047,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 3,
     "priorRemovals": null
   },
   {
@@ -4111,12 +4111,19 @@
     "lon": -77.3064,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "who was previously arrested for solicitation of a child for sex/sodomy via computer in Fairfax County, Virginia",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "who was previously arrested for solicitation of a child for sex/sodomy via computer in Fairfax County, Virginia",
+        "url": "https://x.com/DHSgov/status/2134372864451133892",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Juan Magano-Torres",
@@ -4594,10 +4601,17 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "orderedRemovedDate": "2018-09",
     "orderedRemovedQuote": "According to court documents, Armando Gomez-Navarro, 36, of Mexico was found unlawfully in the United States in September 2018 in Orlando, Florida, and was ordered to be removed from the United States.",
     "orderedRemovedSource": "https://www.justice.gov/usao-sdms/pr/mexican-national-pleads-guilty-unlawfully-reentering-united-states",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "pleaded guilty to unlawfully reentering the United States after being previously removed",
+        "url": "https://www.justice.gov/usao-sdms/pr/mexican-national-pleads-guilty-unlawfully-reentering-united-states",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-sdms/pr/mexican-national-pleads-guilty-unlawfully-reentering-united-states",
     "entrySourceType": "official",
@@ -4952,7 +4966,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "ICE deported him in 2016, but he illegally reentered the United States.",
+        "url": "https://x.com/ICEgov/status/2134050146434642426",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Jose Marlos-Reyes",
@@ -5965,7 +5986,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Previously removed from the U.S., Torres- Lopez was convicted for three cocaine related drug trafficking offenses.",
+        "url": "https://x.com/EROPhiladelphia/status/2133668587592462424",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Welinton Manuel Martinez-Aquino",
@@ -6316,7 +6344,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He was removed from the United States in 2004 and is now charged with allegedly reentering the country after removal following a felony conviction.",
+        "url": "https://x.com/HSISanJuan/status/2133634510269161848",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Clemento Delgado-Garcia",
@@ -6877,8 +6912,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HZlzj2qaQAAEZvB?format=png&name=orig"
+    "priorRemovals": 1,
+    "photoSourceUrl": "https://pbs.twimg.com/media/HZlzj2qaQAAEZvB?format=png&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He was previously removed and will remain in ICE custody pending removal.",
+        "url": "https://x.com/ERODenver/status/2132998642504216642",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Reynaldo Rondon-Goria",
@@ -7123,8 +7165,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "was indicted on one count of reentry by a previously removed alien",
+        "url": "https://www.justice.gov/usao-ks/pr/accountant-indicted-embezzling-employer",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-ks/pr/accountant-indicted-embezzling-employer",
     "entrySourceType": "official",
@@ -7161,8 +7210,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "was indicted on one count of reentry by a previously removed alien",
+        "url": "https://www.justice.gov/usao-ks/pr/accountant-indicted-embezzling-employer",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-ks/pr/accountant-indicted-embezzling-employer",
     "entrySourceType": "official",
@@ -7516,8 +7572,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "was sentenced on December 15, 2026, for illegal reentry of previously removed alien",
+        "url": "https://www.justice.gov/usao-edla/pr/honduran-national-sentenced-illegal-reentry-deported-alien",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-edla/pr/honduran-national-sentenced-illegal-reentry-deported-alien",
     "entrySourceType": "official",
@@ -7839,7 +7902,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "A Mexican citizen who illegally reentered the country after having been previously removed was sentenced today",
+        "url": "https://www.justice.gov/usao-mt/pr/mexican-national-sentenced-illegally-reentering-us-2",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-mt/pr/mexican-national-sentenced-illegally-reentering-us-2",
     "entrySourceType": "official",
@@ -8289,8 +8359,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "was previously removed from the country in January 2025",
+        "url": "https://www.justice.gov/usao-az/pr/guatemalan-national-sentenced-prison-throwing-rock-border-patrol-helicopter",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-az/pr/guatemalan-national-sentenced-prison-throwing-rock-border-patrol-helicopter",
     "entrySourceType": "official",
@@ -10730,8 +10807,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 5,
-    "priorRemovals": null,
-    "tags": []
+    "priorRemovals": 1,
+    "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Mauricio Lopez-Gomez, 37, an illegal alien from Guatemala, was removed from the United States in 2019.",
+        "url": "https://www.justice.gov/usao-sdoh/pr/3-illegal-aliens-prior-criminal-histories-charged-or-sentenced-federal-court-columbus",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Adrian Navarro-Acino",
@@ -13737,8 +13821,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HZQOkkwW0AAFR9n?format=png&name=orig"
+    "priorRemovals": 1,
+    "photoSourceUrl": "https://pbs.twimg.com/media/HZQOkkwW0AAFR9n?format=png&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He was previously deported and caught at the border trying to sneak back into the country.",
+        "url": "https://x.com/ICEgov/status/2131344547078701108",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Ray Randy Irias Rivera",
@@ -15141,7 +15232,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "a foreign national who had been previously removed from the United States after a felony conviction",
+        "url": "https://www.justice.gov/usao-pr/pr/convictions-through-guilty-pleas-and-sentencings-homeland-security-task-force-hstf-18",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Sabino Santos-Mendez",
@@ -16418,7 +16516,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "illegal re-entry of a previously deported alien",
+        "url": "https://x.com/EROWashington/status/2130681400944918863",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Tamara Brusewitz",
@@ -16777,7 +16882,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "A Honduran national who illegally reentered the country after having been previously removed was sentenced today",
+        "url": "https://www.justice.gov/usao-mt/pr/honduran-citizen-sentenced-illegally-reentering-us",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-mt/pr/honduran-citizen-sentenced-illegally-reentering-us",
     "entrySourceType": "official",
@@ -17881,8 +17993,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "photoSourceUrl": "https://pbs.twimg.com/media/HYiuQqKWEAAmMvr?format=png&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Previously removed in 2023, his convictions include operating a chop shop, grand theft auto, and illegal reentry.",
+        "url": "https://x.com/EROMiami/status/2130256082086109482",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://x.com/EROMiami/status/2130256082086109482",
     "entrySourceType": "official",
@@ -19684,7 +19803,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "tags": [],
     "photoHold": "needs visual check"
@@ -20938,7 +21057,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "was previously removed from the country in December 2025",
+        "url": "https://www.justice.gov/usao-az/pr/ecuadorian-national-sentenced-prison-biting-border-patrol-agent",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-az/pr/ecuadorian-national-sentenced-prison-biting-border-patrol-agent",
     "entrySourceType": "official",
@@ -21254,7 +21380,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "had been previously removed from the United States in February 2013",
+        "url": "https://www.justice.gov/usao-az/pr/district-arizona-charges-430-individuals-immigration-related-criminal-conduct-week",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-az/pr/district-arizona-charges-430-individuals-immigration-related-criminal-conduct-week",
     "entrySourceType": "official",
@@ -22566,8 +22699,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HYitU0DWYAA_6qu?format=png&name=orig"
+    "priorRemovals": 1,
+    "photoSourceUrl": "https://pbs.twimg.com/media/HYitU0DWYAA_6qu?format=png&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Previously removed, she remains in custody pending removal.",
+        "url": "https://x.com/EROMiami/status/2128806529306435771",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Darius Adolphus Francis",
@@ -24115,8 +24255,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "was indicted on one count of reentry by a previously removed alien",
+        "url": "https://www.justice.gov/usao-ks/pr/indian-national-accused-conspiracy-impersonating-federal-agents-commit-fraud",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-ks/pr/indian-national-accused-conspiracy-impersonating-federal-agents-commit-fraud",
     "entrySourceType": "official",
@@ -24185,8 +24332,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "was indicted on one count of reentry by a previously removed alien",
+        "url": "https://www.justice.gov/usao-ks/pr/indian-national-accused-conspiracy-impersonating-federal-agents-commit-fraud",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-ks/pr/indian-national-accused-conspiracy-impersonating-federal-agents-commit-fraud",
     "entrySourceType": "official",
@@ -24649,7 +24803,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "a foreign national who hasd been previously removed from the United States after a felony conviction",
+        "url": "https://www.justice.gov/usao-pr/pr/convictions-through-guilty-pleas-and-sentencings-homeland-security-task-force-hstf-17",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-pr/pr/convictions-through-guilty-pleas-and-sentencings-homeland-security-task-force-hstf-17",
     "entrySourceType": "official",
@@ -24865,7 +25026,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "A Honduran citizen who illegally reentered the country after having been previously removed was sentenced today",
+        "url": "https://www.justice.gov/usao-mt/pr/honduran-national-sentenced-illegally-reentering-us-0",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-mt/pr/honduran-national-sentenced-illegally-reentering-us-0",
     "entrySourceType": "official",
@@ -24903,7 +25071,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "A Mexican citizen who illegally reentered the country after having previously been removed was sentenced today",
+        "url": "https://www.justice.gov/usao-mt/pr/mexican-national-sentenced-illegally-reentering-us-1",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Franyelis Lugo Uben",
@@ -26210,7 +26385,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "had been previously removed from the United States in December 2010",
+        "url": "https://www.justice.gov/usao-az/pr/district-arizona-charged-232-individuals-immigration-related-criminal-conduct-last-week",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-az/pr/district-arizona-charged-232-individuals-immigration-related-criminal-conduct-last-week",
     "entrySourceType": "official",
@@ -27543,7 +27725,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "a Mexican national previously removed from the United States following a conviction for aggravated sexual assault of a child",
+        "url": "https://www.justice.gov/usao-ndtx/pr/previously-removed-sex-offender-sentenced-illegal-reentry-after-returning-united",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-ndtx/pr/previously-removed-sex-offender-sentenced-illegal-reentry-after-returning-united",
     "entrySourceType": "official",
@@ -31611,13 +31800,20 @@
     "lon": -122.0357,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "a prior arrest for inflicting corporal injury on a spouse",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HQkyTYfW0AA3S-z?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HQkyTYfW0AA3S-z?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "a prior arrest for inflicting corporal injury on a spouse",
+        "url": "https://x.com/EROSanFrancisco/status/2092304247010566190",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Antonio Cortez-Sanchez",
@@ -33153,7 +33349,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "removed Jose Reyes-Montarosa, a previously deported illegal alien & self-admitted MS-13 gang member",
+        "url": "https://x.com/EROHouston/status/2090485474280542332",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://x.com/EROHouston/status/2090485474280542332",
     "entrySourceType": "official",
@@ -39817,7 +40020,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "arrested Maria Guadalupe Hernandez-Rodriguez, a previously removed criminal illegal alien from El Salvador",
+        "url": "https://x.com/EROBaltimore/status/2082087005123494091",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://x.com/EROBaltimore/status/2082087005123494091",
     "entrySourceType": "official",
@@ -40450,7 +40660,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Denis Hernandez Castaneda, a previously deported criminal alien from Honduras",
+        "url": "https://x.com/EROHouston/status/2080687829341069329",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://x.com/EROHouston/status/2080687829341069329",
     "entrySourceType": "official",
@@ -41122,8 +41339,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HNxRvw-WIAAkRdn?format=png&name=orig"
+    "priorRemovals": 1,
+    "photoSourceUrl": "https://pbs.twimg.com/media/HNxRvw-WIAAkRdn?format=png&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He was deported in 2018, illegally reentered, and was later convicted of committing lewd or lascivious acts with a child.",
+        "url": "https://x.com/EROSanFrancisco/status/2079627297838002342",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Carlos Tomas-Hernandez",
@@ -41600,8 +41824,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 4,
-    "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HNcxxnDWAAA6URQ?format=png&name=orig"
+    "priorRemovals": 1,
+    "photoSourceUrl": "https://pbs.twimg.com/media/HNcxxnDWAAA6URQ?format=png&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He was deported before in 2018 and remains in ICE custody pending removal proceedings.",
+        "url": "https://x.com/EROSanFrancisco/status/2078954532005179731",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Isidro Alberto Silva-Ruiz",
@@ -41915,7 +42146,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "was previously deported, and illegally re-entered the United States, which is a felony.",
+        "url": "https://x.com/EROSanFrancisco/status/2078178111821144421",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Emanuel De Jesus Arroyo-Aviles",
@@ -43976,7 +44214,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "arrested Ramon Enrique Oliva Lao, a previously deported criminal illegal alien from Cuba",
+        "url": "https://x.com/ICEgov/status/2034979590536409495",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://x.com/ICEgov/status/2034979590536409495",
     "entrySourceType": "official",
@@ -45274,8 +45519,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "photoSourceUrl": "https://pbs.twimg.com/media/G_IhokpXAAAt5X8?format=png&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "was previously removed in 2011 and re-entered the U.S. illegally at an unknown date and time",
+        "url": "https://x.com/ICEgov/status/2013710804164509723",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://x.com/ICEgov/status/2013710804164509723",
     "entrySourceType": "official",
@@ -46688,7 +46940,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "ICE Boston arrested Mastrangelo Ferreira, a previously removed criminal illegal alien from Brazil",
+        "url": "https://x.com/ICEgov/status/2008581889288819064",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://x.com/ICEgov/status/2008581889288819064",
     "entrySourceType": "official",
@@ -46803,8 +47062,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/G97LVKXXMAAcptR?format=png&name=orig"
+    "priorRemovals": 1,
+    "photoSourceUrl": "https://pbs.twimg.com/media/G97LVKXXMAAcptR?format=png&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He was deported in 2004, but snuck back in.",
+        "url": "https://x.com/ICEgov/status/2008266050442297647",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Angleo Sisalema-Yancha",
@@ -48269,13 +48535,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "He was previously arrested for inflicting corporal injury on a spouse/cohabitant and battery.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/GwFi_62XsAANz4_?format=jpg&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/GwFi_62XsAANz4_?format=jpg&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "He was previously arrested for inflicting corporal injury on a spouse/cohabitant and battery.",
+        "url": "https://x.com/HSILosAngeles/status/1946027142023934362",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Hector Turcios-Lopez",
@@ -50750,8 +51023,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HTjI_48W8AAcs0A?format=png&name=orig"
+    "priorRemovals": 1,
+    "photoSourceUrl": "https://pbs.twimg.com/media/HTjI_48W8AAcs0A?format=png&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Rosales-Salmeron was previously removed from the United States and later reentered illegally.",
+        "url": "https://x.com/EROMiami/status/2105653924720161262",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "David Jean Charles Pena Melo",
@@ -52149,7 +52429,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "arrested Omar Diaz Romero, a previously deported criminal illegal alien from Mexico",
+        "url": "https://x.com/EROHouston/status/2103175743748612176",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://x.com/EROHouston/status/2103175743748612176",
     "entrySourceType": "official",
@@ -52960,7 +53247,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "illegally reentering the United States after having been previously removed from the United States",
+        "url": "https://x.com/USAO_WDMO/status/2100320369752060215",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://x.com/USAO_WDMO/status/2100320369752060215",
     "entrySourceType": "official",
@@ -54718,7 +55012,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "arrested Carlos Omar Rivas, a previously deported criminal alien from El Salvador",
+        "url": "https://x.com/EROHouston/status/2098425859682246908",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://x.com/EROHouston/status/2098425859682246908",
     "entrySourceType": "official",
@@ -55805,7 +56106,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "arrested Francis Eduardo Patarroyo-Sanchez, a previously deported criminal illegal alien from Colombia",
+        "url": "https://x.com/EROHouston/status/2097396837435285556",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://x.com/EROHouston/status/2097396837435285556",
     "entrySourceType": "official",
@@ -58553,13 +58861,20 @@
     "lon": -121.9082,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "He has final order of removal and a prior arrest for DUI.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HQkz8k_WEAAVckr?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HQkz8k_WEAAVckr?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "He has final order of removal and a prior arrest for DUI.",
+        "url": "https://x.com/EROSanFrancisco/status/2093753043950932186",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Michael Karu",
@@ -58769,7 +59084,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He was previously deported in September 2024",
+        "url": "https://x.com/EROChicago/status/2093376947795501220",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Carlos Martinez Cerda",
@@ -61007,11 +61329,18 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "orderedRemovedDate": "2023",
     "orderedRemovedQuote": "...removed criminal illegal alien from Ecuador with a 2023 removal order.",
     "orderedRemovedSource": "https://x.com/ICEgov/status/2027067444704022889",
     "photoSourceUrl": "https://pbs.twimg.com/media/HCGXGYJWsAAoeUD?format=jpg&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "arrested Cesar Rodrigo Mazabanda-Toalombo, a previously removed criminal illegal alien from Ecuador with a 2023 removal order",
+        "url": "https://x.com/ICEgov/status/2027067444704022889",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://x.com/ICEgov/status/2027067444704022889",
     "entrySourceType": "official",
@@ -62601,7 +62930,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "deported Marlon Bonilla, a previously removed criminal illegal alien from Honduras",
+        "url": "https://x.com/ICEgov/status/2018777817316573476",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://x.com/ICEgov/status/2018777817316573476",
     "entrySourceType": "official",
@@ -62715,11 +63051,18 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "photoSourceUrl": "https://pbs.twimg.com/media/HAKw9H2XUAAvKqj?format=png&name=orig",
     "orderedRemovedDate": "2022",
     "orderedRemovedQuote": "Jose Luis Rivera-Santillan, a previously deported criminal illegal alien from Mexico, has a final removal order from 2022 and pending DUI charge.",
     "orderedRemovedSource": "https://x.com/ICEgov/status/2018370149582000572",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Jose Luis Rivera-Santillan, a previously deported criminal illegal alien from Mexico",
+        "url": "https://x.com/ICEgov/status/2018370149582000572",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://x.com/ICEgov/status/2018370149582000572",
     "entrySourceType": "official",
@@ -63144,11 +63487,18 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "photoSourceUrl": "https://pbs.twimg.com/media/G_3c-MyXsAEXb-y?format=png&name=orig",
     "orderedRemovedDate": "2021",
     "orderedRemovedQuote": "In addition to his convictions, he also has a final removal order from 2021",
     "orderedRemovedSource": "https://x.com/ICEgov/status/2017011171098771671",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "We arrested previously removed criminal illegal alien Oscar Baez-Romero",
+        "url": "https://x.com/ICEgov/status/2017011171098771671",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://x.com/ICEgov/status/2017011171098771671",
     "entrySourceType": "official",
@@ -68318,13 +68668,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "He was previously arrested for manslaughter in Buffalo, New York.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HX7G2B7WEAABXEv?format=jpg&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HX7G2B7WEAABXEv?format=jpg&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "He was previously arrested for manslaughter in Buffalo, New York.",
+        "url": "https://x.com/EROBuffalo/status/2125354730193109123",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Madaleno Benitez-Mendez",
@@ -69509,7 +69866,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "facing indictment for illegal re-entry after prior removal",
+        "url": "https://www.justice.gov/usao-md/pr/previously-removed-illegal-aliens-charged-after-returning-us-including-individuals",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-md/pr/previously-removed-illegal-aliens-charged-after-returning-us-including-individuals",
     "entrySourceType": "official",
@@ -74400,7 +74764,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null
   },
   {
@@ -75348,7 +75712,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "was indicted on one count of reentry by previously removed alien",
+        "url": "https://www.justice.gov/usao-ks/pr/grand-jury-indicts-la-cygne-man-child-pornography-offenses",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-ks/pr/grand-jury-indicts-la-cygne-man-child-pornography-offenses",
     "entrySourceType": "official",
@@ -75418,7 +75789,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "was indicted on one count of reentry by previously removed alien",
+        "url": "https://www.justice.gov/usao-ks/pr/grand-jury-indicts-la-cygne-man-child-pornography-offenses",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-ks/pr/grand-jury-indicts-la-cygne-man-child-pornography-offenses",
     "entrySourceType": "official",
@@ -75454,7 +75832,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "was indicted on one count of reentry by a previously removed alien",
+        "url": "https://www.justice.gov/usao-ks/pr/grand-jury-indicts-la-cygne-man-child-pornography-offenses",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-ks/pr/grand-jury-indicts-la-cygne-man-child-pornography-offenses",
     "entrySourceType": "official",
@@ -78741,7 +79126,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Sauceda-Escamilla and Delgado-Pereira had been previously removed in May and August, respectively",
+        "url": "https://www.justice.gov/usao-sdtx/pr/operation-take-back-america-efforts-continue-295-more-cases-filed-border-enforcement",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-sdtx/pr/operation-take-back-america-efforts-continue-295-more-cases-filed-border-enforcement",
     "entrySourceType": "official",
@@ -78777,7 +79169,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Turrubiates had been removed April 15, 2016",
+        "url": "https://www.justice.gov/usao-sdtx/pr/operation-take-back-america-efforts-continue-295-more-cases-filed-border-enforcement",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-sdtx/pr/operation-take-back-america-efforts-continue-295-more-cases-filed-border-enforcement",
     "entrySourceType": "official",
@@ -78813,7 +79212,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Sauceda-Escamilla and Delgado-Pereira had been previously removed in May and August, respectively",
+        "url": "https://www.justice.gov/usao-sdtx/pr/operation-take-back-america-efforts-continue-295-more-cases-filed-border-enforcement",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-sdtx/pr/operation-take-back-america-efforts-continue-295-more-cases-filed-border-enforcement",
     "entrySourceType": "official",
@@ -79828,7 +80234,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Johan Perez-Ventura, 27, was deported from the United States in February 2019 near Houston, Texas.",
+        "url": "https://www.justice.gov/usao-sdoh/pr/illegal-alien-guatemala-who-caused-head-collision-sentenced-2-years-prison-illegally",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Elmer Alexander Guardiola-George",
@@ -81281,7 +81694,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "removed from the United States on Sept. 15, 2025",
+        "url": "https://www.justice.gov/usao-ma/pr/illegal-alien-sentenced-eight-months-prison-illegal-reentry",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Gildardo Garcia-Duron",
@@ -82362,7 +82782,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Carlos Bautista-Lopez was previously convicted of heroin trafficking, served prison time, and was deported.",
+        "url": "https://x.com/USAO_OR/status/2121451697667015006",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Luis Cristobal Cabrera-Ordonez",
@@ -84664,10 +85091,17 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "orderedRemovedDate": "2016-02-10",
     "orderedRemovedQuote": "He was ordered removed on February 10, 2016, and deported on August 16, 2016.",
-    "orderedRemovedSource": "https://www.justice.gov/usao-ndal/pr/operation-take-back-america-previously-removed-illegal-alien-sentenced-prison"
+    "orderedRemovedSource": "https://www.justice.gov/usao-ndal/pr/operation-take-back-america-previously-removed-illegal-alien-sentenced-prison",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He was ordered removed on February 10, 2016, and deported on August 16, 2016.",
+        "url": "https://www.justice.gov/usao-ndal/pr/operation-take-back-america-previously-removed-illegal-alien-sentenced-prison",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Brajhan Luna-Vazquez",
@@ -88686,7 +89120,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Mustata was DEPORTED in 2021 but illegally reentered under the Biden administration in 2022.",
+        "url": "https://x.com/ICEgov/status/2118832355679097162",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Ronny Yordrix Guanipa Chrinos",
@@ -92597,7 +93038,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Guerrero-Casado was previously removed from the United States on Feb. 24, 2015.",
+        "url": "https://www.justice.gov/usao-ma/pr/illegal-alien-dominican-republic-indicted-unlawful-reentry",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-ma/pr/illegal-alien-dominican-republic-indicted-unlawful-reentry",
     "entrySourceType": "official",
@@ -98989,7 +99437,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "secured a 36-month sentence for previously deported felon Miguel Angel Delgado-Guzman",
+        "url": "https://x.com/HSI_SanAntonio/status/2116319268090339334",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://x.com/HSI_SanAntonio/status/2116319268090339334",
     "entrySourceType": "official",
@@ -101348,7 +101803,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "after having been previously removed on June 10, 2005",
+        "url": "https://www.justice.gov/usao-edok/pr/illegal-alien-pleads-guilty-unlawful-reentry-39",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-edok/pr/illegal-alien-pleads-guilty-unlawful-reentry-39",
     "entrySourceType": "official",
@@ -104763,7 +105225,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "arrested Santos Gonzales Villa, a previously deported criminal alien from Mexico",
+        "url": "https://x.com/EROHouston/status/2115484530857664830",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://x.com/EROHouston/status/2115484530857664830",
     "entrySourceType": "official",
@@ -109950,7 +110419,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "she was previously removed in 2000",
+        "url": "https://x.com/EROLosAngeles/status/2114144916255158641",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://x.com/EROLosAngeles/status/2114144916255158641",
     "entrySourceType": "official",
@@ -109991,7 +110467,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "he has been removed at least once before in 2000",
+        "url": "https://x.com/EROLosAngeles/status/2114137362230137129",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://x.com/EROLosAngeles/status/2114137362230137129",
     "entrySourceType": "official",
@@ -110118,10 +110601,17 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "orderedRemovedDate": "2021-04",
     "orderedRemovedQuote": "He was issued a final order of removal in April 2021 and was removed to Honduras in June 2021.",
     "orderedRemovedSource": "https://www.dhs.gov/news/2026/10/24/dhs-highlights-worst-illegal-aliens-arrested-georgia",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Olbin Omar Lopez-Orellana, a previously-deported illegal alien from Honduras",
+        "url": "https://www.dhs.gov/news/2026/10/24/dhs-highlights-worst-illegal-aliens-arrested-georgia",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.dhs.gov/news/2026/10/24/dhs-highlights-worst-illegal-aliens-arrested-georgia",
     "entrySourceType": "official",
@@ -110453,7 +110943,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null,
+    "priorRemovals": 4,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He’s been removed from the U.S. four times and now faces his third illegal re-entry charge.",
+        "url": "https://www.justice.gov/usao-wdtx/pr/over-250-new-immigration-cases-filed-week-western-district-texas",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-wdtx/pr/over-250-new-immigration-cases-filed-week-western-district-texas",
     "entrySourceType": "official",
@@ -110650,7 +111147,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "ICE Boston arrested Jorge Toledo, a previously removed criminal illegal alien from Brazil.",
+        "url": "https://x.com/EROBoston/status/2113950106906960019",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://x.com/EROBoston/status/2113950106906960019",
     "entrySourceType": "official",
@@ -112300,7 +112804,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "was indicted on one count of reentry by previously removed alien",
+        "url": "https://www.justice.gov/usao-ks/pr/five-convicted-felons-indicted-illegal-firearm-possession",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-ks/pr/five-convicted-felons-indicted-illegal-firearm-possession",
     "entrySourceType": "official",
@@ -115854,7 +116365,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "who was illegally present in the United States after previously being removed",
+        "url": "https://www.justice.gov/usao-nv/pr/illegal-alien-multiple-deportations-and-violent-felony-convictions-charged-illegal",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-nv/pr/illegal-alien-multiple-deportations-and-violent-felony-convictions-charged-illegal",
     "entrySourceType": "official",
@@ -116454,7 +116972,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He has a conviction for lewd or lascivious acts with a minor and a prior removal.",
+        "url": "https://x.com/EROSanFrancisco/status/2112596708794445950",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://x.com/EROSanFrancisco/status/2112596708794445950",
     "entrySourceType": "official",
@@ -118784,7 +119309,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 3,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Jose Maria Hernandez Bautista, 43, previously was deported from the United States in 2007 and twice in 2011.",
+        "url": "https://www.justice.gov/usao-edva/pr/illegal-alien-mexico-sentenced-over-two-years-prison-after-using-stolen-identity-vote",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-edva/pr/illegal-alien-mexico-sentenced-over-two-years-prison-after-using-stolen-identity-vote",
     "entrySourceType": "official",
@@ -119907,7 +120439,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "a criminal illegal alien from Mexico who was previously removed & has a final order of removal",
+        "url": "https://x.com/EROMiami/status/2112560571614630066",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://x.com/EROMiami/status/2112560571614630066",
     "entrySourceType": "official",
@@ -120744,7 +121283,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "despite his Aug. 22, 2022, removal",
+        "url": "https://www.justice.gov/usao-sdtx/pr/southern-district-border-enforcement-efforts-continue-203-more-cases-filed",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-sdtx/pr/southern-district-border-enforcement-efforts-continue-203-more-cases-filed",
     "entrySourceType": "official",
@@ -120813,7 +121359,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Records checks revealed that Ramos-Mendez had been previously removed from the United States and did not have authorization to return.",
+        "url": "https://www.justice.gov/usao-az/pr/district-arizona-charges-279-individuals-immigration-related-criminal-conduct-week-0",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-az/pr/district-arizona-charges-279-individuals-immigration-related-criminal-conduct-week-0",
     "entrySourceType": "official",
@@ -126020,7 +126573,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Robin Augustus Reid, a Jamaican illegal alien previously removed from the U.S.",
+        "url": "https://x.com/EROPhiladelphia/status/2110851956763656575",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://x.com/EROPhiladelphia/status/2110851956763656575",
     "entrySourceType": "official",
@@ -126126,12 +126686,19 @@
       "Gang",
       "MS-13"
     ],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "had previously been arrested in California for assault with a deadly weapon, possession of a controlled substance, and petty theft",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "had previously been arrested in California for assault with a deadly weapon, possession of a controlled substance, and petty theft",
+        "url": "https://www.dhs.gov/news/2026/10/15/ice-arrests-five-time-deported-felon-during-traffic-stop-california",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Cuong Chanh Phan",
@@ -127616,7 +128183,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "pled guilty in federal court to illegal re-entry after prior removal",
+        "url": "https://www.justice.gov/usao-md/pr/us-attorneys-office-announces-several-illegal-re-entry-prosecutions",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-md/pr/us-attorneys-office-announces-several-illegal-re-entry-prosecutions",
     "entrySourceType": "official",
@@ -128576,7 +129150,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
@@ -129566,7 +130140,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "illegally reentering the United States after being previously deported",
+        "url": "https://x.com/USAO_WDMO/status/2110095656564244908",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://x.com/USAO_WDMO/status/2110095656564244908",
     "entrySourceType": "official",
@@ -130752,10 +131333,17 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "orderedRemovedDate": "2002-08",
     "orderedRemovedQuote": "El dominicano también había sido condenado en julio de 2002 a 119 días de prisión por presentar una solicitud fraudulenta de pasaporte. En agosto de ese mismo año, un juez de inmigración ordenó su expulsión de Estados Unidos, y Flete García renunció a su derecho a apelar esa decisión.",
     "orderedRemovedSource": "https://www.diariolibre.com/usa/actualidad/2026/10/15/ice-arresta-furvio-flete-garcia-condenado-por-defraudar-al-irs/3690152",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "ICE Boston arrested Furvio Flete Garcia, a previously deported criminal illegal alien from the Dominican Republic",
+        "url": "https://x.com/EROBoston/status/2109607512861548583",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://x.com/EROBoston/status/2109607512861548583",
     "entrySourceType": "official",
@@ -137217,12 +137805,24 @@
       "TdA"
     ],
     "enteredSource": "As posted: Jose Almendares Suazo, 30, a criminal illegal alien from Honduras who had been previously removed from the U.S.",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "as well as a prior arrest for assault involving family violence",
     "priorReleases": null,
-    "priorConvictions": null,
-    "priorRemovals": null,
+    "priorConvictions": 1,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "as well as a prior arrest for assault involving family violence",
+        "url": "https://www.ice.gov/news/releases/ice-arrests-121-during-summer-enforcement-initiative-texas-lake-community-including-2",
+        "kind": "official"
+      },
+      "priorRemovals": {
+        "quote": "a criminal illegal alien from Honduras who had been previously removed from the U.S.",
+        "url": "https://www.ice.gov/news/releases/ice-arrests-121-during-summer-enforcement-initiative-texas-lake-community-including-2",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.ice.gov/news/releases/ice-arrests-121-during-summer-enforcement-initiative-texas-lake-community-including-2",
     "entrySourceType": "official",
@@ -139539,10 +140139,17 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "orderedRemovedDate": "1999-07-03",
     "orderedRemovedQuote": "Ambriz was ordered removed from the U.S. to Mexico by an immigration judge near Seattle, Washington, July 3, 1999.",
     "orderedRemovedSource": "https://www.ice.gov/news/releases/ice-arrests-previously-deported-mexican-national-okla-convicted-homicide-his-own",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "arrested Carlos Ambriz, 53, a previously deported Mexican national in Catoosa, Oklahoma",
+        "url": "https://www.ice.gov/news/releases/ice-arrests-previously-deported-mexican-national-okla-convicted-homicide-his-own",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.ice.gov/news/releases/ice-arrests-previously-deported-mexican-national-okla-convicted-homicide-his-own",
     "entrySourceType": "official",
@@ -140154,7 +140761,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "previously removed June 4, 2010; illegally reentered",
+        "url": "https://www.ice.gov/news/releases/ice-philadelphia-removes-illegal-alien-wanted-murder-ecuador",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.ice.gov/news/releases/ice-philadelphia-removes-illegal-alien-wanted-murder-ecuador",
     "entrySourceType": "official",
@@ -140346,7 +140960,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "A records check allegedly revealed authorities had previously removed him from the United States earlier this year.",
+        "url": "https://www.justice.gov/usao-sdtx/pr/illegal-alien-charged-providing-material-support-gulf-cartel-foreign-terrorist",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-sdtx/pr/illegal-alien-charged-providing-material-support-gulf-cartel-foreign-terrorist",
     "entrySourceType": "official",
