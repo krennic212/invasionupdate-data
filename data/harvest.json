@@ -8714,9 +8714,19 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "operationId": "op-dhsgov-20261216-317",
-    "tags": []
+    "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He had previously been deported on December 2, 2008, and then illegally re-entered the country at an unknown date and location.",
+        "url": "https://www.dhs.gov/news/2026/12/16/dhs-and-doj-announce-lawsuit-against-sanctuary-politicians-houston-texas-over",
+        "kind": "official"
+      }
+    },
+    "orderedRemovedDate": "2026-10-29",
+    "orderedRemovedQuote": "After an Immigration Judge issued him a final order of removal on October 29, ICE deported him on December 3.",
+    "orderedRemovedSource": "https://www.dhs.gov/news/2026/12/16/dhs-and-doj-announce-lawsuit-against-sanctuary-politicians-houston-texas-over"
   },
   {
     "name": "Edwin Maldonado-Funez",
