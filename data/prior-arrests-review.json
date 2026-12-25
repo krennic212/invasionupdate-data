@@ -381,6 +381,36 @@
       "sourceUrl": "https://www.newbedfordguide.com/brazilian-illegal-alien-convicted-murderer-wanted-multiple-crimes-arrested-norwood-police-chase/2026/08/31",
       "outlet": "New Bedford Guide",
       "confidence": "medium: local news quoting ICE; the official ERO Boston post text is cut off after leaving the scene"
+    },
+    {
+      "rowId": "x-2088212267586277638-luis-carlos-teixeira-da-costa",
+      "name": "Luis Carlos Teixeira Da Costa",
+      "field": "priorConvictions",
+      "count": 5,
+      "quote": "According to ICE, Teixeira Da Costa has an extensive criminal history that includes convictions for drug trafficking, assault and battery with a dangerous weapon, felony assault, discharging a firearm during a violent crime, and carrying a pistol without a license.",
+      "sourceUrl": "https://www.newbedfordguide.com/ice-boston-arrests-portuguese-illegal-immigrant-charged-threat-to-commit-murder-gun-crimes-drug-trafficking",
+      "outlet": "New Bedford Guide",
+      "confidence": "medium: news paraphrase attributed to ICE; the ERO Boston post is truncated after assault and battery with a dangerous weapon"
+    },
+    {
+      "rowId": "x-2113950106906960019-jorge-toledo",
+      "name": "Jorge Toledo",
+      "field": "priorConvictions",
+      "count": 6,
+      "quote": "According to ICE Boston, Toledo’s criminal history in the United States includes convictions for assault and battery with a dangerous weapon, shoplifting, possession of burglary tools, larceny, malicious destruction of property, and knowingly receiving stolen property.",
+      "sourceUrl": "https://www.newbedfordguide.com/ice-boston-arrests-deported-brazilian-illegal-alien-history-violent-assault-multiple-theft-co",
+      "outlet": "New Bedford Guide",
+      "confidence": "medium: news paraphrase attributed to ICE Boston; the ERO Boston post is truncated after larceny"
+    },
+    {
+      "rowId": "x-2127363832133652626-jesus-manuel-mendez-hernandez",
+      "name": "Jesus Manuel Mendez Hernandez",
+      "field": "priorConvictions",
+      "count": 2,
+      "quote": "His record, according to the agency, includes convictions for conspiracy to distribute and possession with intent to distribute heroin and fentanyl.",
+      "sourceUrl": "https://www.massdailynews.com/2026/11/30/ice-arrest-gloucester-mendez-hernandez-fentanyl-removed",
+      "outlet": "Mass Daily News",
+      "confidence": "medium: news paraphrase attributed to ICE Boston; the ERO Boston post is truncated after conspiracy to distribute and"
     }
   ]
 }
