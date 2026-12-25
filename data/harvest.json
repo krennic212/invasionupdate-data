@@ -3555,7 +3555,10 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "orderedRemovedDate": "2016-05",
+    "orderedRemovedQuote": "Escobar-Paz was ordered removed in May 2016, but an immigration judge CANCELED his removal order.",
+    "orderedRemovedSource": "https://x.com/ICEgov/status/2135100806965985405"
   },
   {
     "name": "Jose Luis Hernandez-Orzona",
@@ -9273,7 +9276,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 3,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "he was previously deported on three occasions.",
+        "url": "https://www.justice.gov/usao-ndin/pr/mexican-national-sentenced-12-months-prison-immigration-offense",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Brinsy Castanos-Lopez",
@@ -10075,7 +10085,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 7,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Authorities have removed Hernandez from the United States seven times.",
+        "url": "https://www.justice.gov/usao-sdtx/pr/jury-convicts-illegal-alien-felon-following-unsuccessful-us-citizenship-claim",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Edison J. Inozoa-Navarro",
@@ -12073,7 +12090,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 3,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Valle-Lara admitted he illegally reentered the United States without permission after having been previously removed from the United States on three prior occasions.",
+        "url": "https://www.justice.gov/usao-ndia/pr/man-sentenced-prison-illegally-reentering-united-states",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-ndia/pr/man-sentenced-prison-illegally-reentering-united-states",
     "entrySourceType": "official",
@@ -16303,7 +16327,10 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "orderedRemovedDate": "2015",
+    "orderedRemovedQuote": "Despite receiving a final order of removal in 2015, Sanchez-Lopez remained illegally in our country.",
+    "orderedRemovedSource": "https://x.com/ICEgov/status/2130716919707914433"
   },
   {
     "name": "Carlos Cisneros-Diaz",
@@ -18166,7 +18193,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 2,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "As alleged in court documents, Gonzalez-Duran was removed from the United States on Dec. 12, 2009, and Sept. 15, 2011.",
+        "url": "https://www.justice.gov/usao-ut/pr/illegal-alien-mexico-indicted-drug-trafficking-and-illegal-reentry-united-states",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-ut/pr/illegal-alien-mexico-indicted-drug-trafficking-and-illegal-reentry-united-states",
     "entrySourceType": "official",
@@ -20725,7 +20759,10 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "orderedRemovedDate": "2025-11-20",
+    "orderedRemovedQuote": "He failed to show up for his court appearance, and on Nov. 20, 2025, an immigration judge ordered him removed in absentia.",
+    "orderedRemovedSource": "https://www.ice.gov/news/releases/ice-removes-100-drug-dealers-violent-criminal-illegal-aliens-nicaragua-nov-12"
   },
   {
     "name": "Hiram Leonel Villamizar-Vega",
@@ -20903,7 +20940,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 3,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He has been previously removed three times, the last being in 2017.",
+        "url": "https://www.justice.gov/usao-wdtx/pr/more-700-federal-immigration-cases-added-western-district-texas-just-2-weeks",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Rogelio Escobar-Gutierrez",
@@ -20975,7 +21019,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 2,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Aguilar-Arechiga was deported for the second time on July 29.",
+        "url": "https://www.justice.gov/usao-wdtx/pr/more-700-federal-immigration-cases-added-western-district-texas-just-2-weeks",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-wdtx/pr/more-700-federal-immigration-cases-added-western-district-texas-just-2-weeks",
     "entrySourceType": "official",
@@ -21013,7 +21064,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 2,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He was deported for the second time in October 2023.",
+        "url": "https://www.justice.gov/usao-wdtx/pr/more-700-federal-immigration-cases-added-western-district-texas-just-2-weeks",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-wdtx/pr/more-700-federal-immigration-cases-added-western-district-texas-just-2-weeks",
     "entrySourceType": "official",
@@ -87975,7 +88033,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 4,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "charged with illegal re-entry after being deported for the fourth time on Sept. 21.",
+        "url": "https://www.justice.gov/usao-wdtx/pr/over-235-new-federal-immigration-cases-filed-western-district-texas",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-wdtx/pr/over-235-new-federal-immigration-cases-filed-western-district-texas",
     "entrySourceType": "official",
@@ -110054,7 +110119,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 2,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Cortes-Cortes is an illegal alien from Mexico who was previously removed for the second time in March 2021",
+        "url": "https://www.justice.gov/usao-wdtx/pr/over-250-new-immigration-cases-filed-week-western-district-texas",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-wdtx/pr/over-250-new-immigration-cases-filed-week-western-district-texas",
     "entrySourceType": "official",
