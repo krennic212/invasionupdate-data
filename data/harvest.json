@@ -93642,15 +93642,20 @@
       "Gang",
       "MS-13"
     ],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "was previously arrested for attempted murder but released by local authorities.",
     "priorReleases": 2,
     "priorConvictions": null,
     "priorRemovals": null,
     "priorSources": {
       "priorReleases": {
         "quote": "was previously arrested for attempted murder but released by local authorities. After his first release, he is alleged to have RAPED a 13-year-old girl. He was released a second time.",
+        "url": "https://x.com/DHSgov/status/2116251535055208567",
+        "kind": "official"
+      },
+      "priorArrests": {
+        "quote": "was previously arrested for attempted murder but released by local authorities.",
         "url": "https://x.com/DHSgov/status/2116251535055208567",
         "kind": "official"
       }
@@ -113954,12 +113959,19 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "His criminal history includes an arrest in Stafford County for trespassing in 2022.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "His criminal history includes an arrest in Stafford County for trespassing in 2022.",
+        "url": "https://www.dhs.gov/news/2026/10/23/dhs-issues-statement-after-illegal-alien-attacks-iwo-jima-memorial-quantico",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Cristian Jonathan Cortes",
@@ -134410,9 +134422,9 @@
       "Gang"
     ],
     "enteredSource": "Removed: Juan Carlos Munoz-Aguilera, a criminal illegal alien from Mexico and La Sierra Brown Knights gang member, deported on September 29.",
-    "priorArrests": null,
+    "priorArrests": 12,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for battery with serious bodily injury, fourth-degree assault, harassment – death threat domestic violence, THREE counts of driving under the influence, possession of a stolen vehicle, trespassing, possession of burglary tools, petty theft, vandalism, and driving with license suspended.",
     "priorReleases": null,
     "priorConvictions": 7,
     "priorRemovals": null,
@@ -134420,6 +134432,13 @@
     "orderedRemovedQuote": "He was issued a final order of removal by an Immigration Judge on September 17, 2026.",
     "orderedRemovedSource": "https://www.dhs.gov/news/2026/10/09/make-america-safe-again-dhs-deports-illegal-alien-gangsters-including-attempted",
     "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-10/10.8dep8.png",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for battery with serious bodily injury, fourth-degree assault, harassment – death threat domestic violence, THREE counts of driving under the influence, possession of a stolen vehicle, trespassing, possession of burglary tools, petty theft, vandalism, and driving with license suspended.",
+        "url": "https://www.dhs.gov/news/2026/10/09/make-america-safe-again-dhs-deports-illegal-alien-gangsters-including-attempted",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.dhs.gov/news/2026/10/09/make-america-safe-again-dhs-deports-illegal-alien-gangsters-including-attempted",
     "entrySourceType": "official",
@@ -138318,9 +138337,9 @@
       "MS-13"
     ],
     "enteredSource": "Removed: Marvin Ernesto Leon-Ceron, a criminal illegal alien from El Salvador and MS-13 gang member, was deported on September 29.",
-    "priorArrests": null,
+    "priorArrests": 4,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for disorderly conduct, assault, disturbing the peace, and failure to obey a lawful order.",
     "priorReleases": null,
     "priorConvictions": 1,
     "priorRemovals": null,
@@ -138328,6 +138347,13 @@
     "orderedRemovedQuote": "Leon-Ceron was issued a final order of removal on April 22, 2026.",
     "orderedRemovedSource": "https://www.dhs.gov/news/2026/10/08/make-america-safe-again-ice-deports-illegal-alien-gang-members-murderers-pedophiles",
     "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-10/D9.png",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for disorderly conduct, assault, disturbing the peace, and failure to obey a lawful order.",
+        "url": "https://www.dhs.gov/news/2026/10/08/make-america-safe-again-ice-deports-illegal-alien-gang-members-murderers-pedophiles",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.dhs.gov/news/2026/10/08/make-america-safe-again-ice-deports-illegal-alien-gang-members-murderers-pedophiles",
     "entrySourceType": "official",
