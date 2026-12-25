@@ -65,17 +65,6 @@
       "added": "2026-11-27"
     },
     {
-      "rowId": "x-2092646696207430137-romeo-perez-bravo",
-      "name": "Romeo Perez-Bravo",
-      "field": "priorRemovals",
-      "count": 3,
-      "quote": "Romeo Perez-Bravo, a 44-year-old Guatemalan national who had previously been deported from the United States THREE TIMES, has been sentenced to 84 months in federal prison",
-      "sourceUrl": "https://x.com/Dreamrideguard/status/2093497391731130769",
-      "outlet": "X user @Dreamrideguard",
-      "confidence": "low-medium: reads like a USAO release paraphrase; no agency copy found",
-      "added": "2026-11-27"
-    },
-    {
       "rowId": "x-2114745990850760860-alfredo-jose-castillo-tejera",
       "name": "Alfredo Jose Castillo-Tejera",
       "field": "orderedRemovedDate",
@@ -322,6 +311,16 @@
       "sourceUrl": "https://www.beloitdailynews.com/news/crime/mexican-national-sentenced-for-illegal-re-entry-into-u-s/article_83f3564f-64b5-4cfd-91eb-137d99785d70.html",
       "outlet": "Beloit Daily News",
       "confidence": "high: corroborated by Lake & McHenry County Scanner and Northwest Herald reporting on the Oct 28, 2026 federal sentencing"
+    },
+    {
+      "rowId": "dhs-20261019-oscar-sanchez-corona",
+      "name": "Oscar Sanchez-Corona",
+      "field": "priorRemovals",
+      "count": 1,
+      "quote": "He has already been deported once before, and now he has been deported again so he can no longer threaten our communities.",
+      "sourceUrl": "https://newsroomamerica.com/a/L71BZMnoD2GUgIKeVQtk3FFu6SF/u_s_immigration_and_customs_enforcement_deported_oscar_sanchez_corona_a_mexican_national_with_convictions_for_drug_paraphernalia_property_damage_and_driving_without_a_license_after_his_arrest_in_shawnee_kansas_dhs_said.html",
+      "outlet": "Newsroom America (repost of DHS statement; attributes the line to a DHS spokesperson)",
+      "confidence": "medium: DHS Kansas release on the row does not mention the earlier deportation"
     }
   ]
 }
