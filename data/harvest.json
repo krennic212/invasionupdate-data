@@ -15386,13 +15386,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 5,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "His record includes arrests for cocaine possession, DUI, license, resisting and false-name offenses.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": 5,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HZDAdkBXUAAvRdP?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HZDAdkBXUAAvRdP?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "His record includes arrests for cocaine possession, DUI, license, resisting and false-name offenses.",
+        "url": "https://x.com/EROMiami/status/2130980858639086053",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Lucio Tomar",
@@ -35928,13 +35935,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for obstructing police and public order crimes",
     "priorReleases": null,
     "priorConvictions": 5,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HPuMeOPWYAAQTxA?format=jpg&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HPuMeOPWYAAQTxA?format=jpg&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for obstructing police and public order crimes",
+        "url": "https://x.com/DHSgov/status/2088417308901322923",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Alejandro Toledo Arroyo",
@@ -37885,12 +37899,19 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "His criminal history includes DUI and reckless driving arrests",
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "His criminal history includes DUI and reckless driving arrests",
+        "url": "https://x.com/EROSanFrancisco/status/2087256233871049161",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Vanesa Hernandez-Carrillo",
@@ -47787,12 +47808,19 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 4,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "This violent criminal illegal alien also has been arrested for identity theft, DUI, disorderly conduct and resisting an officer.",
     "priorReleases": null,
     "priorConvictions": 9,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "This violent criminal illegal alien also has been arrested for identity theft, DUI, disorderly conduct and resisting an officer.",
+        "url": "https://x.com/ICEgov/status/2008359159759032721",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Jameson Israel Lopez Chanchavac",
@@ -83452,12 +83480,19 @@
     "status": "approved",
     "tags": [],
     "photoSourceUrl": "https://pbs.twimg.com/media/HXP_EJfXoAAmJWs?format=png&name=orig",
-    "priorArrests": null,
+    "priorArrests": 8,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests for assault and battery with a dangerous weapon, possession of firearms without permit (fourth offense), possession of large capacity weapon, possession with intent to distribute fentanyl,... domestic felony assault, strangulation, simple assault and battery, and disorderly conduct.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrests for assault and battery with a dangerous weapon, possession of firearms without permit (fourth offense), possession of large capacity weapon, possession with intent to distribute fentanyl,... domestic felony assault, strangulation, simple assault and battery, and disorderly conduct.",
+        "url": "https://x.com/EROBoston/status/2122320561477169178",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Israel Domingo-Mendez",
@@ -107595,9 +107630,9 @@
       "Entered under Biden"
     ],
     "enteredSource": "Isaya Corrales illegally entered the United States through the southern border in October 2023.",
-    "priorArrests": null,
-    "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrests": 5,
+    "priorArrestsPlus": true,
+    "priorArrestsQuote": "previous arrests for domestic violence, criminal damage to property, felony retail theft, driving with an expired license, marijuana possession, and several traffic misdemeanors",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
@@ -107606,7 +107641,14 @@
     "entryYear": 2023,
     "entrySourceUrl": "https://x.com/DHSgov/status/2115426482117869659",
     "entrySourceType": "official",
-    "entryBasis": "entered"
+    "entryBasis": "entered",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "previous arrests for domestic violence, criminal damage to property, felony retail theft, driving with an expired license, marijuana possession, and several traffic misdemeanors",
+        "url": "https://x.com/DHSgov/status/2115426482117869659",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Jose Perez-Antonio",
