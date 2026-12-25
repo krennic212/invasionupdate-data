@@ -47808,19 +47808,12 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": 4,
+    "priorArrests": null,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": "This violent criminal illegal alien also has been arrested for identity theft, DUI, disorderly conduct and resisting an officer.",
+    "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 9,
-    "priorRemovals": null,
-    "priorSources": {
-      "priorArrests": {
-        "quote": "This violent criminal illegal alien also has been arrested for identity theft, DUI, disorderly conduct and resisting an officer.",
-        "url": "https://x.com/ICEgov/status/2008359159759032721",
-        "kind": "official"
-      }
-    }
+    "priorRemovals": null
   },
   {
     "name": "Jameson Israel Lopez Chanchavac",
