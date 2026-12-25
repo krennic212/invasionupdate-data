@@ -3673,13 +3673,20 @@
     "lat": null,
     "lon": null,
     "status": "approved",
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "He has prior arrests for motor vehicle theft and domestic violence.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "tags": []
+    "tags": [],
+    "priorSources": {
+      "priorArrests": {
+        "quote": "He has prior arrests for motor vehicle theft and domestic violence.",
+        "url": "https://x.com/EROSaltLakeCity/status/2123591247000461765",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "MARCIAL I. ARTEAGA-CARRION",
