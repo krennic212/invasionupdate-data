@@ -82815,7 +82815,10 @@
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-11/Illinois.png"
+    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-11/Illinois.png",
+    "orderedRemovedDate": "2010-11-11",
+    "orderedRemovedQuote": "An Immigration Judge issued him a final order of removal on November 11, 2010.",
+    "orderedRemovedSource": "https://www.dhs.gov/news/2026/11/13/ice-arrests-illegal-alien-responsible-fatal-dui-after-illinois-sanctuary"
   },
   {
     "name": "Ruben Canos-Bences",
@@ -99871,7 +99874,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 2,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Barrientos-Avila pleaded guilty to the offense in the Southern District of Texas, was sentenced to time served and, on February 13, 2013, was removed from the U.S. He was deported to Honduras on January 4, 2019.",
+        "url": "https://www.justice.gov/usao-ct/pr/honduran-national-pleads-guilty-illegally-reentering-us",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Garfield St. Vincent Bruce",
@@ -130097,7 +130107,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 2,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Ortiz Santana, a citizen of the Dominican Republic, was first deported from San Antonio, Texas to the Dominican Republic in January 2010. He subsequently pleaded guilty to unlawfully re-entering the United States and was again removed from the United States in December 2021.",
+        "url": "https://www.justice.gov/usao-ma/pr/illegal-alien-charged-unlawful-reentry-1",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-ma/pr/illegal-alien-charged-unlawful-reentry-1",
     "entrySourceType": "official",
