@@ -5642,7 +5642,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
@@ -5677,7 +5677,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 3,
     "priorRemovals": null
   },
   {
@@ -5711,7 +5711,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
@@ -5745,7 +5745,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
@@ -5781,7 +5781,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 3,
     "priorRemovals": null
   },
   {
@@ -5851,7 +5851,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZyxkAqWgAIOmeF?format=png&name=orig"
   },
@@ -5992,7 +5992,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 3,
     "priorRemovals": 1,
     "priorSources": {
       "priorRemovals": {
@@ -6033,7 +6033,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZxNlymbkAAnivG?format=jpg&name=orig"
   },
@@ -6070,7 +6070,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 5,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZxNj8AaIAAwzA4?format=jpg&name=orig"
   },
@@ -6107,7 +6107,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZxNh0UbgAA-WE1?format=jpg&name=orig"
   },
@@ -6142,7 +6142,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZxNf1Fb0AAUakT?format=jpg&name=orig"
   },
@@ -6212,7 +6212,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZxNZmxacAAkaUY?format=jpg&name=orig"
   },
@@ -6562,7 +6562,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZr9Z1PXUAAdAR6?format=jpg&name=orig"
   },
@@ -6632,7 +6632,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 8,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZr9TuIWYAAl9gV?format=jpg&name=orig"
   },
@@ -6668,7 +6668,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 3,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZr9RhcX0AAc0MG?format=jpg&name=orig"
   },
@@ -6703,7 +6703,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZr9OgdWwAA8ebJ?format=jpg&name=orig"
   },
@@ -6773,7 +6773,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 7,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZr9JykWMAAZUwr?format=jpg&name=orig"
   },
@@ -6959,7 +6959,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "tags": []
   },
@@ -6993,7 +6993,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "tags": []
   },
@@ -7029,7 +7029,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 3,
     "priorRemovals": null,
     "tags": []
   },
@@ -7065,7 +7065,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 3,
     "priorRemovals": null,
     "tags": [],
     "entryMethod": "Illegal entry",
@@ -7103,7 +7103,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "tags": []
   },
@@ -7720,7 +7720,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 6,
     "priorRemovals": null
   },
   {
@@ -8438,7 +8438,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "tags": []
   },
@@ -8473,7 +8473,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "tags": []
   },
@@ -8505,7 +8505,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "tags": []
   },
@@ -8573,7 +8573,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "tags": []
   },
@@ -9113,7 +9113,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "tags": []
   },
@@ -9148,7 +9148,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 4,
     "priorRemovals": null,
     "tags": []
   },
@@ -9182,7 +9182,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "tags": []
   },
@@ -9216,7 +9216,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "tags": []
   },
@@ -9544,7 +9544,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZm9Nx_XkAE0cpp?format=jpg&name=orig"
   },
@@ -9577,7 +9577,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZm9Lh8XEAA3iE_?format=jpg&name=orig"
   },
@@ -9612,7 +9612,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZm9HQbXsAAzeB_?format=jpg&name=orig"
   },
@@ -9647,7 +9647,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZm9Dh3XUAAtAS8?format=jpg&name=orig"
   },
@@ -9682,7 +9682,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZm9AajWIAAt9Ut?format=jpg&name=orig"
   },
@@ -9717,7 +9717,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZm89udXUAAHSzG?format=jpg&name=orig"
   },
@@ -9752,7 +9752,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZm87QTXUAAbmss?format=jpg&name=orig"
   },
@@ -10386,7 +10386,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "tags": []
   },
@@ -10420,7 +10420,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "tags": [],
     "aka": "Alvory Carolina Chavez-Ramos"
@@ -10455,7 +10455,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "tags": []
   },
@@ -10489,7 +10489,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "tags": []
   },
@@ -10521,7 +10521,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "tags": []
   },
@@ -10555,7 +10555,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "tags": []
   },
@@ -10589,7 +10589,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "tags": []
   },
@@ -10625,7 +10625,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 3,
     "priorRemovals": null,
     "tags": []
   },
@@ -10660,7 +10660,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "tags": []
   },
@@ -10694,7 +10694,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "tags": []
   },
@@ -10728,7 +10728,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "tags": []
   },
@@ -10763,7 +10763,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 3,
     "priorRemovals": null,
     "tags": []
   },
@@ -10797,7 +10797,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "tags": []
   },
@@ -11008,7 +11008,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZh494iXoAIq6IY?format=png&name=orig"
   },
@@ -11043,7 +11043,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
@@ -11077,7 +11077,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 4,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZh46JzWQAAx4A8?format=jpg&name=orig"
   },
@@ -11112,7 +11112,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZh44NPW4AIPf0N?format=jpg&name=orig"
   },
@@ -11147,7 +11147,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZh41NVWIAAzGas?format=jpg&name=orig"
   },
@@ -11183,7 +11183,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZh4zLZWcAAZLCC?format=jpg&name=orig"
   },
@@ -11218,7 +11218,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZh4xIaWMAEQXsh?format=jpg&name=orig"
   },
@@ -11287,7 +11287,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZh4ppnXgAAERkv?format=jpg&name=orig"
   },
@@ -11322,7 +11322,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
@@ -11356,7 +11356,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZh4lFfWAAAuqA5?format=jpg&name=orig"
   },
@@ -11392,7 +11392,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZh4jQtXgAA517S?format=jpg&name=orig"
   },
@@ -11428,7 +11428,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZha7svX0AEBwje?format=png&name=orig"
   },
@@ -11743,7 +11743,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZR9XiEXgAAIDv8?format=png&name=orig"
   },
@@ -11879,7 +11879,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZR9D_2XUAAR2NJ?format=png&name=orig"
   },
@@ -11951,7 +11951,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZR80lhXcAAEjfE?format=jpg&name=orig"
   },
