@@ -4317,7 +4317,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 3,
     "priorRemovals": 3,
     "tags": []
   },
@@ -4595,6 +4595,9 @@
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
+    "orderedRemovedDate": "2018-09",
+    "orderedRemovedQuote": "According to court documents, Armando Gomez-Navarro, 36, of Mexico was found unlawfully in the United States in September 2018 in Orlando, Florida, and was ordered to be removed from the United States.",
+    "orderedRemovedSource": "https://www.justice.gov/usao-sdms/pr/mexican-national-pleads-guilty-unlawfully-reentering-united-states",
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-sdms/pr/mexican-national-pleads-guilty-unlawfully-reentering-united-states",
     "entrySourceType": "official",
@@ -4803,6 +4806,9 @@
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
+    "orderedRemovedDate": "2006-01",
+    "orderedRemovedQuote": "Bonilla failed to appear for immigration proceedings and, in January 2006, an immigration judge in San Antonio, Texas, ordered Bonilla removed in absentia to El Salvador.",
+    "orderedRemovedSource": "https://www.justice.gov/usao-ct/pr/salvadoran-national-charged-illegally-reentering-us",
     "entryMethod": "Prior removal / reentry",
     "entrySourceUrl": "https://www.justice.gov/usao-ct/pr/salvadoran-national-charged-illegally-reentering-us",
     "entrySourceType": "official",
@@ -8629,12 +8635,19 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 2,
     "orderedRemovedDate": "2016-05-17",
     "orderedRemovedQuote": "...and location, and after an Immigration Judge issued him a final order of removal on May 17, 2016, he was deported on July 29, 2016.",
     "orderedRemovedSource": "https://www.dhs.gov/news/2026/12/16/dhs-and-doj-announce-lawsuit-against-sanctuary-politicians-houston-texas-over",
     "operationId": "op-dhsgov-20261216-317",
-    "tags": []
+    "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "he was deported on July 29, 2016. He then illegally re-entered the country – a felony – at an unknown date and location and was deported again by the Trump Administration on October 23, 2020.",
+        "url": "https://www.dhs.gov/news/2026/12/16/dhs-and-doj-announce-lawsuit-against-sanctuary-politicians-houston-texas-over",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Yuniel Lima-Santos",
@@ -8706,8 +8719,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
-    "tags": []
+    "priorRemovals": 2,
+    "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "In April 2015, De La Rosa-Garza was removed to Mexico. After serving his sentence, in May 2019, De La Rosa-Garza was again removed to Mexico.",
+        "url": "https://www.justice.gov/usao-wdmo/pr/mexican-national-prior-felony-conviction-sentenced-illegally-reentering-united-states",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Hiteshkumar Patel",
@@ -8849,8 +8869,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 3,
     "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He was deported in July 2009... Following his sentence for that conviction, Molina-Mendez was deported to Honduras in July 2016... In 2018, after his release from federal prison, he was again deported to Honduras.",
+        "url": "https://www.justice.gov/usao-mdfl/pr/honduran-national-sentenced-36-months-prison-illegal-reentry",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-mdfl/pr/honduran-national-sentenced-36-months-prison-illegal-reentry",
     "entrySourceType": "official",
@@ -22103,8 +22130,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He was previously deported one time in 2017.",
+        "url": "https://www.justice.gov/usao-ndia/pr/illegal-alien-guatemala-sentenced-prison-illegally-reentering-united-states-after",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-ndia/pr/illegal-alien-guatemala-sentenced-prison-illegally-reentering-united-states-after",
     "entrySourceType": "official",
