@@ -13980,9 +13980,9 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 4,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrests involving: ➡️ Aggravated assault involving a family member ➡️Harassing communications ➡️Property damage ➡️Obstruction of a court order",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": 1,
@@ -13990,6 +13990,11 @@
     "priorSources": {
       "priorRemovals": {
         "quote": "He was previously deported and caught at the border trying to sneak back into the country.",
+        "url": "https://x.com/ICEgov/status/2131344547078701108",
+        "kind": "official"
+      },
+      "priorArrests": {
+        "quote": "arrests involving: ➡️ Aggravated assault involving a family member ➡️Harassing communications ➡️Property damage ➡️Obstruction of a court order",
         "url": "https://x.com/ICEgov/status/2131344547078701108",
         "kind": "official"
       }
@@ -19991,14 +19996,21 @@
     "lat": null,
     "lon": null,
     "status": "approved",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "an arrest for burglary",
     "priorReleases": null,
     "priorConvictions": 2,
     "priorRemovals": null,
     "tags": [],
-    "photoHold": "needs visual check"
+    "photoHold": "needs visual check",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "an arrest for burglary",
+        "url": "https://www.ice.gov/news/releases/ice-law-enforcement-partners-arrest-dozens-indiana-during-targeted-enforcement",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Flor Idalia Martinez Alvarado",
@@ -57599,9 +57611,9 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrest for sex assault",
     "priorReleases": null,
     "priorConvictions": 4,
     "priorRemovals": 1,
@@ -57609,6 +57621,11 @@
     "priorSources": {
       "priorRemovals": {
         "quote": "ICE Boston arrested Christian Maximo Castaneda Negrete, a previously removed criminal illegal alien from Peru.",
+        "url": "https://x.com/EROBoston/status/2095460596476940530",
+        "kind": "official"
+      },
+      "priorArrests": {
+        "quote": "arrest for sex assault",
         "url": "https://x.com/EROBoston/status/2095460596476940530",
         "kind": "official"
       }
@@ -121939,13 +121956,20 @@
     "lon": -111.0937,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "an arrest for kidnapping-seize vehicle/other transportation in Arizona",
     "priorReleases": null,
     "priorConvictions": 3,
     "priorRemovals": null,
-    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-10/AZ12.png"
+    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-10/AZ12.png",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "an arrest for kidnapping-seize vehicle/other transportation in Arizona",
+        "url": "https://www.dhs.gov/news/2026/10/16/secretary-mullin-oversees-deportation-flights-out-arizona",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Abdallah Mohamad Alhussni",
