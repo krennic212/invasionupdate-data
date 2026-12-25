@@ -40328,12 +40328,19 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "recently arrested for possession of a controlled substance.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "recently arrested for possession of a controlled substance.",
+        "url": "https://x.com/EroHarlingen/status/2083249287668899978",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Heriberto Del Fierro-Moreno",
@@ -45198,13 +45205,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "a Colombian national arrested for shoplifting.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HDtU5lFWkAAYgot?format=jpg&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HDtU5lFWkAAYgot?format=jpg&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "a Colombian national arrested for shoplifting.",
+        "url": "https://x.com/ICEgov/status/2034313134736109875",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Fidel Ramirez-Hernandez",
@@ -49738,12 +49752,19 @@
       "Gang",
       "TdA"
     ],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "was arrested for promoting prostitution.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "was arrested for promoting prostitution.",
+        "url": "https://x.com/ICEgov/status/1945567540169548225",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Jaime Abraham Arredondo Hernandez",
@@ -56666,13 +56687,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "recently arrested for driving while intoxicated.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HRUOLEaWcAMyQW3?format=jpg&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HRUOLEaWcAMyQW3?format=jpg&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "recently arrested for driving while intoxicated.",
+        "url": "https://x.com/EroHarlingen/status/2097705336597615036",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Alexander Nunez",
@@ -81848,12 +81876,19 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "a criminal illegal alien from Mexico arrested for physical abuse of a child.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "a criminal illegal alien from Mexico arrested for physical abuse of a child.",
+        "url": "https://x.com/ERO__Phoenix/status/2122736522759716994",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Modestina Villanueva Javier",
@@ -82649,12 +82684,19 @@
     "tags": [
       "Gang"
     ],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "arrested for assault and battery on a family member.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "arrested for assault and battery on a family member.",
+        "url": "https://www.ice.gov/news/releases/ice-boston-operation-takes-8-dangerous-alien-gang-members-streets",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Melvin Ivan Romero Reyes",
@@ -102838,12 +102880,19 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "a criminal illegal alien from El Salvador arrested for soliciting prostitution.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "a criminal illegal alien from El Salvador arrested for soliciting prostitution.",
+        "url": "https://x.com/ERO__Phoenix/status/2116183372573573538",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Jose Jamie Serrano-Santa Maria",
@@ -133464,12 +133513,19 @@
     "status": "approved",
     "photoSourceUrl": "https://pbs.twimg.com/media/HUIUTTBXIAAc6-c?format=jpg&name=orig",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "recently arrested for assault causing bodily injury.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "recently arrested for assault causing bodily injury.",
+        "url": "https://x.com/EroHarlingen/status/2110000100550586640",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Santo Rodolfo Garcia Mendez",
