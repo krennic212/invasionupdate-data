@@ -303,6 +303,15 @@
       "sourceUrl": "https://x.com/TheScoop_US/status/2136261399596712277",
       "sourceName": "@TheScoop_US (X)",
       "quote": "Deported in 1992. Again in 1999. Again in 2018. He kept coming back. Hugo Ibarra Morales — with a sex offense, drug trafficking, and illegal reentry record — just got 48 months in federal prison"
+    },
+    {
+      "rowId": "x-2132497238668787996-francisca-vargas-de-poncelis",
+      "name": "Francisca Vargas De Poncelis",
+      "field": "priorConvictions",
+      "value": 2,
+      "sourceUrl": "https://www.dailywire.com/news/investigation-into-notorious-anti-ice-activist-leads-feds-to-her-illegal-mother",
+      "sourceName": "Daily Wire",
+      "quote": "The agency said she has two prior convictions for theft and felony fraud and was ordered to pay $47,000 in restitution."
     }
   ]
 }
