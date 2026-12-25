@@ -2472,7 +2472,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "ake City arrested illegal alien Eugenio Villasenor-Rosales of Mexico. He was convicted of illegal reentry into the U.S. thanks to @USAO_ID who prosecuted the case. Villasenor",
+        "url": "https://x.com/EROSaltLakeCity/status/2135414132002185304",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Isaias Velasquez",
@@ -3252,8 +3259,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 3,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "n from Guatemala, convicted for drug trafficking, conspiracy to commit vehicle theft, and illegal reentry in Devens, Massachusetts.",
+        "url": "https://www.dhs.gov/news/2026/12/21/worst-worst-over-weekend-ice-arrests-murderers-pedophiles-sexual-assailants-and",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.dhs.gov/news/2026/12/21/worst-worst-over-weekend-ice-arrests-murderers-pedophiles-sexual-assailants-and",
     "entrySourceType": "official",
@@ -5151,7 +5165,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "ICE custody. Salvador Torres is a criminal illegal alien from Mexico who was convicted of attempted illegal reentry in 2000. Despite knowing the law, and having already been convicted o",
+        "url": "https://x.com/ICEgov/status/2134035140687052847",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://x.com/ICEgov/status/2134035140687052847",
     "entrySourceType": "official",
@@ -7204,8 +7225,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 3,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "iminal illegal alien from Mexico, convicted for smuggling aliens, cocaine possession, and illegal reentry in Houston, Texas.",
+        "url": "https://www.dhs.gov/news/2026/12/17/worst-worst-ice-arrests-murderers-violent-assailants-and-alien-smugglers",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.dhs.gov/news/2026/12/17/worst-worst-ice-arrests-murderers-violent-assailants-and-alien-smugglers",
     "entrySourceType": "official",
@@ -8401,7 +8429,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "an Cantarero-Benitez is also charged with possession of a firearm by an illegal alien and illegal reentry.",
+        "url": "https://www.justice.gov/usao-wdmo/pr/federal-prosecutors-seek-death-penalty-jasper-county-carjacking-case",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-wdmo/pr/federal-prosecutors-seek-death-penalty-jasper-county-carjacking-case",
     "entrySourceType": "official",
@@ -16386,8 +16421,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 4,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZHo5wGWMAAhHyb?format=jpg&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "ed of public order crimes, sex assault - sodomy-girl-strongarm, cocaine - possession, and illegal re-entry.",
+        "url": "https://x.com/DHSgov/status/2130740181271769145",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://x.com/DHSgov/status/2130740181271769145",
     "entrySourceType": "official",
@@ -16429,8 +16471,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 4,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZHo5WxWAAAiXbf?format=jpg&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "al alien from El Salvador and Inland Empire 13 gang member, convicted of rape - disabled, illegal re-entry, fraud - impersonating, and rape.",
+        "url": "https://x.com/DHSgov/status/2130740174355308822",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://x.com/DHSgov/status/2130740174355308822",
     "entrySourceType": "official",
@@ -19749,8 +19798,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 3,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "photoSourceUrl": "https://pbs.twimg.com/media/HY9eW4VW4AAG-d_?format=jpg&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "ien from El Salvador, convicted for second-degree assault, fourth-degree sex offense, and illegal re-entry in Prince George’s County, Maryland.",
+        "url": "https://x.com/DHSgov/status/2130024900597260694",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://x.com/DHSgov/status/2130024900597260694",
     "entrySourceType": "official",
@@ -21146,8 +21202,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HYpRBkEbsAAtAeB?format=png&name=orig"
+    "priorRemovals": 1,
+    "photoSourceUrl": "https://pbs.twimg.com/media/HYpRBkEbsAAtAeB?format=png&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "attempted carjacking, shooting at an inhabited dwelling or occupied vehicle, robbery, and illegal reentry. He was returned to Mexico in August.",
+        "url": "https://x.com/EROLosAngeles/status/2129026720816853474",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Raul Orozco-Ramirez",
@@ -21185,8 +21248,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HYpQf29bUAAuM76?format=png&name=orig"
+    "priorRemovals": 1,
+    "photoSourceUrl": "https://pbs.twimg.com/media/HYpQf29bUAAuM76?format=png&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "years for aggravated assault with a weapon, criminal gang activity, weapons offenses, and illegal reentry. He was returned to Mexico in August.",
+        "url": "https://x.com/EROLosAngeles/status/2129017918117830859",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Admer Diaz-Rodriguez",
@@ -22146,8 +22216,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "tags": [],
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "rnandez, a criminal illegal alien from Honduras, convicted for burglary of habitation and illegal reentry in Austin, Texas.",
+        "url": "https://www.dhs.gov/news/2026/12/04/worst-worst-ice-arrests-pedophiles-sexual-predators-and-violent-assailants",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.dhs.gov/news/2026/12/04/worst-worst-ice-arrests-pedophiles-sexual-predators-and-violent-assailants",
     "entrySourceType": "official",
@@ -26163,7 +26240,7 @@
     "priorArrestsQuote": "arrests for TWO counts of assault and battery, abuse and neglect of children, concealment/price altering merchandise, and fraudulent use of birth certificate/driver’s license",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "tags": [
       "Gang",
       "MS-13"
@@ -26173,6 +26250,11 @@
     "priorSources": {
       "priorArrests": {
         "quote": "arrests for TWO counts of assault and battery, abuse and neglect of children, concealment/price altering merchandise, and fraudulent use of birth certificate/driver’s license",
+        "url": "https://www.dhs.gov/news/2026/12/02/dhs-calls-out-governor-spanberger-and-virginia-sanctuary-politicians-allowing",
+        "kind": "official"
+      },
+      "priorRemovals": {
+        "quote": "assault and battery, simple assault, robbery, concealment/price altering merchandise, and illegal re-entry, as well as arrests for TWO counts of assault and battery, abuse and",
         "url": "https://www.dhs.gov/news/2026/12/02/dhs-calls-out-governor-spanberger-and-virginia-sanctuary-politicians-allowing",
         "kind": "official"
       }
@@ -26259,13 +26341,18 @@
     "priorArrestsQuote": "arrests for assault and battery, driving while intoxicated, and monument damage",
     "priorReleases": null,
     "priorConvictions": 10,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "tags": [],
     "photoSourceUrl": "https://pbs.twimg.com/media/HYjlVhHWMAENFQU.jpg",
     "photoPostUrl": "https://x.com/SecMullinDHS/status/2128202985586974958",
     "priorSources": {
       "priorArrests": {
         "quote": "arrests for assault and battery, driving while intoxicated, and monument damage",
+        "url": "https://www.dhs.gov/news/2026/12/02/dhs-calls-out-governor-spanberger-and-virginia-sanctuary-politicians-allowing",
+        "kind": "official"
+      },
+      "priorRemovals": {
+        "quote": ", FIVE counts of drunk in public, disorderly conduct, falsely summon law enforcement, and illegal re-entry, as well as arrests for assault and battery, driving while intoxicate",
         "url": "https://www.dhs.gov/news/2026/12/02/dhs-calls-out-governor-spanberger-and-virginia-sanctuary-politicians-allowing",
         "kind": "official"
       }
@@ -26388,7 +26475,7 @@
     "priorArrestsQuote": "arrests for credit card theft and unauthorized use of a vehicle",
     "priorReleases": null,
     "priorConvictions": 10,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "tags": [
       "Gang",
       "MS-13"
@@ -26398,6 +26485,11 @@
     "priorSources": {
       "priorArrests": {
         "quote": "arrests for credit card theft and unauthorized use of a vehicle",
+        "url": "https://www.dhs.gov/news/2026/12/02/dhs-calls-out-governor-spanberger-and-virginia-sanctuary-politicians-allowing",
+        "kind": "official"
+      },
+      "priorRemovals": {
+        "quote": "regard police signal, providing false identity to law enforcement, failure to appear, and illegal re-entry, as well as arrests for credit card theft and unauthorized use of a v",
         "url": "https://www.dhs.gov/news/2026/12/02/dhs-calls-out-governor-spanberger-and-virginia-sanctuary-politicians-allowing",
         "kind": "official"
       }
@@ -26685,10 +26777,17 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 3,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "tags": [],
     "photoSourceUrl": "https://pbs.twimg.com/media/HYi9smoXsAAbn15.jpg",
     "photoPostUrl": "https://x.com/DHSgov/status/2128159401450349012",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "criminal illegal alien from Mexico, convicted for dangerous drugs, smuggling aliens, and illegal re-entry in Cameron County, Texas.",
+        "url": "https://www.dhs.gov/news/2026/12/02/worst-worst-ice-arrests-murderers-pedophiles-and-sexual-predators",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.dhs.gov/news/2026/12/02/worst-worst-ice-arrests-murderers-pedophiles-and-sexual-predators",
     "entrySourceType": "official",
@@ -34097,8 +34196,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 3,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "photoSourceUrl": "https://pbs.twimg.com/media/HQG71tGW8AAEur1?format=jpg&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "d for manufacture and delivery of a controlled substance, concealing stolen property, and illegal reentry in Harlingen, Texas.",
+        "url": "https://x.com/DHSgov/status/2090158257629245690",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://x.com/DHSgov/status/2090158257629245690",
     "entrySourceType": "official",
@@ -34558,8 +34664,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 5,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "photoSourceUrl": "https://pbs.twimg.com/media/HQBjFmaWAAA3bHY?format=jpg&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "icted for fraud, cocaine possession, parole violation, narcotic equipment possession, and illegal re-entry in the U.S. District Court of Arizona.",
+        "url": "https://x.com/DHSgov/status/2089779177134166436",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://x.com/DHSgov/status/2089779177134166436",
     "entrySourceType": "official",
@@ -36101,8 +36214,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 3,
-    "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HPdN5TiWwAAOsok?format=png&name=orig"
+    "priorRemovals": 1,
+    "photoSourceUrl": "https://pbs.twimg.com/media/HPdN5TiWwAAOsok?format=png&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "les, an illegal alien from Mexico. 💥Criminal history includes a conviction for Burglary, Illegal Re-Entry and Unlawful Carrying of a Weapon.",
+        "url": "https://x.com/ERONewOrleans/status/2088264630015586809",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Luis Carlos Teixeira Da Costa",
@@ -41379,7 +41499,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 18,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "or theft, 4x for DWI, 3x for illegal entry, 1x for assault, hit-and-run, drug possession, illegal reentry, criminal mischief, & evading arrest. 👇",
+        "url": "https://x.com/EROHouston/status/2080687831937319120",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://x.com/EROHouston/status/2080687831937319120",
     "entrySourceType": "official",
@@ -47137,7 +47264,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "@ICEgov Jan 14, 2026, as posted: PAISAS GANG MEMBER ROBBERY KIDNAPPING 2 COUNTS OF ILLEGAL RE-ENTRY Aureliano Escorcia Martinez, a criminal illegal alien from Mexico, al",
+        "url": "https://x.com/ICEgov/status/2011560043888722178",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Benevenuto Walter Lopez Alonzo",
@@ -47175,8 +47309,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/G-p9gxjbMAAmQmE?format=png&name=orig"
+    "priorRemovals": 1,
+    "photoSourceUrl": "https://pbs.twimg.com/media/G-p9gxjbMAAmQmE?format=png&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "ICEgov Jan 14, 2026, as posted: PAISAS GANG MEMBER CHILD SEXUAL ABUSE MATERIAL POSSESSION ILLEGAL RE-ENTRY Benevenuto Walter Lopez Alonzo, a criminal illegal alien from Guatema",
+        "url": "https://x.com/ICEgov/status/2011560041099522225",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Fong Vang",
@@ -47255,8 +47396,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 7,
-    "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/G-p9JfaacAA8keh?format=png&name=orig"
+    "priorRemovals": 1,
+    "photoSourceUrl": "https://pbs.twimg.com/media/G-p9JfaacAA8keh?format=png&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "as posted: - PAISAS GANG MEMBER - 7 DRUG-RELATED CONVICTIONS - TRESPASSING - 13 COUNTS OF ILLEGAL RE-ENTRY - POSSESSION OF FRAUDULENT IMMIGRATION DOCUMENTS Dionicio Carbajal Es",
+        "url": "https://x.com/ICEgov/status/2011560030756356252",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Luis Antonio Flores Atilano",
@@ -49487,11 +49635,16 @@
     "priorArrestsQuote": "He was previously arrested for inflicting corporal injury on a spouse/cohabitant and battery.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "photoSourceUrl": "https://pbs.twimg.com/media/GwFi_62XsAANz4_?format=jpg&name=orig",
     "priorSources": {
       "priorArrests": {
         "quote": "He was previously arrested for inflicting corporal injury on a spouse/cohabitant and battery.",
+        "url": "https://x.com/HSILosAngeles/status/1946027142023934362",
+        "kind": "official"
+      },
+      "priorRemovals": {
+        "quote": "cohabitant and battery. He is in @USMSLosAngeles custody pending criminal prosecution for illegal reentry.",
         "url": "https://x.com/HSILosAngeles/status/1946027142023934362",
         "kind": "official"
       }
@@ -49531,7 +49684,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 1,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "plus vehicle theft; custody was given to @USMSLosAngeles pending criminal prosecution for illegal reentry.",
+        "url": "https://x.com/HSILosAngeles/status/1946012043603259798",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Sheyla Jyharem",
@@ -56568,8 +56728,15 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 3,
-    "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HRySoeibwAA_Eok?format=png&name=orig"
+    "priorRemovals": 1,
+    "photoSourceUrl": "https://pbs.twimg.com/media/HRySoeibwAA_Eok?format=png&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "sheet includes convictions for alien in possession of a firearm, aggravated assault, and illegal re-entry.",
+        "url": "https://x.com/ERONewOrleans/status/2097712861824880892",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Eudoxio Gonzalez-Escobar",
@@ -63689,11 +63856,18 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "orderedRemovedDate": "2013",
     "orderedRemovedQuote": "ICE arrested him and, since he has a 2013 final removal order, he will be deported.",
     "orderedRemovedSource": "https://x.com/ICEgov/status/2019412030378139664",
-    "photoSourceUrl": "https://pbs.twimg.com/media/HAZkikaXYAAfo1m?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HAZkikaXYAAfo1m?format=png&name=orig",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "ULT W/A DEADLY WEAPON X4 — AGGRAVATED ASSAULT W/A WEAPON — CARRYING A PROHIBITED WEAPON — ILLEGAL REENTRY X2 Pablo Jose Orellana Nolazco, a violent criminal illegal alien from",
+        "url": "https://x.com/ICEgov/status/2019412030378139664",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Karla Peralta-Rodriguez",
@@ -82749,7 +82923,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 3,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "l alien from Mexico, convicted for assault,manufacturing and dealing methamphetamine, and illegal re-entry in Sandston, Minnesota.",
+        "url": "https://x.com/DHSgov/status/2122404860457041982",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://x.com/DHSgov/status/2122404860457041982",
     "entrySourceType": "official",
@@ -83656,7 +83837,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 6,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "d 2 DV counts and manufacture of controlled substance in CA. Now facing federal charge of illegal reentry.",
+        "url": "https://x.com/EROSeattle/status/2122087259650355238",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Victor Antonio Delacruz Gonzalez",
@@ -85430,9 +85618,16 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "photoSourceUrl": "https://pbs.twimg.com/media/HW8kXkoXgAITuGb.jpg",
     "photoPostUrl": "https://x.com/DHSgov/status/2120953943148617995",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "qura, a criminal illegal alien from Mexico, convicted for sexual conduct with a minor and illegal reentry in Jasper County, South Carolina.",
+        "url": "https://www.dhs.gov/news/2026/11/12/worst-worst-ice-arrests-murderers-pedophiles-and-drug-traffickers",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.dhs.gov/news/2026/11/12/worst-worst-ice-arrests-murderers-pedophiles-and-drug-traffickers",
     "entrySourceType": "official",
@@ -85471,9 +85666,16 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "photoSourceUrl": "https://pbs.twimg.com/media/HW8kYSlWQAAspKE.jpg",
     "photoPostUrl": "https://x.com/DHSgov/status/2120953957485076977",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "on-Cruz, a criminal illegal alien from Guatemala, convicted for lewd act upon a child and illegal reentry in Los Angeles County, California.",
+        "url": "https://www.dhs.gov/news/2026/11/12/worst-worst-ice-arrests-murderers-pedophiles-and-drug-traffickers",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.dhs.gov/news/2026/11/12/worst-worst-ice-arrests-murderers-pedophiles-and-drug-traffickers",
     "entrySourceType": "official",
@@ -88893,9 +89095,16 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "photoSourceUrl": "https://pbs.twimg.com/media/HWtAUqEXgAAgyAD.jpg",
     "photoPostUrl": "https://x.com/SecMullinDHS/status/2119858775985205486",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "ncona, a criminal illegal alien from Mexico, convicted for lewd sex acts with a child and illegal reentry in Humboldt, California.",
+        "url": "https://www.dhs.gov/news/2026/11/09/worst-worst-ice-arrests-murderers-pedophiles-and-sexual-predators",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.dhs.gov/news/2026/11/09/worst-worst-ice-arrests-murderers-pedophiles-and-sexual-predators",
     "entrySourceType": "official",
@@ -89691,7 +89900,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "ttle arrested illegal alien Joaquin Omana-Soto, 36, of Mexico. Has federal conviction for illegal reentry into the U.S., rec’ing 24-mo. in prison. Has a conviction in Oregon f",
+        "url": "https://x.com/EROSeattle/status/2119188146420404397",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Danny Jose Parada-Mendez",
@@ -89870,7 +90086,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 6,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "ted: Javier Gallegos Rangel— a criminal illegal alien from Mexico, convicted of burglary, illegal re-entry, resisting officer, assault, burglary - forced entry-residence, and o",
+        "url": "https://x.com/SecMullinDHS/status/2119138287575032265",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://x.com/SecMullinDHS/status/2119138287575032265",
     "entrySourceType": "official",
@@ -90236,7 +90459,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "l Rio, Gregorio Zamano-Ortiz, an illegal alien from Mexico, was arrested and charged with illegal re-entry.",
+        "url": "https://www.justice.gov/usao-wdtx/pr/over-235-new-federal-immigration-cases-filed-western-district-texas",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.justice.gov/usao-wdtx/pr/over-235-new-federal-immigration-cases-filed-western-district-texas",
     "entrySourceType": "official",
@@ -97816,9 +98046,16 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "photoSourceUrl": "https://pbs.twimg.com/media/HWJfximWkAAUoGH.jpg",
     "photoPostUrl": "https://x.com/DHSgov/status/2117360082568560721",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "Vides, a criminal illegal alien from Honduras, convicted for involuntary manslaughter and illegal reentry in Chelsea, New Jersey.",
+        "url": "https://www.dhs.gov/news/2026/11/02/worst-worst-ice-arrests-murderers-pedophiles-and-rapists-over-weekend",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.dhs.gov/news/2026/11/02/worst-worst-ice-arrests-murderers-pedophiles-and-rapists-over-weekend",
     "entrySourceType": "official",
@@ -110948,7 +111185,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "riminal illegal alien from Mexico, convicted for possession of a controlled substance and illegal reentry in Montgomery, Texas.",
+        "url": "https://www.dhs.gov/news/2026/10/26/worst-worst-over-weekend-ice-arrests-murderers-pedophiles-and-sexual-predators",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.dhs.gov/news/2026/10/26/worst-worst-over-weekend-ice-arrests-murderers-pedophiles-and-sexual-predators",
     "entrySourceType": "official",
@@ -115431,9 +115675,16 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 5,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "photoSourceUrl": "https://pbs.twimg.com/media/HVQbXUFWoAAkrLi.png",
     "photoPostUrl": "https://x.com/DHSgov/status/2113344583522284000",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "rom Mexico, convicted for conspiracy to transport illegal aliens and FIVE convictions for illegal re-entry in Tucson, Arizona.",
+        "url": "https://www.dhs.gov/news/2026/10/22/worst-worst-ice-arrests-alien-traffickers-drug-traffickers-and-robbers",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.dhs.gov/news/2026/10/22/worst-worst-ice-arrests-alien-traffickers-drug-traffickers-and-robbers",
     "entrySourceType": "official",
@@ -118814,10 +119065,15 @@
     "priorArrestsQuote": "arrests for first-degree kidnapping, discharging a weapon at an occupied property, assault, and second-degree trespass.",
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "priorSources": {
       "priorArrests": {
         "quote": "arrests for first-degree kidnapping, discharging a weapon at an occupied property, assault, and second-degree trespass.",
+        "url": "https://x.com/DHSgov/status/2112613244515074331",
+        "kind": "official"
+      },
+      "priorRemovals": {
+        "quote": "ber 30. His criminal history includes convictions for robbery with a dangerous weapon and illegal re-entry, and arrests for first-degree kidnapping,",
         "url": "https://x.com/DHSgov/status/2112613244515074331",
         "kind": "official"
       }
@@ -123338,7 +123594,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "dez was convicted in 2023 for alien smuggling and money laundering. He’s now charged with illegal re-entry.",
+        "url": "https://www.justice.gov/usao-wdtx/pr/western-district-texas-us-attorneys-office-files-nearly-500-immigration-cases-through",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Gerardo Torres-Sanchez",
@@ -134216,7 +134479,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "n de Aragua terrorist group member from Guatemala, has convictions for sexual assault and illegal reentry with pending charges for DUI and illegal reentry.",
+        "url": "https://x.com/ICEgov/status/2108687287579980178",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://x.com/ICEgov/status/2108687287579980178",
     "entrySourceType": "official",
@@ -136887,7 +137157,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "n Yazoo City, MS. His criminal history includes molestation of minor, false imprisonment, illegal re-entry, and probation violation. We are committed to protecting our communit",
+        "url": "https://x.com/ERONewOrleans/status/2107865785712718184",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "David Ramos-Granados",
@@ -139642,7 +139919,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 9,
-    "priorRemovals": null,
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "posted: Naun Martinez-Zuniga, an illegal alien from Mexico, convicted for FOUR counts of illegal re-entry, making a terrorist threat, theft of property, TWO counts of possessi",
+        "url": "https://www.dhs.gov/news/2026/10/07/dhs-highlights-worst-illegal-aliens-arrested-or-convicted-san-antonio-texas",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.dhs.gov/news/2026/10/07/dhs-highlights-worst-illegal-aliens-arrested-or-convicted-san-antonio-texas",
     "entrySourceType": "official",
