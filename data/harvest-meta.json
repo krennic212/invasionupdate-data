@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T12:22:49Z",
+  "updatedAt": "2026-12-25T12:23:54Z",
   "rows": 3925,
   "approved": 3888,
   "pending": 37,
@@ -11,6 +11,6 @@
     "Juan Valdez-Valadez",
     "Eduardo Alfredo Vasquez-Lopez"
   ],
-  "harvestSha256": "4e21b33e0c98e8cad2474861ee7f1ed95171f25e585ddf4671f5fa9d6c39eb20",
+  "harvestSha256": "828dedc4623a7ec1dc57421d5f646583c5b19719fe9e4bc4e2aac2dcfbadd79b",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

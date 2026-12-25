@@ -87216,11 +87216,18 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 1,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "orderedRemovedDate": "2014-10-22",
     "orderedRemovedQuote": "After an Immigration Judge issued him a final order of removal on October 22, 2014, he was deported in November 2014.",
     "orderedRemovedSource": "https://x.com/SecMullinDHS/status/2120237370897232121",
-    "photoHold": "Viewed image: other people faintly visible in the background windows"
+    "photoHold": "Viewed image: other people faintly visible in the background windows",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "After an Immigration Judge issued him a final order of removal on October 22, 2014, he was deported in November 2014. He then illegally re-entered the country",
+        "url": "https://www.dhs.gov/news/2026/11/10/dhs-highlights-worst-illegal-aliens-arrested-austin-texas",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "David Alejandro Vera Belandia",
@@ -94240,7 +94247,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 1,
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "after having been previously removed on July 13, 2006.",
+        "url": "https://www.justice.gov/usao-edok/pr/illegal-alien-pleads-guilty-unlawful-reentry-40",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Pablo Gomez-Sarmiento",
@@ -99618,7 +99632,7 @@
     "priorArrestsQuote": "prior arrests for driving under the influence, leaving the scene of an accident and assault on a female officer",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "orderedRemovedDate": "2011-12",
     "orderedRemovedQuote": "An immigration judge ordered Francisco-Juan removed in December 2011, and he illegally reentered the country following his removal.",
     "orderedRemovedSource": "https://www.ice.gov/news/releases/ice-arrests-more-180-illegal-aliens-during-5-day-operation-alabama",
@@ -99626,6 +99640,11 @@
     "priorSources": {
       "priorArrests": {
         "quote": "prior arrests for driving under the influence, leaving the scene of an accident and assault on a female officer",
+        "url": "https://www.ice.gov/news/releases/ice-arrests-more-180-illegal-aliens-during-5-day-operation-alabama",
+        "kind": "official"
+      },
+      "priorRemovals": {
+        "quote": "An immigration judge ordered Francisco-Juan removed in December 2011, and he illegally reentered the country following his removal.",
         "url": "https://www.ice.gov/news/releases/ice-arrests-more-180-illegal-aliens-during-5-day-operation-alabama",
         "kind": "official"
       }
@@ -122467,7 +122486,7 @@
     "priorArrestsQuote": "arrests for inflict corporal injury on spouse/cohabitant, possession of a controlled substance, and shoplifting",
     "priorReleases": null,
     "priorConvictions": 1,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "orderedRemovedDate": "2025-03-27",
     "orderedRemovedQuote": "An Immigration Judge issued him a final order of removal on March 27, 2025.",
     "orderedRemovedSource": "https://www.dhs.gov/news/2026/10/16/secretary-mullin-oversees-deportation-flights-out-arizona",
@@ -122475,6 +122494,11 @@
     "priorSources": {
       "priorArrests": {
         "quote": "arrests for inflict corporal injury on spouse/cohabitant, possession of a controlled substance, and shoplifting",
+        "url": "https://www.dhs.gov/news/2026/10/16/secretary-mullin-oversees-deportation-flights-out-arizona",
+        "kind": "official"
+      },
+      "priorRemovals": {
+        "quote": "He first illegally entered the United States through California in December 2005, and was arrested and deported by the U.S. Border Patrol. He then illegally re-entered the United States",
         "url": "https://www.dhs.gov/news/2026/10/16/secretary-mullin-oversees-deportation-flights-out-arizona",
         "kind": "official"
       }
@@ -134630,11 +134654,18 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 4,
-    "priorRemovals": null,
+    "priorRemovals": 1,
     "orderedRemovedDate": "2008-04-16",
     "orderedRemovedQuote": "He was issued a final order of removal by an Immigration Judge on April 16, 2008, was deported, and illegally re-entered the country at an...",
     "orderedRemovedSource": "https://www.dhs.gov/news/2026/10/09/make-america-safe-again-dhs-deports-illegal-alien-gangsters-including-attempted",
-    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-10/10.8dep4.png"
+    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-10/10.8dep4.png",
+    "priorSources": {
+      "priorRemovals": {
+        "quote": "He was issued a final order of removal by an Immigration Judge on April 16, 2008, was deported, and illegally re-entered the country at an unknown date and location.",
+        "url": "https://www.dhs.gov/news/2026/10/09/make-america-safe-again-dhs-deports-illegal-alien-gangsters-including-attempted",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Antonio de Jesus Jimenez Martinez",
