@@ -12175,13 +12175,20 @@
     "lon": -72.6855,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 7,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "His criminal history includes arrests for sexual assault-victim age 13-14, risk of injury to a child, unlawful restraint, larceny, assault, reckless endangerment, and disorderly conduct.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HZWHpyBXIAA37xD?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HZWHpyBXIAA37xD?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "His criminal history includes arrests for sexual assault-victim age 13-14, risk of injury to a child, unlawful restraint, larceny, assault, reckless endangerment, and disorderly conduct.",
+        "url": "https://x.com/EROBoston/status/2131759331372593414",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Arturo Castro Zavaleta",
@@ -20856,7 +20863,10 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "orderedRemovedDate": "2018",
+    "orderedRemovedQuote": "Issued a final order of removal by an immigration judge in 2018",
+    "orderedRemovedSource": "https://x.com/EROSeattle/status/2129335003804733610"
   },
   {
     "name": "Juan GARCIA Ortega",
@@ -30244,7 +30254,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null
   },
   {
@@ -42040,7 +42050,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 5,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HNv0XAMaoAIwd7E?format=jpg&name=orig"
   },
@@ -100279,7 +100289,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 5,
     "priorRemovals": null
   },
   {
@@ -107414,15 +107424,20 @@
     "tags": [],
     "photoSourceUrl": "https://pbs.twimg.com/media/HVtx5lTXUAAV2aM?format=png&name=orig",
     "enteredSource": "Arrested: ICE Boston arrested Jose Perez-Antonio, a three-time previously removed criminal illegal alien from the Dominican Republic, following his release from Massachusetts DOC custody.",
-    "priorArrests": null,
+    "priorArrests": 3,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "convictions for trafficking cocaine, conspiracy, wire fraud, aggravated identity theft, and unlawful reentry of a deported alien, and arrests for trafficking a controlled substance (cocaine and fentanyl), operating after a suspended license, and forgery of RMV documents.",
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 5,
     "priorRemovals": 3,
     "priorSources": {
       "priorRemovals": {
         "quote": "ICE Boston arrested Jose Perez-Antonio, a three-time previously removed criminal illegal alien from the Dominican Republic",
+        "url": "https://x.com/EROBoston/status/2115409996817256611",
+        "kind": "official"
+      },
+      "priorArrests": {
+        "quote": "convictions for trafficking cocaine, conspiracy, wire fraud, aggravated identity theft, and unlawful reentry of a deported alien, and arrests for trafficking a controlled substance (cocaine and fentanyl), operating after a suspended license, and forgery of RMV documents.",
         "url": "https://x.com/EROBoston/status/2115409996817256611",
         "kind": "official"
       }
