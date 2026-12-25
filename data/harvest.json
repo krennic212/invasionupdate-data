@@ -2461,7 +2461,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": "...n Dec. 19. A citizen of El Salvador, he has 27 arrests and 27 convictions, including three fel...",
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 27,
     "priorRemovals": null
   },
   {
@@ -15241,7 +15241,7 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": 4
   },
   {
     "name": "German Klarian Hinojosa",
@@ -22245,7 +22245,7 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null,
+    "priorRemovals": 10,
     "tags": []
   },
   {
@@ -62863,7 +62863,10 @@
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/G_8mkZdXIAEQASg?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/G_8mkZdXIAEQASg?format=png&name=orig",
+    "orderedRemovedDate": "2011",
+    "orderedRemovedQuote": "an expedited removal order from 2011",
+    "orderedRemovedSource": "https://x.com/ICEgov/status/2017373573342494865"
   },
   {
     "name": "Chue Moua",

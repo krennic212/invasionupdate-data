@@ -294,6 +294,15 @@
       "outlet": "KXAN quoting DHS spokesperson",
       "confidence": "high: direct DHS spokesperson statement to KXAN; row lists name as Salvador Torres (full surname Torres-Don)",
       "addedBy": "Grok Bot 2026-12-24"
+    },
+    {
+      "rowId": "doj-20261223-hugo-ibarra-morales",
+      "name": "Hugo Ibarra-Morales",
+      "field": "priorRemovals",
+      "value": 3,
+      "sourceUrl": "https://x.com/TheScoop_US/status/2136261399596712277",
+      "sourceName": "@TheScoop_US (X)",
+      "quote": "Deported in 1992. Again in 1999. Again in 2018. He kept coming back. Hugo Ibarra Morales — with a sex offense, drug trafficking, and illegal reentry record — just got 48 months in federal prison"
     }
   ]
 }
