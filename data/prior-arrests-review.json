@@ -361,6 +361,26 @@
       "sourceUrl": "https://www.massdailynews.com/2026/07/25/ice-boston-hauls-guatemalan-illegal-immigrant-off-brockton",
       "outlet": "Mass Daily News",
       "confidence": "medium: local news quoting ICE; the official ERO Boston post text is cut off after assault and battery with a dangerous weapon"
+    },
+    {
+      "rowId": "x-2095099668577321033-steeve-j-djorkaeff-moise",
+      "name": "Steeve J Djorkaeff Moise",
+      "field": "priorArrests",
+      "count": 7,
+      "quote": "The agency also said his record includes prior arrests for assault with intent to rape, indecent assault and battery on a person age 14 and over, indecent exposure, aggravated battery, burglary with assault or battery, robbery, and obstructing justice.",
+      "sourceUrl": "https://www.newbedfordguide.com/ice-boston-nabs-haitian-illegal-immigrant-convicted-assault-intent-rpe-indecent-assault-robbery/2026/09/02",
+      "outlet": "New Bedford Guide",
+      "confidence": "medium: local news quoting ICE; the official ERO Boston post text is cut off after assault to rape"
+    },
+    {
+      "rowId": "x-2094342787911073840-cleiton-toledo-de-souza",
+      "name": "Cleiton Toledo De Souza",
+      "field": "priorArrests",
+      "count": 2,
+      "quote": "ICE Boston said De Souza’s U.S. criminal history includes a conviction for operating under the influence, plus arrests for leaving the scene of an accident with property damage and operating a motor vehicle on a suspended license.",
+      "sourceUrl": "https://www.newbedfordguide.com/brazilian-illegal-alien-convicted-murderer-wanted-multiple-crimes-arrested-norwood-police-chase/2026/08/31",
+      "outlet": "New Bedford Guide",
+      "confidence": "medium: local news quoting ICE; the official ERO Boston post text is cut off after leaving the scene"
     }
   ]
 }
