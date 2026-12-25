@@ -97,7 +97,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "tags": []
   },
@@ -1314,12 +1314,19 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes an arrest for rape in TN.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes an arrest for rape in TN.",
+        "url": "https://x.com/ERONewOrleans/status/2135755378864381954",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Orbin Wadi Barnica",
@@ -1382,12 +1389,19 @@
     "lon": -71.4255,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes arrest for felony aggravated assault with a weapon, felony robbery with a weapon, and disorderly conduct.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes arrest for felony aggravated assault with a weapon, felony robbery with a weapon, and disorderly conduct.",
+        "url": "https://x.com/EROBoston/status/2135697135521919043",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Carmen Brenda Hernandez-Lopez",
@@ -2616,12 +2630,19 @@
     "lon": -70.9003,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes arrest for assault and battery on a family/household member.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes arrest for assault and battery on a family/household member.",
+        "url": "https://x.com/EROBoston/status/2135335343851253943",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Iurii Medvedev",
@@ -3873,12 +3894,19 @@
     "lon": -72.2896,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes arrest for strangulation/suffocation, assault, threatening, and reckless endangerment.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes arrest for strangulation/suffocation, assault, threatening, and reckless endangerment.",
+        "url": "https://x.com/EROBoston/status/2134974245432074626",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Olvin Galvez-Arias",
@@ -4023,12 +4051,19 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 4,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "from Guatemala with arrests for assault w/deadly weapon, assault against police, obstructing firefighters & acc. to a crime. He will be held in ICE custody pending immigration proceedings.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "from Guatemala with arrests for assault w/deadly weapon, assault against police, obstructing firefighters & acc. to a crime. He will be held in ICE custody pending immigration proceedings.",
+        "url": "https://x.com/ERODenver/status/2134448445532348550",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Norberto Vargas-Flores",
@@ -5020,7 +5055,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 3,
     "priorRemovals": null
   },
   {
@@ -6296,7 +6331,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 3,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZxNVYDboAAXd1H?format=jpg&name=orig"
   },
@@ -6399,13 +6434,20 @@
     "lon": -122.1325,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "lo Alto, CA. He has an arrest for child cruelty. He is in ICE custody pending proceedings.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HZnpagoacAAHXJx?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HZnpagoacAAHXJx?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "lo Alto, CA. He has an arrest for child cruelty. He is in ICE custody pending proceedings.",
+        "url": "https://x.com/EROSanFrancisco/status/2133626529728835600",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Bhanu Partap Rana",
@@ -6616,7 +6658,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZr9W-CW4AAT8B1?format=jpg&name=orig"
   },
@@ -9507,7 +9549,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
@@ -11001,7 +11043,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
@@ -11642,13 +11684,20 @@
     "lon": -71.0605,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes arrest for assault and battery with a dangerous weapon.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HZfwDkUWEAAC4D7?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HZfwDkUWEAAC4D7?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes arrest for assault and battery with a dangerous weapon.",
+        "url": "https://x.com/EROBoston/status/2132436999696941488",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Angel Mendieta-Farfan",
@@ -11827,7 +11876,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": 7
   },
   {
@@ -12114,7 +12163,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZR8bSWW0AAKyWk?format=png&name=orig"
   },
@@ -13437,7 +13486,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": 2
   },
   {
@@ -16719,7 +16768,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZGIFDhWEAAxOGg?format=png&name=orig"
   },
@@ -17263,7 +17312,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HZDEQ1yWgAA81jE?format=jpg&name=orig"
   },
@@ -18081,13 +18130,20 @@
     "lon": -71.1534,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes arrest for trafficking of person for sexual servitude and prostitution.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HZA4MOIWEAEEkxd?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HZA4MOIWEAEEkxd?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes arrest for trafficking of person for sexual servitude and prostitution.",
+        "url": "https://x.com/EROBoston/status/2130264509101322729",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Javed Defreitas Ellis",
@@ -18827,7 +18883,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 4,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HY-A0OIWsAAm5p4?format=jpg&name=orig"
   },
@@ -19211,7 +19267,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HY9gN9mWAAAh9Uh?format=jpg&name=orig"
   },
@@ -19709,7 +19765,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 3,
     "priorRemovals": 2,
     "orderedRemovedDate": "2002-05-30",
     "orderedRemovedQuote": "King was issued a final order of removal on May 30, 2002 by an immigration judge.",
@@ -20035,13 +20091,20 @@
     "lon": -71.3051,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes arrest for possession with intent to distribute Class A drug-fentanyl,...",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HY7sxasX0AAsxUy?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HY7sxasX0AAsxUy?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes arrest for possession with intent to distribute Class A drug-fentanyl,...",
+        "url": "https://x.com/EROBoston/status/2129900182192157121",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Adelfo Escolano Hernandez",
@@ -22807,13 +22870,20 @@
     "lon": -71.2004,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes arrest for gross sexual assault of a minor.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HYsXLnhXgAAybnX?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HYsXLnhXgAAybnX?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes arrest for gross sexual assault of a minor.",
+        "url": "https://x.com/EROBoston/status/2128820819044262186",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Claudia Y. Salinas",
@@ -22848,7 +22918,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 5,
     "priorRemovals": 1,
     "photoSourceUrl": "https://pbs.twimg.com/media/HYitU0DWYAA_6qu?format=png&name=orig",
     "priorSources": {
@@ -26373,13 +26443,20 @@
     "lon": -73.539,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes arrest for fourth-degree sexual assault, and risk of injury to a child.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HYimsN2W0AEeBiA?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HYimsN2W0AEeBiA?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes arrest for fourth-degree sexual assault, and risk of injury to a child.",
+        "url": "https://x.com/EROBoston/status/2128134181792436609",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Jose Alfredo Diaz-Gutierrez",
@@ -27008,7 +27085,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "orderedRemovedDate": "2009",
     "orderedRemovedQuote": "Ordered removed in 2009, will remain in ICE custody until removed.",
@@ -27291,7 +27368,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HYeWqrUXcAEWCko?format=jpg&name=orig"
   },
@@ -27326,7 +27403,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HYeNMv9bMAAik8x?format=png&name=orig"
   },
@@ -27606,7 +27683,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HYdi50JXEAAJvq8?format=jpg&name=orig"
   },
@@ -35152,13 +35229,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes an arrest for felony possession of methamphetamine and cocaine.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HPdPHFfXgAEi21x?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HPdPHFfXgAEi21x?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes an arrest for felony possession of methamphetamine and cocaine.",
+        "url": "https://x.com/ERONewOrleans/status/2089353050737791022",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Martin Carias Reyes",
@@ -36465,13 +36549,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "legal re-entry, and arrests for driving under the influence of liquor.",
     "priorReleases": null,
     "priorConvictions": 2,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HPn-ksUXAAAVbBM?format=jpg&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HPn-ksUXAAAVbBM?format=jpg&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "legal re-entry, and arrests for driving under the influence of liquor.",
+        "url": "https://x.com/DHSgov/status/2087979811259941137",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Hernan Palomo Vasquez",
@@ -36502,12 +36593,19 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "r drug trafficking, arrest for DUI, and felony re-entry after removal. He remains in ICE custody pending removal.",
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "r drug trafficking, arrest for DUI, and felony re-entry after removal. He remains in ICE custody pending removal.",
+        "url": "https://x.com/EROSanFrancisco/status/2087966162122379389",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Marco Tulio Gomez-Perez",
@@ -38475,13 +38573,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes an arrest for Aggravated Sexual Battery of a victim under 13 years old.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HPDF9b5XQAAQ3qb?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HPDF9b5XQAAQ3qb?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes an arrest for Aggravated Sexual Battery of a victim under 13 years old.",
+        "url": "https://x.com/ERONewOrleans/status/2085732192370536843",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Alberto Ceja",
@@ -39499,13 +39604,20 @@
     "lon": -71.16,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes arrest for assault and battery with a dangerous weapon on a child under 14.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HO89M5eWYAAW037?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HO89M5eWYAAW037?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes arrest for assault and battery with a dangerous weapon on a child under 14.",
+        "url": "https://x.com/EROBoston/status/2084952537799565502",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Anderson Nicolas Florez Pinto",
@@ -39534,13 +39646,20 @@
     "lon": -71.2508,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes arrest for assault with a dangerous weapon (knife), and pending charges for insurance violation,...",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HO3yCvyWUAEBamB?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HO3yCvyWUAEBamB?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes arrest for assault with a dangerous weapon (knife), and pending charges for insurance violation,...",
+        "url": "https://x.com/EROBoston/status/2084588380965195821",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Felipe Alvarado Hernandez",
@@ -40145,13 +40264,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes an arrest for Felony Leaving the scene of an accident-causing death or injury Montgomery County, TN.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HOQzx4SWsAAx03_?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HOQzx4SWsAAx03_?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes an arrest for Felony Leaving the scene of an accident-causing death or injury Montgomery County, TN.",
+        "url": "https://x.com/ERONewOrleans/status/2082177770797383717",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Denis Gilberto Vallardes Alvarado",
@@ -42759,12 +42885,19 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 3,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "entries into U.S., arrests for DUI, drugs, driving w/o license, & conviction for drug possess. w/intent to sell & sentenced to 16 mo. He is in custody pending removal to Mexico.",
     "priorReleases": null,
     "priorConvictions": 1,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "entries into U.S., arrests for DUI, drugs, driving w/o license, & conviction for drug possess. w/intent to sell & sentenced to 16 mo. He is in custody pending removal to Mexico.",
+        "url": "https://x.com/EROSeattle/status/2077859360236085744",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Berta Montano-Jimenez",
@@ -43744,7 +43877,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HFGmqm8X0AA61Af?format=jpg&name=orig"
   },
@@ -46899,7 +47032,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/G-Zc9M0WYAAyXEw?format=png&name=orig"
   },
@@ -47081,7 +47214,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "orderedRemovedDate": "2025",
     "orderedRemovedQuote": "An immigration judge ordered him removed in 2025.",
@@ -48196,13 +48329,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 3,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "ES WITH A CHILD and arrests for PROPERTY DAMAGE, RECKLESS DRIVING and FAILURE TO APPEAR.",
     "priorReleases": null,
     "priorConvictions": 1,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/G80Bp23WYAAlb-O?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/G80Bp23WYAAlb-O?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "ES WITH A CHILD and arrests for PROPERTY DAMAGE, RECKLESS DRIVING and FAILURE TO APPEAR.",
+        "url": "https://x.com/ICEgov/status/2003261027459420545",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Alejandro Ojose-Asto",
@@ -48274,16 +48414,23 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes an arrest for RAPE & SODOMY.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
     "orderedRemovedDate": "1999-01-16",
     "orderedRemovedQuote": "An immigration judge ordered him removed on Jan. 16, 1999.",
     "orderedRemovedSource": "https://www.ice.gov/news/releases/operation-angels-honor-14-day-nationwide-ice-operation-honor-laken-riley-results-more",
-    "photoSourceUrl": "https://pbs.twimg.com/media/G80Bb5oXoAAv-jL?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/G80Bb5oXoAAv-jL?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes an arrest for RAPE & SODOMY.",
+        "url": "https://x.com/ICEgov/status/2003261021893591533",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Evelyn Martinez-Rodriguez",
@@ -48356,16 +48503,23 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes an arrest for ATTEMPTED MURDER.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
     "orderedRemovedDate": "2022-10-05",
     "orderedRemovedQuote": "An immigration judge ordered him removed on Oct. 5, 2022.",
     "orderedRemovedSource": "https://www.ice.gov/news/releases/operation-angels-honor-14-day-nationwide-ice-operation-honor-laken-riley-results-more",
-    "photoSourceUrl": "https://pbs.twimg.com/media/G80BLRkWEAAb3Ob?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/G80BLRkWEAAb3Ob?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes an arrest for ATTEMPTED MURDER.",
+        "url": "https://x.com/ICEgov/status/2003261013832139197",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Javier Diaz-Cabrera",
@@ -51543,13 +51697,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes an arrest for false imprisonment, endangering the welfare of a minor, and 3rd degree assault on a family or household member in Little Rock, Arkansas.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HTT3GjpXwAAG5wM?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HTT3GjpXwAAG5wM?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes an arrest for false imprisonment, endangering the welfare of a minor, and 3rd degree assault on a family or household member in Little Rock, Arkansas.",
+        "url": "https://x.com/ERONewOrleans/status/2105288301951541267",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Joan Sebastian Sepulveda Mona",
@@ -52227,13 +52388,20 @@
     "lon": -121.3697,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes an arrest for physically injuring a spouse, cohabitant, or dating partner. She has voluntarily departed the U.S.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HTE1lzYXEAA4gfy?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HTE1lzYXEAA4gfy?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes an arrest for physically injuring a spouse, cohabitant, or dating partner. She has voluntarily departed the U.S.",
+        "url": "https://x.com/EROSanFrancisco/status/2104257761450278992",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Sizhen Liu",
@@ -58936,13 +59104,20 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "rior deport. He has an arrest for DUI and conviction for possession w/intent to distribute marijuana. He was of 45 illegal aliens arrested between 8-16 & 8-22 in Albuquerque, NM.",
     "priorReleases": null,
     "priorConvictions": 1,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HRFj_T9bcAAvuOc?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HRFj_T9bcAAvuOc?format=png&name=orig",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "rior deport. He has an arrest for DUI and conviction for possession w/intent to distribute marijuana. He was of 45 illegal aliens arrested between 8-16 & 8-22 in Albuquerque, NM.",
+        "url": "https://x.com/EROElPaso/status/2094565245809553699",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Jason Chad Erasmus",
@@ -66465,7 +66640,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HYFc2iSXwAAl3A-?format=jpg&name=orig"
   },
@@ -66636,7 +66811,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HYFci5KWAAASZfI?format=jpg&name=orig"
   },
@@ -66671,7 +66846,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
@@ -68854,16 +69029,23 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 2,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "influence of liquor arrests for cocaine possession and a licensing violation, and a reinstated 2010 final order of removal from a judge with the U.S. Department of Justice’s Executive Office for Immigration Revi",
     "priorReleases": null,
     "priorConvictions": 1,
     "priorRemovals": null,
     "orderedRemovedDate": "2010",
     "orderedRemovedQuote": "...for cocaine possession and a licensing violation, and a reinstated 2010 final order of removal from a judge with the U.S.",
     "orderedRemovedSource": "https://www.ice.gov/news/releases/ice-cracks-down-criminal-illegal-aliens-indiana-arrests-115-over-several-weeks",
-    "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-11/261124indianapolis-4.png"
+    "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-11/261124indianapolis-4.png",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "influence of liquor arrests for cocaine possession and a licensing violation, and a reinstated 2010 final order of removal from a judge with the U.S. Department of Justice’s Executive Office for Immigration Revi",
+        "url": "https://www.ice.gov/news/releases/ice-cracks-down-criminal-illegal-aliens-indiana-arrests-115-over-several-weeks",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Luciano Rojas-Gonzalez",
@@ -71218,12 +71400,19 @@
     "status": "approved",
     "tags": [],
     "photoSourceUrl": "https://pbs.twimg.com/media/HXl71ekaYAALlst?format=png&name=orig",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "istory includes and arrest for forgery. He has a final order of removal and will remain in ICE custody pending removal.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "istory includes and arrest for forgery. He has a final order of removal and will remain in ICE custody pending removal.",
+        "url": "https://x.com/EROSanFrancisco/status/2124929724287758842",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Hector Alejandro Mujica-Hernandez",
@@ -75704,7 +75893,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
@@ -75843,7 +76032,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 5,
     "priorRemovals": null
   },
   {
@@ -76607,12 +76796,19 @@
     "status": "approved",
     "tags": [],
     "photoSourceUrl": "https://pbs.twimg.com/media/HW8tQ-cWQAAZyKf?format=png&name=orig",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes an arrest for rape in Little Rock, Arkansas.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes an arrest for rape in Little Rock, Arkansas.",
+        "url": "https://x.com/ERONewOrleans/status/2123425060232802759",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Josue Jain Sanchez Ponce",
@@ -76642,12 +76838,19 @@
     "status": "approved",
     "tags": [],
     "photoSourceUrl": "https://pbs.twimg.com/media/HXfcfynXAAAMNJs?format=png&name=orig",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes arrest for fourth-degree sexual assault and disorderly conduct.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes arrest for fourth-degree sexual assault and disorderly conduct.",
+        "url": "https://x.com/EROBoston/status/2123408227178369181",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Daniel Enrrique Martinez Espana",
@@ -77487,7 +77690,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
@@ -78366,12 +78569,19 @@
     "status": "approved",
     "tags": [],
     "photoSourceUrl": "https://pbs.twimg.com/media/HXZ9KlvXMAAFQx6?format=png&name=orig",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes arrest for second-degree assault-serious physical injury, second-degree breach of peace-assault/strike,...",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes arrest for second-degree assault-serious physical injury, second-degree breach of peace-assault/strike,...",
+        "url": "https://x.com/EROBoston/status/2123022147148996790",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Magdany Joel Mejia-Perez",
@@ -81070,12 +81280,19 @@
     "status": "approved",
     "tags": [],
     "photoSourceUrl": "https://pbs.twimg.com/media/HXUvkGdWcAA9chn?format=png&name=orig",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes arrest for second-degree assault with a motor vehicle,...",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes arrest for second-degree assault with a motor vehicle,...",
+        "url": "https://x.com/EROBoston/status/2122655300050424017",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Arnulfo Palacois Gomez",
@@ -83495,7 +83712,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
@@ -84434,12 +84651,19 @@
     "status": "approved",
     "tags": [],
     "photoSourceUrl": "https://pbs.twimg.com/media/HWdf7ywbQAAb5O8?format=png&name=orig",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "ancisco, CA. He has an arrest for concealed weapon in vehicle. He is in ICE custody pending immigration proceedings.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "ancisco, CA. He has an arrest for concealed weapon in vehicle. He is in ICE custody pending immigration proceedings.",
+        "url": "https://x.com/EROSanFrancisco/status/2120945722547945602",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Leonel A. Umana-Gonzalez",
@@ -85817,7 +86041,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
@@ -86723,12 +86947,19 @@
     "status": "approved",
     "tags": [],
     "photoSourceUrl": "https://pbs.twimg.com/media/HWx4BDwXUAAZ-nJ?format=png&name=orig",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "nal record includes arrest for robbery, burglary, inflicting corporal injury on a spouse and assault with a deadly weapon. His is in ICE custody pending removal.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "nal record includes arrest for robbery, burglary, inflicting corporal injury on a spouse and assault with a deadly weapon. His is in ICE custody pending removal.",
+        "url": "https://x.com/EROLosAngeles/status/2120201558818480486",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Gustavo Rodriguez-Callado",
@@ -87012,12 +87243,19 @@
       "Gang"
     ],
     "photoSourceUrl": "https://pbs.twimg.com/media/HWwsCiLXQAIVLcD?format=png&name=orig",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes arrest for third-degree assault of a pregnant person,...",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes arrest for third-degree assault of a pregnant person,...",
+        "url": "https://x.com/EROBoston/status/2120118452052799612",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Sobirjon Sobirov Khusen Ugli",
@@ -87900,7 +88138,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null
   },
   {
@@ -88500,12 +88738,19 @@
     "lon": -71.0052,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes arrest for two counts of indecent assault and battery on a child under 14,...",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes arrest for two counts of indecent assault and battery on a child under 14,...",
+        "url": "https://x.com/EROBoston/status/2119754740708118576",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Jose Ibarra-Herra",
@@ -90140,7 +90385,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "orderedRemovedDate": "2006",
     "orderedRemovedQuote": "An immigration judge ordered him removed in 2006.",
@@ -90472,12 +90717,19 @@
     "status": "approved",
     "tags": [],
     "photoSourceUrl": "https://pbs.twimg.com/media/HWcFE--XQAE3gLf?format=png&name=orig",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes arrest for three counts of sexual assault-rape.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes arrest for three counts of sexual assault-rape.",
+        "url": "https://x.com/EROBoston/status/2118667930607161473",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Antonio Flores Cuevas",
@@ -92879,7 +93131,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null
   },
   {
@@ -95353,7 +95605,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null
   },
   {
@@ -95461,7 +95713,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 4,
     "priorRemovals": null
   },
   {
@@ -95496,7 +95748,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null
   },
   {
@@ -95531,7 +95783,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
@@ -95566,7 +95818,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null
   },
   {
@@ -95600,7 +95852,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null
   },
   {
@@ -95634,7 +95886,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
@@ -95704,7 +95956,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 3,
     "priorRemovals": null
   },
   {
@@ -96166,7 +96418,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 4,
     "priorRemovals": null
   },
   {
@@ -99493,12 +99745,19 @@
     "status": "approved",
     "tags": [],
     "photoSourceUrl": "https://pbs.twimg.com/media/HWEYEVNa0AAd67H?format=png&name=orig",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes an arrest for transport/sell drugs. He has been deported three times previously. He is in ICE custody pending removal from the U.S.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": 3
+    "priorRemovals": 3,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes an arrest for transport/sell drugs. He has been deported three times previously. He is in ICE custody pending removal from the U.S.",
+        "url": "https://x.com/EROSanFrancisco/status/2116999973615149270",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Jair Fernandes De Oliveira Junior",
@@ -110051,7 +110310,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
@@ -110340,12 +110599,19 @@
     "status": "approved",
     "photoSourceUrl": "https://pbs.twimg.com/media/HVWDoEQXUAE28qB?format=png&name=orig",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "n Francisco. He has an arrest for child endangerment and felony assault with a firearm on person. He is in ICE custody pending immigration proceedings.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "n Francisco. He has an arrest for child endangerment and felony assault with a firearm on person. He is in ICE custody pending immigration proceedings.",
+        "url": "https://x.com/EROSanFrancisco/status/2114767009733120462",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Luis Alfonso Romero-Guijada",
@@ -110653,12 +110919,19 @@
     "photoSourceUrl": "https://pbs.twimg.com/media/HVjMZeMXIAAXz9v?format=png&name=orig",
     "tags": [],
     "enteredSource": "22, ICE Boston arrested Evince Jean Baptiste, a criminal illegal alien and former TPS recipient from Haiti, during targeted operations in Marlborough, Mass.",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes arrest for assault and battery on a family/household member.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes arrest for assault and battery on a family/household member.",
+        "url": "https://x.com/EROBoston/status/2114665418547753456",
+        "kind": "official"
+      }
+    },
     "entryMethod": "TPS",
     "entrySourceUrl": "https://x.com/EROBoston/status/2114665418547753456",
     "entrySourceType": "official",
@@ -114106,12 +114379,19 @@
     "status": "approved",
     "photoSourceUrl": "https://pbs.twimg.com/media/HVGZ3BmW4AAdzJr.png",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes an arrest for DUI, using false citizenship documents and driving without a license. He is in ICE custody and requested and was granted voluntary return.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes an arrest for DUI, using false citizenship documents and driving without a license. He is in ICE custody and requested and was granted voluntary return.",
+        "url": "https://x.com/EROSanFrancisco/status/2113319974555320594",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Jose Esteban Nunez-Ortega",
@@ -114484,14 +114764,21 @@
     "status": "approved",
     "aka": "Sidney Pino-Becque",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "ure or cruelty, and an arrest for battery.",
     "priorReleases": null,
     "priorConvictions": 3,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HVQQvTpWgAEzpct.png",
-    "photoPostUrl": "https://x.com/DHSgov/status/2113332824342200829"
+    "photoPostUrl": "https://x.com/DHSgov/status/2113332824342200829",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "ure or cruelty, and an arrest for battery.",
+        "url": "https://www.dailysignal.com/2026/10/22/exclusive-meet-the-worst-criminal-aliens-arrested-in-iowa-ahead-of-trumps-midterm-rally/",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Alejandro Martinez Martinez",
@@ -116661,12 +116948,19 @@
     "status": "approved",
     "photoSourceUrl": "https://pbs.twimg.com/media/HVJgHknXcAArjKi.png",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes arrest for assault and battery on a family/household member.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes arrest for assault and battery on a family/household member.",
+        "url": "https://x.com/EROBoston/status/2112857587964125437",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Carlos Ayon-Cisneros",
@@ -127012,12 +127306,19 @@
     "status": "approved",
     "photoSourceUrl": "https://pbs.twimg.com/media/HUsh0c1bwAEirws.png",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "from Mexico. He has an arrest for DUI. He will remain in ICE custody pending immigration proceedings.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "from Mexico. He has an arrest for DUI. He will remain in ICE custody pending immigration proceedings.",
+        "url": "https://x.com/ERODenver/status/2110868330563199304",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Javier Marrero-Pando",
@@ -128741,7 +129042,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 1,
     "priorRemovals": null
   },
   {
@@ -133774,14 +134075,21 @@
     "tags": [
       "Gang"
     ],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "story that includes an arrest for assault.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
     "photoSourceUrl": "https://pbs.twimg.com/media/HV0gmTzWoAAKvYF.png",
-    "photoPostUrl": "https://x.com/ICEgov/status/2115885863469265070"
+    "photoPostUrl": "https://x.com/ICEgov/status/2115885863469265070",
+    "priorSources": {
+      "priorArrests": {
+        "quote": "story that includes an arrest for assault.",
+        "url": "https://www.dhs.gov/news/2026/10/09/dhs-debunks-new-york-sanctuary-politicians-lies-about-ice-shooting-illegal-alien",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Gerardo Miguel-Mora",
@@ -134444,12 +134752,19 @@
     "status": "approved",
     "photoSourceUrl": "https://pbs.twimg.com/media/HUGehZsWcAAU-Lo.jpg",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes arrest for assault and battery on a family/household member.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes arrest for assault and battery on a family/household member.",
+        "url": "https://x.com/EROBoston/status/2108517077191721359",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Silvia Delgado Phelps",
@@ -135547,12 +135862,19 @@
     "status": "approved",
     "photoSourceUrl": "https://pbs.twimg.com/media/HUBW2w_X0AAFgjS.png",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes arrest for assault and battery on a family/household member.",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes arrest for assault and battery on a family/household member.",
+        "url": "https://x.com/EROBoston/status/2107780192295125447",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Damil Emilia Mercedes-Silven",
@@ -136193,12 +136515,19 @@
     "lon": -71.1637,
     "status": "approved",
     "tags": [],
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes arrest for rape of a child with force, three counts of rape of a child 10-year age difference,...",
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "al history includes arrest for rape of a child with force, three counts of rape of a child 10-year age difference,...",
+        "url": "https://x.com/EROBoston/status/2107417033252262121",
+        "kind": "official"
+      }
+    }
   },
   {
     "name": "Jose Omar Sanchez Castro",
@@ -136738,15 +137067,20 @@
     "photoSourceUrl": "https://pbs.twimg.com/media/HTsxfVpWEAAohQR.jpg",
     "tags": [],
     "enteredSource": "1, ICE Boston arrested Sandra Alvarez De Barron, a previously removed criminal illegal alien from Mexico, during targeted operations in Manchester, New Hampshire.",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "al history includes arrest for domestic assault.",
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": 1,
     "priorSources": {
       "priorRemovals": {
         "quote": "On Oct. 1, ICE Boston arrested Sandra Alvarez De Barron, a previously removed criminal illegal alien from Mexico, during targeted operations in Manchester, New Hampshire.",
+        "url": "https://x.com/EROBoston/status/2106331946078867944",
+        "kind": "official"
+      },
+      "priorArrests": {
+        "quote": "al history includes arrest for domestic assault.",
         "url": "https://x.com/EROBoston/status/2106331946078867944",
         "kind": "official"
       }
@@ -136864,12 +137198,19 @@
     "photoSourceUrl": "https://pbs.twimg.com/media/HTF0hEtWkAAGd4s.png",
     "tags": [],
     "enteredSource": "Convicted: ICE San Francisco arrested criminal alien Honorio Galvez-Castillo, 25, of Mexico, in Jamestown, CA.",
-    "priorArrests": null,
+    "priorArrests": 1,
     "priorArrestsPlus": false,
-    "priorArrestsQuote": null,
+    "priorArrestsQuote": "llegal reentry, and an arrest for DUI. He has been deported from the United States.",
     "priorReleases": null,
     "priorConvictions": 2,
     "priorRemovals": null,
+    "priorSources": {
+      "priorArrests": {
+        "quote": "llegal reentry, and an arrest for DUI. He has been deported from the United States.",
+        "url": "https://x.com/EROSanFrancisco/status/2106066932948770880",
+        "kind": "official"
+      }
+    },
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://x.com/EROSanFrancisco/status/2106066932948770880",
     "entrySourceType": "official",
@@ -139966,7 +140307,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 2,
     "priorRemovals": null,
     "entryMethod": "LPR",
     "entrySourceUrl": "https://www.justice.gov/usao-ndtx/pr/federal-jury-finds-indian-national-guilty-unlawfully-voting-2024-presidential-election",
