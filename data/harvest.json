@@ -82813,7 +82813,7 @@
     "priorArrestsPlus": false,
     "priorArrestsQuote": "...son. Torres-Vasquez had previously been arrested FOUR TIMES for driving under the influence, being ...",
     "priorReleases": null,
-    "priorConvictions": null,
+    "priorConvictions": 3,
     "priorRemovals": null,
     "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-11/Illinois.png",
     "orderedRemovedDate": "2010-11-11",
@@ -99189,7 +99189,10 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "orderedRemovedDate": "1982",
+    "orderedRemovedQuote": "In '81 was convicted of criminal sexual conduct and ordered removed in '82.",
+    "orderedRemovedSource": "https://x.com/EROSeattle/status/2116273944877531168"
   },
   {
     "name": "Roy Jhancarlo Cortez",
@@ -134810,7 +134813,10 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "orderedRemovedDate": "1995",
+    "orderedRemovedQuote": "Serial offender Salvador Javiquer Sotolongo has a 1995 final removal order",
+    "orderedRemovedSource": "https://x.com/ICEgov/status/2110718652127285708"
   },
   {
     "name": "Fausto Omana-Briseno",
