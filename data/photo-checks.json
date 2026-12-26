@@ -29552,5 +29552,578 @@
     "name": "Oscar Manuel Castanos Garcia",
     "result": "none",
     "why": "multi-person release: no image names this person"
+  },
+  "x.com/erosanfrancisco/status/2134351557130875154": {
+    "checkedAt": "2026-12-26T17:19:19.647Z",
+    "name": "Juan Magano-Torres",
+    "result": "photo",
+    "file": "x-2134351557130875154-juan-magano-torres.jpg",
+    "image": "https://pbs.twimg.com/media/HZnuKDsb0AAkKTI?format=png&name=orig",
+    "bytes": 6399,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/erolosangeles/status/2134378236469772605": {
+    "checkedAt": "2026-12-26T17:19:20.359Z",
+    "name": "Ramiro Paniagua-Penaloza",
+    "result": "photo",
+    "file": "x-2134378236469772605-ramiro-paniagua-penaloza.jpg",
+    "image": "https://pbs.twimg.com/media/HZ1g6ehXwAANKft?format=png&name=orig",
+    "bytes": 11613,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/eroseattle/status/2134408433906409665": {
+    "checkedAt": "2026-12-26T17:19:20.624Z",
+    "name": "Norberto Vargas-Flores",
+    "result": "none",
+    "why": "graphic card (Seattle WORST OF THE WORST / ARRESTED card)"
+  },
+  "x.com/erodenver/status/2134448445532348550": {
+    "checkedAt": "2026-12-26T17:19:21.028Z",
+    "name": "Milton Bate-Lopez",
+    "result": "photo",
+    "file": "x-2134448445532348550-milton-bate-lopez.jpg",
+    "image": "https://pbs.twimg.com/media/HZ1uiOsXoAAV_CI?format=png&name=orig",
+    "bytes": 8145,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/erosanfrancisco/status/2134714196717879473": {
+    "checkedAt": "2026-12-26T17:19:21.453Z",
+    "name": "Juan Jose Curiel",
+    "result": "photo",
+    "file": "x-2134714196717879473-juan-jose-curiel.jpg",
+    "image": "https://pbs.twimg.com/media/HZnpxPsa4AASRbc?format=png&name=orig",
+    "bytes": 6504,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/eroseattle/status/2134770828172529897": {
+    "checkedAt": "2026-12-26T17:19:21.724Z",
+    "name": "Martin Rivera-Reyes",
+    "result": "none",
+    "why": "graphic card (Seattle WORST OF THE WORST / ARRESTED card)"
+  },
+  "x.com/erodenver/status/2134810833490178126": {
+    "checkedAt": "2026-12-26T17:19:22.222Z",
+    "name": "Olvin Galvez-Arias",
+    "result": "photo",
+    "file": "x-2134810833490178126-olvin-galvez-arias.jpg",
+    "image": "https://pbs.twimg.com/media/HZ1uoavWwAE1gNS?format=png&name=orig",
+    "bytes": 9710,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/eroboston/status/2134974245432074626": {
+    "checkedAt": "2026-12-26T17:19:22.654Z",
+    "name": "Dhanyel Guilherme Medeiros Silva",
+    "result": "photo",
+    "file": "x-2134974245432074626-dhanyel-guilherme-medeiros-silva.jpg",
+    "image": "https://pbs.twimg.com/media/HaDzraDXEAAV_jS?format=png&name=orig",
+    "bytes": 7359,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/erosanfrancisco/status/2135076584608698541": {
+    "checkedAt": "2026-12-26T17:19:23.736Z",
+    "name": "Leidy Mariana Ossa Villamizar",
+    "result": "photo",
+    "file": "x-2135076584608698541-leidy-mariana-ossa-villamizar.jpg",
+    "image": "https://pbs.twimg.com/media/HZ2hzmyboAA6yiK?format=png&name=orig",
+    "bytes": 8280,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/erolosangeles/status/2135085620641038621": {
+    "checkedAt": "2026-12-26T17:19:24.320Z",
+    "name": "Jose Luis Hernandez-Orzona",
+    "result": "photo",
+    "file": "x-2135085620641038621-jose-luis-hernandez-orzona.jpg",
+    "image": "https://pbs.twimg.com/media/HaFY9WtXIAA4buJ?format=png&name=orig",
+    "bytes": 14445,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135109785062375854": {
+    "checkedAt": "2026-12-26T17:19:24.767Z",
+    "name": "Tobias Abundez Villalobos",
+    "result": "photo",
+    "file": "x-2135109785062375854-tobias-abundez-villalobos.jpg",
+    "image": "https://pbs.twimg.com/media/HaFtm0Ya4AAv-F-?format=jpg&name=orig",
+    "bytes": 28523,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135109789067923690": {
+    "checkedAt": "2026-12-26T17:19:25.187Z",
+    "name": "Amine Cherif Iskandar Koussaye",
+    "result": "photo",
+    "file": "x-2135109789067923690-amine-cherif-iskandar-koussaye.jpg",
+    "image": "https://pbs.twimg.com/media/HaFtssiaAAA1G-o?format=jpg&name=orig",
+    "bytes": 3763,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135109790896738571": {
+    "checkedAt": "2026-12-26T17:19:25.703Z",
+    "name": "Adolfo Ortiz-Ortiz",
+    "result": "photo",
+    "file": "x-2135109790896738571-adolfo-ortiz-ortiz.jpg",
+    "image": "https://pbs.twimg.com/media/HaFtvY4bMAAwSDi?format=jpg&name=orig",
+    "bytes": 11552,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135109792821833728": {
+    "checkedAt": "2026-12-26T17:19:26.180Z",
+    "name": "Eugeniu Grigoriev",
+    "result": "photo",
+    "file": "x-2135109792821833728-eugeniu-grigoriev.jpg",
+    "image": "https://pbs.twimg.com/media/HaFtyABagAAl71M?format=jpg&name=orig",
+    "bytes": 36592,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135109796663894108": {
+    "checkedAt": "2026-12-26T17:19:26.813Z",
+    "name": "Lazaro Mondragon-Suarez",
+    "result": "photo",
+    "file": "x-2135109796663894108-lazaro-mondragon-suarez.jpg",
+    "image": "https://pbs.twimg.com/media/HaFt3CKbkAADluX?format=jpg&name=orig",
+    "bytes": 14154,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135109798505197959": {
+    "checkedAt": "2026-12-26T17:19:27.273Z",
+    "name": "Will Emilio Vasquez-Vasquez",
+    "result": "photo",
+    "file": "x-2135109798505197959-will-emilio-vasquez-vasquez.jpg",
+    "image": "https://pbs.twimg.com/media/HaFt5rBbAAAZN1x?format=jpg&name=orig",
+    "bytes": 15399,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135109800312910164": {
+    "checkedAt": "2026-12-26T17:19:27.704Z",
+    "name": "Rafael Mondragon Loza",
+    "result": "photo",
+    "file": "x-2135109800312910164-rafael-mondragon-loza.jpg",
+    "image": "https://pbs.twimg.com/media/HaFuJnDaoAAlSrD?format=png&name=orig",
+    "bytes": 16152,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/erolosangeles/status/2135131194412933358": {
+    "checkedAt": "2026-12-26T17:19:28.408Z",
+    "name": "Juan Antonio Garcia-Osequeda",
+    "result": "photo",
+    "file": "x-2135131194412933358-juan-antonio-garcia-osequeda.jpg",
+    "image": "https://pbs.twimg.com/media/HaFZfPVXIAA7p4n?format=png&name=orig",
+    "bytes": 13099,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/eroseattle/status/2135133221197340715": {
+    "checkedAt": "2026-12-26T17:19:28.692Z",
+    "name": "Doboul Deng",
+    "result": "none",
+    "why": "graphic card (Seattle WORST OF THE WORST / ARRESTED card)"
+  },
+  "x.com/erodenver/status/2135173221448339514": {
+    "checkedAt": "2026-12-26T17:19:29.104Z",
+    "name": "Norlan Raudales-Aleman",
+    "result": "photo",
+    "file": "x-2135173221448339514-norlan-raudales-aleman.jpg",
+    "image": "https://pbs.twimg.com/media/HZ1uulRXAAAPdSk?format=png&name=orig",
+    "bytes": 9594,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/erolosangeles/status/2135237897385320525": {
+    "checkedAt": "2026-12-26T17:19:29.639Z",
+    "name": "Iurii Medvedev",
+    "result": "photo",
+    "file": "x-2135237897385320525-iurii-medvedev.jpg",
+    "image": "https://pbs.twimg.com/media/HaFaH8-XgAErSDF?format=jpg&name=orig",
+    "bytes": 85349,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/eroboston/status/2135335343851253943": {
+    "checkedAt": "2026-12-26T17:19:30.210Z",
+    "name": "Wilfredo Manuel Baez Guerrero",
+    "result": "photo",
+    "file": "x-2135335343851253943-wilfredo-manuel-baez-guerrero.jpg",
+    "image": "https://pbs.twimg.com/media/HaI7-4cXkAA22Av?format=png&name=orig",
+    "bytes": 7397,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/erosanfrancisco/status/2135438972859854998": {
+    "checkedAt": "2026-12-26T17:19:31.134Z",
+    "name": "Victor Garcia-Garcia",
+    "result": "photo",
+    "file": "x-2135438972859854998-victor-garcia-garcia.jpg",
+    "image": "https://pbs.twimg.com/media/HZ2h-Oza4AAEGiT?format=png&name=orig",
+    "bytes": 7466,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/erosaltlakecity/status/2135459608340889929": {
+    "checkedAt": "2026-12-26T17:19:31.430Z",
+    "name": "Edwin Doblado-Navarro",
+    "result": "none",
+    "why": "arrest scene with several people; officer's face visible at right"
+  },
+  "x.com/icegov/status/2135498645999112333": {
+    "checkedAt": "2026-12-26T17:19:31.816Z",
+    "name": "Elder Antonio Lopez Fletes",
+    "result": "photo",
+    "file": "x-2135498645999112333-elder-antonio-lopez-fletes.jpg",
+    "image": "https://pbs.twimg.com/media/HaLICM3bsAA96UO?format=jpg&name=orig",
+    "bytes": 9580,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135498648389882040": {
+    "checkedAt": "2026-12-26T17:19:32.230Z",
+    "name": "Brayan Adolfo Mendez-Soto",
+    "result": "photo",
+    "file": "x-2135498648389882040-brayan-adolfo-mendez-soto.jpg",
+    "image": "https://pbs.twimg.com/media/HaLIFt2bsAA78ZI?format=jpg&name=orig",
+    "bytes": 12441,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135498650688295390": {
+    "checkedAt": "2026-12-26T17:19:32.743Z",
+    "name": "Josue Miseal Bernal Martinez",
+    "result": "photo",
+    "file": "x-2135498650688295390-josue-miseal-bernal-martinez.jpg",
+    "image": "https://pbs.twimg.com/media/HaLIJi8bgAA4v3b?format=jpg&name=orig",
+    "bytes": 8695,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135498652881961168": {
+    "checkedAt": "2026-12-26T17:19:33.225Z",
+    "name": "Mario Alexander Vallecillo Ruiz",
+    "result": "photo",
+    "file": "x-2135498652881961168-mario-alexander-vallecillo-ruiz.jpg",
+    "image": "https://pbs.twimg.com/media/HaLILFDaYAAcE4A?format=jpg&name=orig",
+    "bytes": 8583,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135498657587933215": {
+    "checkedAt": "2026-12-26T17:19:33.870Z",
+    "name": "Ovidio Bautista-Reyes",
+    "result": "photo",
+    "file": "x-2135498657587933215-ovidio-bautista-reyes.jpg",
+    "image": "https://pbs.twimg.com/media/HaLQpR4bsAAH0n4?format=jpg&name=orig",
+    "bytes": 12636,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135498659722862814": {
+    "checkedAt": "2026-12-26T17:19:34.318Z",
+    "name": "Jesus Alonso Franco-Pena",
+    "result": "photo",
+    "file": "x-2135498659722862814-jesus-alonso-franco-pena.jpg",
+    "image": "https://pbs.twimg.com/media/HaLITwIaIAAZfnh?format=jpg&name=orig",
+    "bytes": 13114,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135498662797254978": {
+    "checkedAt": "2026-12-26T17:19:34.742Z",
+    "name": "Noel Antonio Zeron",
+    "result": "photo",
+    "file": "x-2135498662797254978-noel-antonio-zeron.jpg",
+    "image": "https://pbs.twimg.com/media/HaLQrQDbwAAxnHg?format=jpg&name=orig",
+    "bytes": 7300,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135498664844083506": {
+    "checkedAt": "2026-12-26T17:19:35.235Z",
+    "name": "Jose Gerardo Pena-Carvajal",
+    "result": "photo",
+    "file": "x-2135498664844083506-jose-gerardo-pena-carvajal.jpg",
+    "image": "https://pbs.twimg.com/media/HaLIYPoa0AA2XaP?format=jpg&name=orig",
+    "bytes": 11552,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135498667209699761": {
+    "checkedAt": "2026-12-26T17:19:35.689Z",
+    "name": "Ibis Preciado-Rivera",
+    "result": "photo",
+    "file": "x-2135498667209699761-ibis-preciado-rivera.jpg",
+    "image": "https://pbs.twimg.com/media/HaLQZsFbEAArBaA?format=jpg&name=orig",
+    "bytes": 12647,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135498669608902839": {
+    "checkedAt": "2026-12-26T17:19:36.232Z",
+    "name": "Artemio Gonzalez",
+    "result": "photo",
+    "file": "x-2135498669608902839-artemio-gonzalez.jpg",
+    "image": "https://pbs.twimg.com/media/HaLQckmbcAEAtvS?format=jpg&name=orig",
+    "bytes": 12719,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135498674046390447": {
+    "checkedAt": "2026-12-26T17:19:36.671Z",
+    "name": "Jesus Castaneda-Mendoza",
+    "result": "photo",
+    "file": "x-2135498674046390447-jesus-castaneda-mendoza.jpg",
+    "image": "https://pbs.twimg.com/media/HaLQhi0aIAAebcH?format=jpg&name=orig",
+    "bytes": 8044,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/eronewyork/status/2135520762601558379": {
+    "checkedAt": "2026-12-26T17:19:37.093Z",
+    "name": "Patrick Yassir Rojas Poma",
+    "result": "photo",
+    "file": "x-2135520762601558379-patrick-yassir-rojas-poma.jpg",
+    "image": "https://pbs.twimg.com/media/HaLkE4_WIAA4jyC?format=png&name=orig",
+    "bytes": 11387,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/erolosangeles/status/2135567569792995649": {
+    "checkedAt": "2026-12-26T17:19:38.256Z",
+    "name": "Carmen Brenda Hernandez-Lopez",
+    "result": "photo",
+    "file": "x-2135567569792995649-carmen-brenda-hernandez-lopez.jpg",
+    "image": "https://pbs.twimg.com/media/HaLYdc5WoAAy2lX?format=png&name=orig",
+    "bytes": 15971,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/eroboston/status/2135697135521919043": {
+    "checkedAt": "2026-12-26T17:19:38.697Z",
+    "name": "Junior Antonio Lozano Herrera",
+    "result": "photo",
+    "file": "x-2135697135521919043-junior-antonio-lozano-herrera.jpg",
+    "image": "https://pbs.twimg.com/media/HaOFMbBXYAAGyVG?format=png&name=orig",
+    "bytes": 6181,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/erolosangeles/status/2135752303445791168": {
+    "checkedAt": "2026-12-26T17:19:39.146Z",
+    "name": "Orbin Wadi Barnica",
+    "result": "photo",
+    "file": "x-2135752303445791168-orbin-wadi-barnica.jpg",
+    "image": "https://pbs.twimg.com/media/HaLZCShXMAA64u2?format=png&name=orig",
+    "bytes": 13362,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/eroneworleans/status/2135755378864381954": {
+    "checkedAt": "2026-12-26T17:19:39.875Z",
+    "name": "Eber Guillermo Perez Lopez",
+    "result": "photo",
+    "file": "x-2135755378864381954-eber-guillermo-perez-lopez.jpg",
+    "image": "https://pbs.twimg.com/media/HaO6ClGWkAAhbUi?format=png&name=orig",
+    "bytes": 9722,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/erowashington/status/2135765149025960047": {
+    "checkedAt": "2026-12-26T17:19:40.153Z",
+    "name": "Wilson Pacheco-Flores",
+    "result": "none",
+    "why": "graphic card (name, crimes and arrest location text panel)"
+  },
+  "x.com/erolosangeles/status/2135782491218649415": {
+    "checkedAt": "2026-12-26T17:19:40.576Z",
+    "name": "Santtys Jose Silva-Alvarez",
+    "result": "photo",
+    "file": "x-2135782491218649415-santtys-jose-silva-alvarez.jpg",
+    "image": "https://pbs.twimg.com/media/HaLZYk9WUAACN1P?format=png&name=orig",
+    "bytes": 12927,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/dhsgov/status/2135785872540803418": {
+    "checkedAt": "2026-12-26T17:19:40.976Z",
+    "name": "Felix Emilio Carrillo-Fuentes",
+    "result": "photo",
+    "file": "x-2135785872540803418-felix-emilio-carrillo-fuentes.jpg",
+    "image": "https://pbs.twimg.com/media/HaPV7nGXsAAh6Qa?format=jpg&name=orig",
+    "bytes": 10535,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/dhsgov/status/2135785879314518337": {
+    "checkedAt": "2026-12-26T17:19:41.376Z",
+    "name": "Brian Pizarro-Gill",
+    "result": "photo",
+    "file": "x-2135785879314518337-brian-pizarro-gill.jpg",
+    "image": "https://pbs.twimg.com/media/HaPV8AxXUAAS5aC?format=jpg&name=orig",
+    "bytes": 12371,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/dhsgov/status/2135785887493767506": {
+    "checkedAt": "2026-12-26T17:19:41.836Z",
+    "name": "Martin Larios-Ramos",
+    "result": "photo",
+    "file": "x-2135785887493767506-martin-larios-ramos.jpg",
+    "image": "https://pbs.twimg.com/media/HaPV8bvWcAADF6k?format=jpg&name=orig",
+    "bytes": 11708,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/dhsgov/status/2135785896914108920": {
+    "checkedAt": "2026-12-26T17:19:42.278Z",
+    "name": "Edgar Gomez-Roblero",
+    "result": "photo",
+    "file": "x-2135785896914108920-edgar-gomez-roblero.jpg",
+    "image": "https://pbs.twimg.com/media/HaPV9APWAAAHF8n?format=jpg&name=orig",
+    "bytes": 13646,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/dhsgov/status/2135785905155678544": {
+    "checkedAt": "2026-12-26T17:19:43.352Z",
+    "name": "Simon Montoya-Osorio",
+    "result": "photo",
+    "file": "x-2135785905155678544-simon-montoya-osorio.jpg",
+    "image": "https://pbs.twimg.com/media/HaPV9dlXcAAjpUz?format=jpg&name=orig",
+    "bytes": 14987,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/erosanfrancisco/status/2135801360750690407": {
+    "checkedAt": "2026-12-26T17:19:43.788Z",
+    "name": "Romualdo Canseco-Macoco",
+    "result": "photo",
+    "file": "x-2135801360750690407-romualdo-canseco-macoco.jpg",
+    "image": "https://pbs.twimg.com/media/HZ2iJAfaUAAYJiL?format=png&name=orig",
+    "bytes": 7941,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135855685741265323": {
+    "checkedAt": "2026-12-26T17:19:44.229Z",
+    "name": "Julian Velasquez Arellano",
+    "result": "photo",
+    "file": "x-2135855685741265323-julian-velasquez-arellano.jpg",
+    "image": "https://pbs.twimg.com/media/HaQTFRlbwAERz8S?format=jpg&name=orig",
+    "bytes": 14574,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135855687657980284": {
+    "checkedAt": "2026-12-26T17:19:45.279Z",
+    "name": "Edward Alesander Duran",
+    "result": "photo",
+    "file": "x-2135855687657980284-edward-alesander-duran.jpg",
+    "image": "https://pbs.twimg.com/media/HaQTJIXaYAAW35-?format=jpg&name=orig",
+    "bytes": 11026,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135855689738428672": {
+    "checkedAt": "2026-12-26T17:19:45.690Z",
+    "name": "Wendy Melissa Ramirez Dominguez",
+    "result": "photo",
+    "file": "x-2135855689738428672-wendy-melissa-ramirez-dominguez.jpg",
+    "image": "https://pbs.twimg.com/media/HaQTLD9bEAAswBC?format=jpg&name=orig",
+    "bytes": 22666,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135855693651738862": {
+    "checkedAt": "2026-12-26T17:19:46.126Z",
+    "name": "Ernesto Robles-Gallegos",
+    "result": "photo",
+    "file": "x-2135855693651738862-ernesto-robles-gallegos.jpg",
+    "image": "https://pbs.twimg.com/media/HaQTPdgbsAArawE?format=jpg&name=orig",
+    "bytes": 9879,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135855695614632293": {
+    "checkedAt": "2026-12-26T17:19:46.597Z",
+    "name": "Arturo Hernandez-Lopez",
+    "result": "photo",
+    "file": "x-2135855695614632293-arturo-hernandez-lopez.jpg",
+    "image": "https://pbs.twimg.com/media/HaQTRcoaMAABOvX?format=jpg&name=orig",
+    "bytes": 10182,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135855697560793185": {
+    "checkedAt": "2026-12-26T17:19:47.036Z",
+    "name": "Jose Alfredo Rojas Melendez",
+    "result": "photo",
+    "file": "x-2135855697560793185-jose-alfredo-rojas-melendez.jpg",
+    "image": "https://pbs.twimg.com/media/HaQTTi9bQAAnskX?format=jpg&name=orig",
+    "bytes": 11764,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135855699246903380": {
+    "checkedAt": "2026-12-26T17:19:47.493Z",
+    "name": "Jesus Baltazar Villegas Avila",
+    "result": "photo",
+    "file": "x-2135855699246903380-jesus-baltazar-villegas-avila.jpg",
+    "image": "https://pbs.twimg.com/media/HaQTVPybUAAu9ih?format=jpg&name=orig",
+    "bytes": 30215,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135855701163721064": {
+    "checkedAt": "2026-12-26T17:19:47.988Z",
+    "name": "Bernal De La Cruz-Garcia",
+    "result": "photo",
+    "file": "x-2135855701163721064-bernal-de-la-cruz-garcia.jpg",
+    "image": "https://pbs.twimg.com/media/HaQTXFiboAAKCRZ?format=jpg&name=orig",
+    "bytes": 13202,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135855703168557265": {
+    "checkedAt": "2026-12-26T17:19:48.417Z",
+    "name": "Ray Martinez Francisco",
+    "result": "photo",
+    "file": "x-2135855703168557265-ray-martinez-francisco.jpg",
+    "image": "https://pbs.twimg.com/media/HaQTZ80a0AAcv66?format=jpg&name=orig",
+    "bytes": 11882,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135855705475440654": {
+    "checkedAt": "2026-12-26T17:19:48.837Z",
+    "name": "Jose Ezequiel Martinez-Guevara",
+    "result": "photo",
+    "file": "x-2135855705475440654-jose-ezequiel-martinez-guevara.jpg",
+    "image": "https://pbs.twimg.com/media/HaQTccLbAAAog2u?format=jpg&name=orig",
+    "bytes": 14433,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/icegov/status/2135855707199344896": {
+    "checkedAt": "2026-12-26T17:19:49.110Z",
+    "name": "Eduardo Baten Ordonez",
+    "result": "none",
+    "why": "second visible face on a poster in the background"
+  },
+  "x.com/eroseattle/status/2135857984995819854": {
+    "checkedAt": "2026-12-26T17:19:49.372Z",
+    "name": "Eduardo Vasquez-Martinez",
+    "result": "none",
+    "why": "graphic card (Seattle WORST OF THE WORST / ARRESTED card)"
+  },
+  "x.com/erosanfrancisco/status/2136163748931096636": {
+    "checkedAt": "2026-12-26T17:19:49.941Z",
+    "name": "Eduardo Alfredo Vasquez-Lopez",
+    "result": "photo",
+    "file": "x-2136163748931096636-eduardo-alfredo-vasquez-lopez.jpg",
+    "image": "https://pbs.twimg.com/media/HZ2iRLIa8AAOZmS?format=png&name=orig",
+    "bytes": 6449,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/eroseattle/status/2136220374899531995": {
+    "checkedAt": "2026-12-26T17:19:50.238Z",
+    "name": "Juan Valdez-Valadez",
+    "result": "none",
+    "why": "graphic card (Seattle WORST OF THE WORST / ARRESTED card)"
+  },
+  "x.com/erosanfrancisco/status/2136526136104419701": {
+    "checkedAt": "2026-12-26T17:19:50.636Z",
+    "name": "Franklin Gurrola",
+    "result": "photo",
+    "file": "x-2136526136104419701-franklin-gurrola.jpg",
+    "image": "https://pbs.twimg.com/media/HZ2ieVEbwAA0eeu?format=png&name=orig",
+    "bytes": 7297,
+    "reviewed": "Viewed image: single adult, plain headshot/booking-style photo, one person only, no text card, no other visible face, no child"
+  },
+  "x.com/erosaltlakecity/status/2135414132002185304": {
+    "checkedAt": "2026-12-26T17:20:20.075Z",
+    "name": "Eugenio Villasenor-Rosales",
+    "result": "photo",
+    "file": "x-2135414132002185304-eugenio-villasenor-rosales.jpg",
+    "image": "https://pbs.twimg.com/media/HaKDx2FXkAAqCs8.jpg",
+    "bytes": 15540,
+    "reviewed": "Viewed image: single adult man in orange jail shirt, plain booking photo, one person only, no text card, no other face"
+  },
+  "x.com/erolosangeles/status/2134317838651498550": {
+    "checkedAt": "2026-12-26T17:20:20.629Z",
+    "name": "David Dana",
+    "result": "photo",
+    "file": "x-2134317838651498550-david-dana.jpg",
+    "image": "https://pbs.twimg.com/media/HZ1go9xWcAAENPC.png",
+    "bytes": 16678,
+    "reviewed": "Viewed image: single adult man seated indoors, plain photo, one person only, no text card, no other face"
+  },
+  "x.com/erolosangeles/status/2135389920927895703": {
+    "checkedAt": "2026-12-26T17:20:20.901Z",
+    "name": "Ismael Enrique Amaya Rodriguez",
+    "result": "none",
+    "why": "arrest scene: man held by two ICE officers, several people in frame"
+  },
+  "x.com/erosanantonio/status/2135401800899379250": {
+    "checkedAt": "2026-12-26T17:20:21.141Z",
+    "name": "Isaias Velasquez",
+    "result": "none",
+    "why": "post no longer available on X and its saved image URL returns 404, so no image could be reviewed"
   }
 }

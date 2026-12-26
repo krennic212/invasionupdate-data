@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-26T14:51:51Z",
+  "updatedAt": "2026-12-26T17:21:11Z",
   "rows": 3927,
   "approved": 3890,
   "pending": 37,
-  "photos": 1899,
+  "photos": 1956,
   "reviewRows": 1359,
   "lastAddedAt": "2026-12-25T22:55:41Z",
   "lastAddedCount": 1,
   "lastAdded": [
     "Franklin Gurrola"
   ],
-  "harvestSha256": "70335702ea7d22d44427594d48c26d78f1f6cdfffc58bc186ed54ffce6285114",
+  "harvestSha256": "65486783bfafe51edc9ff9d5be25a07b62b9781110a3c4e4f55a3366da28c8df",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
