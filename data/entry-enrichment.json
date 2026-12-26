@@ -45,5 +45,306 @@
     "allowedSources": "Official government / court sources, credible mainstream news articles, and journalist X posts reporting DHS/ICE/official details. Always cite the URL.",
     "afterEditing": "Run `node scripts/entry-method.mjs && node scripts/tags.mjs && node scripts/write-meta.mjs && npm test && node scripts/validate.mjs` before committing. Unknown ids or bad values fail `node scripts/entry-method.mjs --check`."
   },
-  "entries": {}
+  "entries": {
+    "doj-20261223-hugo-ibarra-morales": {
+      "name": "Hugo Ibarra-Morales",
+      "entryMethod": "Prior removal / reentry",
+      "entered": "Deported in 1992, 1999, and 2018, returning each time; most recently returned in 2021 or 2022, illegally entering via the US-Mexico border.",
+      "enteredSource": "https://www.justice.gov/usao-edmi/pr/federal-judge-sentences-mexican-national-illegal-reentry-after-aggravated-felony",
+      "entrySourceType": "official",
+      "quote": "He was deported again in 2018 and returned in 2021 or 2022, illegally entering the United States via the US-Mexico border yet again.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-23"
+    },
+    "doj-20261223-ciro-ajualip": {
+      "name": "Ciro Ajualip",
+      "entryMethod": "Prior removal / reentry",
+      "entered": "Indicted on one count of unlawful reentry after deportation.",
+      "enteredSource": "https://www.justice.gov/usao-ks/pr/federal-grand-jury-indicts-attica-man-producing-child-pornography",
+      "entrySourceType": "official",
+      "quote": "Ciro Ajualip, 33, an illegal alien from Guatemala, was indicted on one count of unlawful reentry after deportation.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-23"
+    },
+    "doj-20261223-eligio-gonzalo-juarez-real": {
+      "name": "Eligio Gonzalo Juarez-Real",
+      "entryMethod": "Prior removal / reentry",
+      "entered": "Indicted on one count of unlawful reentry after deportation.",
+      "enteredSource": "https://www.justice.gov/usao-ks/pr/federal-grand-jury-indicts-attica-man-producing-child-pornography",
+      "entrySourceType": "official",
+      "quote": "Eligio Gonzalo Juarez-Real, 42, an illegal alien from Mexico, was indicted on one count of unlawful reentry after deportation.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-23"
+    },
+    "doj-20261223-erson-santizo-perez": {
+      "name": "Erson Santizo-Perez",
+      "entryMethod": "Prior removal / reentry",
+      "entered": "Indicted on one count of unlawful reentry after deportation.",
+      "enteredSource": "https://www.justice.gov/usao-ks/pr/federal-grand-jury-indicts-attica-man-producing-child-pornography",
+      "entrySourceType": "official",
+      "quote": "Erson Santizo-Perez, 29, an illegal alien from Guatemala, was indicted on one count of unlawful reentry after deportation.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-23"
+    },
+    "x-2013710800515424637-kevin-elenilson-avalos-diaz": {
+      "name": "Kevin Elenilson Avalos Diaz",
+      "entryMethod": "Illegal entry",
+      "entryAdmin": "Obama",
+      "entryYear": 2016,
+      "entered": "Entered the country illegally in 2016 and was released into the country by the Obama administration.",
+      "enteredSource": "https://www.dhs.gov/news/2026/01/20/making-america-safe-dhs-arrested-7000-gang-members-american-streets-first-year",
+      "entrySourceType": "official",
+      "quote": "This illegal alien entered the country illegally in 2016 and was RELEASED into the country by the Obama administration.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-23"
+    },
+    "x-2115145798833066022-thongxay-nilakout": {
+      "name": "Thongxay Nilakout",
+      "entryMethod": "Other",
+      "entryYear": 1980,
+      "entered": "Resettled in the U.S. as a child in 1980 after his family fled Laos and spent time in a refugee camp in Thailand.",
+      "enteredSource": "https://accessnorthga.com/ap_article/laotian-man-deported-by-us-to-south-sudan-leaves-for-laos-after-year-in-detention",
+      "entrySourceType": "news",
+      "quote": "Nilakout resettled in the U.S. as a child in 1980 after his family fled Laos, spending time first in a refugee camp in Thailand, his attorney said.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-23"
+    },
+    "ice-20261216-plutarco-angulo-aguirre": {
+      "name": "Plutarco Angulo Aguirre",
+      "entryMethod": "Other",
+      "entryAdmin": "Clinton",
+      "entryYear": 1993,
+      "entered": "Admitted to the U.S. in New York on Nov. 5, 1993, based on an approved application filed by a U.S.-citizen spouse.",
+      "enteredSource": "https://www.ice.gov/news/releases/ice-continues-removal-worst-worst-criminal-illegal-aliens",
+      "entrySourceType": "official",
+      "quote": "Aguirre was admitted to the U.S. in New York on Nov. 5, 1993, based on an approved application filed by a U.S.-citizen spouse.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-23"
+    },
+    "x-2135508553351733347-jiaxin-tin": {
+      "name": "Jiaxin Tin",
+      "entryMethod": "Other",
+      "entered": "In the United States on an academic visa since 2021 (spelled Jiaxin Tian in sources); entry date not stated.",
+      "enteredSource": "https://www.aglizmurrill.com/Article/397",
+      "entrySourceType": "official",
+      "quote": "The arrested subject is a Chinese national on an Academic Visa since 2021.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-23"
+    },
+    "x-2135389920927895703-ismael-enrique-amaya-rodriguez": {
+      "name": "Ismael Enrique Amaya Rodriguez",
+      "entryMethod": "Illegal entry",
+      "entryAdmin": "Biden",
+      "entryYear": 2023,
+      "entered": "ICE Los Angeles said he entered the United States illegally on Nov. 6, 2023.",
+      "enteredSource": "https://x.com/EROLosAngeles/status/2135389920927895703",
+      "entrySourceType": "official",
+      "quote": "Amaya entered the United States illegally Nov. 6, 2023, and is wanted in El Salvador for aggravated homicide.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-23"
+    },
+    "doj-20261222-jose-alfredo-cuacuamoxtla-romero": {
+      "name": "Jose Alfredo Cuacuamoxtla Romero",
+      "entryMethod": "Prior removal / reentry",
+      "entryAdmin": "Trump",
+      "entryYear": 2026,
+      "entered": "Pleaded guilty to illegally reentering after prior removal; entered without stopping for inspection on Oct. 4, 2026, after removals in 2012 and 2013.",
+      "enteredSource": "https://www.justice.gov/usao-me/pr/illegal-alien-mexico-pleads-guilty-illegally-reentering-us",
+      "entrySourceType": "official",
+      "quote": "A Mexican man pleaded guilty today in U.S. District Court in Bangor to illegally reentering the country after a prior removal.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-23"
+    },
+    "doj-20261222-alex-ostin-caceres-euceda": {
+      "name": "Alex Ostin Caceres-Euceda",
+      "entryMethod": "Prior removal / reentry",
+      "entered": "Charged with unlawfully reentering the United States; reentry date not stated.",
+      "enteredSource": "https://www.justice.gov/usao-edtn/pr/honduran-national-arrested-knoxville",
+      "entrySourceType": "official",
+      "quote": "Alex Ostin Caceres-Euceda, 47, a Honduran national residing in Knoxville, Tennessee, was arrested on December 21, 2026, by agents of the U.S. Marshals Service’s Smoky Mountains Fugitive Task Force, on a criminal complaint charging him with unlawfully reentering the United States.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-23"
+    },
+    "x-2135100806965985405-raul-antonio-escobar-paz": {
+      "name": "Raul Antonio Escobar-Paz",
+      "entryAdmin": "Clinton",
+      "entryYear": 1998,
+      "entered": "ICE confirmed he lawfully entered the country in 1998 (specific status/method not stated).",
+      "enteredSource": "https://foxnews.com/us/georgia-father-fumes-illegal-immigrant-criminal-record-charged-sons-road-rage-murder",
+      "entrySourceType": "news",
+      "quote": "U.S. Immigration and Customs Enforcement confirmed that Escobar-Paz lawfully entered the country in 1998, but was ordered to be removed in May 2016.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-23"
+    },
+    "doj-20261222-edward-jose-puello-garcia": {
+      "addedAt": "2026-12-24",
+      "addedBy": "muse",
+      "entered": "Arrested in August 2025 in the Dominican Republic at the request of the United States, extradited to the U.S., and detained pending trial; original entry not stated.",
+      "enteredSource": "https://www.justice.gov/usao-ma/pr/operators-transnational-elder-fraud-scheme-plead-guilty",
+      "entryMethod": "Other",
+      "entrySourceType": "official",
+      "name": "Edward Jose Puello Garcia",
+      "quote": "They were arrested in August 2025 in the Dominican Republic at the request of the United States, extradited, and detained pending trial."
+    },
+    "doj-20261222-joel-francisco-mathilda-leon": {
+      "addedAt": "2026-12-24",
+      "addedBy": "muse",
+      "entered": "Arrested in August 2025 in the Dominican Republic at the request of the United States, extradited to the U.S., and detained pending trial; original entry not stated.",
+      "enteredSource": "https://www.justice.gov/usao-ma/pr/operators-transnational-elder-fraud-scheme-plead-guilty",
+      "entryMethod": "Other",
+      "entrySourceType": "official",
+      "name": "Joel Francisco Mathilda Leon",
+      "quote": "They were arrested in August 2025 in the Dominican Republic at the request of the United States, extradited, and detained pending trial."
+    },
+    "doj-20261222-su-yuanmiao": {
+      "addedAt": "2026-12-24",
+      "addedBy": "muse",
+      "entered": "Arrived in the United States in December 2026 following extradition from Japan.",
+      "enteredSource": "https://www.justice.gov/usao-dc/pr/scam-center-strike-force-announces-extradition-chinese-scam-boss-who-ran-notorious-scam",
+      "entryAdmin": "Trump",
+      "entryMethod": "Other",
+      "entrySourceType": "official",
+      "entryYear": 2026,
+      "name": "Su Yuanmiao",
+      "quote": "Su Yuanmiao, 37, of Fujian, China, arrived in the United States late yesterday following extradition from Japan."
+    },
+    "ice-20261223-raymond-coolen": {
+      "addedAt": "2026-12-24",
+      "addedBy": "muse",
+      "entered": "Canadian citizen who was formerly a lawful permanent resident of the U.S.; entry date not stated.",
+      "enteredSource": "https://www.ice.gov/news/releases/canadian-citizen-falsely-claims-us-citizenship-illegally-voted-us-election",
+      "entryMethod": "LPR",
+      "entrySourceType": "official",
+      "name": "Raymond Coolen",
+      "quote": "Coolen was formerly a lawful permanent resident of the U.S., but following his conviction he was sentenced to removal from the U.S., in additional to permanent disbarment from ever returning."
+    },
+    "x-2135935116484718773-yohalbert-pastor-palacios-jimenez": {
+      "addedAt": "2026-12-24",
+      "addedBy": "muse",
+      "entered": "Venezuelan national who entered the U.S. in 2023 through the Biden administration's humanitarian parole program; parole terminated in 2025.",
+      "enteredSource": "https://x.com/ICEgov/status/2135935116484718773",
+      "entryAdmin": "Biden",
+      "entryMethod": "CHNV parole",
+      "entrySourceType": "official",
+      "entryYear": 2023,
+      "name": "Yohalbert Pastor Palacios Jimenez",
+      "quote": "Yohalbert Pastor Palacios Jimenez entered the U.S. in 2023 through the Biden administration’s humanitarian parole program."
+    },
+    "x-2136163748931096636-eduardo-alfredo-vasquez-lopez": {
+      "addedAt": "2026-12-24",
+      "addedBy": "muse",
+      "entered": "Has convictions for illegal entry and narcotics possession (ICE San Francisco); entry date not stated.",
+      "enteredSource": "https://x.com/EROSanFrancisco/status/2136163748931096636",
+      "entryMethod": "Illegal entry",
+      "entrySourceType": "official",
+      "name": "Eduardo Alfredo Vasquez-Lopez",
+      "quote": "He has a pending DUI charge and convictions for illegal entry and narcotics possession."
+    },
+    "doj-20261218-wascar-arturo-valdez-quinones": {
+      "addedAt": "2026-12-24",
+      "addedBy": "muse",
+      "entered": "Applied for entry to the U.S. at the San Ysidro Port of Entry on December 13, 2026, driving a vehicle in which CBP officers found concealed methamphetamine; arrested and charged with importation.",
+      "enteredSource": "https://www.justice.gov/usao-sdca/pr/us-attorneys-office-filed-107-border-related-cases-week-0",
+      "entryAdmin": "Trump",
+      "entryMethod": "Other",
+      "entrySourceType": "official",
+      "entryYear": 2026,
+      "name": "Wascar Arturo Valdez Quinones",
+      "quote": "According to a complaint, Customs and Border Protection officers discovered 120 pounds of methamphetamine concealed in the driver and passenger side quarter panels, rear driver and passenger doors, underneath the rear sat, behind the rear seat rest of the vehicle and gas tank of his 2008 Nissan Altima he was driving as he applied for entry to the U.S. at the San Ysidro Port of Entry."
+    },
+    "doj-20261222-gerardo-heriberto-nunez-nunez": {
+      "addedAt": "2026-12-24",
+      "addedBy": "muse",
+      "entered": "Residing in the Dominican Republic; arrested there in August 2025 and extradited to the United States on March 18, 2026.",
+      "enteredSource": "https://www.justice.gov/usao-ma/pr/dominican-national-extradited-united-states-allegedly-laundering-proceeds-elder-fraud",
+      "entryAdmin": "Trump",
+      "entryMethod": "Other",
+      "entrySourceType": "official",
+      "entryYear": 2026,
+      "name": "Gerardo Heriberto Nuñez Nuñez",
+      "quote": "Gerardo Heriberto Nuñez Nuñez, 42, was arrested in August 2025 in the Dominican Republic at the request of the United States and extradited on March 18, 2026."
+    },
+    "doj-20261222-oscar-manuel-castanos-garcia": {
+      "addedAt": "2026-12-24",
+      "addedBy": "muse",
+      "entered": "Residing in the Dominican Republic; arrested there in August 2025 and extradited to the United States on Sept. 30, 2025.",
+      "enteredSource": "https://www.justice.gov/usao-ma/pr/four-dominican-men-extradited-united-states-allegedly-operating-elder-fraud-scheme",
+      "entryAdmin": "Trump",
+      "entryMethod": "Other",
+      "entrySourceType": "official",
+      "entryYear": 2025,
+      "name": "Oscar Manuel Castanos Garcia",
+      "quote": "Oscar Manuel Castanos Garcia, 33; Joel Jose Cruz Rodriguez, a/k/a “Paflow,” 33; Edward Jose Puello Garcia, 45; and Joel Francisco Mathilda Leon, 26, were arrested in August 2025 in the Dominican Republic and extradited on Sept. 30, 2025."
+    },
+    "x-2133997891161403533-iban-sinisterra-mosquera": {
+      "addedAt": "2026-12-24",
+      "addedBy": "muse",
+      "entered": "Federal court order recites his argument that he was paroled into the United States to face criminal prosecution; date not stated.",
+      "enteredSource": "https://www.govinfo.gov/content/pkg/USCOURTS-wiwd-3_26-cv-00528/pdf/USCOURTS-wiwd-3_26-cv-00528-2.pdf",
+      "entryMethod": "Other",
+      "entrySourceType": "official",
+      "name": "Iban Sinisterra-Mosquera",
+      "quote": "He argues that the removal order is unlawful because he was paroled into the United States to face criminal prosecution, so is not subject to § 1225(b)(1)."
+    },
+    "doj-20261218-amadou-kane-diallo": {
+      "addedAt": "2026-12-24",
+      "addedBy": "muse",
+      "entered": "Lawful permanent resident of the United States.",
+      "enteredSource": "https://www.justice.gov/usao-cdca/pr/senegalese-businessman-pleads-guilty-bribing-foreign-official-helicopter-flight-lakers",
+      "entryMethod": "LPR",
+      "entrySourceType": "official",
+      "name": "Amadou Kane Diallo",
+      "quote": "Amadou Kane Diallo, 47, a lawful permanent resident and former resident of Laguna Niguel, pleaded guilty on Thursday to one count of violating the Foreign Corrupt Practices Act."
+    },
+    "doj-20261218-jose-luis-roldan-gil": {
+      "addedAt": "2026-12-24",
+      "addedBy": "muse",
+      "entered": "Removed from the U.S. more than nine times; convictions include illegal re-entry.",
+      "enteredSource": "https://www.justice.gov/usao-wdtx/pr/another-week-over-300-new-federal-immigration-cases-western-district-texas",
+      "entryMethod": "Prior removal / reentry",
+      "entrySourceType": "official",
+      "name": "Jose Luis Roldan-Gil",
+      "quote": "He’s been removed from the U.S. more than nine times and has a lengthy conviction record dating back to 1985."
+    },
+    "doj-20261218-miguel-gutierrez-guzman": {
+      "addedAt": "2026-12-24",
+      "addedBy": "muse",
+      "entered": "Previously deported for the third time in October 2024 following second illegal re-entry conviction; now faces third illegal re-entry charge.",
+      "enteredSource": "https://www.justice.gov/usao-wdtx/pr/another-week-over-300-new-federal-immigration-cases-western-district-texas",
+      "entryMethod": "Prior removal / reentry",
+      "entrySourceType": "official",
+      "name": "Miguel Gutierrez-Guzman",
+      "quote": "He was previously deported for the third time in October 2024, following his second conviction for illegal re-entry."
+    },
+    "doj-20261218-miguel-nunez-leyva": {
+      "addedAt": "2026-12-24",
+      "addedBy": "muse",
+      "entered": "Previously convicted of illegal re-entry in 2013, 2016 and 2019; now faces fourth illegal re-entry charge.",
+      "enteredSource": "https://www.justice.gov/usao-wdtx/pr/another-week-over-300-new-federal-immigration-cases-western-district-texas",
+      "entryMethod": "Prior removal / reentry",
+      "entrySourceType": "official",
+      "name": "Miguel Nunez-Leyva",
+      "quote": "Nunez-Leyva has also been previously convicted of illegal re-entry in 2013, 2016 and 2019, possession of a firearm by a convicted felon in 2013, theft of property $1500 - $20K in 2009, and assault family violence in 2001."
+    },
+    "doj-20261217-geovany-javier-alvarez-cruz": {
+      "addedAt": "2026-12-24",
+      "addedBy": "muse",
+      "entered": "Previously deported three times and was residing in Parma, Idaho, per DOJ release citing court records.",
+      "enteredSource": "https://www.justice.gov/usao-id/pr/three-time-deported-illegal-alien-sentenced-drug-trafficking-firearms-and-cockfighting",
+      "entryMethod": "Prior removal / reentry",
+      "entrySourceType": "official",
+      "name": "Geovany Javier Alvarez Cruz",
+      "quote": "According to court records, Alvarez Cruz is an illegal alien from Mexico who has previously been deported three times."
+    },
+    "x-2133683673325040006-ignacio-rodriguez-cepeda": {
+      "addedAt": "2026-12-24",
+      "addedBy": "muse",
+      "entered": "Convicted of illegal reentry after deportation (sentence appealed to the Fifth Circuit in 2017); Texas burglary-of-habitation convictions match the ICE row.",
+      "enteredSource": "https://law.justia.com/cases/federal/appellate-courts/ca5/16-41243/16-41243-2017-06-21.html",
+      "entryMethod": "Prior removal / reentry",
+      "entrySourceType": "official",
+      "name": "Ignacio Rodriguez-Cepeda",
+      "quote": "Ignacio Rodriguez-Cepeda appeals his sentence for illegal reentry after deportation."
+    }
+  }
 }
