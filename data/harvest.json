@@ -14,7 +14,7 @@
     "severityReason": "",
     "severityCrimes": [],
     "text": "@ERONewOrleans Dec 26, 2026, as posted: ICE New Orleans arrested Carlos Figueroa-Vargas, an illegal alien from Mexico. Criminal history includes a conviction for re-entry of deported aliens in El Paso, TX.",
-    "photo": "",
+    "photo": "https://krennic212.github.io/invasionupdate-data/photos/x-2136857569801208059-carlos-figueroa-vargas.jpg",
     "via": "@ERONewOrleans 2136857569801208059",
     "sourceUrl": "https://x.com/ERONewOrleans/status/2136857569801208059",
     "voting": false,
@@ -29,7 +29,8 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "photoSourceUrl": "https://pbs.twimg.com/media/HaO6QEPWoAAtsqO?format=png&name=orig"
   },
   {
     "name": "Franklin Gurrola",
@@ -4919,7 +4920,7 @@
     "severityReason": "",
     "severityCrimes": [],
     "text": "DHS Dec 17, 2026, as posted: ICE Enforcement and Removal Operations (ERO) arrested Jephte Estivene, an illegal alien from Haiti, in San Diego, California, after he abandoned his disabled stepdaughter in his moving vehicle to flee from a traffic stop.",
-    "photo": "",
+    "photo": "https://krennic212.github.io/invasionupdate-data/photos/dhs-20261217-jephte-estivene.jpg",
     "via": "dhs.gov/news/2026/12/17/ice-arrests-haitian-illegal-alien-who-abandoned-his-disabled-stepdaughter-moving",
     "sourceUrl": "https://www.dhs.gov/news/2026/12/17/ice-arrests-haitian-illegal-alien-who-abandoned-his-disabled-stepdaughter-moving",
     "voting": false,
@@ -4931,13 +4932,13 @@
     "tags": [
       "Entered under Biden"
     ],
-    "photoHold": "needs visual check",
     "priorArrests": null,
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
+    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-12/Haiti.png",
     "entryMethod": "Biden parole / release",
     "entryAdmin": "Biden",
     "entrySourceUrl": "https://www.dhs.gov/news/2026/12/17/ice-arrests-haitian-illegal-alien-who-abandoned-his-disabled-stepdaughter-moving",
@@ -8159,7 +8160,7 @@
       "Burglary / theft"
     ],
     "text": "ICE Dec 16, 2026, as posted: Plutarco Angulo Aguirre, a 63-year-old Ecuadorian national, was convicted of conspiracy to commit kidnapping, kidnapping, conspiracy to commit armed robbery, armed robbery, brandishing a firearm in connect with a crime of violence, and grand theft.",
-    "photo": "",
+    "photo": "https://krennic212.github.io/invasionupdate-data/photos/ice-20261216-plutarco-angulo-aguirre.jpg",
     "via": "ice.gov/news/releases/ice-continues-removal-worst-worst-criminal-illegal-aliens",
     "sourceUrl": "https://www.ice.gov/news/releases/ice-continues-removal-worst-worst-criminal-illegal-aliens",
     "voting": false,
@@ -8169,7 +8170,6 @@
     "lon": -74.01,
     "status": "approved",
     "tags": [],
-    "photoHold": "needs visual check",
     "priorArrests": null,
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
@@ -8177,6 +8177,7 @@
     "priorConvictions": 6,
     "priorRemovals": null,
     "enteredSource": "https://www.ice.gov/news/releases/ice-continues-removal-worst-worst-criminal-illegal-aliens",
+    "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-12/261216washington-PlutarcoAnguloAguirre.png",
     "entrySourceUrl": "https://www.ice.gov/news/releases/ice-continues-removal-worst-worst-criminal-illegal-aliens",
     "entryMethod": "Other",
     "entryAdmin": "Clinton",
@@ -8201,7 +8202,7 @@
       "Murder / manslaughter"
     ],
     "text": "ICE Dec 16, 2026, as posted: Serger Jimenez-Arias, a 50-year-old Costa Rican national, pled guilty and was convicted of reckless homicide on Mar. 19.",
-    "photo": "",
+    "photo": "https://krennic212.github.io/invasionupdate-data/photos/ice-20261216-serger-jimenez-arias.jpg",
     "via": "ice.gov/news/releases/ice-continues-removal-worst-worst-criminal-illegal-aliens",
     "sourceUrl": "https://www.ice.gov/news/releases/ice-continues-removal-worst-worst-criminal-illegal-aliens",
     "voting": false,
@@ -8211,7 +8212,6 @@
     "lon": -82.39,
     "status": "approved",
     "tags": [],
-    "photoHold": "needs visual check",
     "priorArrests": 2,
     "priorArrestsPlus": false,
     "priorArrestsQuote": "He was arrested in Greenville County, South Carolina, on Oct. 14, 2001, for first-offense DUI and a miscellaneous traffic offense. On Aug. 17, 2002, he was arrested by the South Carolina Highway Patrol for the deadly incident that would lead to his conviction, transfer to ERO detention and removal proceedings.",
@@ -8224,7 +8224,8 @@
         "url": "https://www.ice.gov/news/releases/ice-continues-removal-worst-worst-criminal-illegal-aliens",
         "kind": "official"
       }
-    }
+    },
+    "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-12/261216washington-SergerJimenexArias.png"
   },
   {
     "name": "Marco Ramirez",
@@ -14138,7 +14139,7 @@
       "Fraud (incl. voter fraud)"
     ],
     "text": "ICE Dec 11, 2026, as posted: MIAMI— On Nov. 30, HSI Miami reported that Cleon Evereth Murray, a Jamaican national with UK citizenship, signed and entered a change of plea to guilty to the felony of false statement and claim of U.S. citizenship in order to register to vote.",
-    "photo": "",
+    "photo": "https://krennic212.github.io/invasionupdate-data/photos/ice-20261211-cleon-evereth-murray.jpg",
     "via": "ice.gov/news/releases/ballot-bluff-jamaican-national-pleads-guilty-faking-us-citizenship-order-vote",
     "sourceUrl": "https://www.ice.gov/news/releases/ballot-bluff-jamaican-national-pleads-guilty-faking-us-citizenship-order-vote",
     "voting": false,
@@ -14154,7 +14155,7 @@
     "priorConvictions": null,
     "priorRemovals": null,
     "tags": [],
-    "photoHold": "needs visual check"
+    "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-12/261211miami-CleonEverethMurray.jpg"
   },
   {
     "name": "Gloria Maria Suarez Meza",
@@ -14189,7 +14190,7 @@
     "priorConvictions": null,
     "priorRemovals": null,
     "tags": [],
-    "photoHold": "needs visual check"
+    "photoHold": "Viewed image: group arrest scene with two HSI officers and the woman, not a headshot"
   },
   {
     "name": "Karen Valeria Espinoza Suarez",
@@ -14224,7 +14225,7 @@
     "priorConvictions": null,
     "priorRemovals": null,
     "tags": [],
-    "photoHold": "needs visual check"
+    "photoHold": "Viewed image: group arrest scene with two HSI officers and the woman, not a headshot"
   },
   {
     "name": "Lais Olivetti Silva",
@@ -16067,7 +16068,7 @@
       "Armed robbery / aggravated assault"
     ],
     "text": "DHS Dec 9, 2026, as posted: According to local reporting, detectives from Washington, D.C.’s Carjacking Task Force arrested Yosmar Galavis Altuve, an illegal alien from Venezuela, on December 3, after identifying him as the suspect in 22 robberies.",
-    "photo": "",
+    "photo": "https://krennic212.github.io/invasionupdate-data/photos/dhs-20261209-yosmar-galavis-altuve.jpg",
     "via": "dhs.gov/news/2026/12/09/sticky-bandit-ice-lodges-detainer-illegal-alien-charged-more-20-jewelry-robberies",
     "sourceUrl": "https://www.dhs.gov/news/2026/12/09/sticky-bandit-ice-lodges-detainer-illegal-alien-charged-more-20-jewelry-robberies",
     "voting": false,
@@ -16083,10 +16084,10 @@
     "priorConvictions": null,
     "priorRemovals": null,
     "tags": [],
-    "photoHold": "needs visual check",
     "orderedRemovedDate": "2023-11-03",
     "orderedRemovedQuote": "An Immigration Judge issued him a final order of removal on November 3, 2023.",
-    "orderedRemovedSource": "https://www.dhs.gov/news/2026/12/09/sticky-bandit-ice-lodges-detainer-illegal-alien-charged-more-20-jewelry-robberies"
+    "orderedRemovedSource": "https://www.dhs.gov/news/2026/12/09/sticky-bandit-ice-lodges-detainer-illegal-alien-charged-more-20-jewelry-robberies",
+    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-12/Grinch.png"
   },
   {
     "name": "Himanshubhai Pravinkumar Barot",
@@ -18760,7 +18761,7 @@
       "Rape / sexual assault"
     ],
     "text": "ICE Dec 7, 2026, as posted: WASHINGTON — ICE arrested Roberto Marroquin Rivera, a 58-year-old criminal illegal alien from Guatemala Nov. 11 who has been convicted of raping a child. Marroquin Rivera has been convicted of rape of a child, fondling a child, unlawful contact with a minor, aggravated indecent assault, endangering the welfare of a child, and corruption involving a minor.",
-    "photo": "",
+    "photo": "https://krennic212.github.io/invasionupdate-data/photos/ice-20261207-roberto-marroquin-rivera.jpg",
     "via": "ice.gov/news/releases/ice-arrests-convicted-child-rapist-pennsylvania",
     "sourceUrl": "https://www.ice.gov/news/releases/ice-arrests-convicted-child-rapist-pennsylvania",
     "voting": false,
@@ -18770,7 +18771,6 @@
     "lon": -77.1945,
     "status": "approved",
     "tags": [],
-    "photoHold": "needs visual check",
     "priorArrests": null,
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
@@ -18779,7 +18779,8 @@
     "priorRemovals": null,
     "orderedRemovedDate": "2020-03-18",
     "orderedRemovedQuote": "He entered the U.S. on an unknown date at an unknown location and has had a final order of removal since March 18, 2020.",
-    "orderedRemovedSource": "https://www.ice.gov/news/releases/ice-arrests-convicted-child-rapist-pennsylvania"
+    "orderedRemovedSource": "https://www.ice.gov/news/releases/ice-arrests-convicted-child-rapist-pennsylvania",
+    "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-12/20261207_WashingtonDC.png"
   },
   {
     "name": "Yury Carolina Uzcategui Gutierrez",
@@ -20315,7 +20316,7 @@
       "DUI"
     ],
     "text": "ICE Dec 7, 2026, as posted: Manuel Alejandro Rodriguez-Castillo, a criminal illegal alien from Honduras. He was arrested for drunk driving, leaving the scene of an accident and cocaine possession.",
-    "photo": "",
+    "photo": "https://krennic212.github.io/invasionupdate-data/photos/ice-20261207-manuel-alejandro-rodriguez-castillo.jpg",
     "via": "ice.gov/news/releases/ice-law-enforcement-partners-arrest-dozens-indiana-during-targeted-enforcement",
     "sourceUrl": "https://www.ice.gov/news/releases/ice-law-enforcement-partners-arrest-dozens-indiana-during-targeted-enforcement",
     "voting": false,
@@ -20331,14 +20332,14 @@
     "priorConvictions": null,
     "priorRemovals": null,
     "tags": [],
-    "photoHold": "needs visual check",
     "priorSources": {
       "priorArrests": {
         "quote": "He was arrested for drunk driving, leaving the scene of an accident and cocaine possession.",
         "url": "https://www.ice.gov/news/releases/ice-law-enforcement-partners-arrest-dozens-indiana-during-targeted-enforcement",
         "kind": "official"
       }
-    }
+    },
+    "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-12/261207dc_ManuelAlejandroRodriguezCastillo.png"
   },
   {
     "name": "Jesus Ignacio Vitervo-Rayo",
@@ -20359,7 +20360,7 @@
       "Burglary / theft"
     ],
     "text": "ICE Dec 7, 2026, as posted: Jesus Ignacio Vitervo-Rayo, a criminal illegal alien from Mexico. He’s been arrested for domestic battery in the presence of a child, battery resulting in bodily injury, domestic battery on a child, child neglect, breaking and entering and criminal mischief.",
-    "photo": "",
+    "photo": "https://krennic212.github.io/invasionupdate-data/photos/ice-20261207-jesus-ignacio-vitervo-rayo.jpg",
     "via": "ice.gov/news/releases/ice-law-enforcement-partners-arrest-dozens-indiana-during-targeted-enforcement",
     "sourceUrl": "https://www.ice.gov/news/releases/ice-law-enforcement-partners-arrest-dozens-indiana-during-targeted-enforcement",
     "voting": false,
@@ -20375,14 +20376,14 @@
     "priorConvictions": null,
     "priorRemovals": null,
     "tags": [],
-    "photoHold": "needs visual check",
     "priorSources": {
       "priorArrests": {
         "quote": "He’s been arrested for domestic battery in the presence of a child, battery resulting in bodily injury, domestic battery on a child, child neglect, breaking and entering and criminal mischief.",
         "url": "https://www.ice.gov/news/releases/ice-law-enforcement-partners-arrest-dozens-indiana-during-targeted-enforcement",
         "kind": "official"
       }
-    }
+    },
+    "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-12/261207dc_JesusIgnacioVitervoRayo.png"
   },
   {
     "name": "Guillermo Hernandez Arechiaga",
@@ -20401,7 +20402,7 @@
       "DUI"
     ],
     "text": "ICE Dec 7, 2026, as posted: Guillermo Hernandez Arechiaga, a criminal illegal alien from Mexico who’s been convicted of drunk driving.",
-    "photo": "",
+    "photo": "https://krennic212.github.io/invasionupdate-data/photos/ice-20261207-guillermo-hernandez-arechiaga.jpg",
     "via": "ice.gov/news/releases/ice-law-enforcement-partners-arrest-dozens-indiana-during-targeted-enforcement",
     "sourceUrl": "https://www.ice.gov/news/releases/ice-law-enforcement-partners-arrest-dozens-indiana-during-targeted-enforcement",
     "voting": false,
@@ -20417,7 +20418,7 @@
     "priorConvictions": 1,
     "priorRemovals": null,
     "tags": [],
-    "photoHold": "needs visual check"
+    "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-12/261207dc_GuillermoHernandezArechiaga.png"
   },
   {
     "name": "Jose Luis Castruita-Alarcon",
@@ -20436,7 +20437,7 @@
       "DUI"
     ],
     "text": "ICE Dec 7, 2026, as posted: Jose Luis Castruita-Alarcon, a criminal illegal alien from Mexico who’s been convicted of drunk driving.",
-    "photo": "",
+    "photo": "https://krennic212.github.io/invasionupdate-data/photos/ice-20261207-jose-luis-castruita-alarcon.jpg",
     "via": "ice.gov/news/releases/ice-law-enforcement-partners-arrest-dozens-indiana-during-targeted-enforcement",
     "sourceUrl": "https://www.ice.gov/news/releases/ice-law-enforcement-partners-arrest-dozens-indiana-during-targeted-enforcement",
     "voting": false,
@@ -20452,7 +20453,7 @@
     "priorConvictions": 1,
     "priorRemovals": null,
     "tags": [],
-    "photoHold": "needs visual check"
+    "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-12/261207dc_JoseLuisCastruitaAlarcon.png"
   },
   {
     "name": "Jose Martinez Apolinar",
@@ -20471,7 +20472,7 @@
       "DUI"
     ],
     "text": "ICE Dec 7, 2026, as posted: Jose Martinez Apolinar, a criminal illegal alien from Mexico who’s been convicted of DUI.",
-    "photo": "",
+    "photo": "https://krennic212.github.io/invasionupdate-data/photos/ice-20261207-jose-martinez-apolinar.jpg",
     "via": "ice.gov/news/releases/ice-law-enforcement-partners-arrest-dozens-indiana-during-targeted-enforcement",
     "sourceUrl": "https://www.ice.gov/news/releases/ice-law-enforcement-partners-arrest-dozens-indiana-during-targeted-enforcement",
     "voting": false,
@@ -20487,7 +20488,7 @@
     "priorConvictions": 1,
     "priorRemovals": null,
     "tags": [],
-    "photoHold": "needs visual check"
+    "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-12/261207dc_JoseMartinezApolinar.png"
   },
   {
     "name": "Brayan Orlando Guerra-Banegas",
@@ -20507,7 +20508,7 @@
       "DUI"
     ],
     "text": "ICE Dec 7, 2026, as posted: Brayan Orlando Guerra-Banegas, a criminal illegal alien from Guatemala who’s been convicted twice of DUI, and an arrest for burglary.",
-    "photo": "",
+    "photo": "https://krennic212.github.io/invasionupdate-data/photos/ice-20261207-brayan-orlando-guerra-banegas.jpg",
     "via": "ice.gov/news/releases/ice-law-enforcement-partners-arrest-dozens-indiana-during-targeted-enforcement",
     "sourceUrl": "https://www.ice.gov/news/releases/ice-law-enforcement-partners-arrest-dozens-indiana-during-targeted-enforcement",
     "voting": false,
@@ -20523,14 +20524,14 @@
     "priorConvictions": 2,
     "priorRemovals": null,
     "tags": [],
-    "photoHold": "needs visual check",
     "priorSources": {
       "priorArrests": {
         "quote": "an arrest for burglary",
         "url": "https://www.ice.gov/news/releases/ice-law-enforcement-partners-arrest-dozens-indiana-during-targeted-enforcement",
         "kind": "official"
       }
-    }
+    },
+    "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-12/261207dc_BrayanOrlandoGuerraBanegas.png"
   },
   {
     "name": "Flor Idalia Martinez Alvarado",
@@ -21587,7 +21588,7 @@
       "DUI"
     ],
     "text": "ICE Dec 4, 2026, as posted: WASHINGTON — ICE removed more than a hundred illegal aliens to Nicaragua Nov. 12 as part of its sweeping mass deportation campaign. Angel Adan Masis-Herrera, 28, of Nicaragua. Masis-Herrera has been convicted of felony weapon possession and driving under the influence and has been arrested for driving under the influence, failure to appear, and unlawful possession or receipt of controlled substances.",
-    "photo": "",
+    "photo": "https://krennic212.github.io/invasionupdate-data/photos/ice-20261204-angel-adan-masis-herrera.jpg",
     "via": "ice.gov/news/releases/ice-removes-100-drug-dealers-violent-criminal-illegal-aliens-nicaragua-nov-12",
     "sourceUrl": "https://www.ice.gov/news/releases/ice-removes-100-drug-dealers-violent-criminal-illegal-aliens-nicaragua-nov-12",
     "voting": false,
@@ -21597,7 +21598,6 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "photoHold": "needs visual check",
     "priorArrests": 1,
     "priorArrestsPlus": false,
     "priorArrestsQuote": "has been arrested for driving under the influence, failure to appear, and unlawful possession or receipt of controlled substances.",
@@ -21610,7 +21610,8 @@
         "url": "https://www.ice.gov/news/releases/ice-removes-100-drug-dealers-violent-criminal-illegal-aliens-nicaragua-nov-12",
         "kind": "official"
       }
-    }
+    },
+    "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-12/261204DC_Masis-Herrera.png"
   },
   {
     "name": "Elvi Hunter-Putchie",
@@ -21629,7 +21630,7 @@
       "Armed robbery / aggravated assault"
     ],
     "text": "ICE Dec 4, 2026, as posted: WASHINGTON — ICE removed more than a hundred illegal aliens to Nicaragua Nov. 12 as part of its sweeping mass deportation campaign. Elvi Hunter-Putchie, 36, of Nicaragua. Hunter-Putchie, arrested for domestic violence and violating the conditions of his pretrial release.",
-    "photo": "",
+    "photo": "https://krennic212.github.io/invasionupdate-data/photos/ice-20261204-elvi-hunter-putchie.jpg",
     "via": "ice.gov/news/releases/ice-removes-100-drug-dealers-violent-criminal-illegal-aliens-nicaragua-nov-12",
     "sourceUrl": "https://www.ice.gov/news/releases/ice-removes-100-drug-dealers-violent-criminal-illegal-aliens-nicaragua-nov-12",
     "voting": false,
@@ -21639,7 +21640,6 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "photoHold": "needs visual check",
     "priorArrests": 1,
     "priorArrestsPlus": false,
     "priorArrestsQuote": "Hunter-Putchie, arrested for domestic violence and violating the conditions of his pretrial release.",
@@ -21652,7 +21652,8 @@
         "url": "https://www.ice.gov/news/releases/ice-removes-100-drug-dealers-violent-criminal-illegal-aliens-nicaragua-nov-12",
         "kind": "official"
       }
-    }
+    },
+    "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-12/261204DC_Hunter-Putchie.png"
   },
   {
     "name": "Kenet Aron Espinoza-Valdivia",
@@ -21671,7 +21672,7 @@
       "DUI"
     ],
     "text": "ICE Dec 4, 2026, as posted: WASHINGTON — ICE removed more than a hundred illegal aliens to Nicaragua Nov. 12 as part of its sweeping mass deportation campaign. Kenet Aron Espinoza-Valdivia, 26, of Nicaragua. Espinoza-Valdivia has been convicted of drunk driving.",
-    "photo": "",
+    "photo": "https://krennic212.github.io/invasionupdate-data/photos/ice-20261204-kenet-aron-espinoza-valdivia.jpg",
     "via": "ice.gov/news/releases/ice-removes-100-drug-dealers-violent-criminal-illegal-aliens-nicaragua-nov-12",
     "sourceUrl": "https://www.ice.gov/news/releases/ice-removes-100-drug-dealers-violent-criminal-illegal-aliens-nicaragua-nov-12",
     "voting": false,
@@ -21681,13 +21682,13 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "photoHold": "needs visual check",
     "priorArrests": null,
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 1,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-12/261204DC_Espinoza-Valdivia.png"
   },
   {
     "name": "Enoc Esau Aguirre Cruz",
@@ -21706,7 +21707,7 @@
       "Assault / battery"
     ],
     "text": "ICE Dec 4, 2026, as posted: WASHINGTON — ICE removed more than a hundred illegal aliens to Nicaragua Nov. 12 as part of its sweeping mass deportation campaign. Enoc Esau Aguirre Cruz, 36, of Nicaragua. Aguirre Cruz has been convicted of assault causing bodily injury on a family member.",
-    "photo": "",
+    "photo": "https://krennic212.github.io/invasionupdate-data/photos/ice-20261204-enoc-esau-aguirre-cruz.jpg",
     "via": "ice.gov/news/releases/ice-removes-100-drug-dealers-violent-criminal-illegal-aliens-nicaragua-nov-12",
     "sourceUrl": "https://www.ice.gov/news/releases/ice-removes-100-drug-dealers-violent-criminal-illegal-aliens-nicaragua-nov-12",
     "voting": false,
@@ -21716,7 +21717,6 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "photoHold": "needs visual check",
     "priorArrests": null,
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
@@ -21725,7 +21725,8 @@
     "priorRemovals": null,
     "orderedRemovedDate": "2025-11-20",
     "orderedRemovedQuote": "He failed to show up for his court appearance, and on Nov. 20, 2025, an immigration judge ordered him removed in absentia.",
-    "orderedRemovedSource": "https://www.ice.gov/news/releases/ice-removes-100-drug-dealers-violent-criminal-illegal-aliens-nicaragua-nov-12"
+    "orderedRemovedSource": "https://www.ice.gov/news/releases/ice-removes-100-drug-dealers-violent-criminal-illegal-aliens-nicaragua-nov-12",
+    "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-12/261204DC_Cruz.png"
   },
   {
     "name": "Hiram Leonel Villamizar-Vega",
@@ -25552,7 +25553,7 @@
       "Child sex crime"
     ],
     "text": "ICE Dec 2, 2026, as posted: WASHINGTON — ICE captured several dangerous criminal illegal aliens during the week leading up to Thanksgiving. Layth Kamil, 25, from Iraq, was convicted of aggravated felony sexual offense against a child.",
-    "photo": "",
+    "photo": "https://krennic212.github.io/invasionupdate-data/photos/ice-20261202-layth-kamil.jpg",
     "via": "ice.gov/news/releases/ice-continues-picking-sex-offenders-and-violent-criminal-aliens-across-nation-week",
     "sourceUrl": "https://www.ice.gov/news/releases/ice-continues-picking-sex-offenders-and-violent-criminal-aliens-across-nation-week",
     "voting": false,
@@ -25562,13 +25563,13 @@
     "lon": -97.7472,
     "status": "approved",
     "tags": [],
-    "photoHold": "needs visual check",
     "priorArrests": null,
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 1,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-12/261202dc_LaythKamil.png"
   },
   {
     "name": "Humberto Pazos-Lujan",
@@ -25587,7 +25588,7 @@
       "Murder / manslaughter"
     ],
     "text": "ICE Dec 2, 2026, as posted: WASHINGTON — ICE captured several dangerous criminal illegal aliens during the week leading up to Thanksgiving. Humberto Pazos-Lujan, 42, from Mexico, was convicted of aggravated manslaughter and sentenced to 28 years of imprisonment. Pazos-Lujan entered the U.S. illegally around 1999, near Phoenix.",
-    "photo": "",
+    "photo": "https://krennic212.github.io/invasionupdate-data/photos/ice-20261202-humberto-pazos-lujan.jpg",
     "via": "ice.gov/news/releases/ice-continues-picking-sex-offenders-and-violent-criminal-aliens-across-nation-week",
     "sourceUrl": "https://www.ice.gov/news/releases/ice-continues-picking-sex-offenders-and-violent-criminal-aliens-across-nation-week",
     "voting": false,
@@ -25597,7 +25598,6 @@
     "lon": null,
     "status": "approved",
     "tags": [],
-    "photoHold": "needs visual check",
     "priorArrests": 1,
     "priorArrestsPlus": false,
     "priorArrestsQuote": "By 2004, he had been arrested, convicted and sentenced for his crime.",
@@ -25614,6 +25614,7 @@
     "orderedRemovedDate": "2006",
     "orderedRemovedQuote": "In 2006, an immigration judge ordered his removal.",
     "orderedRemovedSource": "https://www.ice.gov/news/releases/ice-continues-picking-sex-offenders-and-violent-criminal-aliens-across-nation-week",
+    "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-12/261202dc_HumbertoPazosLujan.png",
     "entryMethod": "Illegal entry",
     "entrySourceUrl": "https://www.ice.gov/news/releases/ice-continues-picking-sex-offenders-and-violent-criminal-aliens-across-nation-week",
     "entrySourceType": "official",
@@ -25637,7 +25638,7 @@
       "Drug trafficking"
     ],
     "text": "ICE Dec 2, 2026, as posted: WASHINGTON — ICE captured several dangerous criminal illegal aliens during the week leading up to Thanksgiving. Diego Marroquin Martinez, 36, from El Salvador, was convicted of first-degree manslaughter and criminal possession of a controlled substance with intent to sell.",
-    "photo": "",
+    "photo": "https://krennic212.github.io/invasionupdate-data/photos/ice-20261202-diego-marroquin-martinez.jpg",
     "via": "ice.gov/news/releases/ice-continues-picking-sex-offenders-and-violent-criminal-aliens-across-nation-week",
     "sourceUrl": "https://www.ice.gov/news/releases/ice-continues-picking-sex-offenders-and-violent-criminal-aliens-across-nation-week",
     "voting": false,
@@ -25647,13 +25648,13 @@
     "lon": -74.01,
     "status": "approved",
     "tags": [],
-    "photoHold": "needs visual check",
     "priorArrests": null,
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-12/261202dc_DiegoMarroquinMartinez.png"
   },
   {
     "name": "Alex Ortega",
