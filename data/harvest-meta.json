@@ -1,16 +1,15 @@
 {
-  "updatedAt": "2026-12-26T22:51:26Z",
-  "rows": 3930,
-  "approved": 3893,
+  "updatedAt": "2026-12-27T14:55:42Z",
+  "rows": 3931,
+  "approved": 3894,
   "pending": 37,
   "photos": 1976,
   "reviewRows": 1359,
-  "lastAddedAt": "2026-12-26T22:51:18Z",
-  "lastAddedCount": 2,
+  "lastAddedAt": "2026-12-27T14:55:26Z",
+  "lastAddedCount": 1,
   "lastAdded": [
-    "Feliciano Duran-Soto",
-    "Jose Luis Santiago-Cabana"
+    "Alexis Vladimir Triqueros"
   ],
-  "harvestSha256": "2616b647692eff631990b44cf167f953e3d35f957b4761e7dcb1528c7dda6e63",
+  "harvestSha256": "70e39a36a089c2ffff1708287897744894b70e09f7f0937b27a568e246459926",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
