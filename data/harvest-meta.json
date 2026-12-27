@@ -1,15 +1,16 @@
 {
-  "updatedAt": "2026-12-27T19:04:31Z",
-  "rows": 3931,
-  "approved": 3894,
+  "updatedAt": "2026-12-27T22:56:41Z",
+  "rows": 3933,
+  "approved": 3896,
   "pending": 37,
   "photos": 1978,
   "reviewRows": 1359,
-  "lastAddedAt": "2026-12-27T14:55:26Z",
-  "lastAddedCount": 1,
+  "lastAddedAt": "2026-12-27T22:56:34Z",
+  "lastAddedCount": 2,
   "lastAdded": [
-    "Alexis Vladimir Triqueros"
+    "Ranulfo Estrada-Torres",
+    "Omar Acosta-Carrion"
   ],
-  "harvestSha256": "64834e8321380b94f202f82e8b08044106884cba7d5d2f543ab94b18a2fadbf0",
+  "harvestSha256": "7dcfe1b7d336bcd04eda039a251da6951885133b8c499787cfcb3d9561f2304d",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
