@@ -161,7 +161,7 @@
       "entered": "Charged with unlawfully reentering the United States; reentry date not stated.",
       "enteredSource": "https://www.justice.gov/usao-edtn/pr/honduran-national-arrested-knoxville",
       "entrySourceType": "official",
-      "quote": "Alex Ostin Caceres-Euceda, 47, a Honduran national residing in Knoxville, Tennessee, was arrested on December 21, 2026, by agents of the U.S. Marshals Service’s Smoky Mountains Fugitive Task Force, on a criminal complaint charging him with unlawfully reentering the United States.",
+      "quote": "Alex Ostin Caceres-Euceda, 47, a Honduran national residing in Knoxville, Tennessee, was arrested on December 21, 2026, by agents of the U.S. Marshals Service\u2019s Smoky Mountains Fugitive Task Force, on a criminal complaint charging him with unlawfully reentering the United States.",
       "addedBy": "muse",
       "addedAt": "2026-12-23"
     },
@@ -228,7 +228,7 @@
       "entrySourceType": "official",
       "entryYear": 2023,
       "name": "Yohalbert Pastor Palacios Jimenez",
-      "quote": "Yohalbert Pastor Palacios Jimenez entered the U.S. in 2023 through the Biden administration’s humanitarian parole program."
+      "quote": "Yohalbert Pastor Palacios Jimenez entered the U.S. in 2023 through the Biden administration\u2019s humanitarian parole program."
     },
     "x-2136163748931096636-eduardo-alfredo-vasquez-lopez": {
       "addedAt": "2026-12-24",
@@ -261,8 +261,8 @@
       "entryMethod": "Other",
       "entrySourceType": "official",
       "entryYear": 2026,
-      "name": "Gerardo Heriberto Nuñez Nuñez",
-      "quote": "Gerardo Heriberto Nuñez Nuñez, 42, was arrested in August 2025 in the Dominican Republic at the request of the United States and extradited on March 18, 2026."
+      "name": "Gerardo Heriberto Nu\u00f1ez Nu\u00f1ez",
+      "quote": "Gerardo Heriberto Nu\u00f1ez Nu\u00f1ez, 42, was arrested in August 2025 in the Dominican Republic at the request of the United States and extradited on March 18, 2026."
     },
     "doj-20261222-oscar-manuel-castanos-garcia": {
       "addedAt": "2026-12-24",
@@ -274,7 +274,7 @@
       "entrySourceType": "official",
       "entryYear": 2025,
       "name": "Oscar Manuel Castanos Garcia",
-      "quote": "Oscar Manuel Castanos Garcia, 33; Joel Jose Cruz Rodriguez, a/k/a “Paflow,” 33; Edward Jose Puello Garcia, 45; and Joel Francisco Mathilda Leon, 26, were arrested in August 2025 in the Dominican Republic and extradited on Sept. 30, 2025."
+      "quote": "Oscar Manuel Castanos Garcia, 33; Joel Jose Cruz Rodriguez, a/k/a \u201cPaflow,\u201d 33; Edward Jose Puello Garcia, 45; and Joel Francisco Mathilda Leon, 26, were arrested in August 2025 in the Dominican Republic and extradited on Sept. 30, 2025."
     },
     "x-2133997891161403533-iban-sinisterra-mosquera": {
       "addedAt": "2026-12-24",
@@ -284,7 +284,7 @@
       "entryMethod": "Other",
       "entrySourceType": "official",
       "name": "Iban Sinisterra-Mosquera",
-      "quote": "He argues that the removal order is unlawful because he was paroled into the United States to face criminal prosecution, so is not subject to § 1225(b)(1)."
+      "quote": "He argues that the removal order is unlawful because he was paroled into the United States to face criminal prosecution, so is not subject to \u00a7 1225(b)(1)."
     },
     "doj-20261218-amadou-kane-diallo": {
       "addedAt": "2026-12-24",
@@ -304,7 +304,7 @@
       "entryMethod": "Prior removal / reentry",
       "entrySourceType": "official",
       "name": "Jose Luis Roldan-Gil",
-      "quote": "He’s been removed from the U.S. more than nine times and has a lengthy conviction record dating back to 1985."
+      "quote": "He\u2019s been removed from the U.S. more than nine times and has a lengthy conviction record dating back to 1985."
     },
     "doj-20261218-miguel-gutierrez-guzman": {
       "addedAt": "2026-12-24",
@@ -345,6 +345,339 @@
       "entrySourceType": "official",
       "name": "Ignacio Rodriguez-Cepeda",
       "quote": "Ignacio Rodriguez-Cepeda appeals his sentence for illegal reentry after deportation."
+    },
+    "doj-20261217-artem-vladimirovich-revenskii": {
+      "addedAt": "2026-12-25",
+      "addedBy": "muse",
+      "entered": "Arrested in the Dominican Republic in November 2025 and subsequently transferred/extradited to the United States (Other: custodial transfer, not immigration entry).",
+      "enteredSource": "https://defence24.com/geopolitics/sabotage-for-sale-russian-citizen-sentenced-over-plans-to-blow-up-a-gas-facility",
+      "entryAdmin": "Trump",
+      "entryMethod": "Other",
+      "entrySourceType": "news",
+      "entryYear": 2025,
+      "name": "Artem Vladimirovich Revenskii",
+      "quote": "The Russian national was arrested in the Dominican Republic in November 2025 and subsequently transferred to the United States, The Record reports."
+    },
+    "doj-20261217-edickson-salazar-cortes": {
+      "addedAt": "2026-12-25",
+      "addedBy": "muse",
+      "entered": "Unlawfully entered the United States in 2005, per his plea agreement as reported by DOJ.",
+      "enteredSource": "https://www.justice.gov/usao-sdca/pr/mexican-national-admits-17-year-identity-theft-us-army-veteran-0",
+      "entryAdmin": "Bush",
+      "entryMethod": "Illegal entry",
+      "entrySourceType": "official",
+      "entryYear": 2005,
+      "name": "Edickson Salazar Cortes",
+      "quote": "According to his plea agreement, Salazar unlawfully entered the United States in 2005."
+    },
+    "x-2133599589894889697-bhanu-partap-rana": {
+      "addedAt": "2026-12-25",
+      "addedBy": "muse",
+      "entered": "Illegally entered the United States through California in July 2018",
+      "enteredSource": "https://www.dhs.gov/news/2026/12/17/ice-lodges-detainers-two-indian-illegal-aliens-arrested-200-million-nvidia-chip",
+      "entryAdmin": "Trump",
+      "entryMethod": "Illegal entry",
+      "entrySourceType": "official",
+      "entryYear": 2018,
+      "name": "Bhanu Partap Rana",
+      "quote": "Rana illegally entered the United States through California in July 2018."
+    },
+    "dhs-20261217-amrinder-singh": {
+      "addedAt": "2026-12-25",
+      "addedBy": "muse",
+      "entered": "Illegally entered through Arizona in March 2023, was arrested by Border Patrol, then released into the country by the Biden Administration",
+      "enteredSource": "https://www.dhs.gov/news/2026/12/17/ice-lodges-detainers-two-indian-illegal-aliens-arrested-200-million-nvidia-chip",
+      "entryAdmin": "Biden",
+      "entryMethod": "Biden parole / release",
+      "entrySourceType": "official",
+      "entryYear": 2023,
+      "name": "Amrinder Singh",
+      "quote": "Singh illegally entered the United States through Arizona in March 2023 and was arrested by the U.S. Border Patrol."
+    },
+    "doj-20261216-joel-vargas-escobar": {
+      "addedAt": "2026-12-25",
+      "addedBy": "muse",
+      "entered": "Deported to El Salvador in 2018, then illegally re-entered the United States (reentry year not stated)",
+      "enteredSource": "https://www.justice.gov/opa/pr/high-ranking-ms-13-leader-and-fugitive-wanted-multiple-murders-found-and-arrested-long",
+      "entryMethod": "Prior removal / reentry",
+      "entrySourceType": "official",
+      "name": "Joel Vargas-Escobar",
+      "quote": "He was deported to El Salvador in 2018 but illegally re-entered the country."
+    },
+    "dhs-20261102-jose-perez-chaparro-chaparra": {
+      "name": "Jose Perez Chaparro-Chaparra",
+      "entryMethod": "Illegal entry",
+      "entered": "Convicted of illegal entry; entry date not stated",
+      "enteredSource": "https://www.dhs.gov/news/2026/11/02/dhs-blasts-california-sanctuary-politicians-releasing-nearly-24000-criminal-illegal",
+      "entrySourceType": "official",
+      "quote": "Jose Perez Chaparro-Chaparra, an illegal alien from Mexico, whose criminal history includes a conviction for illegal entry and arrests for homicide, aggravated assault with a gun, firing weapon, conspiracy to commit battery, possession of controlled substance, driving while under the influence, and driving without a license.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-25"
+    },
+    "dhs-20261016-noe-ochoa-torres": {
+      "name": "Noe Ochoa Torres",
+      "entryMethod": "Prior removal / reentry",
+      "entered": "Lawfully admitted in 1990, deported April 2001, illegally re-entered (unknown date), deported again after 2006 removal order, then illegally entered a third time (unknown date)",
+      "enteredSource": "https://www.dhs.gov/news/2026/10/16/secretary-mullin-oversees-deportation-flights-out-arizona",
+      "entrySourceType": "official",
+      "quote": "He then illegally entered the country for a THIRD time at an unknown date and location.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-25"
+    },
+    "dhs-20261023-anthony-tyrone-higgs": {
+      "name": "Anthony Tyrone Higgs",
+      "entryMethod": "LPR",
+      "entryYear": 1976,
+      "entered": "Admitted to the United States as a Lawful Permanent Resident in October 1976",
+      "enteredSource": "https://www.dhs.gov/%69%6E%64%65%78.%70%68%70/news/2026/09/11/ice-arrests-alien-bahamas-lengthy-criminal-history-who-voted-past-elections",
+      "entrySourceType": "official",
+      "quote": "Higgs was admitted to the United States as a Lawful Permanent Resident (LPR) in October 1976.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-25"
+    },
+    "x-2115145798833066022-roberto-mosquera-del-peral": {
+      "name": "Roberto Mosquera-Del Peral",
+      "entryMethod": "Other",
+      "entryYear": 1980,
+      "entered": "Arrived from Cuba at age 12 on a fishing boat as part of the 1980 Mariel boatlift (Other: Mariel boatlift arrival)",
+      "enteredSource": "https://www.nytimes.com/2026/08/12/magazine/deportation-immigrants-prison-eswatini.html",
+      "entrySourceType": "news",
+      "quote": "He hadn't set foot outside the United States since he was 12, when he arrived on a fishing boat as part of the 1980 Mariel boatlift from Cuba with his mother, a sister and her infant daughter.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-25"
+    },
+    "x-2136888523957416058-jose-luis-santiago-cabana": {
+      "name": "Jose Luis Santiago-Cabana",
+      "entryMethod": "Prior removal / reentry",
+      "entered": "Had a prior voluntary removal and a deportation, was back in the U.S. (arrested in Bakersfield, CA), and has once again been removed.",
+      "enteredSource": "https://x.com/EROSanFrancisco/status/2136888523957416058",
+      "entrySourceType": "official",
+      "quote": "He has a prior voluntary removal and a deportation. He has once again been removed from the U.S.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-26"
+    },
+    "x-2136857569801208059-carlos-figueroa-vargas": {
+      "name": "Carlos Figueroa-Vargas",
+      "entryMethod": "Prior removal / reentry",
+      "entered": "Convicted for re-entry of deported aliens in El Paso, TX.",
+      "enteredSource": "https://x.com/ERONewOrleans/status/2136857569801208059",
+      "entrySourceType": "official",
+      "quote": "Criminal history includes a conviction for re-entry of deported aliens in El Paso, TX.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-26"
+    },
+    "dhs-20261102-salvador-jesus-serpas-hernandez": {
+      "name": "Salvador Jesus Serpas-Hernandez",
+      "entryMethod": "LPR",
+      "entered": "Native/citizen of El Salvador described by Ninth Circuit as a legal permanent resident; no entry year stated.",
+      "enteredSource": "https://caselaw.findlaw.com/court/us-9th-circuit/1987594.html",
+      "entrySourceType": "official",
+      "quote": "Salvador Jesus Serpas-Hernandez, a native and citizen of El Salvador and a legal permanent resident, petitions for review of the Board of Immigration Appeals\u2019 (\u201cBIA\u201d) order dismissing his appeal from an immigration judge\u2019s decision denying his application for asylum, withholding of removal, and protection under the Convention Against Torture (\u201cCAT\u201d).",
+      "addedBy": "muse",
+      "addedAt": "2026-12-26"
+    },
+    "x-2019412030378139664-pablo-jose-orellana-nolazco": {
+      "name": "Pablo Jose Orellana Nolazco",
+      "entryMethod": "Prior removal / reentry",
+      "entered": "ICE lists two illegal reentry convictions; no entry year stated.",
+      "enteredSource": "https://x.com/ICEgov/status/2019412030378139664",
+      "entrySourceType": "official",
+      "quote": "\u2014 WILLFUL HOMICIDE \u2014 VOLUNTARY MANSLAUGHTER \u2014 ASSAULT W/A DEADLY WEAPON X4 \u2014 AGGRAVATED ASSAULT W/A WEAPON \u2014 CARRYING A PROHIBITED WEAPON \u2014 ILLEGAL REENTRY X2 Pablo Jose Orellana Nolazco, a violent criminal illegal alien from Honduras, has terrorized California residents",
+      "addedBy": "muse",
+      "addedAt": "2026-12-26"
+    },
+    "x-2124913412668874774-juan-carlos-chub-choc": {
+      "name": "Juan Carlos Chub Choc",
+      "entryMethod": "Biden parole / release",
+      "entryAdmin": "Biden",
+      "entryYear": 2021,
+      "entered": "Illegally entered through Texas in January 2021, arrested by Border Patrol, then released into the country by the Biden Administration.",
+      "enteredSource": "https://www.dhs.gov/news/2026/11/23/ice-lodges-detainer-asking-virginia-sanctuary-politicians-not-release-illegal-alien",
+      "entrySourceType": "official",
+      "quote": "Choc illegally entered the United States through Texas in January 2021, and was arrested by the U.S. Border Patrol.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-26"
+    },
+    "dhs-20261207-gerald-anthony-king": {
+      "name": "Gerald Anthony King",
+      "entryMethod": "Prior removal / reentry",
+      "entered": "First entered illegally at unknown place/time, removed in 1989, illegally reentered in 1990 with a fraudulent Bahamian passport and deported again in 1991 (final entry thereafter not dated, so entryYear/entryAdmin omitted).",
+      "enteredSource": "https://www.dhs.gov/news/2026/12/07/deported-ice-removes-illegal-alien-jamaica-convicted-murder-new-york",
+      "entrySourceType": "official",
+      "quote": "He then illegally reentered the United States in 1990 with a fraudulent Bahamian passport and was deported again in 1991.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-26"
+    },
+    "x-2137307540249555179-ranulfo-estrada-torres": {
+      "name": "Ranulfo Estrada-Torres",
+      "entryMethod": "Prior removal / reentry",
+      "entered": "Previously removed and later found in the United States; pleaded guilty in the Southern District of California to being a removed alien found in the United States (judgment Aug. 9, 2021). Final reentry date not stated, so no entry year or administration.",
+      "enteredSource": "https://www.govinfo.gov/content/pkg/USCOURTS-casd-3_20-cr-02829/pdf/USCOURTS-casd-3_20-cr-02829-0.pdf",
+      "entrySourceType": "official",
+      "quote": "8:1326(a),(b) - Removed Alien Found In The United States (Felony)",
+      "addedBy": "muse",
+      "addedAt": "2026-12-27"
+    },
+    "doj-20261216-hector-hugo-alvarez-avila": {
+      "name": "Hector Hugo Alvarez Avila",
+      "entryMethod": "Prior removal / reentry",
+      "entered": "Illegally reentered the United States after being removed on June 9, 2010, and again June 13, 2010; pleaded guilty to illegal reentry (reentry date itself not stated, so no entry year or administration).",
+      "enteredSource": "https://www.justice.gov/usao-ednc/pr/ednc-us-attorney-hstf-takedown-mexican-drug-trafficking-organization-co-conspirators",
+      "entrySourceType": "official",
+      "quote": "On December 8, 2026, Hector Hugo Alvarez Avila, a Mexican illegal alien, 45, pleaded guilty to conspiring to sell at least five kilograms of cocaine, conspiring to launder money, and illegally reentering the United States after being removed on June 9, 2010, and again June 13, 2010.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-27"
+    },
+    "ice-20261216-serger-jimenez-arias": {
+      "name": "Serger Jimenez-Arias",
+      "entryMethod": "Illegal entry",
+      "entered": "Admitted to entering the United States illegally at an unknown date and location (Costa Rican national; arrested in Greenville County, South Carolina in 2001, so entry year/administration not stated).",
+      "enteredSource": "https://www.ice.gov/news/releases/ice-continues-removal-worst-worst-criminal-illegal-aliens",
+      "entrySourceType": "official",
+      "quote": "Jimenez admitted to entering the United States illegally at an unknown date and location.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-27"
+    },
+    "x-2133294618305286296-juan-pablo-santos-trejo": {
+      "name": "Juan Pablo Santos Trejo",
+      "entryMethod": "Biden parole / release",
+      "entryAdmin": "Biden",
+      "entryYear": 2022,
+      "entered": "Illegally entered through the southern border in February 2022, was caught and arrested by CBP, and was released into the country under the Biden Administration.",
+      "enteredSource": "https://x.com/DHSgov/status/2133294618305286296",
+      "entrySourceType": "official",
+      "quote": "Santos Trejo illegally entered the United States through our southern border in February 2022 and was caught and arrested by @CBP. Under the Biden Administration, he was RELEASED into the country, unvetted, despite having no authorization to be in the United States.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-27"
+    },
+    "doj-20261216-britduer-paz-silva": {
+      "name": "Britduer Paz-Silva",
+      "entryMethod": "Visa overstay",
+      "entered": "Entered the United States on a temporary visitor visa and illegally remained after the visa expired; no entry date stated.",
+      "enteredSource": "https://www.justice.gov/usao-ndin/pr/venezuelan-national-sentenced-24-months-prison-firearm-offense",
+      "entrySourceType": "official",
+      "quote": "Immigration records showed that Paz-Silva, a Venezuelan national, had entered the United States on a temporary visitor visa and illegally remained in the country after the visa\u2019s expiration.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-27"
+    },
+    "x-2133296834672308555-adel-rahim-anthony-munro": {
+      "name": "Adel Rahim Anthony Munro",
+      "entryMethod": "Other",
+      "entered": "No voluntary U.S. entry stated: Adel Munro was an occupant of the Grenadian vessel Jackie Boy intercepted by the U.S. Coast Guard in international waters on November 14, 2023, taken into custody, and prosecuted in the U.S. Virgin Islands for vessel cocaine conspiracy (custodial transfer, droppable in review like extradition).",
+      "enteredSource": "https://www.justice.gov/usao-vi/pr/grenadian-man-sentenced-drug-trafficking-conviction",
+      "entrySourceType": "official",
+      "quote": "The Jackie Boy was non-compliant with commands from the Coast Guard to stop and the occupants of the vessel, including de Roche, Adel Munro, Arim Boniface, alias Arkim Boniface, Dave Compton, Kevin Francis and Darryl Pope, began jettisoning numerous packages tied to sandbags overboard.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-27"
+    },
+    "x-2015806576825626800-alberth-jose-simancas-garcia": {
+      "name": "Alberth Jose Simancas-Garcia",
+      "entryMethod": "Illegal entry",
+      "entered": "Illegally entered the United States on an unknown date and at an unknown location without being inspected, admitted or paroled.",
+      "enteredSource": "https://www.ice.gov/news/releases/ice-dallas-arrests-tren-de-aragua-member",
+      "entrySourceType": "official",
+      "quote": "Simancas illegally entered the United States on an unknown date and at an unknown location without being inspected, admitted or paroled by a U.S. immigration official.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-27"
+    },
+    "x-2013710810883723569-juan-antonio-jaimes-lazaro": {
+      "name": "Juan Antonio Jaimes-Lazaro",
+      "entryMethod": "LPR",
+      "entryAdmin": "Clinton",
+      "entryYear": 1994,
+      "entered": "Admitted to the United States in 1994 as a lawful permanent resident.",
+      "enteredSource": "https://docs.justia.com/cases/federal/district-courts/california/caedce/1:2026cv00060/478054/11",
+      "entrySourceType": "official",
+      "quote": "Petitioner, a native and citizen of Mexico, was admitted to the United States in 1994 as a lawful permanent resident.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-27"
+    },
+    "x-2011258269042364527-cesar-mendoza-hernandez": {
+      "name": "Cesar Mendoza Hernandez",
+      "entryMethod": "Prior removal / reentry",
+      "entered": "Deported to Mexico three times (last deportation Mar. 21, 2006) and reentered the United States without permission; ICE in 2026 lists three illegal re-entry convictions, with the latest reentry undated, so no entry year or administration is given.",
+      "enteredSource": "https://www.justice.gov/archive/usao/txe/News/2012/edtx-mendoza-hernandez-050112.html",
+      "entrySourceType": "official",
+      "quote": "After being deported, Mendoza reentered the United States without permission and was ultimately found unlawfully present in the Gregg County jail on Apr. 17, 2011.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-27"
+    },
+    "ice-20250404-jose-luis-romero-diaz": {
+      "name": "Jose Luis Romero Diaz",
+      "entryMethod": "Illegal entry",
+      "entryAdmin": "Biden",
+      "entryYear": 2023,
+      "entered": "Border Patrol arrested him Nov. 20, 2023, near El Paso, Texas, for entering the United States without inspection or parole; he was served a notice to appear and released on his own recognizance the next day.",
+      "enteredSource": "https://www.ice.gov/news/releases/ice-removes-criminal-illegal-alien-wanted-rape-ecuador",
+      "entrySourceType": "official",
+      "quote": "The U.S. Border Patrol arrested Romero Nov. 20, 2023, near El Paso, Texas, for entering the United States without inspection or parole by an immigration official.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-27"
+    },
+    "x-2085070176869904599-douglas-benitez-herrera": {
+      "name": "Douglas Benitez-Herrera",
+      "entryMethod": "Prior removal / reentry",
+      "entered": "DHS lists illegal re-entry in his criminal history (with manslaughter, DUI, robbery, and weapon possession); no reentry date is stated, so no entry year or administration is given.",
+      "enteredSource": "https://www.dhs.gov/news/2026/09/30/wowdhsgov-dhs-adds-another-5000-criminal-illegal-aliens-worst-worst-website",
+      "entrySourceType": "official",
+      "quote": "Douglas Benitez-Herrera, a criminal illegal alien from Honduras, arrested in Ray Brook, New York. His criminal history includes manslaughter, driving under the influence of liquor, robbery, possession of weapon, and illegal re-entry.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-27"
+    },
+    "dhs-20261119-ronaldo-barbosa-ortiz": {
+      "name": "Ronaldo Barbosa Ortiz",
+      "entryMethod": "Prior removal / reentry",
+      "entered": "First illegally entered at an unknown date/location, final removal order March 4, 2009, deported four times and back in the U.S. (Riverside County detainer Nov. 2026); most recent reentry undated, so no year/admin.",
+      "enteredSource": "https://www.dhs.gov/news/2026/11/19/sanctuary-insanity-ice-arrests-previously-deported-pedophile-after-he-was-released",
+      "entrySourceType": "official",
+      "quote": "Barbosa Ortiz first illegally entered the United States at an unknown date and location. He was issued a final order of removal by an Immigration Judge on March 4, 2009, and has since been deported FOUR times.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-27"
+    },
+    "x-2014793010169757740-kou-lo-vang": {
+      "name": "Kou Lo Vang",
+      "entryMethod": "Other",
+      "entryYear": 1979,
+      "entered": "Allowed into the U.S. indefinitely in 1979 as a refugee in Minnesota (from Laos); no listed administration applies to 1979, so admin omitted.",
+      "enteredSource": "https://x.com/ICEgov/status/2014793010169757740",
+      "entrySourceType": "official",
+      "quote": "Kou Lo Vang, a criminal illegal alien from Laos, was allowed into the U.S. indefinitely in 1979 as a refugee in Minnesota \u2014 just seven years later, Las Vegas PD arrested him for murder.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-27"
+    },
+    "x-2008359159759032721-gerson-amado-castro-martinez": {
+      "name": "Gerson Amado Castro-Martinez",
+      "entryMethod": "Illegal entry",
+      "entered": "ICE ERO New Orleans post lists an illegal entry conviction among his convictions (Honduras origin); no entry date/year stated, so no year/admin.",
+      "enteredSource": "https://x.com/ICEgov/status/2008359159759032721",
+      "entrySourceType": "official",
+      "quote": "ICE @ERONewOrleans arrested Gerson Amado Castro-Martinez, an illegal alien from Honduras with an extensive criminal history. Convictions: \u2022 AGGRAVATED ASSAULT \u2022 HIT & RUN \u2022 ASSAULT (x3) \u2022 BATTERY \u2022 LARCENY \u2022 DUI \u2022 ILLEGAL ENTRY",
+      "addedBy": "muse",
+      "addedAt": "2026-12-27"
+    },
+    "dhs-20261016-jiovany-baray-acosta": {
+      "name": "Jiovany Baray-Acosta",
+      "entryMethod": "Prior removal / reentry",
+      "entryAdmin": "Biden",
+      "entryYear": 2021,
+      "entered": "Illegally entered at unknown date/location, deported in 2016, then illegally re-entered in August 2021.",
+      "enteredSource": "https://www.dhs.gov/news/2026/10/16/secretary-mullin-oversees-deportation-flights-out-arizona",
+      "entrySourceType": "official",
+      "quote": "He illegally entered the United States at an unknown date and location, and was deported in 2016. He then illegally re-entered the country \u2013 a felony \u2013 in August 2021.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-27"
+    },
+    "x-2128220301968498853-maxmiliano-oropeza-agustin": {
+      "name": "Maxmiliano Oropeza-Agustin",
+      "entryMethod": "Illegal entry",
+      "entryAdmin": "Biden",
+      "entryYear": 2023,
+      "entered": "Illegally entered the U.S. in 2023 under the Biden administration; claims first entry in 2023 near Sonora, Arizona (ICE release spells first name Maximiliano; Mexico origin and child-sex/DUI convictions match row).",
+      "enteredSource": "https://www.ice.gov/news/releases/ice-arrests-convicted-sex-criminal-who-victimized-child-utah",
+      "entrySourceType": "official",
+      "quote": "Oropeza-Agustin illegally entered the U.S. in 2023, under the Biden administration, and was since convicted of heinous crimes against a child.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-27"
     }
   }
 }
