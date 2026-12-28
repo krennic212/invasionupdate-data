@@ -1,8 +1,31 @@
 {
   "asOf": "2026-12-28",
   "windowDays": 7,
-  "total": 68,
+  "total": 97,
   "rows": [
+    {
+      "id": "x-2137623986942976304-reinel-ramos-cornejo",
+      "name": "Reinel Ramos-Cornejo",
+      "when": "28 Dec 2026",
+      "severity": 195,
+      "severityReason": "Rape / sexual assault",
+      "severityCrimes": [
+        "Rape / sexual assault",
+        "Armed robbery / aggravated assault",
+        "Burglary / theft"
+      ]
+    },
+    {
+      "id": "x-2137623949760721115-miguel-antonio-martinez-mejia",
+      "name": "Miguel Antonio Martinez-Mejia",
+      "when": "28 Dec 2026",
+      "severity": 182,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime",
+        "Rape / sexual assault"
+      ]
+    },
     {
       "id": "x-2135785896914108920-edgar-gomez-roblero",
       "name": "Edgar Gomez-Roblero",
@@ -24,6 +47,16 @@
         "Weapons",
         "Drug trafficking",
         "DUI"
+      ]
+    },
+    {
+      "id": "x-2137623943271846071-oscar-hernandez-velasquez",
+      "name": "Oscar Hernandez-Velasquez",
+      "when": "28 Dec 2026",
+      "severity": 110,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
       ]
     },
     {
@@ -90,6 +123,56 @@
       ]
     },
     {
+      "id": "x-2137623978676211903-carlos-diaz-mendez",
+      "name": "Carlos Diaz-Mendez",
+      "when": "28 Dec 2026",
+      "severity": 92,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "x-2137623964318925244-chanyun-pech",
+      "name": "Chanyun Pech",
+      "when": "28 Dec 2026",
+      "severity": 92,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "x-2137623957327196307-dencil-almonte-jimenez",
+      "name": "Dencil Almonte-Jimenez",
+      "when": "28 Dec 2026",
+      "severity": 92,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "x-2137642645820477533-jose-luis-rodriguez-sandoval",
+      "name": "Jose Luis Rodriguez-Sandoval",
+      "when": "28 Dec 2026",
+      "severity": 92,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "x-2137642656935366786-moises-lopez-rivera",
+      "name": "Moises Lopez-Rivera",
+      "when": "28 Dec 2026",
+      "severity": 92,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
       "id": "x-2135855695614632293-arturo-hernandez-lopez",
       "name": "Arturo Hernandez-Lopez",
       "when": "23 Dec 2026",
@@ -140,127 +223,43 @@
       ]
     },
     {
-      "id": "x-2135855707199344896-eduardo-baten-ordonez",
-      "name": "Eduardo Baten Ordonez",
-      "when": "23 Dec 2026",
-      "severity": 90,
-      "severityReason": "Alien smuggling",
-      "severityCrimes": [
-        "Alien smuggling",
-        "DUI"
-      ]
-    },
-    {
-      "id": "x-2135855705475440654-jose-ezequiel-martinez-guevara",
-      "name": "Jose Ezequiel Martinez-Guevara",
-      "when": "23 Dec 2026",
-      "severity": 90,
-      "severityReason": "Rape / sexual assault",
-      "severityCrimes": [
-        "Rape / sexual assault"
-      ]
-    },
-    {
-      "id": "x-2135567569792995649-carmen-brenda-hernandez-lopez",
-      "name": "Carmen Brenda Hernandez-Lopez",
-      "when": "22 Dec 2026",
-      "severity": 90,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Drug possession"
-      ]
-    },
-    {
-      "id": "x-2137035803914035257-alexis-vladimir-triqueros",
-      "name": "Alexis Vladimir Triqueros",
-      "when": "26 Dec 2026",
-      "severity": 86,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter"
-      ]
-    },
-    {
-      "id": "x-2135389920927895703-ismael-enrique-amaya-rodriguez",
-      "name": "Ismael Enrique Amaya Rodriguez",
-      "when": "22 Dec 2026",
-      "severity": 86,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter"
-      ]
-    },
-    {
-      "id": "x-2135855693651738862-ernesto-robles-gallegos",
-      "name": "Ernesto Robles-Gallegos",
-      "when": "23 Dec 2026",
-      "severity": 85,
-      "severityReason": "Attempted murder",
-      "severityCrimes": [
-        "Attempted murder"
-      ]
-    },
-    {
-      "id": "x-2135498664844083506-jose-gerardo-pena-carvajal",
-      "name": "Jose Gerardo Pena-Carvajal",
-      "when": "22 Dec 2026",
-      "severity": 85,
-      "severityReason": "Drug trafficking",
-      "severityCrimes": [
-        "Drug trafficking",
-        "Burglary / theft"
-      ]
-    },
-    {
-      "id": "x-2137542605680636006-john-tamba-neiyoe",
-      "name": "John Tamba Neiyoe",
+      "id": "x-2137624002164355440-agustin-lucas-garcia",
+      "name": "Agustin Lucas-Garcia",
       "when": "28 Dec 2026",
-      "severity": 81,
+      "severity": 90,
       "severityReason": "Rape / sexual assault",
       "severityCrimes": [
         "Rape / sexual assault"
       ]
     },
     {
-      "id": "x-2137587554564149273-md-karibul-hasan-kabbo",
-      "name": "Md Karibul Hasan Kabbo",
+      "id": "x-2137624009973924060-cesar-garcia-hernandez",
+      "name": "Cesar Garcia-Hernandez",
       "when": "28 Dec 2026",
-      "severity": 81,
+      "severity": 90,
       "severityReason": "Rape / sexual assault",
       "severityCrimes": [
         "Rape / sexual assault"
       ]
     },
     {
-      "id": "x-2135755378864381954-eber-guillermo-perez-lopez",
-      "name": "Eber Guillermo Perez Lopez",
-      "when": "23 Dec 2026",
-      "severity": 81,
+      "id": "x-2137624027166638315-fabian-omar-morales-alba",
+      "name": "Fabian Omar Morales-Alba",
+      "when": "28 Dec 2026",
+      "severity": 90,
       "severityReason": "Rape / sexual assault",
       "severityCrimes": [
         "Rape / sexual assault"
       ]
     },
     {
-      "id": "x-2135855697560793185-jose-alfredo-rojas-melendez",
-      "name": "Jose Alfredo Rojas Melendez",
-      "when": "23 Dec 2026",
-      "severity": 70,
-      "severityReason": "Armed robbery / aggravated assault",
+      "id": "x-2137623994564071888-neider-rojas-arguello",
+      "name": "Neider Rojas-Arguello",
+      "when": "28 Dec 2026",
+      "severity": 90,
+      "severityReason": "Rape / sexual assault",
       "severityCrimes": [
-        "Armed robbery / aggravated assault"
-      ]
-    },
-    {
-      "id": "x-2135414132002185304-eugenio-villasenor-rosales",
-      "name": "Eugenio Villasenor-Rosales",
-      "when": "22 Dec 2026",
-      "severity": 68,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "Illegal entry / reentry"
+        "Rape / sexual assault"
       ]
     }
   ]
