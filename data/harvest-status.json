@@ -1,8 +1,11 @@
 {
-  "checkedAt": 1798480712350,
-  "checkedAtIso": "2026-12-28T17:58:32.350Z",
+  "checkedAt": 1798498788968,
+  "checkedAtIso": "2026-12-28T22:59:48.968Z",
   "added": [
-    "Andre Von Kopp"
+    "Isaias Perez-Roblero",
+    "Jean Carlo Gonzalez-Brizuela",
+    "Jairo Cardona-Mancia",
+    "Operation Gold Rush A Georgian (operation, not a person)"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -13,9 +16,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 133,
+  "scannedReleases": 135,
   "error": null,
-  "note": "Added 1 as approved: Andre Von Kopp",
+  "note": "Added 4 as approved: Isaias Perez-Roblero, Jean Carlo Gonzalez-Brizuela, Jairo Cardona-Mancia, Operation Gold Rush A Georgian (operation, not a person)",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
