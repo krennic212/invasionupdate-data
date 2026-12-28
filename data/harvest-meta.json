@@ -1,16 +1,15 @@
 {
-  "updatedAt": "2026-12-27T22:56:41Z",
-  "rows": 3933,
-  "approved": 3896,
+  "updatedAt": "2026-12-28T15:02:04Z",
+  "rows": 3934,
+  "approved": 3897,
   "pending": 37,
   "photos": 1978,
   "reviewRows": 1359,
-  "lastAddedAt": "2026-12-27T22:56:34Z",
-  "lastAddedCount": 2,
+  "lastAddedAt": "2026-12-28T15:01:30Z",
+  "lastAddedCount": 1,
   "lastAdded": [
-    "Ranulfo Estrada-Torres",
-    "Omar Acosta-Carrion"
+    "John Tamba Neiyoe"
   ],
-  "harvestSha256": "7dcfe1b7d336bcd04eda039a251da6951885133b8c499787cfcb3d9561f2304d",
+  "harvestSha256": "0591f60984fb4297341e645ecbd53079d287a94a8ce0766b514da181f12f4e8f",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
