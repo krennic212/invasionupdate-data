@@ -1,7 +1,9 @@
 {
-  "checkedAt": 1798400195745,
-  "checkedAtIso": "2026-12-27T19:36:35.745Z",
-  "added": [],
+  "checkedAt": 1798480712350,
+  "checkedAtIso": "2026-12-28T17:58:32.350Z",
+  "added": [
+    "Andre Von Kopp"
+  ],
   "addedStatus": "approved",
   "heldPending": [],
   "stageUpdates": [],
@@ -11,9 +13,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 134,
+  "scannedReleases": 133,
   "error": null,
-  "note": "No new named people in official releases this run.",
+  "note": "Added 1 as approved: Andre Von Kopp",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

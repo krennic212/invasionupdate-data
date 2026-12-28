@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-28T17:56:52Z",
-  "rows": 3935,
-  "approved": 3898,
+  "updatedAt": "2026-12-28T17:58:42Z",
+  "rows": 3936,
+  "approved": 3899,
   "pending": 37,
   "photos": 1978,
   "reviewRows": 1359,
-  "lastAddedAt": "2026-12-28T17:56:46Z",
+  "lastAddedAt": "2026-12-28T17:58:32Z",
   "lastAddedCount": 1,
   "lastAdded": [
-    "Md Karibul Hasan Kabbo"
+    "Andre Von Kopp"
   ],
-  "harvestSha256": "4a6963fc8ae4818f329d32fd39391703ddac93e508edd3063c390cff9c288e48",
+  "harvestSha256": "0671e4d5a0e0ca14788877bd9eaf6c31ed6cc8f0a67ee259255c84a7e0a38427",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
