@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-28T15:02:04Z",
-  "rows": 3934,
-  "approved": 3897,
+  "updatedAt": "2026-12-28T17:56:52Z",
+  "rows": 3935,
+  "approved": 3898,
   "pending": 37,
   "photos": 1978,
   "reviewRows": 1359,
-  "lastAddedAt": "2026-12-28T15:01:30Z",
+  "lastAddedAt": "2026-12-28T17:56:46Z",
   "lastAddedCount": 1,
   "lastAdded": [
-    "John Tamba Neiyoe"
+    "Md Karibul Hasan Kabbo"
   ],
-  "harvestSha256": "0591f60984fb4297341e645ecbd53079d287a94a8ce0766b514da181f12f4e8f",
+  "harvestSha256": "4a6963fc8ae4818f329d32fd39391703ddac93e508edd3063c390cff9c288e48",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

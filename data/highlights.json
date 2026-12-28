@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-28",
   "windowDays": 7,
-  "total": 67,
+  "total": 68,
   "rows": [
     {
       "id": "x-2135785896914108920-edgar-gomez-roblero",
@@ -223,6 +223,16 @@
       ]
     },
     {
+      "id": "x-2137587554564149273-md-karibul-hasan-kabbo",
+      "name": "Md Karibul Hasan Kabbo",
+      "when": "28 Dec 2026",
+      "severity": 81,
+      "severityReason": "Rape / sexual assault",
+      "severityCrimes": [
+        "Rape / sexual assault"
+      ]
+    },
+    {
       "id": "x-2135755378864381954-eber-guillermo-perez-lopez",
       "name": "Eber Guillermo Perez Lopez",
       "when": "23 Dec 2026",
@@ -251,17 +261,6 @@
       "severityCrimes": [
         "Armed robbery / aggravated assault",
         "Illegal entry / reentry"
-      ]
-    },
-    {
-      "id": "dhs-20261222-miguel-angel-salazar-gabriel",
-      "name": "Miguel Angel Salazar-Gabriel",
-      "when": "22 Dec 2026",
-      "severity": 68,
-      "severityReason": "Assault / battery",
-      "severityCrimes": [
-        "Assault / battery",
-        "DUI"
       ]
     }
   ]
