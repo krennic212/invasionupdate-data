@@ -1,7 +1,9 @@
 {
-  "checkedAt": 1798502966577,
-  "checkedAtIso": "2026-12-29T00:09:26.577Z",
-  "added": [],
+  "checkedAt": 1798545141997,
+  "checkedAtIso": "2026-12-29T11:52:21.997Z",
+  "added": [
+    "Operation Gold Rush CONCORD (operation, not a person)"
+  ],
   "addedStatus": "approved",
   "heldPending": [],
   "stageUpdates": [],
@@ -13,7 +15,7 @@
   "sentToReview": [],
   "scannedReleases": 138,
   "error": null,
-  "note": "No new named people in official releases this run.",
+  "note": "Added 1 as approved: Operation Gold Rush CONCORD (operation, not a person)",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

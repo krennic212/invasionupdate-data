@@ -1592,5 +1592,16 @@
     "people": [],
     "text": "TheJusticeDept 28 Dec 2026, as posted: Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush A Georgian national pleaded guilty today in the Southern District of Florida to charges originating out of the District of New Hampshire arising from a nearly $3 billion health care fraud scheme. Named operation. Posted count not stated in this text. Do not invent one.",
     "operation": true
+  },
+  {
+    "id": "op-thejusticedept-20261228-operation-gold-rush-concord",
+    "name": "Operation Gold Rush CONCORD",
+    "when": "28 Dec 2026",
+    "place": "Not stated",
+    "posted": null,
+    "sourceUrl": "https://www.justice.gov/usao-nh/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush",
+    "people": [],
+    "text": "TheJusticeDept 28 Dec 2026, as posted: Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush CONCORD – A Georgian national pleaded guilty today in the Southern District of Florida to charges originating out of the District of New Hampshire arising from a nearly $3 billion health care fraud scheme, U. Named operation. Posted count not stated in this text. Do not invent one.",
+    "operation": true
   }
 ]
