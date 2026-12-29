@@ -1,12 +1,7 @@
 {
-  "checkedAt": 1798498788968,
-  "checkedAtIso": "2026-12-28T22:59:48.968Z",
-  "added": [
-    "Isaias Perez-Roblero",
-    "Jean Carlo Gonzalez-Brizuela",
-    "Jairo Cardona-Mancia",
-    "Operation Gold Rush A Georgian (operation, not a person)"
-  ],
+  "checkedAt": 1798502966577,
+  "checkedAtIso": "2026-12-29T00:09:26.577Z",
+  "added": [],
   "addedStatus": "approved",
   "heldPending": [],
   "stageUpdates": [],
@@ -16,9 +11,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 135,
+  "scannedReleases": 138,
   "error": null,
-  "note": "Added 4 as approved: Isaias Perez-Roblero, Jean Carlo Gonzalez-Brizuela, Jairo Cardona-Mancia, Operation Gold Rush A Georgian (operation, not a person)",
+  "note": "No new named people in official releases this run.",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

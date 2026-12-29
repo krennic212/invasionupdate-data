@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-28",
   "windowDays": 7,
-  "total": 99,
+  "total": 69,
   "rows": [
     {
       "id": "x-2137623986942976304-reinel-ramos-cornejo",
@@ -38,18 +38,6 @@
       ]
     },
     {
-      "id": "x-2135498669608902839-artemio-gonzalez",
-      "name": "Artemio Gonzalez",
-      "when": "22 Dec 2026",
-      "severity": 130,
-      "severityReason": "Weapons",
-      "severityCrimes": [
-        "Weapons",
-        "Drug trafficking",
-        "DUI"
-      ]
-    },
-    {
       "id": "x-2137623943271846071-oscar-hernandez-velasquez",
       "name": "Oscar Hernandez-Velasquez",
       "when": "28 Dec 2026",
@@ -67,28 +55,6 @@
       "severityReason": "Rape / sexual assault",
       "severityCrimes": [
         "Rape / sexual assault"
-      ]
-    },
-    {
-      "id": "x-2135498648389882040-brayan-adolfo-mendez-soto",
-      "name": "Brayan Adolfo Mendez-Soto",
-      "when": "22 Dec 2026",
-      "severity": 105,
-      "severityReason": "Weapons",
-      "severityCrimes": [
-        "Weapons",
-        "Drug trafficking"
-      ]
-    },
-    {
-      "id": "x-2135498674046390447-jesus-castaneda-mendoza",
-      "name": "Jesus Castaneda-Mendoza",
-      "when": "22 Dec 2026",
-      "severity": 105,
-      "severityReason": "Weapons",
-      "severityCrimes": [
-        "Weapons",
-        "Drug trafficking"
       ]
     },
     {
@@ -193,36 +159,6 @@
       ]
     },
     {
-      "id": "dhs-20261222-agustin-mo-chocoj",
-      "name": "Agustin Mo-Chocoj",
-      "when": "22 Dec 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2135498645999112333-elder-antonio-lopez-fletes",
-      "name": "Elder Antonio Lopez Fletes",
-      "when": "22 Dec 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2135508553351733347-jiaxin-tin",
-      "name": "Jiaxin Tin",
-      "when": "22 Dec 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
       "id": "x-2137624002164355440-agustin-lucas-garcia",
       "name": "Agustin Lucas-Garcia",
       "when": "28 Dec 2026",
@@ -260,6 +196,67 @@
       "severityReason": "Rape / sexual assault",
       "severityCrimes": [
         "Rape / sexual assault"
+      ]
+    },
+    {
+      "id": "x-2137624018253459658-simon-ramirez-ramirez",
+      "name": "Simon Ramirez-Ramirez",
+      "when": "28 Dec 2026",
+      "severity": 90,
+      "severityReason": "Rape / sexual assault",
+      "severityCrimes": [
+        "Rape / sexual assault"
+      ]
+    },
+    {
+      "id": "x-2135855707199344896-eduardo-baten-ordonez",
+      "name": "Eduardo Baten Ordonez",
+      "when": "23 Dec 2026",
+      "severity": 90,
+      "severityReason": "Alien smuggling",
+      "severityCrimes": [
+        "Alien smuggling",
+        "DUI"
+      ]
+    },
+    {
+      "id": "x-2135855705475440654-jose-ezequiel-martinez-guevara",
+      "name": "Jose Ezequiel Martinez-Guevara",
+      "when": "23 Dec 2026",
+      "severity": 90,
+      "severityReason": "Rape / sexual assault",
+      "severityCrimes": [
+        "Rape / sexual assault"
+      ]
+    },
+    {
+      "id": "x-2137651719966454139-jose-wilfredo-lopez-rudi",
+      "name": "Jose Wilfredo Lopez Rudi",
+      "when": "28 Dec 2026",
+      "severity": 86,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter"
+      ]
+    },
+    {
+      "id": "x-2137651719966454139-lester-wilfredo-lopez-rubi",
+      "name": "Lester Wilfredo Lopez-Rubi",
+      "when": "28 Dec 2026",
+      "severity": 86,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter"
+      ]
+    },
+    {
+      "id": "x-2137035803914035257-alexis-vladimir-triqueros",
+      "name": "Alexis Vladimir Triqueros",
+      "when": "26 Dec 2026",
+      "severity": 86,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter"
       ]
     }
   ]
