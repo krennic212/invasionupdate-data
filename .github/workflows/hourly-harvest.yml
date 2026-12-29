@@ -81,7 +81,7 @@ jobs:
       - name: Did rows change?
         id: diff
         run: |
-          if [ -z "$(git status --porcelain -- data/harvest.json data/harvest-meta.json data/review.json data/photos data/photo-checks.json data/highlights.json scripts/city-geo.json scripts/city-geo-misses.json)" ]; then
+          if [ -z "$(git status --porcelain -- data/harvest.json data/harvest-meta.json data/review.json data/photos data/photo-checks.json data/highlights.json data/shocking-cases.json scripts/city-geo.json scripts/city-geo-misses.json)" ]; then
             git checkout -- data/harvest-status.json data/pending.json
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
@@ -91,7 +91,7 @@ jobs:
       # workflow whose triggering commit is no longer the tip of the branch (Krennic 2026-11-09).
       - name: Stage public files
         if: steps.diff.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
-        run: mkdir -p _site/photos _site/wow && cp data/harvest.json data/harvest-meta.json data/harvest-status.json data/highlights.json data/operations.json data/wow-index.json data/wow-meta.json _site/ && cp -r data/photos/. _site/photos/ && cp data/wow/*.json _site/wow/
+        run: mkdir -p _site/photos _site/wow && cp data/harvest.json data/harvest-meta.json data/harvest-status.json data/highlights.json data/shocking-cases.json data/operations.json data/wow-index.json data/wow-meta.json _site/ && cp -r data/photos/. _site/photos/ && cp data/wow/*.json _site/wow/
       - uses: actions/upload-pages-artifact@v3
         if: steps.diff.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
         with:

@@ -30227,5 +30227,14 @@
     "name": "Jairo Cardona-Mancia",
     "result": "none",
     "why": "multi-person release: no image names this person"
+  },
+  "x.com/icegov/status/2137624511407341947|md karibul hasan kabbo": {
+    "checkedAt": "2026-12-29T11:47:40.276Z",
+    "name": "Md Karibul Hasan Kabbo",
+    "result": "photo",
+    "file": "x-2137587554564149273-md-karibul-hasan-kabbo.jpg",
+    "image": "https://pbs.twimg.com/media/HapdkybbcAA7iMT.jpg",
+    "bytes": 10060,
+    "reviewed": "Single-person booking-style portrait of Md Karibul Hasan Kabbo from ICE's post naming only him; adult, no child, no second face."
   }
 }

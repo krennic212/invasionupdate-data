@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28T22:59:56Z",
+  "updatedAt": "2026-12-29T11:50:31Z",
   "rows": 3970,
   "approved": 3933,
   "pending": 37,
-  "photos": 1980,
-  "reviewRows": 1359,
+  "photos": 1981,
+  "reviewRows": 1360,
   "lastAddedAt": "2026-12-28T22:59:48Z",
   "lastAddedCount": 3,
   "lastAdded": [
@@ -12,6 +12,6 @@
     "Jean Carlo Gonzalez-Brizuela",
     "Jairo Cardona-Mancia"
   ],
-  "harvestSha256": "e45897d3693c9bb2e8c5a665ed8aaf1682bc6f850e333366bc91100f31f9f0b1",
+  "harvestSha256": "4537b8e754c89c10d056df98d9742f479e771c71e68ae8c8f7e7bef3fe43c9d3",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
