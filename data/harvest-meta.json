@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-29T17:51:29Z",
+  "updatedAt": "2026-12-29T19:12:34Z",
   "rows": 3980,
   "approved": 3943,
   "pending": 37,
-  "photos": 1981,
+  "photos": 2013,
   "reviewRows": 1360,
   "lastAddedAt": "2026-12-29T17:51:22Z",
   "lastAddedCount": 1,
   "lastAdded": [
     "Yahong Ni"
   ],
-  "harvestSha256": "fa92c224159ec59b9874c7f0dfabc8630e09017c659cb64dd3cd451047982445",
+  "harvestSha256": "8aaf1e12cda6f78a74461f63a70ddc67cd742c1b7d1aec22451861d9654d2dd5",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
