@@ -1,20 +1,17 @@
 {
-  "updatedAt": "2026-12-29T22:04:13Z",
-  "rows": 3990,
-  "approved": 3952,
+  "updatedAt": "2026-12-29T22:49:25Z",
+  "rows": 3993,
+  "approved": 3955,
   "pending": 38,
   "photos": 2013,
   "reviewRows": 1360,
-  "lastAddedAt": "2026-12-29T22:04:05Z",
-  "lastAddedCount": 6,
+  "lastAddedAt": "2026-12-29T22:49:18Z",
+  "lastAddedCount": 3,
   "lastAdded": [
-    "Olman Jacob Urbina-Martinez",
-    "Jose Efrain Lozano-Albornoz",
-    "Luis Amaya-Flores",
-    "Moises Castillo-Flores",
-    "Antonio Gurrola-Hernandez",
-    "Diego Jovani Ceja-Trujillo"
+    "Chau Cong Van",
+    "Zurab Dakiev",
+    "Miguel Angel Lamas-Arellano"
   ],
-  "harvestSha256": "056c8053d37c71df3c19fac9f65633f87e57dcd62d1e26d6835d85ad6f5b52ec",
+  "harvestSha256": "0bed69c11ceb557785c928a371b9376ec76ab0fb246e05237ebcb9309c3311de",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
