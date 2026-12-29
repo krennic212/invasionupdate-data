@@ -678,6 +678,51 @@
       "quote": "Oropeza-Agustin illegally entered the U.S. in 2023, under the Biden administration, and was since convicted of heinous crimes against a child.",
       "addedBy": "muse",
       "addedAt": "2026-12-27"
+    },
+    "x-2137587554564149273-md-karibul-hasan-kabbo": {
+      "name": "Md Karibul Hasan Kabbo",
+      "entryMethod": "Visa overstay",
+      "entryAdmin": "Biden",
+      "entryYear": 2023,
+      "entered": "Lawfully admitted to the United States in July 2023 under the Biden Administration; lawful status terminated in January 2024 and he remained past his authorized period. (Row's journalist post adds he entered on an F-1 student visa; DHS release does not name the visa type.)",
+      "enteredSource": "https://www.dhs.gov/news/2026/12/28/ice-arrests-illegal-alien-nypd-employee-charged-anal-rape",
+      "entrySourceType": "official",
+      "quote": "Kabbo was lawfully admitted to the United States in July 2023 under the Biden Administration.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-28"
+    },
+    "x-2123847233334632523-jose-erasmo-beltran-amaya": {
+      "name": "Jose Erasmo Beltran-Amaya",
+      "entryMethod": "Illegal entry",
+      "entryAdmin": "Biden",
+      "entryYear": 2023,
+      "entered": "Entered the United States without inspection on or about May 2023 after fleeing El Salvador; later filed an I-589 asylum petition.",
+      "enteredSource": "https://www.govinfo.gov/content/pkg/USCOURTS-caed-1_26-cv-00498/pdf/USCOURTS-caed-1_26-cv-00498-2.pdf",
+      "entrySourceType": "official",
+      "quote": "Petitioner is a noncitizen who fled El Salvador and entered the United States on or about May 2023. He entered the United States without inspection by an immigration officer.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-28"
+    },
+    "x-2011560046631731649-mong-cheng": {
+      "name": "Mong Cheng",
+      "entryMethod": "Other",
+      "entryYear": 1980,
+      "entered": "Entered the United States in November 1980 at five months old; he and his parents were admitted as refugees escaping Hmong persecution in Laos, and he adjusted to lawful permanent resident in May 1990.",
+      "enteredSource": "https://www.govinfo.gov/content/pkg/USCOURTS-mnd-0_26-cv-02398/pdf/USCOURTS-mnd-0_26-cv-02398-0.pdf",
+      "entrySourceType": "official",
+      "quote": "He and his parents were admitted as refugees escaping Hmong persecution in Laos after the Vietnam War.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-28"
+    },
+    "doj-20261029-wenshen-xu": {
+      "name": "Wenshen Xu",
+      "entryMethod": "Other",
+      "entered": "Extradited to the United States from Guatemala on Jan. 30 after arrest in Guatemala on July 17, 2025.",
+      "enteredSource": "https://www.justice.gov/usao-edva/pr/chinese-national-sentenced-12-years-prison-narcotics-trafficking-money-laundering-and",
+      "entrySourceType": "official",
+      "quote": "Xu was extradited to the United States on Jan. 30.",
+      "addedBy": "muse",
+      "addedAt": "2026-12-28"
     }
   }
 }
