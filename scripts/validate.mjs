@@ -2,7 +2,7 @@
 /**
  * Guardrail check run before anything is committed or published. Fails the job if:
  *  - data/harvest.json is not a non-empty array
- *  - any live row lacks a name, an official source link (official federal .gov page, or a
+ *  - any live row lacks a name, an official source link (official federal .gov page, a news article recorded as linked by an official government agency X post (Krennic 2026-12-29), or a
  *    https://x.com/<handle>/status/<id> post by an OFFICIAL_X_HANDLES agency account or a trusted reporter
  *    in TRUSTED_REPORTER_X_HANDLES, Krennic decision 2026-10-09), or a date
  *  - any live row has a status other than "approved" / "pending"

@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 /**
+ * Krennic 2026-12-29: also reads linkedNews, news articles shared by official government agency accounts.
  * X linked-release step (Krennic 2026-10-28: "capture with X post only if official").
  *
  *   node scripts/x-linked.mjs <run>/write.json [more scan outputs ...] [--write]
@@ -25,7 +26,11 @@ import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { resolve as resolvePath } from "node:path";
 import { htmlBlocks, decode } from "./parse.mjs";
-import { nameKeysOf, officialReleaseLink, hostOf } from "./rules.mjs";
+import { nameKeysOf, officialReleaseLink, hostOf, newsArticleLink, linkingGovernmentPost, isOfficialLinkedNewsRow } from "./rules.mjs";
+import { fetchNewsHtml, newsArticleFromHtml } from "./news-article.mjs";
+import { dateParts, rowLabel } from "./parse.mjs";
+import { holdReasonsForRow } from "./guards.mjs";
+import { scrubVictimNames } from "./victims.mjs";
 import { uniqueId as makeUniqueId, rowIdBase } from "./ids.mjs";
 import { rowsFromRelease, fetchText, titleOf, dateOf, bodyOnly, recent, DOJ_API, IMMIGRATION } from "./harvest.mjs";
 
@@ -55,6 +60,11 @@ export function dojTitleQueries(link) {
 
 /** Read one linked release as a harvest rel, or { error }. fetchJson / fetchHtml are injectable for tests. */
 export async function readLinkedRelease(link, { fetchJson, fetchHtml } = {}) {
+  if (link.news) {
+    if (!validNewsLink(link)) return { error: "news article has no official government post recorded" };
+    const html = await (fetchHtml || fetchNewsHtml)(link.url);
+    return newsArticleFromHtml(link, html);
+  }
   const want = urlKey(link.url);
   if (isDoj(link.url)) {
     const getJson = fetchJson || (async (u) => JSON.parse(await fetchText(u, "application/json")));
@@ -96,6 +106,56 @@ export function linksFrom(outputs) {
   return out;
 }
 
+function validNewsLink(l) {
+  const h = linkingGovernmentPost(l?.postUrl);
+  if (!h || !newsArticleLink(l?.url)) return false;
+  const id = String(l.postUrl).match(/status\/(\d+)$/)?.[1];
+  return id === String(l.postId) && h.toLowerCase() === String(l.handle || "").toLowerCase();
+}
+
+export function allLinksFrom(outputs) {
+  const out = linksFrom(outputs);
+  const seen = new Set(out.map((l) => urlKey(l.url)));
+  for (const o of outputs) for (const l of o?.linkedNews || []) {
+    if (!validNewsLink(l) || seen.has(urlKey(l.url))) continue;
+    seen.add(urlKey(l.url));
+    out.push({ ...l, news: true });
+  }
+  return out;
+}
+
+/** Attribute a parsed article row to its publisher; never copy crimes or status from the linking post. */
+function newsRow(r, link, rel) {
+  const host = hostOf(link.url);
+  const d = dateParts(rel.date);
+  const sentence = String(r.crime || "").replace(/^[^:]+:\s*/, "");
+  // News headlines can exaggerate; the stage comes only from the article sentence about this person.
+  const label = rowLabel({ sentence, noTitleStage: true }, { ...rel, title: "" });
+  let row = {
+    ...r,
+    crime: label + ": " + sentence,
+    usa: host + " news report " + d.long + " (linked by @" + link.handle + "): " + rel.title,
+    picked: d.picked + " (" + host + " news report" + (rel.dateFromPost ? "; date from linking post" : "") + ")",
+    text: host + " " + d.long + ", as reported in an article linked by @" + link.handle + ": " + sentence,
+    confirmedBy: "News (" + host + ")",
+    via: "@" + link.handle + " " + link.postId,
+    xPost: link.postUrl,
+    linkedByOfficialPost: link.postUrl,
+    linkedNewsUrl: link.url,
+    photo: "",
+    priorArrests: null, priorArrestsPlus: false, priorArrestsQuote: null,
+    priorReleases: null, priorConvictions: null, priorRemovals: null,
+  };
+  row = scrubVictimNames(row).row;
+  const reasons = [
+    ...String(row.holdReason || "").split("; ").filter(Boolean),
+    ...holdReasonsForRow({ ...row, usa: host + " release " + d.long + ": " + rel.title }),
+  ];
+  if (!isOfficialLinkedNewsRow(row)) reasons.push("news article has no official government post recorded");
+  if (reasons.length) return { ...row, status: "pending", holdReason: [...new Set(reasons)].join("; ") };
+  return row;
+}
+
 /** Pure: rels (already read) + existing rows -> { rows, held, skipped }. via = the X post. */
 export function linkedRows(items, existing, { isRecent = recent } = {}) {
   const have = new Set(existing.flatMap((r) => nameKeysOf(r)));
@@ -107,11 +167,18 @@ export function linkedRows(items, existing, { isRecent = recent } = {}) {
   const skipped = [];
   for (const { link, rel } of items) {
     if (!rel || rel.error) { skipped.push(`${link.url} (${rel?.error || "not read"})`); continue; }
+    if (link.news && !validNewsLink(link)) { skipped.push(`${link.url} (news article has no official government post recorded)`); continue; }
     if (urlKey(rel.url) !== urlKey(link.url)) { skipped.push(`${link.url} (read a different page: ${rel.url})`); continue; }
     if (!rel.date || !isRecent(rel.date)) { skipped.push(`${link.url} (no date or older than the harvest window)`); continue; }
     if (!IMMIGRATION.test(`${rel.title} ${rel.blocks.join(" ")}`)) { skipped.push(`${link.url} (no immigration wording)`); continue; }
     const res = rowsFromRelease({ ...rel, url: link.url }, { have, uniqueId, gate });
-    for (const r of res.rows) rows.push({ ...r, via: `@${link.handle} ${link.postId}`, xPost: link.postUrl });
+    for (const r of res.rows) {
+      if (link.news) {
+        const row = newsRow(r, link, rel);
+        rows.push(row);
+        if (row.status === "pending" && !res.held.some((h) => String(h).startsWith(row.name + " ("))) res.held.push(row.name + " (" + row.holdReason + ")");
+      } else rows.push({ ...r, via: "@" + link.handle + " " + link.postId, xPost: link.postUrl });
+    }
     held.push(...res.held);
     if (!res.rows.length) skipped.push(`${link.url} (no new named person: everyone the release names is already in feed/review, or nobody it names is stated to be a non-citizen)`);
   }
@@ -126,7 +193,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === resolvePath(process.ar
   const REVIEW = process.env.REVIEW_FILE || "data/review.json";
   const harvest = JSON.parse(readFileSync(HARVEST, "utf8"));
   const review = JSON.parse(readFileSync(REVIEW, "utf8"));
-  const links = linksFrom(files.map((f) => JSON.parse(readFileSync(f, "utf8"))));
+  const links = allLinksFrom(files.map((f) => JSON.parse(readFileSync(f, "utf8"))));
   const items = [];
   for (const link of links) {
     let rel;

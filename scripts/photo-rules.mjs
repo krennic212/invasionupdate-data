@@ -177,6 +177,7 @@ export function photoProblem(row, ctx) {
   const photo = String(row?.photo || "");
   if (row?.photoPostUrl && !isOfficialXPostUrl(row.photoPostUrl)) return "photoPostUrl is not an official agency X post";
   if (!photo) return "";
+  if (row.linkedByOfficialPost || row.linkedNewsUrl) return "photo on a row from a linked news article";
   if (!photo.startsWith(PHOTO_PREFIX)) return "photo is not served from the data repo's Pages site";
   const file = photo.slice(PHOTO_PREFIX.length);
   if (!/^[a-z0-9-]+\.jpg$/.test(file)) return "photo file name is not a data/photos/<key>.jpg file";

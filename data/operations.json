@@ -1621,11 +1621,15 @@
     "when": "29 Dec 2026",
     "place": "Western Massachusetts",
     "posted": 53,
-    "unnamed": 53,
+    "unnamed": 50,
     "sourceUrl": "https://x.com/ICEgov/status/2138013025030602986",
-    "text": "ICEgov 29 Dec 2026, as posted: During a three-day targeted operation, @EROBoston arrested 53 illegal aliens, including criminals with charges and convictions for murder, rape, pedophilia, assault, and other egregious crimes. 53 total, 0 named on their own rows, 53 unnamed counted here.",
-    "heads": 53,
+    "text": "ICEgov 29 Dec 2026, as posted: During a three-day targeted operation, @EROBoston arrested 53 illegal aliens, including criminals with charges and convictions for murder, rape, pedophilia, assault, and other egregious crimes. 53 total, 3 named on their own rows, 50 unnamed counted here. Named people are from the Boston Herald article linked by @ICEgov.",
+    "heads": 50,
     "operation": true,
-    "people": []
+    "people": [
+      "news-20261229-patrick-akpore-nsumei",
+      "news-20261229-edwin-alexander-martinez-vasquez",
+      "news-20261229-salvatore-aschettino"
+    ]
   }
 ]

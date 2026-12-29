@@ -38,7 +38,7 @@ import { enteredFromText } from "./entered.mjs";
 import { extractOperation, operationRow } from "./operations.mjs";
 import { deadSourceReason } from "./link-check.mjs";
 import { holdReasons, denaturalizedStated } from "./guards.mjs";
-import { nameKey, officialReleaseLink } from "./rules.mjs";
+import { nameKey, officialReleaseLink, newsArticleLink, linkingGovernmentPost } from "./rules.mjs";
 import { LIVE_X_HANDLES, TRUSTED_REPORTER_X_HANDLES, OFFICIAL_X_HANDLES, NOT_OFFICIAL_X_HANDLES } from "./x-handles.mjs";
 import { buildMeta, writeMetaFile } from "./write-meta.mjs";
 import { fillGeoFile } from "./geo.mjs";
@@ -91,7 +91,7 @@ export function normalizePosts(payload) {
     const fromUrl = String(p.url || "").match(/(?:x|twitter)\.com\/([A-Za-z0-9_]{1,15})\/status\//)?.[1];
     const username = p.username || p.author?.username || users.get(String(p.author_id)) || fromUrl || "";
     // Linked URLs from the saved response (post.fields "entities"): unwound_url first, then expanded_url. note_tweet
-    // (long posts) carries its own entities. Never fetched here; x-linked.mjs follows only official release links.
+    // (long posts) carries its own entities. Never fetched here; x-linked.mjs follows official release links and news articles shared by government agency accounts.
     const links = [...(p.entities?.urls || []), ...(p.note_tweet?.entities?.urls || [])]
       .map((u) => ({ url: String(u?.unwound_url || u?.expanded_url || ""), title: String(u?.title || "") }))
       .filter((u) => u.url);
@@ -301,7 +301,12 @@ export function scan(posts, { existing = [], picks = {} } = {}) {
     operations.push(row);
   }
   const { linkedReleases, linkedMissingEntities } = linkedReleasesFor(sorted, nameless);
-  return { live, review, skipped, photoCandidates, operations, linkedReleases, linkedMissingEntities, maxId: maxId ? String(maxId) : "" };
+  const linkedNews = linkedNewsFor(sorted);
+  for (const p of sorted) {
+    const postUrl = `https://x.com/${AGENCY.get(String(p.username || "").toLowerCase()) || p.username}/status/${p.id}`;
+    if (!isRetweet(p) && AGENCY.has(String(p.username || "").toLowerCase()) && !(p.links || []).length && !p.hasEntities && /https:\/\/t\.co\//.test(p.text) && !linkedMissingEntities.includes(postUrl)) linkedMissingEntities.push(postUrl);
+  }
+  return { live, review, skipped, photoCandidates, operations, linkedReleases, linkedNews, linkedMissingEntities, maxId: maxId ? String(maxId) : "" };
 }
 
 /**
@@ -313,6 +318,28 @@ export function scan(posts, { existing = [], picks = {} } = {}) {
  * linkedMissingEntities: such posts that have a t.co link but no `entities` in the saved response (runbook must ask
  * for post.fields entities).
  */
+/** Krennic 2026-12-29: every original government agency post may share a news article. */
+export function linkedNewsFor(posts) {
+  const out = [];
+  const seen = new Set();
+  for (const p of posts) {
+    if (!p || isRetweet(p)) continue;
+    const handle = AGENCY.get(String(p.username || "").toLowerCase());
+    if (!handle) continue;
+    const postUrl = "https://x.com/" + handle + "/status/" + p.id;
+    if (!linkingGovernmentPost(postUrl)) continue;
+    for (const l of p.links || []) {
+      const url = newsArticleLink(l.url);
+      if (!url || officialReleaseLink(url)) continue;
+      const key = url.replace(/^https:\/\/(www\.)?/i, "").replace(/#$/, "");
+      if (seen.has(key)) continue;
+      seen.add(key);
+      out.push({ url, title: l.title || "", postId: p.id, handle, postUrl, created_at: p.created_at || "", postText: stripLinks(p.text).replace(/\s+/g, " ") });
+    }
+  }
+  return out;
+}
+
 export function linkedReleasesFor(posts, nameless = null) {
   const linkedReleases = [];
   const linkedMissingEntities = [];
@@ -419,5 +446,5 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     if (HARVEST === "data/harvest.json") writeMetaFile();
     writeFileSync(stateFile, `${JSON.stringify({ lastSeenId: next, lastRunAt: new Date().toISOString(), postsRead: collapseById(posts).length, addedLive: res.live.map((r) => r.name), addedReview: res.review.map((r) => r.name) }, null, 2)}\n`);
   }
-  console.log(JSON.stringify({ write, geo: geo && { fromTable: geo.fromTable.length, fromState: geo.fromState.length, fromGeocoder: geo.fromGeocoder.length, stillMissing: geo.stillMissing }, reviewRemovedBecauseLive: reviewRemoved, postsRead: collapseById(posts).length, live: res.live.map((r) => ({ name: r.name, crime: r.crime, sourceUrl: r.sourceUrl })), review: res.review.map((r) => ({ name: r.name, why: r.reviewReason, sourceUrl: r.sourceUrl })), skipped: res.skipped, photoCandidates: res.photoCandidates, linkedReleases: res.linkedReleases, linkedMissingEntities: res.linkedMissingEntities, maxId: res.maxId }, null, 2));
+  console.log(JSON.stringify({ write, geo: geo && { fromTable: geo.fromTable.length, fromState: geo.fromState.length, fromGeocoder: geo.fromGeocoder.length, stillMissing: geo.stillMissing }, reviewRemovedBecauseLive: reviewRemoved, postsRead: collapseById(posts).length, live: res.live.map((r) => ({ name: r.name, crime: r.crime, sourceUrl: r.sourceUrl })), review: res.review.map((r) => ({ name: r.name, why: r.reviewReason, sourceUrl: r.sourceUrl })), skipped: res.skipped, photoCandidates: res.photoCandidates, linkedReleases: res.linkedReleases, linkedNews: res.linkedNews || [], linkedMissingEntities: res.linkedMissingEntities, maxId: res.maxId }, null, 2));
 }

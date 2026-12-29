@@ -62,7 +62,7 @@ The daily photo job stays at 1:03 PM CT.
    cbp.gov, uscis.gov, state.gov, fbi.gov, usmarshals.gov, dea.gov, atf.gov; `rules.mjs officialReleaseLink`) from posts
    by OFFICIAL_X_HANDLES agency accounts whose own text names nobody (e.g. @USAO_NV "Two Aliens From Sudan &
    Afghanistan Charged for Illegal Voting" + link). Trusted-reporter (@BillMelugin_), NOT_OFFICIAL and unknown accounts'
-   links are never followed; news / non-.gov links are ignored. x-linked.mjs reads each release from the agency site
+   links are never followed. Other government pages that are not release pages remain ignored; news articles are handled by step 5c. x-linked.mjs reads each release from the agency site
    (justice.gov through the DOJ press-release API, never X) and runs it through the press-release harvester's parser and
    every guard (`harvest.mjs rowsFromRelease`: non-citizen status stated, minors / at large held, stage never
    overstated, quoted officials never names, dedupe on name + aka against harvest.json + review.json). Rows:
@@ -70,6 +70,22 @@ The daily photo job stays at 1:03 PM CT.
    the single-person official-release rule; X graphics never supply a photo and x-photo.mjs refuses these rows).
    Read every added row like a step-4 row before committing. No extra X calls. If `linkedMissingEntities` is not empty,
    the saved responses lack `entities`: fix post.fields next run (do not refetch just for this).
+5c. Linked news articles (Krennic 2026-12-29, standing rule: "Boston herald is ok bc ice posted it"; "Note that for the
+   future when gov accounts share links."): a news article linked by an original post from an OFFICIAL_X_HANDLES government
+   agency account is an acceptable live source. This applies whether or not the post itself names anyone. Links from
+   @BillMelugin_, other reporters, news accounts, unknown accounts, and retweets do not qualify under this rule.
+   - The same scan output lists these articles in `linkedNews`. The same step-5b commands
+     (`node scripts/x-linked.mjs <run>/write.json`, then with `--write`) read them with a plain HTTP fetch.
+     No extra X calls and no browser. If a fetch fails or the article is paywalled, use only the public text; don't bypass it.
+   - `sourceUrl` is the article. `linkedByOfficialPost` records the official post URL, and `linkedNewsUrl` records the
+     exact article that post linked. Validation accepts a news row only when all three are present and consistent and the
+     post belongs to an official government agency account. A news article or outlet is never trusted by itself.
+     For a manual row, first verify in the official post that it links this exact article, then set these same fields.
+   - Every other guard still applies: non-citizen status stated in the article, minors and people at large held, exact
+     stage from the article, dedupe by name, and victim names stripped. Do not attach descriptions from the X post to
+     people the post does not name. Prior-count fields on these news rows stay null.
+   - No photos come from news articles. Read every added row like a step-4 row before committing. If the parser misses
+     names (for example, names only in a photo caption), add a row only after checking all guards.
 6. Photos: save the `--write` output to `<run>/write.json`. `photoCandidates` lists EVERY live official-post row whose
    post has any photo, with ALL of the post's images (`images[]`: original-size URL, alt text, `namesPerson`) and
    `pick` = the image whose alt text names the person. Review every candidate; none may be left undecided.

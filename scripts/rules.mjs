@@ -4,7 +4,7 @@
  *  - Everything else (X posts, reporters, news sites) goes to data/review.json.
  *  - The photo field is always "" in every file this repo writes.
  */
-import { OFFICIAL_X_HANDLES, TRUSTED_REPORTER_X_HANDLES } from "./x-handles.mjs";
+import { OFFICIAL_X_HANDLES, TRUSTED_REPORTER_X_HANDLES, NOT_OFFICIAL_X_HANDLES } from "./x-handles.mjs";
 
 /** Official federal / agency hosts. A row goes live only if its sourceUrl links one of these. */
 export const OFFICIAL_HOSTS = [
@@ -166,8 +166,53 @@ export function isTrustedNewsUrl(url) {
   return /^https:\/\//i.test(url) && TRUSTED_NEWS_HOSTS.some((o) => h === o || h.endsWith(`.${o}`));
 }
 
+const NOT_NEWS_HOSTS = [
+  "x.com", "twitter.com", "t.co", "twimg.com", "facebook.com", "fb.watch", "instagram.com",
+  "youtube.com", "youtu.be", "tiktok.com", "threads.net", "threads.com", "linkedin.com",
+  "reddit.com", "bsky.app", "truthsocial.com", "rumble.com", "vimeo.com", "bit.ly",
+  "linktr.ee", "goo.gl", "telegram.org", "t.me", "whatsapp.com", "github.com",
+];
+
+/** A public https article-like URL outside government, social-media and media-file hosts. */
+export function newsArticleLink(url) {
+  const raw = String(url || "").trim();
+  if (!/^https:\/\//i.test(raw) || /\s/.test(raw)) return "";
+  try {
+    const u = new URL(raw);
+    const h = u.hostname.toLowerCase().replace(/\.$/, "");
+    if (u.username || u.password || u.port || !h.includes(".")) return "";
+    if (/^[\d.]+$/.test(h) || h.includes(":") || h.includes("[")) return "";
+    if (/(^|\.)(gov|mil|local|localhost|internal|test|invalid)$/.test(h)) return "";
+    if (NOT_NEWS_HOSTS.some((o) => h === o || h.endsWith("." + o))) return "";
+    if (u.pathname === "/" || !u.pathname) return "";
+    if (/\.(pdf|jpe?g|png|gif|webp|svg|mp4|mov|mp3|zip|docx?|xlsx?)$/i.test(u.pathname)) return "";
+    return raw;
+  } catch {
+    return "";
+  }
+}
+
+/** Official government agency post only; trusted reporters and news accounts do not confer this rule. */
+export function linkingGovernmentPost(url) {
+  const h = officialXHandle(url);
+  if (!h) return "";
+  const k = h.toLowerCase();
+  if ([...TRUSTED_REPORTER_X_HANDLES, ...NOT_OFFICIAL_X_HANDLES].some((x) => x.toLowerCase() === k)) return "";
+  return h;
+}
+
+// Krennic 2026-12-29: "Boston herald is ok bc ice posted it"; standing rule for future links shared by
+// government accounts. Accept only the article recorded together with the official post that linked it.
+// No news host is trusted as a whole, and this does not make the row an official source for photos.
+export function isOfficialLinkedNewsRow(row) {
+  if (!row || typeof row.linkedByOfficialPost !== "string") return false;
+  if (!linkingGovernmentPost(row.linkedByOfficialPost)) return false;
+  const article = newsArticleLink(row.sourceUrl);
+  return Boolean(article && row.linkedNewsUrl === article);
+}
+
 export function isLiveSourceRow(row) {
-  return urlsIn(row?.sourceUrl).some((u) => isOfficialUrl(u) || isStateOfficialUrl(u) || isOfficialXPostUrl(u) || isTrustedXPostUrl(u) || isTrustedNewsUrl(u));
+  return isOfficialLinkedNewsRow(row) || urlsIn(row?.sourceUrl).some((u) => isOfficialUrl(u) || isStateOfficialUrl(u) || isOfficialXPostUrl(u) || isTrustedXPostUrl(u) || isTrustedNewsUrl(u));
 }
 
 /** Live = at least one official federal source link on the row. */
