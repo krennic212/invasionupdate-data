@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "name": "Yahong Ni",
+    "city": "Bangor, ME",
+    "crime": "Convicted: A Chinese woman pleaded guilty and was sentenced today in U.S. District Court in Bangor for eluding inspection by immigration officers. U.S. Magistrate Judge John C. Nivison sentenced Yahong Ni, 53, to time served (approximately 9 days). Ni, a Chinese national without authorization to be in the U.S., was found in a rental car on a remote road less than a quarter mile from the banks of the St. Croix River in Baileyville.",
+    "usa": "DOJ release Dec 28, 2026: Chinese National Pleads Guilty to Eluding Immigration Inspection",
+    "foreign": "Not stated in post",
+    "picked": "12/28/2026 (DOJ release)",
+    "entered": "Not stated",
+    "office": "TheJusticeDept",
+    "id": "doj-20261228-yahong-ni",
+    "when": "28 Dec 2026",
+    "severity": 0,
+    "severityReason": "",
+    "severityCrimes": [],
+    "text": "DOJ Dec 28, 2026, as posted: A Chinese woman pleaded guilty and was sentenced today in U.S. District Court in Bangor for eluding inspection by immigration officers. U.S. Magistrate Judge John C. Nivison sentenced Yahong Ni, 53, to time served (approximately 9 days). According to court records, on December 16, 2026, Ni, a Chinese national without authorization to be in the U.S., was found in a rental car on a remote road less than a quarter mile from the banks of the St. Croix River in Baileyville.",
+    "photo": "",
+    "via": "justice.gov/usao-me/pr/chinese-national-pleads-guilty-eluding-immigration-inspection",
+    "sourceUrl": "https://www.justice.gov/usao-me/pr/chinese-national-pleads-guilty-eluding-immigration-inspection",
+    "voting": false,
+    "origin": "China",
+    "confirmedBy": "DOJ",
+    "lat": 44.8016,
+    "lon": -68.7713,
+    "status": "approved",
+    "priorArrests": null,
+    "priorArrestsPlus": false,
+    "priorArrestsQuote": null,
+    "priorReleases": null,
+    "priorConvictions": null,
+    "priorRemovals": null,
+    "tags": []
+  }
+]
