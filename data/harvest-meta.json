@@ -1,16 +1,21 @@
 {
-  "updatedAt": "2026-12-29T14:51:45Z",
-  "rows": 3972,
-  "approved": 3935,
+  "updatedAt": "2026-12-29T17:50:09Z",
+  "rows": 3979,
+  "approved": 3942,
   "pending": 37,
   "photos": 1981,
   "reviewRows": 1360,
-  "lastAddedAt": "2026-12-29T14:51:35Z",
-  "lastAddedCount": 2,
+  "lastAddedAt": "2026-12-29T17:50:02Z",
+  "lastAddedCount": 7,
   "lastAdded": [
-    "Angel Contreras Pulla",
-    "Guadalupe Robles-Castro"
+    "Maynor Neptaly Betancourth-Bonilla",
+    "Carlos Ivan Juarez-Barajas",
+    "Carlos Estrada Camarena",
+    "Hugo Enrique Escobar Herrera",
+    "Gilberto Guerrero-Flores",
+    "Angel Aucancela-Apulema",
+    "Kennet Contreras-Ortiz"
   ],
-  "harvestSha256": "4ee2fc1bae0c0ef1a7e0f705667e2ebefa2f88f45a3cbce86b029eb43d990085",
+  "harvestSha256": "ff9dfbf11ba922e91e03c166e6a25fefee2a431b0ecc5ab8b7f004e13be52f15",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

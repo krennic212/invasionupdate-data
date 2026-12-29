@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-29",
   "windowDays": 7,
-  "total": 71,
+  "total": 78,
   "rows": [
     {
       "id": "x-2137790785328226681-guadalupe-robles-castro",
@@ -69,6 +69,17 @@
       "severityReason": "Child sex crime",
       "severityCrimes": [
         "Child sex crime"
+      ]
+    },
+    {
+      "id": "x-2137956332112081076-gilberto-guerrero-flores",
+      "name": "Gilberto Guerrero-Flores",
+      "when": "29 Dec 2026",
+      "severity": 105,
+      "severityReason": "Weapons",
+      "severityCrimes": [
+        "Weapons",
+        "Drug trafficking"
       ]
     },
     {
@@ -183,6 +194,16 @@
       ]
     },
     {
+      "id": "x-2137956334054117451-hugo-enrique-escobar-herrera",
+      "name": "Hugo Enrique Escobar Herrera",
+      "when": "29 Dec 2026",
+      "severity": 90,
+      "severityReason": "Rape / sexual assault",
+      "severityCrimes": [
+        "Rape / sexual assault"
+      ]
+    },
+    {
       "id": "x-2137624002164355440-agustin-lucas-garcia",
       "name": "Agustin Lucas-Garcia",
       "when": "28 Dec 2026",
@@ -241,26 +262,6 @@
       "severityCrimes": [
         "Alien smuggling",
         "DUI"
-      ]
-    },
-    {
-      "id": "x-2135855705475440654-jose-ezequiel-martinez-guevara",
-      "name": "Jose Ezequiel Martinez-Guevara",
-      "when": "23 Dec 2026",
-      "severity": 90,
-      "severityReason": "Rape / sexual assault",
-      "severityCrimes": [
-        "Rape / sexual assault"
-      ]
-    },
-    {
-      "id": "x-2137651719966454139-jose-wilfredo-lopez-rudi",
-      "name": "Jose Wilfredo Lopez Rudi",
-      "when": "28 Dec 2026",
-      "severity": 86,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter"
       ]
     }
   ]
