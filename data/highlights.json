@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-29",
   "windowDays": 7,
-  "total": 78,
+  "total": 84,
   "rows": [
     {
       "id": "x-2137790785328226681-guadalupe-robles-castro",
@@ -204,6 +204,26 @@
       ]
     },
     {
+      "id": "dhs-20261229-jose-efrain-lozano-albornoz",
+      "name": "Jose Efrain Lozano-Albornoz",
+      "when": "29 Dec 2026",
+      "severity": 90,
+      "severityReason": "Rape / sexual assault",
+      "severityCrimes": [
+        "Rape / sexual assault"
+      ]
+    },
+    {
+      "id": "dhs-20261229-olman-jacob-urbina-martinez",
+      "name": "Olman Jacob Urbina-Martinez",
+      "when": "29 Dec 2026",
+      "severity": 90,
+      "severityReason": "Rape / sexual assault",
+      "severityCrimes": [
+        "Rape / sexual assault"
+      ]
+    },
+    {
       "id": "x-2137624002164355440-agustin-lucas-garcia",
       "name": "Agustin Lucas-Garcia",
       "when": "28 Dec 2026",
@@ -241,27 +261,6 @@
       "severityReason": "Rape / sexual assault",
       "severityCrimes": [
         "Rape / sexual assault"
-      ]
-    },
-    {
-      "id": "x-2137624018253459658-simon-ramirez-ramirez",
-      "name": "Simon Ramirez-Ramirez",
-      "when": "28 Dec 2026",
-      "severity": 90,
-      "severityReason": "Rape / sexual assault",
-      "severityCrimes": [
-        "Rape / sexual assault"
-      ]
-    },
-    {
-      "id": "x-2135855707199344896-eduardo-baten-ordonez",
-      "name": "Eduardo Baten Ordonez",
-      "when": "23 Dec 2026",
-      "severity": 90,
-      "severityReason": "Alien smuggling",
-      "severityCrimes": [
-        "Alien smuggling",
-        "DUI"
       ]
     }
   ]

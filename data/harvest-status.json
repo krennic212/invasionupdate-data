@@ -1,11 +1,20 @@
 {
-  "checkedAt": 1798566682815,
-  "checkedAtIso": "2026-12-29T17:51:22.815Z",
+  "checkedAt": 1798581845538,
+  "checkedAtIso": "2026-12-29T22:04:05.538Z",
   "added": [
-    "Yahong Ni"
+    "Olman Jacob Urbina-Martinez",
+    "Jose Efrain Lozano-Albornoz",
+    "Luis Amaya-Flores",
+    "Moises Castillo-Flores",
+    "Antonio Gurrola-Hernandez",
+    "Guobin Tam Zhang",
+    "Diego Jovani Ceja-Trujillo",
+    "Operation Uncovered (operation, not a person)"
   ],
   "addedStatus": "approved",
-  "heldPending": [],
+  "heldPending": [
+    "Guobin Tam Zhang (not stated to be a non-citizen)"
+  ],
   "stageUpdates": [],
   "sameNameReview": {
     "replaced": [],
@@ -13,9 +22,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 138,
+  "scannedReleases": 134,
   "error": null,
-  "note": "Added 1 as approved: Yahong Ni",
+  "note": "Added 8 as approved: Olman Jacob Urbina-Martinez, Jose Efrain Lozano-Albornoz, Luis Amaya-Flores, Moises Castillo-Flores, Antonio Gurrola-Hernandez, Guobin Tam Zhang, Diego Jovani Ceja-Trujillo, Operation Uncovered (operation, not a person)",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

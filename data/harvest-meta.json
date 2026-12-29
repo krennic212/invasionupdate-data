@@ -1,17 +1,20 @@
 {
-  "updatedAt": "2026-12-29T22:02:54Z",
-  "rows": 3983,
-  "approved": 3946,
-  "pending": 37,
+  "updatedAt": "2026-12-29T22:04:13Z",
+  "rows": 3990,
+  "approved": 3952,
+  "pending": 38,
   "photos": 2013,
   "reviewRows": 1360,
-  "lastAddedAt": "2026-12-29T22:02:54Z",
-  "lastAddedCount": 3,
+  "lastAddedAt": "2026-12-29T22:04:05Z",
+  "lastAddedCount": 6,
   "lastAdded": [
-    "Patrick Akpore Nsumei",
-    "Edwin Alexander Martinez Vasquez",
-    "Salvatore Aschettino"
+    "Olman Jacob Urbina-Martinez",
+    "Jose Efrain Lozano-Albornoz",
+    "Luis Amaya-Flores",
+    "Moises Castillo-Flores",
+    "Antonio Gurrola-Hernandez",
+    "Diego Jovani Ceja-Trujillo"
   ],
-  "harvestSha256": "d94162dd3879484d1356e2e4f7578786c4944dff9da2f3d1dd24820bb2482ce0",
+  "harvestSha256": "056c8053d37c71df3c19fac9f65633f87e57dcd62d1e26d6835d85ad6f5b52ec",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
