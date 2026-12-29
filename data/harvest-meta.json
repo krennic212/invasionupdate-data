@@ -1,17 +1,16 @@
 {
-  "updatedAt": "2026-12-29T11:50:31Z",
-  "rows": 3970,
-  "approved": 3933,
+  "updatedAt": "2026-12-29T14:51:45Z",
+  "rows": 3972,
+  "approved": 3935,
   "pending": 37,
   "photos": 1981,
   "reviewRows": 1360,
-  "lastAddedAt": "2026-12-28T22:59:48Z",
-  "lastAddedCount": 3,
+  "lastAddedAt": "2026-12-29T14:51:35Z",
+  "lastAddedCount": 2,
   "lastAdded": [
-    "Isaias Perez-Roblero",
-    "Jean Carlo Gonzalez-Brizuela",
-    "Jairo Cardona-Mancia"
+    "Angel Contreras Pulla",
+    "Guadalupe Robles-Castro"
   ],
-  "harvestSha256": "4537b8e754c89c10d056df98d9742f479e771c71e68ae8c8f7e7bef3fe43c9d3",
+  "harvestSha256": "4ee2fc1bae0c0ef1a7e0f705667e2ebefa2f88f45a3cbce86b029eb43d990085",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
