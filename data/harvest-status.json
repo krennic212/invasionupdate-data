@@ -1,7 +1,10 @@
 {
-  "checkedAt": 1798642516209,
-  "checkedAtIso": "2026-12-30T14:55:16.209Z",
-  "added": [],
+  "checkedAt": 1798657989299,
+  "checkedAtIso": "2026-12-30T19:13:09.299Z",
+  "added": [
+    "Juan Francisco Hernandez-Lopez",
+    "Operation Spring Cleaning (operation, not a person)"
+  ],
   "addedStatus": "approved",
   "heldPending": [],
   "stageUpdates": [],
@@ -11,9 +14,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 140,
+  "scannedReleases": 146,
   "error": null,
-  "note": "No new named people in official releases this run.",
+  "note": "Added 2 as approved: Juan Francisco Hernandez-Lopez, Operation Spring Cleaning (operation, not a person)",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

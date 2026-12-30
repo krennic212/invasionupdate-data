@@ -1,26 +1,15 @@
 {
-  "updatedAt": "2026-12-30T19:11:38Z",
-  "rows": 4007,
-  "approved": 3969,
+  "updatedAt": "2026-12-30T19:13:19Z",
+  "rows": 4008,
+  "approved": 3970,
   "pending": 38,
   "photos": 2028,
   "reviewRows": 1360,
-  "lastAddedAt": "2026-12-30T17:57:06Z",
-  "lastAddedCount": 12,
+  "lastAddedAt": "2026-12-30T19:13:09Z",
+  "lastAddedCount": 1,
   "lastAdded": [
-    "Enrique Santana-Villasenor",
-    "Pedro Ramos-Guico",
-    "Ricardo Alfredo Beltran Perez",
-    "Jose Rodolfo Murillo Perez",
-    "Luis Angel Estrada Guerra",
-    "Eric Adan Loera-Arellano",
-    "Elmer Melesio",
-    "Claudia Yesenia Tapia Lastra",
-    "Manuel Najera Garcia",
-    "Jose Luis Vizcaino-Vizcaino",
-    "Anais Esheralda Lopez Alba",
-    "Miguel Angel Rangel-Soto"
+    "Juan Francisco Hernandez-Lopez"
   ],
-  "harvestSha256": "646624c56923d1308deda9e3df91b4cdb2ed29cd63131ddc472bebe26f53a4f1",
+  "harvestSha256": "4d351de60339d0a9d0cd4fc9e785f0a71ec28ac1d832d35445b317724e43071d",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
