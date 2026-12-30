@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30T17:57:18Z",
+  "updatedAt": "2026-12-30T19:11:38Z",
   "rows": 4007,
   "approved": 3969,
   "pending": 38,
-  "photos": 2013,
+  "photos": 2028,
   "reviewRows": 1360,
   "lastAddedAt": "2026-12-30T17:57:06Z",
   "lastAddedCount": 12,
@@ -21,6 +21,6 @@
     "Anais Esheralda Lopez Alba",
     "Miguel Angel Rangel-Soto"
   ],
-  "harvestSha256": "1cdcb3d91fadf859b71956739dc925a9a18d2fa52bbb704be1d45d21de6e9473",
+  "harvestSha256": "646624c56923d1308deda9e3df91b4cdb2ed29cd63131ddc472bebe26f53a4f1",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
