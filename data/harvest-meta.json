@@ -1,17 +1,16 @@
 {
-  "updatedAt": "2026-12-29T22:49:25Z",
-  "rows": 3993,
-  "approved": 3955,
+  "updatedAt": "2026-12-30T14:53:02Z",
+  "rows": 3995,
+  "approved": 3957,
   "pending": 38,
   "photos": 2013,
   "reviewRows": 1360,
-  "lastAddedAt": "2026-12-29T22:49:18Z",
-  "lastAddedCount": 3,
+  "lastAddedAt": "2026-12-30T14:52:15Z",
+  "lastAddedCount": 2,
   "lastAdded": [
-    "Chau Cong Van",
-    "Zurab Dakiev",
-    "Miguel Angel Lamas-Arellano"
+    "Jesus Bladimir Malucin Solorzano",
+    "Victor Israel Sanchez-Garcia"
   ],
-  "harvestSha256": "0bed69c11ceb557785c928a371b9376ec76ab0fb246e05237ebcb9309c3311de",
+  "harvestSha256": "f47c8b2617958ff6b55e3d16b94719b7138c9548c823c02429d63bf1d449ca9c",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

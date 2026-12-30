@@ -1,5 +1,74 @@
 [
   {
+    "name": "Victor Israel Sanchez-Garcia",
+    "city": "Nevada",
+    "crime": "Charged: Victor Israel Sanchez-Garcia is charged with one count of deported alien found in the United States. Because record checks indicated that Sanchez-Garcia is a citizen of Mexico who was illegally present in the United States after previously being removed, the U.S. Immigration and Customs Enforcement (ICE) sent an immigration detainer.",
+    "usa": "DOJ release Dec 29, 2026: Illegal Alien from Mexico Charged for Illegal Reentry",
+    "foreign": "Not stated in post",
+    "picked": "12/29/2026 (DOJ release)",
+    "entered": "Not stated",
+    "office": "TheJusticeDept",
+    "id": "doj-20261229-victor-israel-sanchez-garcia",
+    "when": "29 Dec 2026",
+    "severity": 5,
+    "severityReason": "Illegal entry / reentry",
+    "severityCrimes": [
+      "Illegal entry / reentry"
+    ],
+    "text": "DOJ Dec 29, 2026, as posted: Victor Israel Sanchez-Garcia is charged with one count of deported alien found in the United States. Because record checks indicated that Sanchez-Garcia is a citizen of Mexico who was illegally present in the United States after previously being removed, the U.S. Immigration and Customs Enforcement (ICE) sent an immigration detainer.",
+    "photo": "",
+    "via": "@USAO_NV 2138067714132582510",
+    "sourceUrl": "https://www.justice.gov/usao-nv/pr/illegal-alien-mexico-charged-illegal-reentry",
+    "voting": false,
+    "origin": "Mexico",
+    "confirmedBy": "DOJ",
+    "lat": 38.8026,
+    "lon": -116.4194,
+    "status": "approved",
+    "priorArrests": null,
+    "priorArrestsPlus": false,
+    "priorArrestsQuote": null,
+    "priorReleases": null,
+    "priorConvictions": null,
+    "priorRemovals": 3,
+    "xPost": "https://x.com/USAO_NV/status/2138067714132582510",
+    "tags": []
+  },
+  {
+    "name": "Jesus Bladimir Malucin Solorzano",
+    "city": "Vernon, CT",
+    "crime": "Arrested: On Nov. 9, ICE Boston arrested Jesus Bladimir Malucin Solorzano, a criminal illegal alien from Ecuador, during targeted operations in Vernon, Connecticut.",
+    "usa": "ICE X post Dec 30, 2026 (@EROBoston)",
+    "foreign": "Not stated in post",
+    "picked": "12/30/2026 (@EROBoston post)",
+    "entered": "Not stated",
+    "office": "EROBoston",
+    "id": "x-2138234177376149869-jesus-bladimir-malucin-solorzano",
+    "when": "30 Dec 2026",
+    "severity": 36,
+    "severityReason": "Assault / battery",
+    "severityCrimes": [
+      "Assault / battery"
+    ],
+    "text": "@EROBoston Dec 30, 2026, as posted: On Nov. 9, ICE Boston arrested Jesus Bladimir Malucin Solorzano, a criminal illegal alien from Ecuador, during targeted operations in Vernon, Connecticut. His criminal history includes arrests for assault, disorderly conduct, criminal trespass, and criminal mischief.",
+    "photo": "",
+    "via": "@EROBoston 2138234177376149869",
+    "sourceUrl": "https://x.com/EROBoston/status/2138234177376149869",
+    "voting": false,
+    "origin": "Ecuador",
+    "confirmedBy": "ICE",
+    "lat": 41.8383,
+    "lon": -72.4663,
+    "status": "approved",
+    "tags": [],
+    "priorArrests": null,
+    "priorArrestsPlus": false,
+    "priorArrestsQuote": null,
+    "priorReleases": null,
+    "priorConvictions": null,
+    "priorRemovals": null
+  },
+  {
     "name": "Chau Cong Van",
     "city": "Not stated",
     "crime": "Arrested: ICE Seattle arrested illegal alien Chau Cong Van, 61, of Vietnam.",
@@ -40,7 +109,7 @@
     "usa": "ICE X post Dec 29, 2026 (@EROSanFrancisco)",
     "foreign": "Not stated in post",
     "picked": "12/29/2026 (@EROSanFrancisco post)",
-    "entered": "Not stated",
+    "entered": "Unlawfully entered the United States on December 16, 2022, near Yuma, Arizona, after traveling from Turkey via Mexico; taken into CBP custody, then released by DHS on recognizance/ATD on December 20, 2022, and later pursued asylum.",
     "office": "EROSanFrancisco",
     "id": "x-2138015449489252485-zurab-dakiev",
     "when": "29 Dec 2026",
@@ -57,13 +126,22 @@
     "lat": null,
     "lon": null,
     "status": "approved",
-    "tags": [],
+    "tags": [
+      "Entered under Biden"
+    ],
     "priorArrests": null,
     "priorArrestsPlus": false,
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "enteredSource": "https://www.govinfo.gov/app/details/USCOURTS-caed-1_26-cv-00593/USCOURTS-caed-1_26-cv-00593-1",
+    "entrySourceUrl": "https://www.govinfo.gov/app/details/USCOURTS-caed-1_26-cv-00593/USCOURTS-caed-1_26-cv-00593-1",
+    "entryMethod": "Illegal entry",
+    "entryAdmin": "Biden",
+    "entryYear": 2022,
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Miguel Angel Lamas-Arellano",
@@ -274,7 +352,7 @@
     "usa": "DOJ release Dec 29, 2026: Costa Rican Nationals Charged with Distributing Cocaine for the Purpose of Importation to the United States and Money Laundering",
     "foreign": "Not stated in post",
     "picked": "12/29/2026 (DOJ release)",
-    "entered": "Not stated",
+    "entered": "Extradited from Costa Rica to the United States on December 19, 2026, to face cocaine-importation and money-laundering charges in Florida.",
     "office": "TheJusticeDept",
     "id": "doj-20261229-guobin-tam-zhang",
     "when": "29 Dec 2026",
@@ -300,7 +378,14 @@
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "tags": []
+    "tags": [],
+    "enteredSource": "https://www.justice.gov/usao-mdfl/pr/costa-rican-nationals-charged-distributing-cocaine-purpose-importation-united-states",
+    "entrySourceUrl": "https://www.justice.gov/usao-mdfl/pr/costa-rican-nationals-charged-distributing-cocaine-purpose-importation-united-states",
+    "entryMethod": "Other",
+    "entryAdmin": "Trump",
+    "entryYear": 2026,
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Diego Jovani Ceja-Trujillo",
@@ -487,7 +572,7 @@
     "usa": "DHS X post Dec 29, 2026 (@DHSgov)",
     "foreign": "Not stated in post",
     "picked": "12/29/2026 (@DHSgov post)",
-    "entered": "Not stated",
+    "entered": "Illegally entered the United States through Texas in September 2016 as a juvenile, was transferred to the Office of Refugee Resettlement, and was released into the country by the Obama Administration.",
     "office": "DHSgov",
     "id": "x-2137963583774331233-maynor-neptaly-betancourth-bonilla",
     "when": "29 Dec 2026",
@@ -514,7 +599,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "enteredSource": "https://www.dhs.gov/news/2026/12/29/ice-lodges-detainer-illegal-alien-admitted-under-obama-charged-murder-texas",
+    "entrySourceUrl": "https://www.dhs.gov/news/2026/12/29/ice-lodges-detainer-illegal-alien-admitted-under-obama-charged-murder-texas",
+    "entryMethod": "Illegal entry",
+    "entryAdmin": "Obama",
+    "entryYear": 2016,
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Carlos Ivan Juarez-Barajas",
@@ -771,7 +863,7 @@
     "usa": "ICE X post Dec 29, 2026 (@ICEgov)",
     "foreign": "Not stated in post",
     "picked": "12/29/2026 (@ICEgov post)",
-    "entered": "Not stated",
+    "entered": "ICE had deported him once not long before the 2009 Phoenix kidnapping, and he illegally reentered near Lukeville, Arizona.",
     "office": "ICEgov",
     "id": "x-2137790785328226681-guadalupe-robles-castro",
     "when": "29 Dec 2026",
@@ -800,7 +892,12 @@
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/Har1Y9vXUAAY6Ls?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/Har1Y9vXUAAY6Ls?format=png&name=orig",
+    "enteredSource": "https://x.com/ICEgov/status/2137790785328226681",
+    "entrySourceUrl": "https://x.com/ICEgov/status/2137790785328226681",
+    "entryMethod": "Prior removal / reentry",
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Isaias Perez-Roblero",
@@ -48870,7 +48967,7 @@
     "usa": "ICE X post Jan 20, 2026 (@ICEgov)",
     "foreign": "Not stated in post",
     "picked": "1/20/2026 (@ICEgov post)",
-    "entered": "Not stated",
+    "entered": "Released into the U.S. by the Biden administration (no entry year stated).",
     "office": "ICEgov",
     "id": "x-2013710825760948342-sy-reouth",
     "when": "20 Jan 2026",
@@ -48901,7 +48998,13 @@
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/G_Ih9OBWkAIRl4X?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/G_Ih9OBWkAIRl4X?format=png&name=orig",
+    "enteredSource": "https://x.com/ICEgov/status/2013710825760948342",
+    "entrySourceUrl": "https://x.com/ICEgov/status/2013710825760948342",
+    "entryMethod": "Biden parole / release",
+    "entryAdmin": "Biden",
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Thanh Phuc Luong",
@@ -49186,7 +49289,7 @@
     "usa": "ICE X post Jan 20, 2026 (@ICEgov)",
     "foreign": "Not stated in post",
     "picked": "1/20/2026 (@ICEgov post)",
-    "entered": "Not stated",
+    "entered": "Entered the U.S. in 2022 and was turned loose/released by the Biden administration.",
     "office": "ICEgov",
     "id": "x-2013710796748968267-vicente-paul-carreno-aular",
     "when": "20 Jan 2026",
@@ -49225,7 +49328,14 @@
         "url": "https://x.com/ICEgov/status/2013710796748968267",
         "kind": "official"
       }
-    }
+    },
+    "enteredSource": "https://x.com/ICEgov/status/2013710796748968267",
+    "entrySourceUrl": "https://x.com/ICEgov/status/2013710796748968267",
+    "entryMethod": "Biden parole / release",
+    "entryAdmin": "Biden",
+    "entryYear": 2022,
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Pao Xiong",
@@ -66064,7 +66174,7 @@
     "usa": "ICE X post Feb 11, 2026 (@ICEgov)",
     "foreign": "Not stated in post",
     "picked": "2/11/2026 (@ICEgov post)",
-    "entered": "Not stated",
+    "entered": "Entered the United States on January 8, 1992 (method not stated).",
     "office": "ICEgov",
     "id": "x-2021631645585940666-levon-georgiyevich-ayrapetov",
     "when": "11 Feb 2026",
@@ -66092,7 +66202,13 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "enteredSource": "https://cases.justia.com/federal/district-courts/california/cacdce/5:2026cv00599/1006104/15/0.pdf",
+    "entrySourceUrl": "https://cases.justia.com/federal/district-courts/california/cacdce/5:2026cv00599/1006104/15/0.pdf",
+    "entryAdmin": "Bush",
+    "entryYear": 1992,
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Yefry Abrahan Andino Diaz",
@@ -83531,7 +83647,7 @@
     "usa": "DOJ release Nov 17, 2026: Iranian Intelligence Agent Sentenced to 330 Months in Prison for Foiled Plot to Assassinate U.S. Government Officials",
     "foreign": "Not stated in post",
     "picked": "11/17/2026 (DOJ release)",
-    "entered": "Not stated",
+    "entered": "Flew to the United States in approximately April 2024, immediately after spending a week in Iran, to carry out the assassination plot (entry method/visa not stated).",
     "office": "TheJusticeDept",
     "id": "doj-20261117-asif-merchant",
     "when": "17 Nov 2026",
@@ -83557,7 +83673,13 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "enteredSource": "https://www.justice.gov/opa/pr/iranian-intelligence-agent-sentenced-over-27-years-prison-foiled-plot-assassinate-us",
+    "entrySourceUrl": "https://www.justice.gov/opa/pr/iranian-intelligence-agent-sentenced-over-27-years-prison-foiled-plot-assassinate-us",
+    "entryAdmin": "Biden",
+    "entryYear": 2024,
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Fausto Ramirez",
