@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-30",
   "windowDays": 7,
-  "total": 72,
+  "total": 77,
   "rows": [
     {
       "id": "x-2138321378138796075-miguel-angel-rangel-soto",
@@ -51,6 +51,29 @@
       "severityCrimes": [
         "Child sex crime",
         "Rape / sexual assault"
+      ]
+    },
+    {
+      "id": "x-2138334791451750819-damani-cunningham",
+      "name": "Damani Cunningham",
+      "when": "30 Dec 2026",
+      "severity": 180,
+      "severityReason": "Rape / sexual assault",
+      "severityCrimes": [
+        "Rape / sexual assault",
+        "Armed robbery / aggravated assault",
+        "Assault / battery"
+      ]
+    },
+    {
+      "id": "x-2138396404313927700-daniel-felix-paez",
+      "name": "Daniel Felix Paez",
+      "when": "30 Dec 2026",
+      "severity": 155,
+      "severityReason": "Rape / sexual assault",
+      "severityCrimes": [
+        "Rape / sexual assault",
+        "Kidnapping / human trafficking"
       ]
     },
     {
@@ -241,26 +264,6 @@
     {
       "id": "x-2137624027166638315-fabian-omar-morales-alba",
       "name": "Fabian Omar Morales-Alba",
-      "when": "28 Dec 2026",
-      "severity": 90,
-      "severityReason": "Rape / sexual assault",
-      "severityCrimes": [
-        "Rape / sexual assault"
-      ]
-    },
-    {
-      "id": "x-2137623994564071888-neider-rojas-arguello",
-      "name": "Neider Rojas-Arguello",
-      "when": "28 Dec 2026",
-      "severity": 90,
-      "severityReason": "Rape / sexual assault",
-      "severityCrimes": [
-        "Rape / sexual assault"
-      ]
-    },
-    {
-      "id": "x-2137624018253459658-simon-ramirez-ramirez",
-      "name": "Simon Ramirez-Ramirez",
       "when": "28 Dec 2026",
       "severity": 90,
       "severityReason": "Rape / sexual assault",
