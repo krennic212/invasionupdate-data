@@ -1,12 +1,7 @@
 {
-  "checkedAt": 1798665142799,
-  "checkedAtIso": "2026-12-30T21:12:22.799Z",
-  "added": [
-    "Rodolfo Temaj-Felix",
-    "Adrian Rodriguez-Cortez",
-    "Victor Manuel Aguirre-Ramos",
-    "Geovanni Martinez-Villalta"
-  ],
+  "checkedAt": 1798671091296,
+  "checkedAtIso": "2026-12-30T22:51:31.296Z",
+  "added": [],
   "addedStatus": "approved",
   "heldPending": [],
   "stageUpdates": [],
@@ -16,9 +11,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 137,
+  "scannedReleases": 140,
   "error": null,
-  "note": "Added 4 as approved: Rodolfo Temaj-Felix, Adrian Rodriguez-Cortez, Victor Manuel Aguirre-Ramos, Geovanni Martinez-Villalta",
+  "note": "No new named people in official releases this run.",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

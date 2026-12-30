@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:49:37Z",
+  "updatedAt": "2026-12-30T22:51:41Z",
   "rows": 4018,
   "approved": 3980,
   "pending": 38,
@@ -15,6 +15,6 @@
     "Javier Herrera Manzo",
     "Damani Cunningham"
   ],
-  "harvestSha256": "79da9a1312c697681fd4cab40a521a91b697bca8cbd0aae48a804eddc8b5ad7f",
+  "harvestSha256": "55a2bbda188c97753e4446ff86cbcb5cdc9d98d57dbf88ca72f8924ee098e25b",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
