@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-29",
   "windowDays": 7,
-  "total": 85,
+  "total": 55,
   "rows": [
     {
       "id": "x-2137790785328226681-guadalupe-robles-castro",
@@ -40,17 +40,6 @@
       ]
     },
     {
-      "id": "x-2135785896914108920-edgar-gomez-roblero",
-      "name": "Edgar Gomez-Roblero",
-      "when": "23 Dec 2026",
-      "severity": 182,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime",
-        "Rape / sexual assault"
-      ]
-    },
-    {
       "id": "x-2137873782945509610-angel-contreras-pulla",
       "name": "Angel Contreras Pulla",
       "when": "29 Dec 2026",
@@ -80,47 +69,6 @@
       "severityCrimes": [
         "Weapons",
         "Drug trafficking"
-      ]
-    },
-    {
-      "id": "x-2135935116484718773-yohalbert-pastor-palacios-jimenez",
-      "name": "Yohalbert Pastor Palacios Jimenez",
-      "when": "23 Dec 2026",
-      "severity": 105,
-      "severityReason": "Rape / sexual assault",
-      "severityCrimes": [
-        "Rape / sexual assault"
-      ]
-    },
-    {
-      "id": "x-2135785879314518337-brian-pizarro-gill",
-      "name": "Brian Pizarro-Gill",
-      "when": "23 Dec 2026",
-      "severity": 95,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter"
-      ]
-    },
-    {
-      "id": "x-2135785872540803418-felix-emilio-carrillo-fuentes",
-      "name": "Felix Emilio Carrillo-Fuentes",
-      "when": "23 Dec 2026",
-      "severity": 95,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter"
-      ]
-    },
-    {
-      "id": "x-2135855685741265323-julian-velasquez-arellano",
-      "name": "Julian Velasquez Arellano",
-      "when": "23 Dec 2026",
-      "severity": 95,
-      "severityReason": "Armed robbery / aggravated assault",
-      "severityCrimes": [
-        "Armed robbery / aggravated assault",
-        "DUI"
       ]
     },
     {
@@ -167,26 +115,6 @@
       "id": "x-2137642656935366786-moises-lopez-rivera",
       "name": "Moises Lopez-Rivera",
       "when": "28 Dec 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2135855695614632293-arturo-hernandez-lopez",
-      "name": "Arturo Hernandez-Lopez",
-      "when": "23 Dec 2026",
-      "severity": 92,
-      "severityReason": "Child sex crime",
-      "severityCrimes": [
-        "Child sex crime"
-      ]
-    },
-    {
-      "id": "x-2135785887493767506-martin-larios-ramos",
-      "name": "Martin Larios-Ramos",
-      "when": "23 Dec 2026",
       "severity": 92,
       "severityReason": "Child sex crime",
       "severityCrimes": [
@@ -258,6 +186,77 @@
       "name": "Neider Rojas-Arguello",
       "when": "28 Dec 2026",
       "severity": 90,
+      "severityReason": "Rape / sexual assault",
+      "severityCrimes": [
+        "Rape / sexual assault"
+      ]
+    },
+    {
+      "id": "x-2137624018253459658-simon-ramirez-ramirez",
+      "name": "Simon Ramirez-Ramirez",
+      "when": "28 Dec 2026",
+      "severity": 90,
+      "severityReason": "Rape / sexual assault",
+      "severityCrimes": [
+        "Rape / sexual assault"
+      ]
+    },
+    {
+      "id": "x-2137963583774331233-maynor-neptaly-betancourth-bonilla",
+      "name": "Maynor Neptaly Betancourth-Bonilla",
+      "when": "29 Dec 2026",
+      "severity": 86,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter"
+      ]
+    },
+    {
+      "id": "x-2137651719966454139-jose-wilfredo-lopez-rudi",
+      "name": "Jose Wilfredo Lopez Rudi",
+      "when": "28 Dec 2026",
+      "severity": 86,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter"
+      ]
+    },
+    {
+      "id": "x-2137651719966454139-lester-wilfredo-lopez-rubi",
+      "name": "Lester Wilfredo Lopez-Rubi",
+      "when": "28 Dec 2026",
+      "severity": 86,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter"
+      ]
+    },
+    {
+      "id": "x-2137035803914035257-alexis-vladimir-triqueros",
+      "name": "Alexis Vladimir Triqueros",
+      "when": "26 Dec 2026",
+      "severity": 86,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter"
+      ]
+    },
+    {
+      "id": "x-2137956338521289096-carlos-ivan-juarez-barajas",
+      "name": "Carlos Ivan Juarez-Barajas",
+      "when": "29 Dec 2026",
+      "severity": 85,
+      "severityReason": "Weapons",
+      "severityCrimes": [
+        "Weapons",
+        "Drug possession"
+      ]
+    },
+    {
+      "id": "x-2137934131589791969-angel-aucancela-apulema",
+      "name": "Angel Aucancela-Apulema",
+      "when": "29 Dec 2026",
+      "severity": 81,
       "severityReason": "Rape / sexual assault",
       "severityCrimes": [
         "Rape / sexual assault"
