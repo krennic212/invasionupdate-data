@@ -1,8 +1,22 @@
 {
   "asOf": "2026-12-30",
   "windowDays": 7,
-  "total": 57,
+  "total": 68,
   "rows": [
+    {
+      "id": "x-2138321378138796075-miguel-angel-rangel-soto",
+      "name": "Miguel Angel Rangel-Soto",
+      "when": "30 Dec 2026",
+      "severity": 362,
+      "severityReason": "Rape / sexual assault",
+      "severityCrimes": [
+        "Rape / sexual assault",
+        "Kidnapping / human trafficking",
+        "Violent crime against a child",
+        "Armed robbery / aggravated assault",
+        "Assault / battery"
+      ]
+    },
     {
       "id": "x-2137790785328226681-guadalupe-robles-castro",
       "name": "Guadalupe Robles-Castro",
@@ -51,6 +65,17 @@
       ]
     },
     {
+      "id": "x-2138321403791245423-enrique-santana-villasenor",
+      "name": "Enrique Santana-Villasenor",
+      "when": "30 Dec 2026",
+      "severity": 140,
+      "severityReason": "Rape / sexual assault",
+      "severityCrimes": [
+        "Rape / sexual assault",
+        "Drug trafficking"
+      ]
+    },
+    {
       "id": "x-2137623943271846071-oscar-hernandez-velasquez",
       "name": "Oscar Hernandez-Velasquez",
       "when": "28 Dec 2026",
@@ -69,6 +94,16 @@
       "severityCrimes": [
         "Weapons",
         "Drug trafficking"
+      ]
+    },
+    {
+      "id": "x-2138321401421701604-pedro-ramos-guico",
+      "name": "Pedro Ramos-Guico",
+      "when": "30 Dec 2026",
+      "severity": 92,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
       ]
     },
     {
@@ -232,34 +267,13 @@
       ]
     },
     {
-      "id": "x-2137035803914035257-alexis-vladimir-triqueros",
-      "name": "Alexis Vladimir Triqueros",
-      "when": "26 Dec 2026",
-      "severity": 86,
-      "severityReason": "Murder / manslaughter",
+      "id": "x-2138321385403437465-manuel-najera-garcia",
+      "name": "Manuel Najera Garcia",
+      "when": "30 Dec 2026",
+      "severity": 80,
+      "severityReason": "Violent crime against a child",
       "severityCrimes": [
-        "Murder / manslaughter"
-      ]
-    },
-    {
-      "id": "x-2137956338521289096-carlos-ivan-juarez-barajas",
-      "name": "Carlos Ivan Juarez-Barajas",
-      "when": "29 Dec 2026",
-      "severity": 85,
-      "severityReason": "Weapons",
-      "severityCrimes": [
-        "Weapons",
-        "Drug possession"
-      ]
-    },
-    {
-      "id": "x-2137934131589791969-angel-aucancela-apulema",
-      "name": "Angel Aucancela-Apulema",
-      "when": "29 Dec 2026",
-      "severity": 81,
-      "severityReason": "Rape / sexual assault",
-      "severityCrimes": [
-        "Rape / sexual assault"
+        "Violent crime against a child"
       ]
     }
   ]
