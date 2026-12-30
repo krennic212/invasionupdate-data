@@ -1,9 +1,11 @@
 {
-  "checkedAt": 1798657989299,
-  "checkedAtIso": "2026-12-30T19:13:09.299Z",
+  "checkedAt": 1798665142799,
+  "checkedAtIso": "2026-12-30T21:12:22.799Z",
   "added": [
-    "Juan Francisco Hernandez-Lopez",
-    "Operation Spring Cleaning (operation, not a person)"
+    "Rodolfo Temaj-Felix",
+    "Adrian Rodriguez-Cortez",
+    "Victor Manuel Aguirre-Ramos",
+    "Geovanni Martinez-Villalta"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -14,9 +16,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 146,
+  "scannedReleases": 137,
   "error": null,
-  "note": "Added 2 as approved: Juan Francisco Hernandez-Lopez, Operation Spring Cleaning (operation, not a person)",
+  "note": "Added 4 as approved: Rodolfo Temaj-Felix, Adrian Rodriguez-Cortez, Victor Manuel Aguirre-Ramos, Geovanni Martinez-Villalta",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

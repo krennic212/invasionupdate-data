@@ -1,15 +1,18 @@
 {
-  "updatedAt": "2026-12-30T19:13:19Z",
-  "rows": 4008,
-  "approved": 3970,
+  "updatedAt": "2026-12-30T21:12:31Z",
+  "rows": 4012,
+  "approved": 3974,
   "pending": 38,
   "photos": 2028,
   "reviewRows": 1360,
-  "lastAddedAt": "2026-12-30T19:13:09Z",
-  "lastAddedCount": 1,
+  "lastAddedAt": "2026-12-30T21:12:22Z",
+  "lastAddedCount": 4,
   "lastAdded": [
-    "Juan Francisco Hernandez-Lopez"
+    "Rodolfo Temaj-Felix",
+    "Adrian Rodriguez-Cortez",
+    "Victor Manuel Aguirre-Ramos",
+    "Geovanni Martinez-Villalta"
   ],
-  "harvestSha256": "4d351de60339d0a9d0cd4fc9e785f0a71ec28ac1d832d35445b317724e43071d",
+  "harvestSha256": "b4d1adb01319e853e9c5047739495c95d7d0ec0c9c962927298196a5da6acec6",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-30",
   "windowDays": 7,
-  "total": 68,
+  "total": 72,
   "rows": [
     {
       "id": "x-2138321378138796075-miguel-angel-rangel-soto",
@@ -76,6 +76,28 @@
       ]
     },
     {
+      "id": "dhs-20261230-rodolfo-temaj-felix",
+      "name": "Rodolfo Temaj-Felix",
+      "when": "30 Dec 2026",
+      "severity": 135,
+      "severityReason": "Murder / manslaughter",
+      "severityCrimes": [
+        "Murder / manslaughter",
+        "Assault / battery"
+      ]
+    },
+    {
+      "id": "dhs-20261230-adrian-rodriguez-cortez",
+      "name": "Adrian Rodriguez-Cortez",
+      "when": "30 Dec 2026",
+      "severity": 125,
+      "severityReason": "Attempted murder",
+      "severityCrimes": [
+        "Attempted murder",
+        "Assault / battery"
+      ]
+    },
+    {
       "id": "x-2137623943271846071-oscar-hernandez-velasquez",
       "name": "Oscar Hernandez-Velasquez",
       "when": "28 Dec 2026",
@@ -99,6 +121,16 @@
     {
       "id": "x-2138321401421701604-pedro-ramos-guico",
       "name": "Pedro Ramos-Guico",
+      "when": "30 Dec 2026",
+      "severity": 92,
+      "severityReason": "Child sex crime",
+      "severityCrimes": [
+        "Child sex crime"
+      ]
+    },
+    {
+      "id": "dhs-20261230-victor-manuel-aguirre-ramos",
+      "name": "Victor Manuel Aguirre-Ramos",
       "when": "30 Dec 2026",
       "severity": 92,
       "severityReason": "Child sex crime",
@@ -234,36 +266,6 @@
       "severityReason": "Rape / sexual assault",
       "severityCrimes": [
         "Rape / sexual assault"
-      ]
-    },
-    {
-      "id": "x-2137963583774331233-maynor-neptaly-betancourth-bonilla",
-      "name": "Maynor Neptaly Betancourth-Bonilla",
-      "when": "29 Dec 2026",
-      "severity": 86,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter"
-      ]
-    },
-    {
-      "id": "x-2137651719966454139-jose-wilfredo-lopez-rudi",
-      "name": "Jose Wilfredo Lopez Rudi",
-      "when": "28 Dec 2026",
-      "severity": 86,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter"
-      ]
-    },
-    {
-      "id": "x-2137651719966454139-lester-wilfredo-lopez-rubi",
-      "name": "Lester Wilfredo Lopez-Rubi",
-      "when": "28 Dec 2026",
-      "severity": 86,
-      "severityReason": "Murder / manslaughter",
-      "severityCrimes": [
-        "Murder / manslaughter"
       ]
     },
     {
