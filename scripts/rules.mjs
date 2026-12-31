@@ -211,8 +211,15 @@ export function isOfficialLinkedNewsRow(row) {
   return Boolean(article && row.linkedNewsUrl === article);
 }
 
+// Krennic 2026-12-31: an individual operation may go live from a news source only with his recorded approval.
+export function isApprovedNewsOperation(row) {
+  if (!row || row.operation !== true || typeof row.approvalNote !== "string") return false;
+  const approved = /^(?:Approved by Krennic|Krennic approved)\b/i.test(row.approvalNote.trim());
+  return approved && urlsIn(row.sourceUrl).some((u) => /^https:\/\/[^\s]+$/i.test(u));
+}
+
 export function isLiveSourceRow(row) {
-  return isOfficialLinkedNewsRow(row) || urlsIn(row?.sourceUrl).some((u) => isOfficialUrl(u) || isStateOfficialUrl(u) || isOfficialXPostUrl(u) || isTrustedXPostUrl(u) || isTrustedNewsUrl(u));
+  return isApprovedNewsOperation(row) || isOfficialLinkedNewsRow(row) || urlsIn(row?.sourceUrl).some((u) => isOfficialUrl(u) || isStateOfficialUrl(u) || isOfficialXPostUrl(u) || isTrustedXPostUrl(u) || isTrustedNewsUrl(u));
 }
 
 /** Live = at least one official federal source link on the row. */

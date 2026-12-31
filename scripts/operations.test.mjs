@@ -1,3 +1,4 @@
+import { isLiveSourceRow } from "./rules.mjs";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { extractOperation, operationRow } from "./operations.mjs";
@@ -62,4 +63,20 @@ test("skips a release that names almost everyone", () => {
     blocks: ["ICE arrested 12 illegal aliens during the operation."],
   };
   assert.equal(operationRow(rel, 11, []), null);
+});
+
+test("a news-sourced operation goes live only with a recorded Krennic approval", () => {
+  const op = {
+    id: "op-nypost-20261229-11",
+    name: "ICE San Jose operation",
+    when: "29 Dec 2026",
+    posted: 11,
+    operation: true,
+    sourceUrl: "https://x.com/nypost/status/2138317729870323798 https://nypost.com/2026/12/30/us-news/massive-ice-sweep-in-san-jose-arrests-11-as-mayor-sounds-off/",
+  };
+  assert.equal(isLiveSourceRow(op), false);
+  assert.equal(isLiveSourceRow({ ...op, approvalNote: "Approved by Krennic 2026-12-31 (news source)" }), true);
+  assert.equal(isLiveSourceRow({ ...op, approvalNote: "Krennic kept held 2026-12-31" }), false);
+  assert.equal(isLiveSourceRow({ ...op, operation: false, approvalNote: "Approved by Krennic 2026-12-31 (news source)" }), false);
+  assert.equal(isLiveSourceRow({ ...op, sourceUrl: "", approvalNote: "Approved by Krennic 2026-12-31 (news source)" }), false);
 });
