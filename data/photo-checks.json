@@ -30805,5 +30805,53 @@
     "name": "Frayan David Orellana Cumana",
     "result": "none",
     "why": "no single person-specific image in the release"
+  },
+  "x.com/erowashington/status/2138334791451750819": {
+    "checkedAt": "2026-12-31T19:06:15.155Z",
+    "name": "Damani Cunningham",
+    "result": "none",
+    "why": "Viewed image: ICE graphic card with JAMAICA banner and CRIMES / ARRESTED / NAME text panel, not a plain headshot"
+  },
+  "x.com/erosanfrancisco/status/2138338076879388769": {
+    "checkedAt": "2026-12-31T19:06:15.897Z",
+    "name": "Javier Herrera Manzo",
+    "result": "photo",
+    "file": "x-2138338076879388769-javier-herrera-manzo.jpg",
+    "image": "https://pbs.twimg.com/media/HaQgvzaboAEvx9c?format=png&name=orig",
+    "bytes": 8402,
+    "reviewed": "Viewed image: single adult man in a black beanie, plain headshot, no text card, no other people or faces, no child"
+  },
+  "x.com/erosanfrancisco/status/2138378088966729959": {
+    "checkedAt": "2026-12-31T19:06:16.457Z",
+    "name": "Tomas Bran Juarez",
+    "result": "photo",
+    "file": "x-2138378088966729959-tomas-bran-juarez.jpg",
+    "image": "https://pbs.twimg.com/media/HaumnlVasAAdisA?format=png&name=orig",
+    "bytes": 9722,
+    "reviewed": "Viewed image: one adult man seated in a vehicle with seatbelt, face toward camera, no text card, no other people or faces, no child"
+  },
+  "x.com/eroseattle/status/2138394699761361250": {
+    "checkedAt": "2026-12-31T19:06:16.746Z",
+    "name": "Roberto Vazquez-Estrada",
+    "result": "none",
+    "why": "Viewed image: ICE Seattle WORST OF THE WORST graphic card with text banners and logos, not a plain headshot"
+  },
+  "x.com/eroboston/status/2138597591986450562": {
+    "checkedAt": "2026-12-31T19:06:17.858Z",
+    "name": "Haomin Zhang",
+    "result": "photo",
+    "file": "x-2138597591986450562-haomin-zhang.jpg",
+    "image": "https://pbs.twimg.com/media/Ha3TEL5WgAAm4E-?format=png&name=orig",
+    "bytes": 7291,
+    "reviewed": "Viewed image: single adult man, plain booking headshot, no text card, no other people or faces, no child"
+  },
+  "x.com/erolosangeles/status/2138681596844621893": {
+    "checkedAt": "2026-12-31T19:06:19.036Z",
+    "name": "Jose Mendez Silva",
+    "result": "photo",
+    "file": "x-2138681596844621893-jose-mendez-silva.jpg",
+    "image": "https://pbs.twimg.com/media/Ha0pRT4WoAA4T2U?format=png&name=orig",
+    "bytes": 13076,
+    "reviewed": "Viewed image: single adult man, plain headshot against a tiled wall, no text card, no other people or faces, no child"
   }
 }
