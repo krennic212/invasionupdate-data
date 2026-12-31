@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-31T14:52:59Z",
-  "rows": 4019,
-  "approved": 3981,
+  "updatedAt": "2026-12-31T14:54:23Z",
+  "rows": 4020,
+  "approved": 3982,
   "pending": 38,
   "photos": 2028,
   "reviewRows": 1360,
-  "lastAddedAt": "2026-12-31T14:52:33Z",
+  "lastAddedAt": "2026-12-31T14:54:15Z",
   "lastAddedCount": 1,
   "lastAdded": [
-    "Haomin Zhang"
+    "Selvin J. Tello-Perez"
   ],
-  "harvestSha256": "bf0a49c2af35e054749dc4f4ac8f3c55af6fcb7a9c2d203d38927236ccc90173",
+  "harvestSha256": "faff36660b2e570b45b6051e062cbf3e781c245b9c12ed46e7cfc7729b626591",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

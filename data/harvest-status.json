@@ -1,7 +1,9 @@
 {
-  "checkedAt": 1798688142187,
-  "checkedAtIso": "2026-12-31T03:35:42.187Z",
-  "added": [],
+  "checkedAt": 1798728855596,
+  "checkedAtIso": "2026-12-31T14:54:15.596Z",
+  "added": [
+    "Selvin J. Tello-Perez"
+  ],
   "addedStatus": "approved",
   "heldPending": [],
   "stageUpdates": [],
@@ -11,9 +13,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 144,
+  "scannedReleases": 136,
   "error": null,
-  "note": "No new named people in official releases this run.",
+  "note": "Added 1 as approved: Selvin J. Tello-Perez",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
