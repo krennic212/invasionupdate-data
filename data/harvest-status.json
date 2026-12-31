@@ -1,6 +1,6 @@
 {
-  "checkedAt": 1798671091296,
-  "checkedAtIso": "2026-12-30T22:51:31.296Z",
+  "checkedAt": 1798688142187,
+  "checkedAtIso": "2026-12-31T03:35:42.187Z",
   "added": [],
   "addedStatus": "approved",
   "heldPending": [],
@@ -11,7 +11,7 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 140,
+  "scannedReleases": 144,
   "error": null,
   "note": "No new named people in official releases this run.",
   "sources": [
