@@ -1655,5 +1655,16 @@
     "people": [],
     "text": "TheJusticeDept 30 Dec 2026, as posted: Attorney’s Office announced the results of Operation Spring Cleaning, a three-month-long multi-jurisdictional enforcement effort targeting violent offenders, drug traffickers, armed felons, and fugitives operating throughout North and South Carolina, removing them from the streets before schools let out for the summer. Named operation. Posted count not stated in this text. Do not invent one.",
     "operation": true
+  },
+  {
+    "id": "op-dhsgov-20261231-operation-pacific-viper",
+    "name": "Operation Pacific Viper",
+    "when": "31 Dec 2026",
+    "place": "Not stated",
+    "posted": null,
+    "sourceUrl": "https://www.dhs.gov/news/2026/12/31/under-president-trump-and-secretary-mullin-dhs-records-many-historic-wins-2026",
+    "people": [],
+    "text": "DHSgov 31 Dec 2026, as posted: Through Operation Pacific Viper, the Coast Guard seized more than 330,000 pounds of cocaine in the Eastern Pacific since August 2025; that is more than 189 million potentially deadly doses. Named operation. Posted count not stated in this text. Do not invent one.",
+    "operation": true
   }
 ]

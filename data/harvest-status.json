@@ -1,8 +1,9 @@
 {
-  "checkedAt": 1798728855596,
-  "checkedAtIso": "2026-12-31T14:54:15.596Z",
+  "checkedAt": 1798739511972,
+  "checkedAtIso": "2026-12-31T17:51:51.972Z",
   "added": [
-    "Selvin J. Tello-Perez"
+    "Frayan David Orellana Cumana",
+    "Operation Pacific Viper (operation, not a person)"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -13,9 +14,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 136,
+  "scannedReleases": 143,
   "error": null,
-  "note": "Added 1 as approved: Selvin J. Tello-Perez",
+  "note": "Added 2 as approved: Frayan David Orellana Cumana, Operation Pacific Viper (operation, not a person)",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
