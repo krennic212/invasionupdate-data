@@ -1,12 +1,46 @@
 [
   {
+    "name": "Haomin Zhang",
+    "city": "Meriden, CT",
+    "crime": "Arrested: On Nov. 10, ICE Boston arrested Haomin Zhang, a criminal illegal alien from China, during targeted operations in Meriden, Connecticut.",
+    "usa": "ICE X post Dec 31, 2026 (@EROBoston)",
+    "foreign": "Not stated in post",
+    "picked": "12/31/2026 (@EROBoston post)",
+    "entered": "Not stated",
+    "office": "EROBoston",
+    "id": "x-2138597591986450562-haomin-zhang",
+    "when": "31 Dec 2026",
+    "severity": 32,
+    "severityReason": "Burglary / theft",
+    "severityCrimes": [
+      "Burglary / theft"
+    ],
+    "text": "@EROBoston Dec 31, 2026, as posted: On Nov. 10, ICE Boston arrested Haomin Zhang, a criminal illegal alien from China, during targeted operations in Meriden, Connecticut. His criminal history includes arrest for larceny, conspiracy for larceny and interfering/resisting.",
+    "photo": "",
+    "via": "@EROBoston 2138597591986450562",
+    "sourceUrl": "https://x.com/EROBoston/status/2138597591986450562",
+    "voting": false,
+    "origin": "China",
+    "confirmedBy": "ICE",
+    "lat": 41.5334,
+    "lon": -72.7997,
+    "status": "approved",
+    "tags": [],
+    "priorArrests": null,
+    "priorArrestsPlus": false,
+    "priorArrestsQuote": null,
+    "priorReleases": null,
+    "priorConvictions": null,
+    "priorRemovals": null
+  },
+  {
     "name": "Erwin Alex Gentle",
     "city": "Nevada",
     "crime": "Charged: Gentle is charged with one count of possession of a firearm by a prohibited person.",
     "usa": "DOJ release Dec 30, 2026: Illegal Alien from Belize Charged With Illegally Possessing Firearm After Shooting a Woman Multiple Times in Southern Nevada",
     "foreign": "Not stated in post",
     "picked": "12/30/2026 (DOJ release)",
-    "entered": "Not stated",
+    "entered": "Lawfully removed from the U.S. in January 2024 after a California aggravated-felony conviction; arrested in Las Vegas in December 2026 and was not authorized to reenter (reentry date and manner not stated).",
     "office": "TheJusticeDept",
     "id": "doj-20261230-erwin-alex-gentle",
     "when": "30 Dec 2026",
@@ -30,7 +64,12 @@
     "priorConvictions": null,
     "priorRemovals": null,
     "lat": 38.8026,
-    "lon": -116.4194
+    "lon": -116.4194,
+    "enteredSource": "https://www.justice.gov/usao-nv/pr/illegal-alien-belize-charged-illegally-possessing-firearm-after-shooting-woman-multiple",
+    "entrySourceUrl": "https://www.justice.gov/usao-nv/pr/illegal-alien-belize-charged-illegally-possessing-firearm-after-shooting-woman-multiple",
+    "entryMethod": "Prior removal / reentry",
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Daniel Felix Paez",
@@ -39,7 +78,7 @@
     "usa": "Trusted reporter X post Dec 30, 2026 (@BillMelugin_)",
     "foreign": "Not stated in post",
     "picked": "12/30/2026 (@BillMelugin_ post)",
-    "entered": "Not stated",
+    "entered": "Previously deported by ICE in 2008; in June 2022 the Biden administration let him fly back into the U.S. via LAX and gave him lawful status, per DHS to Fox News (specific status/program not stated).",
     "office": "BillMelugin_",
     "id": "x-2138396404313927700-daniel-felix-paez",
     "when": "30 Dec 2026",
@@ -65,7 +104,14 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "enteredSource": "https://x.com/BillMelugin_/status/2138396404313927700",
+    "entrySourceUrl": "https://x.com/BillMelugin_/status/2138396404313927700",
+    "entryMethod": "Other",
+    "entryAdmin": "Biden",
+    "entryYear": 2022,
+    "entrySourceType": "journalist_x",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Roberto Vazquez-Estrada",
@@ -143,7 +189,7 @@
     "usa": "ICE X post Dec 30, 2026 (@EROSanFrancisco)",
     "foreign": "Not stated in post",
     "picked": "12/30/2026 (@EROSanFrancisco post)",
-    "entered": "Not stated",
+    "entered": "ICE San Francisco arrested him in Teviston, California, and states he has been deported from the U.S., indicating he returned after a prior deportation (deportation and reentry dates/manner not stated).",
     "office": "EROSanFrancisco",
     "id": "x-2138338076879388769-javier-herrera-manzo",
     "when": "30 Dec 2026",
@@ -169,7 +215,12 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "enteredSource": "https://x.com/EROSanFrancisco/status/2138338076879388769",
+    "entrySourceUrl": "https://x.com/EROSanFrancisco/status/2138338076879388769",
+    "entryMethod": "Prior removal / reentry",
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Damani Cunningham",
@@ -352,7 +403,7 @@
     "usa": "DOJ release Dec 30, 2026: Northern District of Texas prosecutors target repeat immigration offenders with serious criminal histories in 2026",
     "foreign": "Not stated in post",
     "picked": "12/30/2026 (DOJ release)",
-    "entered": "Not stated",
+    "entered": "Eight-time deported Mexican national accused of illegally returning to the United States after prior removals; charged with illegal reentry (no reentry date stated).",
     "office": "TheJusticeDept",
     "id": "doj-20261230-juan-francisco-hernandez-lopez",
     "when": "30 Dec 2026",
@@ -375,7 +426,12 @@
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": 6,
-    "tags": []
+    "tags": [],
+    "enteredSource": "https://www.justice.gov/usao-ndtx/pr/northern-district-texas-prosecutors-target-repeat-immigration-offenders-serious",
+    "entrySourceUrl": "https://www.justice.gov/usao-ndtx/pr/northern-district-texas-prosecutors-target-repeat-immigration-offenders-serious",
+    "entryMethod": "Prior removal / reentry",
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Enrique Santana-Villasenor",
@@ -663,7 +719,7 @@
     "usa": "ICE X post Dec 30, 2026 (@ICEgov)",
     "foreign": "Not stated in post",
     "picked": "12/30/2026 (@ICEgov post)",
-    "entered": "Not stated",
+    "entered": "DOJ says that after his 2012 felony conviction he returned to Mexico and sometime thereafter re-entered the United States before December 22, 2024; source does not state a removal, the reentry date, or how he re-entered.",
     "office": "ICEgov",
     "id": "x-2138321385403437465-manuel-najera-garcia",
     "when": "30 Dec 2026",
@@ -689,7 +745,12 @@
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HazWvwwXIAAQFuq?format=jpg&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HazWvwwXIAAQFuq?format=jpg&name=orig",
+    "enteredSource": "https://www.justice.gov/usao-ndtx/pr/illegal-alien-and-convicted-criminal-felon-charged-firearm-crimes",
+    "entrySourceUrl": "https://www.justice.gov/usao-ndtx/pr/illegal-alien-and-convicted-criminal-felon-charged-firearm-crimes",
+    "entryMethod": "Other",
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Jose Luis Vizcaino-Vizcaino",
@@ -22006,7 +22067,7 @@
     "usa": "ICE release Dec 7, 2026: ICE arrests convicted child rapist in Pennsylvania",
     "foreign": "Not stated in post",
     "picked": "12/7/2026 (ICE release)",
-    "entered": "Not stated",
+    "entered": "ICE says he came to the United States illegally; entry date and location unknown.",
     "office": "ICEgov",
     "id": "ice-20261207-roberto-marroquin-rivera",
     "when": "7 Dec 2026",
@@ -22036,7 +22097,12 @@
     "orderedRemovedDate": "2020-03-18",
     "orderedRemovedQuote": "He entered the U.S. on an unknown date at an unknown location and has had a final order of removal since March 18, 2020.",
     "orderedRemovedSource": "https://www.ice.gov/news/releases/ice-arrests-convicted-child-rapist-pennsylvania",
-    "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-12/20261207_WashingtonDC.png"
+    "photoSourceUrl": "https://www.ice.gov/sites/default/files/2026-12/20261207_WashingtonDC.png",
+    "enteredSource": "https://www.ice.gov/news/releases/ice-arrests-convicted-child-rapist-pennsylvania",
+    "entrySourceUrl": "https://www.ice.gov/news/releases/ice-arrests-convicted-child-rapist-pennsylvania",
+    "entryMethod": "Illegal entry",
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Yury Carolina Uzcategui Gutierrez",
@@ -79037,7 +79103,7 @@
     "usa": "ICE X post Nov 20, 2026 (@EROChicago)",
     "foreign": "Not stated in post",
     "picked": "11/20/2026 (@EROChicago post)",
-    "entered": "Not stated",
+    "entered": "Charged in a federal criminal complaint filed Dec. 1, 2026 in the Eastern District of Missouri with reentry of a removed alien (8 U.S.C. § 1326), after his Nov. 19, 2026 arrest in New Madrid County, Missouri; no entry year or administration stated.",
     "office": "EROChicago",
     "id": "x-2123882417677017508-andres-quintas-santiago",
     "when": "20 Nov 2026",
@@ -79064,7 +79130,12 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "enteredSource": "https://storage.courtlistener.com/recap/gov.uscourts.moed.233165/gov.uscourts.moed.233165.1.0.pdf",
+    "entrySourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.moed.233165/gov.uscourts.moed.233165.1.0.pdf",
+    "entryMethod": "Prior removal / reentry",
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Hector Campos-Aguilar",

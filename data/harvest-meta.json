@@ -1,20 +1,15 @@
 {
-  "updatedAt": "2026-12-30T22:51:41Z",
-  "rows": 4018,
-  "approved": 3980,
+  "updatedAt": "2026-12-31T14:52:59Z",
+  "rows": 4019,
+  "approved": 3981,
   "pending": 38,
   "photos": 2028,
   "reviewRows": 1360,
-  "lastAddedAt": "2026-12-30T22:48:32Z",
-  "lastAddedCount": 6,
+  "lastAddedAt": "2026-12-31T14:52:33Z",
+  "lastAddedCount": 1,
   "lastAdded": [
-    "Erwin Alex Gentle",
-    "Daniel Felix Paez",
-    "Roberto Vazquez-Estrada",
-    "Tomas Bran Juarez",
-    "Javier Herrera Manzo",
-    "Damani Cunningham"
+    "Haomin Zhang"
   ],
-  "harvestSha256": "55a2bbda188c97753e4446ff86cbcb5cdc9d98d57dbf88ca72f8924ee098e25b",
+  "harvestSha256": "bf0a49c2af35e054749dc4f4ac8f3c55af6fcb7a9c2d203d38927236ccc90173",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
