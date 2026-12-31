@@ -2421,5 +2421,27 @@
     "people": [],
     "text": "DHSgov 31 Dec 2026, as posted: Through Operation Frontier Sentinel, the Coast Guard stopped aggressive challenges to U.S sovereignty in the Arctic by deploying the recently-commissioned icebreaker Storis, sending the cutter Munro to track two Chinese research vessels in the Bering Sea. Named operation. Posted count not stated in this text. Do not invent one.",
     "operation": true
+  },
+  {
+    "id": "op-thejusticedept-20261231-operation-side-swipe",
+    "name": "Operation Side Swipe",
+    "when": "31 Dec 2026",
+    "place": "Not stated",
+    "posted": null,
+    "sourceUrl": "https://www.justice.gov/usao-edla/pr/us-attorney-david-i-courcelle-announces-2026-enforcement-results-highlighting-criminal",
+    "people": [],
+    "text": "TheJusticeDept 31 Dec 2026, as posted: They also returned indictments and won convictions in some of the district's most complex prosecutions, including, but not limited to: Operation Side Swipe (63 defendants convicted) Operation It’s About Time (38 individuals prosecuted, 20 federally) Byrd Gang RICO prosecution (3 defendants sentenced to life imprisonment) Young Glock Slingers RICO prosecution (15 defendants indicted) Recent indictment against two individuals (allegedly provided financial support to Hamas) Operation Sail Away (six alleged Colombian-Russian members indicted for drug trafficking) Jalisco New Generation Cartel prosecution (22 defendants charged in a drug trafficking conspiracy, 21 convicted) “When the crime is complex and the threat to public safety is severe, we will vigorously pursue those cases. Named operation. Posted count not stated in this text. Do not invent one.",
+    "operation": true
+  },
+  {
+    "id": "op-thejusticedept-20261231-operation-fly-city",
+    "name": "Operation Fly City",
+    "when": "31 Dec 2026",
+    "place": "Not stated",
+    "posted": null,
+    "sourceUrl": "https://www.justice.gov/usao-sdoh/pr/us-attorneys-office-personnel-recognized-outstanding-performance-2026",
+    "people": [],
+    "text": "TheJusticeDept 31 Dec 2026, as posted: Tabacchi, the Dayton office’s Deputy Criminal Chief, oversaw Operation Fly City, which culminated in the arrest of 47 defendants for gun and drug crimes and the seizure of 176 firearms. Named operation. Posted count not stated in this text. Do not invent one.",
+    "operation": true
   }
 ]
