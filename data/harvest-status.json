@@ -1,8 +1,12 @@
 {
-  "checkedAt": 1798744113647,
-  "checkedAtIso": "2026-12-31T19:08:33.647Z",
+  "checkedAt": 1798751906642,
+  "checkedAtIso": "2026-12-31T21:18:26.642Z",
   "added": [
-    "Gerald Luis Frasser Escudero"
+    "Domingo Sanchez-Castaneda",
+    "Rosembert De Jesus Rivera-Torres",
+    "Baltazar Jimenez-Hernandez",
+    "Jose Nelson Rivera-Martinez",
+    "Mariano Huerta-Orozco"
   ],
   "addedStatus": "approved",
   "heldPending": [],
@@ -13,9 +17,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 136,
+  "scannedReleases": 143,
   "error": null,
-  "note": "Added 1 as approved: Gerald Luis Frasser Escudero",
+  "note": "Added 5 as approved: Domingo Sanchez-Castaneda, Rosembert De Jesus Rivera-Torres, Baltazar Jimenez-Hernandez, Jose Nelson Rivera-Martinez, Mariano Huerta-Orozco",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

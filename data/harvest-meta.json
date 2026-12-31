@@ -1,15 +1,19 @@
 {
-  "updatedAt": "2026-12-31T19:08:40Z",
-  "rows": 4027,
-  "approved": 3989,
+  "updatedAt": "2026-12-31T21:18:33Z",
+  "rows": 4032,
+  "approved": 3994,
   "pending": 38,
   "photos": 2032,
   "reviewRows": 1360,
-  "lastAddedAt": "2026-12-31T19:08:33Z",
-  "lastAddedCount": 1,
+  "lastAddedAt": "2026-12-31T21:18:26Z",
+  "lastAddedCount": 5,
   "lastAdded": [
-    "Gerald Luis Frasser Escudero"
+    "Domingo Sanchez-Castaneda",
+    "Rosembert De Jesus Rivera-Torres",
+    "Baltazar Jimenez-Hernandez",
+    "Jose Nelson Rivera-Martinez",
+    "Mariano Huerta-Orozco"
   ],
-  "harvestSha256": "956ad99f3ac3a4a4742285710cfd9ec3b9d538399985b06f7a8dc1c955ab7747",
+  "harvestSha256": "db8e1b237d7726ce198926202189be118b0d1c527ecc5a388ead0f39a02875e1",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
