@@ -1,5 +1,41 @@
 [
   {
+    "name": "Rafael Aguilar-Escobar",
+    "city": "Not stated",
+    "crime": "Convicted: Arizona is safer following the arrest of Rafael Aguilar-Escobar, an illegal alien from Mexico convicted of cocaine trafficking, drug possession offenses and a confirmed Sureño 13 gang member.",
+    "usa": "ICE X post Jan 1, 2027 (@ERO__Phoenix)",
+    "foreign": "Not stated in post",
+    "picked": "1/1/2027 (@ERO__Phoenix post)",
+    "entered": "Not stated",
+    "office": "ERO__Phoenix",
+    "id": "x-2139013796249428241-rafael-aguilar-escobar",
+    "when": "1 Jan 2027",
+    "severity": 50,
+    "severityReason": "Drug trafficking",
+    "severityCrimes": [
+      "Drug trafficking"
+    ],
+    "text": "@ERO__Phoenix Jan 1, 2027, as posted: Arizona is safer following the arrest of Rafael Aguilar-Escobar, an illegal alien from Mexico convicted of cocaine trafficking, drug possession offenses and a confirmed Sureño 13 gang member. ICE Phoenix is committed to public safety. Visit:",
+    "photo": "",
+    "via": "@ERO__Phoenix 2139013796249428241",
+    "sourceUrl": "https://x.com/ERO__Phoenix/status/2139013796249428241",
+    "voting": false,
+    "origin": "Mexico",
+    "confirmedBy": "ICE",
+    "lat": null,
+    "lon": null,
+    "status": "approved",
+    "tags": [
+      "Gang"
+    ],
+    "priorArrests": null,
+    "priorArrestsPlus": false,
+    "priorArrestsQuote": null,
+    "priorReleases": null,
+    "priorConvictions": null,
+    "priorRemovals": null
+  },
+  {
     "name": "Abdallah Osman Sheikh",
     "city": "Not stated",
     "crime": "Pleaded guilty: Abdallah Osman Sheikh, born in Kenya, pleaded guilty in Summary Court-Martial proceedings to indecent conduct stemming from his possession of indecent images of minors, and the court entered an order revoking his U.S. citizenship.",

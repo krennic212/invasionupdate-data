@@ -1,18 +1,15 @@
 {
-  "updatedAt": "2027-01-01T07:02:32Z",
-  "rows": 4052,
-  "approved": 4014,
+  "updatedAt": "2027-01-01T15:05:27Z",
+  "rows": 4053,
+  "approved": 4015,
   "pending": 38,
   "photos": 2032,
   "reviewRows": 1361,
-  "lastAddedAt": "2027-01-01T07:02:24Z",
-  "lastAddedCount": 4,
+  "lastAddedAt": "2027-01-01T15:05:12Z",
+  "lastAddedCount": 1,
   "lastAdded": [
-    "Walid Badih El Hage",
-    "Jhader Augusto Uribe-Tobar",
-    "Victor Manuel Rocha",
-    "Abdallah Osman Sheikh"
+    "Rafael Aguilar-Escobar"
   ],
-  "harvestSha256": "12b7de7d15043220450229e01fb94fa2394d9c68d66aba264a65a813b2bda8a6",
+  "harvestSha256": "c1d8b5484bafd4965804fb7c012e4404778c2047e9d2c7d4334df7cca1775eea",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }
