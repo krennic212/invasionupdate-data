@@ -1,7 +1,13 @@
 {
-  "checkedAt": 1798774972022,
-  "checkedAtIso": "2027-01-01T03:42:52.022Z",
-  "added": [],
+  "checkedAt": 1798786944912,
+  "checkedAtIso": "2027-01-01T07:02:24.912Z",
+  "added": [
+    "Walid Badih El Hage",
+    "Jhader Augusto Uribe-Tobar",
+    "Victor Manuel Rocha",
+    "Abdallah Osman Sheikh",
+    "Operation Never Say Die (operation, not a person)"
+  ],
   "addedStatus": "approved",
   "heldPending": [],
   "stageUpdates": [],
@@ -11,9 +17,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 143,
+  "scannedReleases": 145,
   "error": null,
-  "note": "No new named people in official releases this run.",
+  "note": "Added 5 as approved: Walid Badih El Hage, Jhader Augusto Uribe-Tobar, Victor Manuel Rocha, Abdallah Osman Sheikh, Operation Never Say Die (operation, not a person)",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",

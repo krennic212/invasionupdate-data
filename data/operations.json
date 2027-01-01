@@ -2443,5 +2443,16 @@
     "people": [],
     "text": "TheJusticeDept 31 Dec 2026, as posted: Tabacchi, the Dayton office’s Deputy Criminal Chief, oversaw Operation Fly City, which culminated in the arrest of 47 defendants for gun and drug crimes and the seizure of 176 firearms. Named operation. Posted count not stated in this text. Do not invent one.",
     "operation": true
+  },
+  {
+    "id": "op-thejusticedept-20261231-operation-never-say-die",
+    "name": "Operation Never Say Die",
+    "when": "31 Dec 2026",
+    "place": "Not stated",
+    "posted": null,
+    "sourceUrl": "https://www.justice.gov/usao-cdca/pr/us-attorneys-office-highlights-10-its-most-significant-law-enforcement-accomplishments",
+    "people": [],
+    "text": "TheJusticeDept 31 Dec 2026, as posted: In April, Operation Never Say Die resulted in eight arrests in cases involving more than $50 million in alleged intended losses. Named operation. Posted count not stated in this text. Do not invent one.",
+    "operation": true
   }
 ]
