@@ -177,7 +177,16 @@ export function nonCitizenStated(sentence) {
 export function denaturalizedStated(text) {
   const s = String(text || "").replace(/\s+/g, " ");
   const pending = /\b(?:could|may|might|would|will|to|seek(?:s|ing)? to|move[sd]? to|faces?|facing)\s+(?:be\s+)?(?:denaturali[sz]ed|revoke|strip)/i;
+  // Krennic policy 2026-12-31 (include denaturalization cases): completed DOJ forms
+  // "secured the revocation of the U.S. citizenship of X" (Rocha, Dec 29, 2026) and
+  // "entered an order/judgment revoking ... citizenship/naturalization" (Sheikh, Dec 30, 2026)
+  // count; seeking/filing/moving for revocation does not.
+  const completedForm =
+    /\bsecured\s+(?:the\s+)?revocation\s+of\s+(?:the\s+|his\s+|her\s+|their\s+)?(?:U\.S\.\s+|United States\s+)?(?:citizenship|naturalization)\b/i.test(s) ||
+    /\b(?:entered|issued|signed)\s+(?:an?\s+)?(?:order|judgment)\s+revoking\s+(?:the\s+|his\s+|her\s+|their\s+|[\p{L}'’-]+'s\s+)?(?:U\.S\.\s+|United States\s+)?(?:citizenship|naturalization)\b/iu.test(s) ||
+    /\b(?:order|judgment)\s+revoking\s+(?:the\s+|his\s+|her\s+|their\s+|[\p{L}'’-]+'s\s+)?(?:U\.S\.\s+|United States\s+)?(?:citizenship|naturalization)\b/iu.test(s);
   const done =
+    completedForm ||
     /\bcitizenship\s+(?:was\s+|has\s+been\s+|is\s+|been\s+)?(?:revoked|stripped|cancell?ed)\b/i.test(s) ||
     /\b(?:was|were|been|is|got|now|recently|officially|formally|has been|had been|and|who was)\s+denaturali[sz]ed\b/i.test(s) ||
     /^\s*denaturali[sz]ed\b/i.test(s) ||
@@ -185,6 +194,7 @@ export function denaturalizedStated(text) {
     /\bstripped\s+of\s+(?:his|her|their)\s+(?:U\.S\.\s+|United States\s+)?citizenship\b/i.test(s) ||
     /\bdenaturali[sz]ation\s+order\b|\border(?:ed)?\s+(?:his|her|their)\s+denaturali[sz]ation\b/i.test(s);
   if (!done) return false;
+  if (completedForm) return true;
   // If the only revocation wording is forward-looking, it is not done.
   return !(pending.test(s) && !/\bcitizenship\s+(?:was\s+|has\s+been\s+)?revoked\b|\b(?:was|has been|been)\s+denaturali[sz]ed\b/i.test(s));
 }
@@ -553,6 +563,25 @@ export function titleNationalFor(name, title, sentence = "", releaseText = "", s
   return true;
 }
 
+/**
+ * Krennic policy 2026-12-31 (include nationality-wording-only cases): "<Name>, 38, of Venezuela,"
+ * (El Hage, DOJ Dec 29, 2026) and "<Name>, 38, of Colombia," (Uribe-Tobar, DOJ Dec 30, 2026)
+ * state nationality / non-citizen status. Narrow: the person's own name (or surname form),
+ * optional age, then "of <foreign country>" from country.mjs COUNTRIES, comma-closed.
+ * Georgia/Samoa excluded (U.S. state/territory ambiguity); "of Miami, Florida" never counts;
+ * U.S.-citizen / naturalized / dual wording about this person still wins. Status unstated
+ * (e.g. Calderon, Dec 30, 2026) still holds.
+ */
+const OF_COUNTRY = `(?:${[...COUNTRIES].filter((c) => c !== "Georgia" && c !== "Samoa").sort((a, b) => b.length - a.length).map(esc).join("|")})`;
+export function nationalityOfFor(name, sentence = "") {
+  const n = String(name || "").trim();
+  const s = String(sentence || "");
+  if (!n || citizenWordingAbout(n, s)) return false;
+  const toks = n.split(/\s+/).filter(Boolean);
+  const forms = [...new Set([n, ...toks.slice(1).filter((t) => t.length > 2)])];
+  return forms.some((f) => new RegExp(`(?<![\\p{L}])${esc(f)}(?:,\\s+\\d{1,3})?,\\s+of\\s+(?:the\\s+)?${OF_COUNTRY}\\s*,`, "u").test(s));
+}
+
 /** All reasons a row must stay pending (empty array = may be auto-approved). */
 export function holdReasons({ name, sentence, title = "", releaseText = "", label = "", mononym = false, singleDefendant = null }) {
   const out = [];
@@ -563,7 +592,7 @@ export function holdReasons({ name, sentence, title = "", releaseText = "", labe
   if (isMinor(name, sentence, title)) out.push("possible minor / juvenile");
   if (!stageOk(label, sentence, title)) out.push(`stage: label "${label}" is later than the source wording`);
   if (atLarge(sentence, releaseText, name)) out.push("suspect described as still at large");
-  if (!nonCitizenStatedFor(name, sentence) && !denaturalizedStated(`${sentence} ${releaseText}`) && !deportedStated(`${sentence} ${releaseText}`) && !nationalRemovedStated(`${sentence} ${releaseText}`) && !futureDeportationFor(name, `${sentence} ${releaseText}`) && !prosecutedAbroadFor(name, sentence, releaseText) && !foreignOfficeFor(name, sentence) && !titleNationalFor(name, title, sentence, releaseText, singleDefendant)) out.push("not stated to be a non-citizen");
+  if (!nonCitizenStatedFor(name, sentence) && !nationalityOfFor(name, sentence) && !denaturalizedStated(`${sentence} ${releaseText}`) && !deportedStated(`${sentence} ${releaseText}`) && !nationalRemovedStated(`${sentence} ${releaseText}`) && !futureDeportationFor(name, `${sentence} ${releaseText}`) && !prosecutedAbroadFor(name, sentence, releaseText) && !foreignOfficeFor(name, sentence) && !titleNationalFor(name, title, sentence, releaseText, singleDefendant)) out.push("not stated to be a non-citizen");
   return out;
 }
 

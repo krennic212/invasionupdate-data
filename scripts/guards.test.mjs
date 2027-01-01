@@ -200,3 +200,25 @@ test("'undocumented immigrant' counts as non-citizen wording, like 'illegal alie
   assert.equal(nonCitizenStated("John Doe, a U.S. citizen, hired an undocumented immigrant."), false);
   assert.equal(nonCitizenStated("John Doe was paid in undocumented cash."), false);
 });
+
+import { nationalityOfFor } from "./guards.mjs";
+test("nationality-wording-only 'of <country>' counts (Krennic policy 2026-12-31)", () => {
+  assert.equal(nationalityOfFor("Walid Badih El Hage", "Walid Badih El Hage, 38, of Venezuela, allegedly conspired with others to bribe Venezuelan public officials."), true);
+  assert.equal(nationalityOfFor("Jhader Augusto Uribe-Tobar", "Jhader Augusto Uribe-Tobar, 38, of Colombia, was sentenced to 81 months in prison."), true);
+  assert.ok(!holdReasons({ name: "Jhader Augusto Uribe-Tobar", sentence: "Jhader Augusto Uribe-Tobar, 38, of Colombia, was sentenced to 81 months in prison for smuggling a pregnant woman into the United States.", label: "Convicted" }).includes("not stated to be a non-citizen"));
+  // U.S. place / ambiguous state wording and own U.S.-citizen wording still hold.
+  assert.equal(nationalityOfFor("John Doe", "John Doe, 40, of Miami, Florida, was charged with fraud."), false);
+  assert.equal(nationalityOfFor("John Doe", "John Doe, 40, of Georgia, was charged with fraud."), false);
+  assert.equal(nationalityOfFor("John Doe", "John Doe, 40, of Venezuela, a naturalized U.S. citizen, was charged with fraud."), false);
+  // Status unstated still holds (Calderon shape).
+  assert.ok(holdReasons({ name: "Juan Jimenez Calderon", sentence: "Juan Jimenez Calderon was charged in a superseding indictment.", label: "Charged" }).includes("not stated to be a non-citizen"));
+});
+
+test("completed denaturalization DOJ forms count; seeking revocation does not (Krennic policy 2026-12-31)", () => {
+  assert.equal(denaturalizedStated("The U.S. Department of Justice has secured the revocation of the U.S. citizenship of Victor Manuel Rocha."), true);
+  assert.equal(denaturalizedStated("The court entered a judgment revoking Rocha's naturalization, which he obtained in 1978."), true);
+  assert.equal(denaturalizedStated("The U.S. District Court has entered an order revoking the U.S. citizenship of Abdallah Osman Sheikh."), true);
+  for (const t of ["DOJ seeks the revocation of his citizenship", "DOJ filed a civil denaturalization action against Rocha", "DOJ moves to denaturalize him", "he faces denaturalization proceedings"]) {
+    assert.equal(denaturalizedStated(t), false, t);
+  }
+});
