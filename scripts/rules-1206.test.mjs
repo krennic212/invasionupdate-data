@@ -26,7 +26,8 @@ test("still not enough: no country, could/may wording, another person's deportat
   assert.ok(!futureDeportationFor("Rafael Contreras Ramos", `${SC} Contreras could be deported to Mexico.`));
   assert.ok(!futureDeportationFor("Rafael Contreras Ramos", `${SC} Lopez will be deported to Mexico.`));
   assert.ok(!futureDeportationFor("Rafael Contreras Ramos", `${SC} Contreras, a U.S. citizen, will be deported to Mexico.`));
-  assert.ok(holdReasons({ name: "Rafael Contreras Ramos", sentence: SC, label: "Convicted" }).includes(NC));
+  // Krennic policy 2026-12-31: nationality-wording-only ("of Mexico") now counts on its own.
+  assert.ok(!holdReasons({ name: "Rafael Contreras Ramos", sentence: SC, label: "Convicted" }).includes(NC));
 });
 
 test("other guards still apply to a 'will be deported' row (minor, stage, at large)", () => {
