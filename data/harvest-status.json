@@ -1,10 +1,7 @@
 {
-  "checkedAt": 1798757587323,
-  "checkedAtIso": "2026-12-31T22:53:07.323Z",
-  "added": [
-    "Operation Side Swipe (operation, not a person)",
-    "Operation Fly City (operation, not a person)"
-  ],
+  "checkedAt": 1798774972022,
+  "checkedAtIso": "2027-01-01T03:42:52.022Z",
+  "added": [],
   "addedStatus": "approved",
   "heldPending": [],
   "stageUpdates": [],
@@ -14,9 +11,9 @@
   },
   "autoApprove": true,
   "sentToReview": [],
-  "scannedReleases": 140,
+  "scannedReleases": 143,
   "error": null,
-  "note": "Added 2 as approved: Operation Side Swipe (operation, not a person), Operation Fly City (operation, not a person)",
+  "note": "No new named people in official releases this run.",
   "sources": [
     "dhs.gov/news-releases/press-releases",
     "ice.gov/newsroom",
