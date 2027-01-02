@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:52:39Z",
+  "updatedAt": "2027-01-02T14:50:51Z",
   "rows": 4056,
   "approved": 4018,
   "pending": 38,
@@ -11,6 +11,6 @@
     "Jorge Hernandez-Romero",
     "Alfonso Rojas Lopez"
   ],
-  "harvestSha256": "2687ba72ae7680f006442e6830e70354c86491985884e6bcf89931979006fb97",
+  "harvestSha256": "df442ba2480a991483f66d6b753a82b9b432eb054bde2ebd48060e9f96e5e585",
   "source": "https://github.com/krennic212/invasionupdate-data"
 }

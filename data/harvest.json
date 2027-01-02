@@ -278,7 +278,7 @@
     "usa": "DOJ release Dec 31, 2026: Three Foreign Nationals Sentenced in December for Illegally Reentering the United States After Deportation",
     "foreign": "Not stated in post",
     "picked": "12/31/2026 (DOJ release)",
-    "entered": "Not stated",
+    "entered": "Previously removed from the U.S. in October 2016; DOJ says ICE learned in September 2024 he had illegally reentered (reentry date not stated).",
     "office": "TheJusticeDept",
     "id": "doj-20261231-ariel-pena",
     "when": "31 Dec 2026",
@@ -304,7 +304,12 @@
     "priorConvictions": null,
     "priorRemovals": null,
     "lat": 39.9526,
-    "lon": -75.1652
+    "lon": -75.1652,
+    "enteredSource": "https://www.justice.gov/usao-edpa/pr/three-foreign-nationals-sentenced-december-illegally-reentering-united-states-after",
+    "entrySourceUrl": "https://www.justice.gov/usao-edpa/pr/three-foreign-nationals-sentenced-december-illegally-reentering-united-states-after",
+    "entryMethod": "Prior removal / reentry",
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Eladio Soto Sanchez",
@@ -313,7 +318,7 @@
     "usa": "DOJ release Dec 31, 2026: Three Foreign Nationals Sentenced in December for Illegally Reentering the United States After Deportation",
     "foreign": "Not stated in post",
     "picked": "12/31/2026 (DOJ release)",
-    "entered": "Not stated",
+    "entered": "Previously removed from the U.S. in December 2019 and September 2022; DOJ says ICE learned in March 2025 he had illegally reentered (reentry date not stated).",
     "office": "TheJusticeDept",
     "id": "doj-20261231-eladio-soto-sanchez",
     "when": "31 Dec 2026",
@@ -339,7 +344,12 @@
     "priorConvictions": null,
     "priorRemovals": 2,
     "lat": 39.9526,
-    "lon": -75.1652
+    "lon": -75.1652,
+    "enteredSource": "https://www.justice.gov/usao-edpa/pr/three-foreign-nationals-sentenced-december-illegally-reentering-united-states-after",
+    "entrySourceUrl": "https://www.justice.gov/usao-edpa/pr/three-foreign-nationals-sentenced-december-illegally-reentering-united-states-after",
+    "entryMethod": "Prior removal / reentry",
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Jordauris Abreu",
@@ -348,7 +358,7 @@
     "usa": "DOJ release Dec 31, 2026: Three Foreign Nationals Sentenced in December for Illegally Reentering the United States After Deportation",
     "foreign": "Not stated in post",
     "picked": "12/31/2026 (DOJ release)",
-    "entered": "Not stated",
+    "entered": "Previously removed from the U.S. in August 2023; DOJ says he reentered on an unknown date.",
     "office": "TheJusticeDept",
     "id": "doj-20261231-jordauris-abreu",
     "when": "31 Dec 2026",
@@ -374,7 +384,12 @@
     "priorConvictions": null,
     "priorRemovals": null,
     "lat": 39.9526,
-    "lon": -75.1652
+    "lon": -75.1652,
+    "enteredSource": "https://www.justice.gov/usao-edpa/pr/three-foreign-nationals-sentenced-december-illegally-reentering-united-states-after",
+    "entrySourceUrl": "https://www.justice.gov/usao-edpa/pr/three-foreign-nationals-sentenced-december-illegally-reentering-united-states-after",
+    "entryMethod": "Prior removal / reentry",
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "David Ortiz-Tino",
@@ -383,7 +398,7 @@
     "usa": "ICE X post Dec 31, 2026 (@EROSeattle)",
     "foreign": "Not stated in post",
     "picked": "12/31/2026 (@EROSeattle post)",
-    "entered": "Not stated",
+    "entered": "Removed to Guatemala in January 2023, later illegally reentered the United States (arrested in Snohomish County in March 2025; sentenced for illegal reentry). Reentry date not stated.",
     "office": "EROSeattle",
     "id": "x-2138757111215423921-david-ortiz-tino",
     "when": "31 Dec 2026",
@@ -409,7 +424,12 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": null,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "enteredSource": "https://www.justice.gov/usao-wdwa/pr/two-illegal-aliens-convicted-federal-charges-following-multiple-state-arrests-assaults",
+    "entrySourceUrl": "https://www.justice.gov/usao-wdwa/pr/two-illegal-aliens-convicted-federal-charges-following-multiple-state-arrests-assaults",
+    "entryMethod": "Prior removal / reentry",
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Yobani Monroy-Lazaros",
@@ -799,7 +819,7 @@
     "usa": "ICE X post Dec 31, 2026 (@EROSanFrancisco)",
     "foreign": "Not stated in post",
     "picked": "12/31/2026 (@EROSanFrancisco post)",
-    "entered": "Not stated",
+    "entered": "Convicted of illegal entry into the U.S., per ICE San Francisco; no entry date stated.",
     "office": "EROSanFrancisco",
     "id": "x-2138700464376238577-fredy-ortega-morales",
     "when": "31 Dec 2026",
@@ -827,7 +847,12 @@
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/Haumw1caoAAsNZy?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/Haumw1caoAAsNZy?format=png&name=orig",
+    "enteredSource": "https://x.com/EROSanFrancisco/status/2138700464376238577",
+    "entrySourceUrl": "https://x.com/EROSanFrancisco/status/2138700464376238577",
+    "entryMethod": "Illegal entry",
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Domingo Sanchez-Castaneda",
@@ -1040,7 +1065,7 @@
     "usa": "DHS release Dec 31, 2026: ICE Lodges Detainer for Illegal Alien Charged with Bestiality in Texas | Homeland Security",
     "foreign": "Not stated in post",
     "picked": "12/31/2026 (DHS release)",
-    "entered": "Not stated",
+    "entered": "Illegally entered the United States at an unknown date and location.",
     "office": "DHSgov",
     "id": "dhs-20261231-frayan-david-orellana-cumana",
     "when": "31 Dec 2026",
@@ -1065,7 +1090,12 @@
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "tags": []
+    "tags": [],
+    "enteredSource": "https://www.dhs.gov/news/2026/12/31/ice-lodges-detainer-illegal-alien-charged-bestiality-texas",
+    "entrySourceUrl": "https://www.dhs.gov/news/2026/12/31/ice-lodges-detainer-illegal-alien-charged-bestiality-texas",
+    "entryMethod": "Illegal entry",
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Keiber Jaen Martinez",
@@ -1074,7 +1104,7 @@
     "usa": "breitbart.com news report Dec 31, 2026 (linked by @ICEgov): Trump's ICE Arrests, Deports Thousands of Known or Suspected Terrorists",
     "foreign": "Not stated in post",
     "picked": "12/31/2026 (breitbart.com news report)",
-    "entered": "Not stated",
+    "entered": "Illegally entered the United States in Texas in 2023 under the Biden Administration.",
     "office": "breitbart.com",
     "id": "news-20261231-keiber-jaen-martinez",
     "when": "31 Dec 2026",
@@ -1106,7 +1136,14 @@
     "priorRemovals": null,
     "linkedByOfficialPost": "https://x.com/ICEgov/status/2138667197362848118",
     "linkedNewsUrl": "https://www.breitbart.com/politics/2026/12/31/exclusive-trumps-ice-arrests-and-deports-thousands-of-known-or-suspected-terrorists/",
-    "xPost": "https://x.com/ICEgov/status/2138667197362848118"
+    "xPost": "https://x.com/ICEgov/status/2138667197362848118",
+    "enteredSource": "https://www.dhs.gov/news/2026/06/03/four-tren-de-aragua-members-plead-guilty-double-murder-2024",
+    "entrySourceUrl": "https://www.dhs.gov/news/2026/06/03/four-tren-de-aragua-members-plead-guilty-double-murder-2024",
+    "entryMethod": "Illegal entry",
+    "entryAdmin": "Biden",
+    "entryYear": 2023,
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Samuel Gonzalez Castro",
@@ -1115,7 +1152,7 @@
     "usa": "breitbart.com news report Dec 31, 2026 (linked by @ICEgov): Trump's ICE Arrests, Deports Thousands of Known or Suspected Terrorists",
     "foreign": "Not stated in post",
     "picked": "12/31/2026 (breitbart.com news report)",
-    "entered": "Not stated",
+    "entered": "Came into the country illegally in 2022 and was released by the Biden Administration.",
     "office": "breitbart.com",
     "id": "news-20261231-samuel-gonzalez-castro",
     "when": "31 Dec 2026",
@@ -1147,7 +1184,14 @@
     "priorRemovals": null,
     "linkedByOfficialPost": "https://x.com/ICEgov/status/2138667197362848118",
     "linkedNewsUrl": "https://www.breitbart.com/politics/2026/12/31/exclusive-trumps-ice-arrests-and-deports-thousands-of-known-or-suspected-terrorists/",
-    "xPost": "https://x.com/ICEgov/status/2138667197362848118"
+    "xPost": "https://x.com/ICEgov/status/2138667197362848118",
+    "enteredSource": "https://www.dhs.gov/news/2026/06/03/four-tren-de-aragua-members-plead-guilty-double-murder-2024",
+    "entrySourceUrl": "https://www.dhs.gov/news/2026/06/03/four-tren-de-aragua-members-plead-guilty-double-murder-2024",
+    "entryMethod": "Biden parole / release",
+    "entryAdmin": "Biden",
+    "entryYear": 2022,
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Eferson Gabriel Morillo-Gomez",
@@ -1156,7 +1200,7 @@
     "usa": "breitbart.com news report Dec 31, 2026 (linked by @ICEgov): Trump's ICE Arrests, Deports Thousands of Known or Suspected Terrorists",
     "foreign": "Not stated in post",
     "picked": "12/31/2026 (breitbart.com news report)",
-    "entered": "Not stated",
+    "entered": "Entered the country illegally in Texas in 2023 and was released by the Biden Administration.",
     "office": "breitbart.com",
     "id": "news-20261231-eferson-gabriel-morillo-gomez",
     "when": "31 Dec 2026",
@@ -1188,7 +1232,14 @@
     "priorRemovals": null,
     "linkedByOfficialPost": "https://x.com/ICEgov/status/2138667197362848118",
     "linkedNewsUrl": "https://www.breitbart.com/politics/2026/12/31/exclusive-trumps-ice-arrests-and-deports-thousands-of-known-or-suspected-terrorists/",
-    "xPost": "https://x.com/ICEgov/status/2138667197362848118"
+    "xPost": "https://x.com/ICEgov/status/2138667197362848118",
+    "enteredSource": "https://www.dhs.gov/news/2026/06/03/four-tren-de-aragua-members-plead-guilty-double-murder-2024",
+    "entrySourceUrl": "https://www.dhs.gov/news/2026/06/03/four-tren-de-aragua-members-plead-guilty-double-murder-2024",
+    "entryMethod": "Biden parole / release",
+    "entryAdmin": "Biden",
+    "entryYear": 2023,
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Keineyer Ibarra-Mujica",
@@ -1197,7 +1248,7 @@
     "usa": "breitbart.com news report Dec 31, 2026 (linked by @ICEgov): Trump's ICE Arrests, Deports Thousands of Known or Suspected Terrorists",
     "foreign": "Not stated in post",
     "picked": "12/31/2026 (breitbart.com news report)",
-    "entered": "Not stated",
+    "entered": "Entered the country illegally in Texas in 2023 and was released by the Biden Administration.",
     "office": "breitbart.com",
     "id": "news-20261231-keineyer-ibarra-mujica",
     "when": "31 Dec 2026",
@@ -1229,7 +1280,14 @@
     "priorRemovals": null,
     "linkedByOfficialPost": "https://x.com/ICEgov/status/2138667197362848118",
     "linkedNewsUrl": "https://www.breitbart.com/politics/2026/12/31/exclusive-trumps-ice-arrests-and-deports-thousands-of-known-or-suspected-terrorists/",
-    "xPost": "https://x.com/ICEgov/status/2138667197362848118"
+    "xPost": "https://x.com/ICEgov/status/2138667197362848118",
+    "enteredSource": "https://www.dhs.gov/news/2026/06/03/four-tren-de-aragua-members-plead-guilty-double-murder-2024",
+    "entrySourceUrl": "https://www.dhs.gov/news/2026/06/03/four-tren-de-aragua-members-plead-guilty-double-murder-2024",
+    "entryMethod": "Biden parole / release",
+    "entryAdmin": "Biden",
+    "entryYear": 2023,
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Jose Mendez Silva",
@@ -16601,7 +16659,7 @@
     "usa": "DHS X post Dec 14, 2026 (@DHSgov)",
     "foreign": "Not stated in post",
     "picked": "12/14/2026 (@DHSgov post)",
-    "entered": "Not stated",
+    "entered": "Illegally entered the United States through Texas in May 2016, was arrested by Border Patrol, then released into the country by the Obama Administration.",
     "office": "DHSgov",
     "id": "x-2132515883171905587-juan-pablo-rivera-escobedo",
     "when": "14 Dec 2026",
@@ -16623,7 +16681,9 @@
     "lat": null,
     "lon": null,
     "status": "approved",
-    "tags": [],
+    "tags": [
+      "Entered under Obama"
+    ],
     "priorArrests": 4,
     "priorArrestsPlus": false,
     "priorArrestsQuote": "arrests for possession of a weapon, distribution of a controlled substance, vehicle theft, and fraud",
@@ -16637,7 +16697,14 @@
         "url": "https://x.com/DHSgov/status/2132515883171905587",
         "kind": "official"
       }
-    }
+    },
+    "enteredSource": "https://www.dhs.gov/news/2026/12/14/bah-humbug-ice-lodges-detainer-illegal-alien-burglar-who-got-stuck-chimney",
+    "entrySourceUrl": "https://www.dhs.gov/news/2026/12/14/bah-humbug-ice-lodges-detainer-illegal-alien-burglar-who-got-stuck-chimney",
+    "entryMethod": "Illegal entry",
+    "entryAdmin": "Obama",
+    "entryYear": 2016,
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Francisca Vargas De Poncelis",
@@ -34862,7 +34929,7 @@
     "usa": "DHS release Nov 29, 2026: Mexican Alien Granted Green Card by Obama Administration Kills Palm Beach County Sheriff’s Detective in Drunk-Driving Crash on Thanksgiving Day | Homeland Security",
     "foreign": "Not stated in post",
     "picked": "11/29/2026 (DHS release)",
-    "entered": "Not stated",
+    "entered": "Lawfully admitted to the United States in 1994; applied for a green card, granted by the Obama Administration in July 2009.",
     "office": "DHSgov",
     "id": "dhs-20261129-raul-jonathan-espinoza-martinez",
     "when": "29 Nov 2026",
@@ -34890,7 +34957,14 @@
     "priorConvictions": 2,
     "priorRemovals": null,
     "tags": [],
-    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-11/DUI.png"
+    "photoSourceUrl": "https://www.dhs.gov/sites/default/files/2026-11/DUI.png",
+    "enteredSource": "https://www.dhs.gov/news/2026/11/29/mexican-alien-granted-green-card-obama-administration-kills-palm-beach-county",
+    "entrySourceUrl": "https://www.dhs.gov/news/2026/11/29/mexican-alien-granted-green-card-obama-administration-kills-palm-beach-county",
+    "entryMethod": "LPR",
+    "entryAdmin": "Clinton",
+    "entryYear": 1994,
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Luis Fernando Marroquin-Guzman",
@@ -55481,7 +55555,7 @@
     "usa": "HSI X post Jul 4, 2025 (@HSILosAngeles)",
     "foreign": "Not stated in post",
     "picked": "7/4/2025 (@HSILosAngeles post)",
-    "entered": "Not stated",
+    "entered": "Removed/deported multiple times (most recently April 17, 2019) and later found in the U.S. without permission to re-enter; charged under 8 U.S.C. 1326(a). Reentry date not stated.",
     "office": "HSILosAngeles",
     "id": "x-1941255952440885618-daniel-adan-lazaro",
     "when": "4 Jul 2025",
@@ -55510,7 +55584,12 @@
     "priorReleases": null,
     "priorConvictions": null,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/Gu9U3xBW0AAZAh8?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/Gu9U3xBW0AAZAh8?format=png&name=orig",
+    "enteredSource": "https://ia600809.us.archive.org/2/items/gov.uscourts.cacd.958807/gov.uscourts.cacd.958807.1.0.pdf",
+    "entrySourceUrl": "https://ia600809.us.archive.org/2/items/gov.uscourts.cacd.958807/gov.uscourts.cacd.958807.1.0.pdf",
+    "entryMethod": "Prior removal / reentry",
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Ulises Chavez-Hernandez",
@@ -66483,7 +66562,7 @@
     "usa": "ICE X post Jun 10, 2026 (@ICEgov)",
     "foreign": "Not stated in post",
     "picked": "6/10/2026 (@ICEgov post)",
-    "entered": "Not stated",
+    "entered": "Entered the country without inspection at an unknown place in 2003.",
     "office": "ICEgov",
     "id": "x-2064785980603654514-alan-jacob-mogollon-anaya",
     "when": "10 Jun 2026",
@@ -66514,7 +66593,14 @@
     "orderedRemovedDate": "2017-10",
     "orderedRemovedQuote": "He was ordered removed in October 2017.",
     "orderedRemovedSource": "https://www.ice.gov/most-wanted/mogollon-anaya-alan-jacob",
-    "holdReason": "suspect described as still at large: ICE Most Wanted page (https://www.ice.gov/most-wanted/mogollon-anaya-alan-jacob) lists him as \"Wanted for vehicular homicide; criminal fugitive\"; the @ICEgov Jun 10, 2026 post reports no arrest. Krennic guard: hold at-large suspects."
+    "holdReason": "suspect described as still at large: ICE Most Wanted page (https://www.ice.gov/most-wanted/mogollon-anaya-alan-jacob) lists him as \"Wanted for vehicular homicide; criminal fugitive\"; the @ICEgov Jun 10, 2026 post reports no arrest. Krennic guard: hold at-large suspects.",
+    "enteredSource": "https://www.ice.gov/most-wanted/mogollon-anaya-alan-jacob",
+    "entrySourceUrl": "https://www.ice.gov/most-wanted/mogollon-anaya-alan-jacob",
+    "entryMethod": "Illegal entry",
+    "entryAdmin": "Bush",
+    "entryYear": 2003,
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Gabriel Maror Ayuel",
@@ -66913,7 +66999,7 @@
     "usa": "ICE X post May 20, 2026 (@ICEgov)",
     "foreign": "Not stated in post",
     "picked": "5/20/2026 (@ICEgov post)",
-    "entered": "Not stated",
+    "entered": "ICE states a 2016 illegal entry conviction and charges under INA 212(a)(9)(C)(iii) for having been previously ordered removed and entering or attempting to enter without being admitted. Entry year not stated (2016 is the conviction year).",
     "office": "ICEgov",
     "id": "x-2057084357383209098-enrique-garcia-pineda",
     "when": "20 May 2026",
@@ -66943,7 +67029,12 @@
     "priorReleases": null,
     "priorConvictions": 1,
     "priorRemovals": null,
-    "photoSourceUrl": "https://pbs.twimg.com/media/HIw7UmaXYAAMSCP?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/HIw7UmaXYAAMSCP?format=png&name=orig",
+    "enteredSource": "https://x.com/ICEgov/status/2057084357383209098",
+    "entrySourceUrl": "https://x.com/ICEgov/status/2057084357383209098",
+    "entryMethod": "Prior removal / reentry",
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Wenceslao O. Panameno",
@@ -69682,7 +69773,7 @@
     "usa": "ICE X post Jan 28, 2026 (@ICEgov)",
     "foreign": "Not stated in post",
     "picked": "1/28/2026 (@ICEgov post)",
-    "entered": "Not stated",
+    "entered": "ICE lists illegal reentry among his charges; he has a 2025 final removal order. No reentry date stated.",
     "office": "ICEgov",
     "id": "x-2016661283668447633-jhonny-ramon-delgado-garcia",
     "when": "28 Jan 2026",
@@ -69714,7 +69805,12 @@
     "orderedRemovedDate": "2025",
     "orderedRemovedQuote": "...Garcia, a criminal illegal alien from Honduras, has a 2025 final removal order.",
     "orderedRemovedSource": "https://x.com/ICEgov/status/2016661283668447633",
-    "photoSourceUrl": "https://pbs.twimg.com/media/G_yevyYXwAAtnp1?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/G_yevyYXwAAtnp1?format=png&name=orig",
+    "enteredSource": "https://x.com/ICEgov/status/2016661283668447633",
+    "entrySourceUrl": "https://x.com/ICEgov/status/2016661283668447633",
+    "entryMethod": "Prior removal / reentry",
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Luis Fernando Gonzalez-Altamirano",
@@ -70544,7 +70640,7 @@
     "usa": "ICE X post Jan 27, 2026 (@ICEgov)",
     "foreign": "Not stated in post",
     "picked": "1/27/2026 (@ICEgov post)",
-    "entered": "Not stated",
+    "entered": "Entered the United States on June 18, 1993, as a refugee from Laos; subsequently adjusted status to lawful permanent resident.",
     "office": "ICEgov",
     "id": "x-2016177623961878560-vong-xiong",
     "when": "27 Jan 2026",
@@ -70575,7 +70671,14 @@
     "orderedRemovedDate": "2005",
     "orderedRemovedQuote": "...DUI X2 Vong Xiong, a criminal illegal alien from Laos, has a 2005 final removal order and pending charges for DUI.",
     "orderedRemovedSource": "https://x.com/ICEgov/status/2016177623961878560",
-    "photoSourceUrl": "https://pbs.twimg.com/media/G_rm2jYWgAACkwl?format=png&name=orig"
+    "photoSourceUrl": "https://pbs.twimg.com/media/G_rm2jYWgAACkwl?format=png&name=orig",
+    "enteredSource": "https://ecf.ca8.uscourts.gov/opndir/07/04/062007P.pdf",
+    "entrySourceUrl": "https://ecf.ca8.uscourts.gov/opndir/07/04/062007P.pdf",
+    "entryMethod": "Other",
+    "entryAdmin": "Clinton",
+    "entryYear": 1993,
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Rudy Alexander Pineda-Aguilar",
@@ -114631,7 +114734,7 @@
     "usa": "Trusted reporter X post Oct 27, 2026 (@BillMelugin_)",
     "foreign": "Not stated in post",
     "picked": "10/27/2026 (@BillMelugin_ post)",
-    "entered": "Not stated",
+    "entered": "Arrived in the U.S. as a child in 1976 and held a green card (later revoked after a criminal conviction).",
     "office": "BillMelugin_",
     "id": "x-2115145798833066022-orville-isaac-etoria",
     "when": "27 Oct 2026",
@@ -114658,7 +114761,13 @@
     "priorArrestsQuote": null,
     "priorReleases": null,
     "priorConvictions": 2,
-    "priorRemovals": null
+    "priorRemovals": null,
+    "enteredSource": "https://www.wcia.com/news/international/ap-us-in-talks-with-jamaica-to-send-third-country-migrants-as-rift-widens-in-caribbean/",
+    "entrySourceUrl": "https://www.wcia.com/news/international/ap-us-in-talks-with-jamaica-to-send-third-country-migrants-as-rift-widens-in-caribbean/",
+    "entryMethod": "LPR",
+    "entryYear": 1976,
+    "entrySourceType": "news",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Jose Manuel Rodriguez-Quinones",
@@ -117854,7 +117963,7 @@
     "usa": "ICE X post Oct 24, 2026 (@ICEgov)",
     "foreign": "Not stated in post",
     "picked": "10/24/2026 (@ICEgov post)",
-    "entered": "Not stated",
+    "entered": "Served time in federal prison in Brooklyn for illegal reentry after deportation; ICE then removed him to China.",
     "office": "ICEgov",
     "id": "x-2114040528018817156-jai-dong",
     "when": "24 Oct 2026",
@@ -117896,7 +118005,12 @@
         "url": "https://x.com/ICEgov/status/2114040528018817156",
         "kind": "official"
       }
-    }
+    },
+    "enteredSource": "https://www.linkedin.com/posts/u-s-immigration-and-customs-enforcement-ice_ice-new-york-city-removed-jai-dong-to-the-activity-7519806302571749376-ScER",
+    "entrySourceUrl": "https://www.linkedin.com/posts/u-s-immigration-and-customs-enforcement-ice_ice-new-york-city-removed-jai-dong-to-the-activity-7519806302571749376-ScER",
+    "entryMethod": "Prior removal / reentry",
+    "entrySourceType": "official",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Edgar Michicoj-Perez",
@@ -140528,7 +140642,7 @@
     "usa": "DHS release Oct 9, 2026: DHS Debunks New York Sanctuary Politicians’ Lies About ICE Shooting of Illegal Alien Gang Member, Condemns Sanctuary New York for Refusing to Honor Nearly 15,000 ICE Detainers | Homeland Security",
     "foreign": "Not stated in post",
     "picked": "10/9/2026 (DHS release)",
-    "entered": "Not stated",
+    "entered": "Deported from the U.S. on September 12, 2014 after an attempted-rape conviction; later back in New York and wanted on a federal warrant concerning reentry of removed aliens (reentry date not stated).",
     "office": "DHSgov",
     "id": "dhs-20261009-gerardo-miguel-mora",
     "when": "9 Oct 2026",
@@ -140565,7 +140679,12 @@
         "url": "https://www.dhs.gov/news/2026/10/09/dhs-debunks-new-york-sanctuary-politicians-lies-about-ice-shooting-illegal-alien",
         "kind": "official"
       }
-    }
+    },
+    "enteredSource": "https://nypost.com/2026/02/03/us-news/we-do-not-honor-it-nypd-wrote-of-ice-warrant/",
+    "entrySourceUrl": "https://nypost.com/2026/02/03/us-news/we-do-not-honor-it-nypd-wrote-of-ice-warrant/",
+    "entryMethod": "Prior removal / reentry",
+    "entrySourceType": "news",
+    "entryBasis": "enrichment"
   },
   {
     "name": "Gabriel Aguilar-Benitez",
